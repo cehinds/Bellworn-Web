@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "id": "patrol",
+      "arena": "BS-ENV-01",
+      "pool": ["bellKeeper", "eclipseCantor", "gildedKnight"],
+      "hpPercent": 73,
+      "damagePercent": 78,
+      "boss": ""
+    },
+    {
+      "id": "ambush",
+      "arena": "HM-ENV-04",
+      "pool": ["glassRegent", "ashheartDragon", "eclipseCantor"],
+      "hpPercent": 86,
+      "damagePercent": 88,
+      "boss": ""
+    },
+    {
+      "id": "warden",
+      "arena": "HM-ENV-04",
+      "pool": ["bellKeeper", "glassRegent", "gildedKnight"],
+      "hpPercent": 95,
+      "damagePercent": 98,
+      "boss": ""
+    },
+    {
+      "id": "elite",
+      "arena": "FC-ENV-04",
+      "pool": ["ashheartDragon", "glassRegent", "gildedKnight"],
+      "hpPercent": 102,
+      "damagePercent": 102,
+      "boss": ""
+    },
+    {
+      "id": "boss",
+      "arena": "FC-ENV-04",
+      "pool": ["bellKeeper", "eclipseCantor", "gildedKnight"],
+      "hpPercent": 68,
+      "damagePercent": 90,
+      "boss": "bellKeeper",
+      "bossName": "The Hollow Sexton",
+      "bossHealth": 88,
+      "tollEvery": 3,
+      "tollDamage": 17,
+      "tollName": "Final Toll"
+    }
+  ]
+}

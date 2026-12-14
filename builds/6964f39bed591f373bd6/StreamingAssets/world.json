@@ -1,0 +1,541 @@
+{
+  "quest": {
+    "title": "The Last Toll",
+    "summary": "Find the three missing keepers in the Sunken Abbey and return to Mother Vesper.",
+    "choiceA": "Relight the beacon",
+    "choiceB": "Free the keepers",
+    "endingA": "The keepers take up the watch. The forge burns bright again. Orrin charges one fewer shard.",
+    "endingB": "The keepers leave their posts and open a school. Mira lowers her price by four gold.",
+    "gold": 22,
+    "shards": 2,
+    "melody": [
+      "Sun",
+      "Ash",
+      "Moon"
+    ]
+  },
+  "locations": [
+    {
+      "id": "town",
+      "name": "Bellhaven",
+      "theme": "town",
+      "variant": 0,
+      "description": "A town waiting for its bells to ring again.",
+      "x": 1000,
+      "y": 815,
+      "obstacles": [
+        {
+          "x": 880,
+          "y": 545,
+          "w": 240,
+          "h": 140
+        }
+      ],
+      "points": [
+        {
+          "id": "mira",
+          "kind": "merchant",
+          "name": "Mira",
+          "x": 460,
+          "y": 355,
+          "text": "A storm broke the scriptorium windows. I saved one page. A little silver will put a roof over the rest.",
+          "price": 8,
+          "card": "learned_shard"
+        },
+        {
+          "id": "vesper",
+          "kind": "quest",
+          "name": "Mother Vesper",
+          "x": 1000,
+          "y": 355,
+          "text": "The chapel bell rang under the earth last night. Three keepers followed its voice. Find them before the next toll.",
+          "grant": "oath"
+        },
+        {
+          "id": "orrin",
+          "kind": "smith",
+          "name": "Orrin",
+          "x": 1540,
+          "y": 355,
+          "text": "Bring me shards from the abbey and I can temper the signature of your equipped weapon.",
+          "price": 2
+        },
+        {
+          "id": "town-weald",
+          "kind": "gate",
+          "name": "Hollow Weald",
+          "x": 1760,
+          "y": 790,
+          "text": "Speak to Mother Vesper in the north square.",
+          "to": "weald",
+          "requires": "oath"
+        }
+      ]
+    },
+    {
+      "id": "weald",
+      "name": "Hollow Weald",
+      "theme": "forest",
+      "variant": 0,
+      "description": "The drowned road is still marked with candles.",
+      "x": 370,
+      "y": 790,
+      "obstacles": [
+        {
+          "x": 500,
+          "y": 435,
+          "w": 235,
+          "h": 250
+        },
+        {
+          "x": 1210,
+          "y": 665,
+          "w": 250,
+          "h": 205
+        }
+      ],
+      "points": [
+        {
+          "id": "weald-town",
+          "kind": "exit",
+          "name": "Bellhaven",
+          "x": 240,
+          "y": 790,
+          "text": "",
+          "to": "town"
+        },
+        {
+          "id": "weald-entry",
+          "kind": "gate",
+          "name": "Sunken Abbey",
+          "x": 1000,
+          "y": 300,
+          "text": "Defeat the watch on the pilgrim road.",
+          "to": "entry",
+          "requires": "patrol"
+        },
+        {
+          "id": "weald-chapel",
+          "kind": "gate",
+          "name": "Bell lift",
+          "x": 1760,
+          "y": 790,
+          "text": "Open the lift from the Cinder Chapel.",
+          "to": "chapel",
+          "requires": "lift"
+        },
+        {
+          "id": "duel-patrol",
+          "kind": "fight",
+          "name": "Pilgrim watch",
+          "x": 1060,
+          "y": 568,
+          "text": "A lantern swings where the road narrows. Break through to reach the abbey.",
+          "encounter": "patrol",
+          "grant": "patrol"
+        },
+        {
+          "id": "tome",
+          "kind": "book",
+          "name": "Rain-soaked folio",
+          "x": 352,
+          "y": 422,
+          "text": "A monk has inked a ward in the margin. The page flakes to dust as you trace it.",
+          "card": "learned_bronze",
+          "grant": "folio"
+        },
+        {
+          "id": "hollow",
+          "kind": "cache",
+          "name": "Hollow oak",
+          "x": 1600,
+          "y": 475,
+          "text": "A purse beneath a carved name. Someone meant to come back.",
+          "gold": 10,
+          "shards": 1,
+          "grant": "oak"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "name": "Vestibule",
+      "theme": "vault",
+      "variant": 0,
+      "description": "The west aisle holds the key. To the east, listen for three bells.",
+      "x": 1000,
+      "y": 850,
+      "obstacles": [
+        {
+          "x": 490,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        },
+        {
+          "x": 1325,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        }
+      ],
+      "points": [
+        {
+          "id": "entry-weald",
+          "kind": "exit",
+          "name": "Hollow Weald",
+          "x": 1000,
+          "y": 1020,
+          "text": "",
+          "to": "weald"
+        },
+        {
+          "id": "entry-relic",
+          "kind": "exit",
+          "name": "Reliquary",
+          "x": 240,
+          "y": 790,
+          "text": "",
+          "to": "relic"
+        },
+        {
+          "id": "entry-choir",
+          "kind": "exit",
+          "name": "Choir",
+          "x": 1760,
+          "y": 790,
+          "text": "",
+          "to": "choir"
+        },
+        {
+          "id": "entry-stair",
+          "kind": "gate",
+          "name": "Belfry Stair",
+          "x": 1000,
+          "y": 300,
+          "text": "Find the key in the Reliquary and ring the bells in the Choir.",
+          "to": "stair",
+          "requires": "key,chord"
+        }
+      ]
+    },
+    {
+      "id": "relic",
+      "name": "Reliquary",
+      "theme": "vault",
+      "variant": 1,
+      "description": "A silver key glints between the bones of a pilgrim.",
+      "x": 1590,
+      "y": 790,
+      "obstacles": [
+        {
+          "x": 490,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        },
+        {
+          "x": 1325,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        }
+      ],
+      "points": [
+        {
+          "id": "relic-entry",
+          "kind": "exit",
+          "name": "Vestibule",
+          "x": 1760,
+          "y": 790,
+          "text": "",
+          "to": "entry"
+        },
+        {
+          "id": "duel-ambush",
+          "kind": "fight",
+          "name": "Reliquary sentries",
+          "x": 970,
+          "y": 756,
+          "text": "The sentries still obey their final order. Protect the abbey key.",
+          "encounter": "ambush",
+          "grant": "ambush"
+        },
+        {
+          "id": "coffer",
+          "kind": "chest",
+          "name": "Abbey key",
+          "x": 1000,
+          "y": 364,
+          "text": "A key, warm to the touch. Etched on its bow is a sequence of three bells.",
+          "grant": "key",
+          "requires": "ambush",
+          "shards": 1
+        }
+      ]
+    },
+    {
+      "id": "choir",
+      "name": "Choir",
+      "theme": "vault",
+      "variant": 2,
+      "description": "The inscription on the lectern holds the order of the bells.",
+      "x": 395,
+      "y": 790,
+      "obstacles": [
+        {
+          "x": 490,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        },
+        {
+          "x": 1325,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        }
+      ],
+      "points": [
+        {
+          "id": "choir-entry",
+          "kind": "exit",
+          "name": "Vestibule",
+          "x": 240,
+          "y": 790,
+          "text": "",
+          "to": "entry"
+        },
+        {
+          "id": "choir-ossuary",
+          "kind": "exit",
+          "name": "Ossuary",
+          "x": 1000,
+          "y": 300,
+          "text": "",
+          "to": "ossuary"
+        },
+        {
+          "id": "inscription",
+          "kind": "shrine",
+          "name": "Choir inscription",
+          "x": 1000,
+          "y": 865,
+          "text": "Sound the three bells in this order to open the stair."
+        },
+        {
+          "id": "bell0",
+          "kind": "bell",
+          "name": "Ash bell",
+          "x": 565,
+          "y": 455,
+          "text": "The note carries down the gallery.",
+          "grant": "Ash"
+        },
+        {
+          "id": "bell1",
+          "kind": "bell",
+          "name": "Moon bell",
+          "x": 1000,
+          "y": 455,
+          "text": "The note carries down the gallery.",
+          "grant": "Moon"
+        },
+        {
+          "id": "bell2",
+          "kind": "bell",
+          "name": "Sun bell",
+          "x": 1435,
+          "y": 455,
+          "text": "The note carries down the gallery.",
+          "grant": "Sun"
+        }
+      ]
+    },
+    {
+      "id": "ossuary",
+      "name": "Ossuary",
+      "theme": "vault",
+      "variant": 3,
+      "description": "An optional trial. Turn back freely or challenge the keeper.",
+      "x": 1000,
+      "y": 832,
+      "obstacles": [
+        {
+          "x": 490,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        },
+        {
+          "x": 1325,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        }
+      ],
+      "points": [
+        {
+          "id": "ossuary-choir",
+          "kind": "exit",
+          "name": "Choir",
+          "x": 1000,
+          "y": 1020,
+          "text": "",
+          "to": "choir"
+        },
+        {
+          "id": "duel-elite",
+          "kind": "fight",
+          "name": "The bone guard",
+          "x": 998,
+          "y": 544,
+          "text": "Elite trial. The guard stands between you and a tempered pair of blades.",
+          "encounter": "elite",
+          "grant": "elite"
+        },
+        {
+          "id": "relicCase",
+          "kind": "chest",
+          "name": "Votive case",
+          "x": 1330,
+          "y": 360,
+          "text": "Two blades, set aside for the lost keepers.",
+          "kit": "twinDaggers",
+          "grant": "blades",
+          "requires": "elite"
+        }
+      ]
+    },
+    {
+      "id": "stair",
+      "name": "Belfry Stair",
+      "theme": "vault",
+      "variant": 4,
+      "description": "Ash falls up the shaft. The last sentries bar your way.",
+      "x": 1000,
+      "y": 850,
+      "obstacles": [
+        {
+          "x": 490,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        },
+        {
+          "x": 1325,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        }
+      ],
+      "points": [
+        {
+          "id": "stair-entry",
+          "kind": "exit",
+          "name": "Vestibule",
+          "x": 1000,
+          "y": 1020,
+          "text": "",
+          "to": "entry"
+        },
+        {
+          "id": "stair-chapel",
+          "kind": "gate",
+          "name": "Cinder Chapel",
+          "x": 1000,
+          "y": 300,
+          "text": "Overcome the stair wardens first.",
+          "to": "chapel",
+          "requires": "warden"
+        },
+        {
+          "id": "duel-warden",
+          "kind": "fight",
+          "name": "Stair wardens",
+          "x": 993,
+          "y": 595,
+          "text": "The last watch before the bell. Preserve your guard and read their intent.",
+          "encounter": "warden",
+          "grant": "warden"
+        }
+      ]
+    },
+    {
+      "id": "chapel",
+      "name": "Cinder Chapel",
+      "theme": "vault",
+      "variant": 5,
+      "description": "The keepers kneel inside a circle of molten brass.",
+      "x": 1000,
+      "y": 850,
+      "obstacles": [
+        {
+          "x": 490,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        },
+        {
+          "x": 1325,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        }
+      ],
+      "points": [
+        {
+          "id": "chapel-stair",
+          "kind": "exit",
+          "name": "Belfry Stair",
+          "x": 1000,
+          "y": 1020,
+          "text": "",
+          "to": "stair"
+        },
+        {
+          "id": "chapel-weald",
+          "kind": "gate",
+          "name": "Bell lift",
+          "x": 1760,
+          "y": 790,
+          "text": "Pull the lift lever to open a shortcut home.",
+          "to": "weald",
+          "requires": "lift"
+        },
+        {
+          "id": "duel-boss",
+          "kind": "fight",
+          "name": "The Hollow Sexton",
+          "x": 930,
+          "y": 471,
+          "text": "The keepers are trapped inside the bell’s song. Silence the Sexton and bring them home.",
+          "encounter": "boss",
+          "grant": "boss"
+        },
+        {
+          "id": "winch",
+          "kind": "lever",
+          "name": "Lift lever",
+          "x": 1450,
+          "y": 405,
+          "text": "The old counterweight stirs. The lift leads straight back into the Weald.",
+          "requires": "boss",
+          "grant": "lift"
+        },
+        {
+          "id": "legacy",
+          "kind": "chest",
+          "name": "Sexton’s legacy",
+          "x": 518,
+          "y": 383,
+          "text": "Two offerings sit in the ash. Take one and the other will seal the bell.",
+          "requires": "boss",
+          "grant": "legacy",
+          "card": "learned_coal",
+          "kit": "spellBook"
+        }
+      ]
+    }
+  ]
+}
