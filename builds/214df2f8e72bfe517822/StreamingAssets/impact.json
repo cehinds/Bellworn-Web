@@ -1,0 +1,121 @@
+{
+  "desktopWidth": 83,
+  "groundLine": 382,
+  "heroInset": 81,
+  "depthScale": 70,
+  "footPanels": false,
+  "separation": 450,
+  "enemyOffset": 22,
+  "enemyDepth": 4,
+  "scale": 124,
+  "smashAt": 13,
+  "turnBannerMs": 500,
+  "turnDim": 26,
+  "turnGrowth": 7,
+  "flash": 50,
+  "squash": 7,
+  "recoil": 15,
+  "sparks": 6,
+  "pop": 128,
+  "shake": 2,
+  "duration": 100,
+  "pitch": 4,
+  "thud": 62,
+  "comboCritical": true,
+  "reduced": false,
+  "autumnGate": true,
+  "compactHud": true,
+  "recipes": [
+    {
+      "id": "counter",
+      "background": "#805445",
+      "rear": "Effects0",
+      "subject": "DuskDuskPair",
+      "effect": "Effects1"
+    },
+    {
+      "id": "guard",
+      "background": "#375371",
+      "rear": "Effects0",
+      "subject": "RelicShield",
+      "effect": "Effects1"
+    },
+    {
+      "id": "sweep",
+      "background": "#905135",
+      "rear": "Effects1",
+      "subject": "DuskAshGreatsword",
+      "effect": "Effects2"
+    },
+    {
+      "id": "strike",
+      "background": "#826447",
+      "rear": "Effects1",
+      "subject": "DuskAshSword",
+      "effect": "Effects0"
+    },
+    {
+      "id": "fire",
+      "background": "#9A392C",
+      "rear": "Effects2",
+      "subject": "RelicLantern",
+      "effect": "Effects1"
+    },
+    {
+      "id": "frost",
+      "background": "#37677C",
+      "rear": "Effects0",
+      "subject": "RelicFeather",
+      "effect": "Effects5"
+    },
+    {
+      "id": "storm",
+      "background": "#585A90",
+      "rear": "Effects5",
+      "subject": "DuskAshStaff",
+      "effect": "Effects3"
+    },
+    {
+      "id": "ward",
+      "background": "#366384",
+      "rear": "Effects0",
+      "subject": "RelicRing",
+      "effect": "Effects5"
+    },
+    {
+      "id": "smash",
+      "background": "#775342",
+      "rear": "Effects1",
+      "subject": "DuskAshMaul",
+      "effect": "Effects3"
+    },
+    {
+      "id": "vow",
+      "background": "#873D32",
+      "rear": "Effects2",
+      "subject": "RelicBook",
+      "effect": "Effects4"
+    },
+    {
+      "id": "HM-ENV-04",
+      "background": "Locations0",
+      "rear": "Effects0",
+      "subject": "Landmarks0",
+      "effect": "Effects5"
+    },
+    {
+      "id": "BS-ENV-01",
+      "background": "Locations1",
+      "rear": "Effects0",
+      "subject": "Landmarks4",
+      "effect": "Effects1"
+    },
+    {
+      "id": "FC-ENV-04",
+      "background": "Locations3",
+      "rear": "Effects1",
+      "subject": "Landmarks5",
+      "effect": "Effects4"
+    }
+  ]
+}
