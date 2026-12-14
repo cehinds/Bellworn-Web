@@ -3,3 +3,4 @@
 *.loader.js binary
 *.ttf binary
 *.png binary
+*.json text eol=lf

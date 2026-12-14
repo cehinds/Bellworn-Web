@@ -1,15 +1,12 @@
 {
   "channel": "dev",
-  "source": "e60495a65457f74bf4a3d4fd558ebebd649f4316",
+  "source": "8a5a5cc235287390e34c25385685479d1cae61df",
   "loader": "Web.loader.js",
   "framework": "Web.framework.js.unityweb",
   "wasm": "Web.wasm.unityweb",
   "parts": [
-    "data-0.bin",
-    "data-1.bin",
-    "data-2.bin",
-    "data-3.bin"
+    "Web.data.unityweb"
   ],
   "version": "0.1.0",
-  "id": "096485736ad11c3bcdee"
+  "id": "3c19a6523573c8429627"
 }

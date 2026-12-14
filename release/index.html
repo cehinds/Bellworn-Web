@@ -3,17 +3,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="../theme.css">
-<title>Bellworn · Release</title>
-<canvas id="game" tabindex="0" aria-label="Bellworn · Release combat"></canvas>
+<title>Project Ashened Tower · Release</title>
+<canvas id="game" tabindex="0" aria-label="Project Ashened Tower · Release combat"></canvas>
 <div id="load"><main>
-  <div class="eyebrow">Release &nbsp; · &nbsp; 0.1.0</div><h1>Bellworn</h1>
+  <div class="eyebrow">Release &nbsp; · &nbsp; 0.1.0</div><h1><span>Project</span>Ashened Tower</h1>
   <progress max="1" value="0" aria-label="Loading game"></progress>
   <p role="status">Loading the battlefield…</p>
   <button id="retry" hidden onclick="location.reload()">Try again</button>
   <a id="back" href="../">Choose a different build</a>
 </main></div>
 <script type="module">
-const config = {"loader":"Web.loader.js","framework":"Web.framework.js.unityweb","wasm":"Web.wasm.unityweb","parts":["data-0.bin","data-1.bin","data-2.bin","data-3.bin"],"version":"0.1.0","id":"096485736ad11c3bcdee"};
+const config = {"loader":"Web.loader.js","framework":"Web.framework.js.unityweb","wasm":"Web.wasm.unityweb","parts":["Web.data.unityweb"],"version":"0.1.0","id":"3c19a6523573c8429627"};
 const canvas=document.querySelector('#game'), loader=document.querySelector('#load');
 const status=document.querySelector('[role=status]'), progress=document.querySelector('progress');
 const retry=document.querySelector('#retry');
@@ -40,36 +40,12 @@ try {
     tag.src=url(config.loader);
     document.head.append(tag);
     await installed;
-    let dataUrl;
-    if(config.parts.length===1) dataUrl=url(config.parts[0]);
-    else {
-        const data=[];
-        for (const part of config.parts){
-            // Retry a single interrupted part without losing the rest of the download.
-            for(let attempt=0;attempt<3;attempt++){
-                try{
-                    const response=await fetch(url(part),{cache:attempt?'reload':'default'});
-                    if(!response.ok)throw Error('Game data unavailable (HTTP '+response.status+').');
-                    data.push(await response.blob());
-                    break;
-                } catch(error){
-                    if(attempt===2)throw error;
-                    status.textContent='Reconnecting…';
-                    await new Promise(done=>setTimeout(done,750*(attempt+1)));
-                }
-            }
-            status.textContent='Loading the battlefield…';
-            progress.value=.52*data.length/config.parts.length;
-        }
-        const zipped=new Blob(data);
-        const body=zipped.stream().pipeThrough(new DecompressionStream('gzip'));
-        dataUrl=URL.createObjectURL(await new Response(body).blob());
-    }
-    const start=progress.value;
-    const instance=await createUnityInstance(canvas,{
+    const dataUrl=url(config.parts[0]);
+    await createUnityInstance(canvas,{
         dataUrl,frameworkUrl:url(config.framework),codeUrl:url(config.wasm),
-        streamingAssetsUrl:url('StreamingAssets'),productName:'Bellworn',
+        streamingAssetsUrl:url('StreamingAssets'),productName:'Project Ashened Tower',
         companyName:'Bellworn',productVersion:config.version,
+        cacheControl:()=> 'no-store',
         devicePixelRatio:Math.min(window.devicePixelRatio,1.5),
         showBanner:(msg,kind)=>{if(kind==='error')fail(Error(msg));else console.warn(msg);},
         print:msg=>{
@@ -79,10 +55,9 @@ try {
             }
         }
     },value=>{
-        progress.value=start+(1-start)*value;
+        progress.value=value;
         status.textContent=value>.92?'Preparing the encounter…':'Loading the battlefield · '+Math.round(100*progress.value)+'%';
     });
-    if(dataUrl.startsWith('blob:')) URL.revokeObjectURL(dataUrl);
     if(!failed){
         loader.hidden=true;
         canvas.focus();
