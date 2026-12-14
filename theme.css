@@ -31,3 +31,9 @@ progress{display:block;margin:20px auto;width:min(330px,75vw);height:7px;accent-
 @media(max-width:580px){nav a{min-width:84px;padding:10px 15px;font-size:15px}nav small{display:none}p{font-size:15px}}
 
 [hidden]{display:none!important}
+
+.downloads{margin:26px auto 0;width:min(100%,480px);border-top:1px solid #ac87566b;padding:18px 0 0}
+.downloads nav{margin-top:11px}
+.downloads a{min-width:195px;font-size:15px;padding:10px 15px}
+.downloads span{color:#ddb879}
+@media(max-height:800px){main{padding:12px}.sigil{width:70px}nav,.downloads{margin-top:15px}p{margin-bottom:15px}footer{padding:9px}}
