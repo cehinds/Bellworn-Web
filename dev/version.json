@@ -1,12 +1,12 @@
 {
   "channel": "dev",
-  "source": "117a1480c4b98e999f1f02c012de7a1ed6bb8766",
+  "source": "ebe8c736110da27195be5fa5db88de8716e11bd6",
   "loader": "Web.loader.js",
   "framework": "Web.framework.js.unityweb",
   "wasm": "Web.wasm.unityweb",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "data": "Web.data.unityweb",
-  "dataBytes": 203814850,
+  "dataBytes": 298553511,
   "parts": [
     "Web.data.unityweb.000.bin",
     "Web.data.unityweb.001.bin",
@@ -16,7 +16,10 @@
     "Web.data.unityweb.005.bin",
     "Web.data.unityweb.006.bin",
     "Web.data.unityweb.007.bin",
-    "Web.data.unityweb.008.bin"
+    "Web.data.unityweb.008.bin",
+    "Web.data.unityweb.009.bin",
+    "Web.data.unityweb.010.bin",
+    "Web.data.unityweb.011.bin"
   ],
   "partBytes": [
     25165824,
@@ -27,19 +30,25 @@
     25165824,
     25165824,
     25165824,
-    2488258
+    25165824,
+    25165824,
+    25165824,
+    21729447
   ],
   "partSha256": [
-    "94a5b97ec6f17a79ca406dd46043e8bc185a6c569aab4541aad9a0e2627ecf32",
-    "4eb56d19cb8b99f00b3123b86012c6a6bb2f01bda229068232f643e730e5b1f9",
-    "9347e4fcb4a65bfb83c8bbbc9580b35537dc38e09aedf89992bdc7e51cf5e0e6",
-    "7a84f88747a9b93853ba7d1550527e61ccc6299cae4fcde635728ad70e3256d3",
-    "6e9fa5ca322bf20e30223b87870b23b05df0407e5ea14eb2ef56159f325d4a30",
-    "3dbbdfd67c8d571e74622ec85287665bb4e7bfa7506771210d32ffe7af8f0302",
-    "c8635e3b79f59814e33a765dbe4662e95ae9c2e3dd7fc52eabcfc28093a291c8",
-    "f328ac939c9a7e15dbe65a6af94a96ef92e1dc5b871c045e8a76b520e3d6c4b8",
-    "b698aa256ae0b2c9cb74f05694e17cf65abedf247204ac3dd83f53280e78e571"
+    "526c924ba5ae7f056959b67f606f39371890225b143ad98fc4bda22e11869a2e",
+    "61e6b97d8d75c8e217e4a7449f4048788e3c20851af2839c0fca1e48600fc217",
+    "8c80a69adec927ddfa3f8dffcd6da001749bd85d90b7d1983556fbd07fec78d2",
+    "128ad5d583ab9b7927ce0aa36f08bbd1fccb13610fce5fb457057192eb300738",
+    "0d5ba3636ebd7a0f850ca49af070600eca6cdfd3421e63d0aa098e42339d9959",
+    "3eb4b261ce18eb9faa89d86972062f22f77f5b4ac481d6a9f4c80e2a3a7d048e",
+    "aa620e4b555432dbf839ada7ec5765606eef77223790cccb6ae8e64483d17e04",
+    "280170d6e6d8a7af69229e2b2a3dac620916617c93a8c36130c3c10649ff2a67",
+    "ad28ee40136d3016a8f9ffe7df8baacf183bfa5b93feeb2ba55aa15f4b3b3658",
+    "79f096ade34000a79b2cf9fa304f49a4c285c3dff76e54cb6f0afcf0cb3c65e4",
+    "ceaa3077cfca544810f2d185574c1887b790b51f34ba43a3387ad5faebc63430",
+    "56ad527307a85db3478c3777fc3343b8d4cae9e10944dec5825b9f9c695665f2"
   ],
-  "id": "1abf4d918b8beb2fd5e3",
-  "downloadTag": "dev-crossing-20261214"
+  "id": "3511cbc1bf59afdc2c70",
+  "downloadTag": "dev-ascension-20261214"
 }

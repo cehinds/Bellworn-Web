@@ -1,0 +1,404 @@
+{
+  "goldMin": 14,
+  "goldRange": 8,
+  "shards": 2,
+  "upgradeGold": 12,
+  "upgradeShards": 1,
+  "maxRank": 3,
+  "masteryStep": 1,
+  "rankPower": 2,
+  "gearChance": 28,
+  "signatureBonus": 2,
+  "learnChancePerThousand": 12,
+  "heroTags": [
+    "class:reaver",
+    "discipline:steel",
+    "discipline:arcane"
+  ],
+  "paths": [
+    {
+      "id": "vanguard",
+      "name": "Vanguard",
+      "hero": "reaver",
+      "trigger": "Attack",
+      "stat": "block",
+      "amount": 4,
+      "description": "Leave Attack with extra protection."
+    },
+    {
+      "id": "ravager",
+      "name": "Ravager",
+      "hero": "reaver",
+      "trigger": "Guard>Attack",
+      "stat": "hit",
+      "amount": 6,
+      "description": "Build momentum through Guard, then Attack."
+    },
+    {
+      "id": "duelist",
+      "name": "Duelist",
+      "hero": "reaver",
+      "trigger": "Counter",
+      "stat": "sp",
+      "amount": 1,
+      "description": "Recover stamina when leaving Counter."
+    },
+    {
+      "id": "assassin",
+      "name": "Assassin",
+      "hero": "rogue",
+      "trigger": "Third",
+      "stat": "hit",
+      "amount": 6,
+      "description": "Save your best strike for the third play."
+    },
+    {
+      "id": "dancer",
+      "name": "Dancer",
+      "hero": "rogue",
+      "trigger": "Second",
+      "stat": "sp",
+      "amount": 1,
+      "description": "Keep your sequence moving."
+    },
+    {
+      "id": "alchemist",
+      "name": "Alchemist",
+      "hero": "rogue",
+      "trigger": "Burn",
+      "stat": "hit",
+      "amount": 5,
+      "description": "Punish a target already burning."
+    },
+    {
+      "id": "elementalist",
+      "name": "Elementalist",
+      "hero": "starseer",
+      "trigger": "Switch",
+      "stat": "hit",
+      "amount": 5,
+      "description": "Change elements to amplify the next spell."
+    },
+    {
+      "id": "invoker",
+      "name": "Invoker",
+      "hero": "starseer",
+      "trigger": "First",
+      "stat": "hit",
+      "amount": 4,
+      "description": "Lead a turn with a strong opening spell."
+    },
+    {
+      "id": "mystic",
+      "name": "Mystic",
+      "hero": "starseer",
+      "trigger": "Switch",
+      "stat": "block",
+      "amount": 4,
+      "description": "Changing elements grants protection."
+    }
+  ],
+  "affixes": [
+    {
+      "id": "keen",
+      "name": "Keen",
+      "requires": "effect:damage",
+      "stat": "hit",
+      "min": 1,
+      "max": 3,
+      "weight": 30,
+      "rarity": "common"
+    },
+    {
+      "id": "stout",
+      "name": "Stout",
+      "requires": "effect:block",
+      "stat": "block",
+      "min": 1,
+      "max": 3,
+      "weight": 30,
+      "rarity": "common"
+    },
+    {
+      "id": "sheltering",
+      "name": "Sheltering",
+      "requires": "effect:damage",
+      "stat": "block",
+      "min": 2,
+      "max": 3,
+      "weight": 20,
+      "rarity": "uncommon"
+    },
+    {
+      "id": "duress",
+      "name": "Thorned",
+      "requires": "effect:block",
+      "stat": "hit",
+      "min": 2,
+      "max": 3,
+      "weight": 12,
+      "rarity": "uncommon"
+    },
+    {
+      "id": "rime",
+      "name": "Rimed",
+      "requires": "effect:damage",
+      "stat": "chill",
+      "min": 2,
+      "max": 4,
+      "weight": 9,
+      "rarity": "rare"
+    },
+    {
+      "id": "kindled",
+      "name": "Kindled",
+      "requires": "effect:damage",
+      "stat": "burn",
+      "min": 1,
+      "max": 2,
+      "weight": 10,
+      "rarity": "rare"
+    },
+    {
+      "id": "echoing",
+      "name": "Echoing",
+      "requires": "effect:damage",
+      "stat": "chain",
+      "min": 3,
+      "max": 4,
+      "weight": 6,
+      "rarity": "epic"
+    },
+    {
+      "id": "warded",
+      "name": "Warded",
+      "requires": "*",
+      "stat": "block",
+      "min": 2,
+      "max": 3,
+      "weight": 7,
+      "rarity": "rare"
+    }
+  ],
+  "affixBudget": 4,
+  "theme": "dusk",
+  "themes": [
+    {
+      "id": "dusk",
+      "name": "Ember dusk",
+      "ambient": "#FFFFFF",
+      "accent": "#E4C184",
+      "paper": "#F6E4CD",
+      "artTint": "#FFFFFF",
+      "brightness": 1,
+      "regionTitle": "The Wildwood",
+      "combatTitle": "Trial of Ash",
+      "explorationTrack": "",
+      "combatTrack": ""
+    },
+    {
+      "id": "dawn",
+      "name": "Crown of dawn",
+      "ambient": "#D5F4FF",
+      "accent": "#F4DA87",
+      "paper": "#EFFAFF",
+      "artTint": "#DBF8FF",
+      "brightness": 1.17,
+      "regionTitle": "The Radiant Vale",
+      "combatTitle": "Trial of Light",
+      "explorationTrack": "Score/Road",
+      "combatTrack": "Score/Duel"
+    }
+  ],
+  "lessons": [
+    {
+      "enemy": "bellKeeper",
+      "action": "Bronze Skin",
+      "requires": [
+        "class:reaver",
+        "discipline:steel"
+      ],
+      "card": {
+        "id": "learned_bronze",
+        "name": "Bronze Mantle",
+        "art": "iron",
+        "stance": "Guard",
+        "hit": 0,
+        "block": 9,
+        "sp": 1,
+        "burn": 0,
+        "clip": "block",
+        "tags": [
+          "learned",
+          "steel"
+        ]
+      }
+    },
+    {
+      "enemy": "eclipseCantor",
+      "action": "Fell Star",
+      "requires": [
+        "class:reaver",
+        "discipline:arcane"
+      ],
+      "card": {
+        "id": "learned_fallen",
+        "name": "Fallen Light",
+        "art": "starSlicer",
+        "stance": "Attack",
+        "hit": 9,
+        "block": 0,
+        "sp": 1,
+        "burn": 0,
+        "clip": "cast",
+        "tags": [
+          "learned",
+          "arcane"
+        ]
+      }
+    },
+    {
+      "enemy": "glassRegent",
+      "action": "Silver Cut",
+      "requires": [
+        "class:reaver",
+        "discipline:steel"
+      ],
+      "card": {
+        "id": "learned_shard",
+        "name": "Silver Echo",
+        "art": "riposte",
+        "stance": "Counter",
+        "hit": 5,
+        "block": 3,
+        "sp": 1,
+        "burn": 0,
+        "clip": "attack",
+        "tags": [
+          "learned",
+          "steel"
+        ]
+      }
+    },
+    {
+      "enemy": "ashheartDragon",
+      "action": "Cinder Breath",
+      "requires": [
+        "class:reaver",
+        "discipline:arcane"
+      ],
+      "card": {
+        "id": "learned_coal",
+        "name": "Cinder Wake",
+        "art": "gorefireSlash",
+        "stance": "Attack",
+        "hit": 5,
+        "block": 0,
+        "sp": 1,
+        "burn": 2,
+        "clip": "cast",
+        "tags": [
+          "learned",
+          "arcane"
+        ]
+      }
+    },
+    {
+      "enemy": "gildedKnight",
+      "action": "Oathbreaker",
+      "requires": [
+        "class:reaver",
+        "discipline:steel"
+      ],
+      "card": {
+        "id": "learned_oath",
+        "name": "Oathsplitter",
+        "art": "astralCleave",
+        "stance": "Attack",
+        "hit": 9,
+        "block": 0,
+        "sp": 1,
+        "burn": 0,
+        "clip": "attack",
+        "tags": [
+          "learned",
+          "steel"
+        ]
+      }
+    },
+    {
+      "enemy": "thornHart",
+      "action": "Bark Flare",
+      "requires": [
+        "class:reaver",
+        "discipline:steel"
+      ],
+      "card": {
+        "id": "learned_briar",
+        "name": "Briar Riposte",
+        "art": "guardCounter",
+        "stance": "Counter",
+        "hit": 3,
+        "block": 4,
+        "sp": 1,
+        "clip": "attack",
+        "tags": [
+          "learned",
+          "steel",
+          "subject:guard",
+          "rear:fire"
+        ]
+      }
+    },
+    {
+      "enemy": "veilMoth",
+      "action": "Cold Light",
+      "requires": [
+        "class:reaver",
+        "discipline:arcane"
+      ],
+      "card": {
+        "id": "learned_rime",
+        "name": "Rime Dust",
+        "art": "frostNova",
+        "stance": "Attack",
+        "hit": 2,
+        "chill": 3,
+        "mp": 1,
+        "element": "Frost",
+        "clip": "cast",
+        "tags": [
+          "learned",
+          "arcane",
+          "element:frost"
+        ]
+      }
+    },
+    {
+      "enemy": "coalLynx",
+      "action": "Lunge",
+      "requires": [
+        "class:reaver",
+        "discipline:steel"
+      ],
+      "card": {
+        "id": "learned_pounce",
+        "name": "Ash Pounce",
+        "art": "starSlicer",
+        "stance": "Attack",
+        "hit": 6,
+        "chain": 3,
+        "sp": 1,
+        "element": "Storm",
+        "clip": "attack",
+        "tags": [
+          "learned",
+          "steel",
+          "element:storm",
+          "delivery:melee",
+          "subject:counter"
+        ]
+      }
+    }
+  ]
+}

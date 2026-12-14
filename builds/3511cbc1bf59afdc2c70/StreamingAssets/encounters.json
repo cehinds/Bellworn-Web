@@ -1,0 +1,114 @@
+{
+  "items": [
+    {
+      "id": "patrol",
+      "arena": "BS-ENV-01",
+      "pool": ["bellKeeper", "eclipseCantor", "gildedKnight"],
+      "hpPercent": 73,
+      "damagePercent": 78,
+      "soloHpPercent": 132,
+      "soloDamagePercent": 116,
+      "eliteChance": 8,
+      "modifiers": ["Ironbound", "Fervent"],
+      "boss": ""
+    },
+    {
+      "id": "ambush",
+      "arena": "HM-ENV-04",
+      "pool": ["glassRegent", "ashheartDragon", "eclipseCantor"],
+      "hpPercent": 86,
+      "damagePercent": 88,
+      "soloHpPercent": 159,
+      "soloDamagePercent": 136,
+      "eliteChance": 15,
+      "modifiers": ["Ironbound", "Omen", "Fervent"],
+      "boss": ""
+    },
+    {
+      "id": "warden",
+      "arena": "HM-ENV-04",
+      "pool": ["bellKeeper", "glassRegent", "gildedKnight"],
+      "hpPercent": 95,
+      "damagePercent": 98,
+      "soloHpPercent": 176,
+      "soloDamagePercent": 155,
+      "eliteChance": 22,
+      "modifiers": ["Ironbound", "Omen", "Fervent"],
+      "boss": ""
+    },
+    {
+      "id": "elite",
+      "arena": "FC-ENV-04",
+      "pool": ["ashheartDragon", "glassRegent", "gildedKnight"],
+      "hpPercent": 93,
+      "damagePercent": 90,
+      "soloHpPercent": 175,
+      "soloDamagePercent": 145,
+      "eliteChance": 100,
+      "modifiers": ["Ironbound", "Omen", "Fervent"],
+      "boss": ""
+    },
+    {
+      "id": "boss",
+      "arena": "FC-ENV-04",
+      "pool": ["bellKeeper", "eclipseCantor", "gildedKnight"],
+      "hpPercent": 76,
+      "damagePercent": 72,
+      "soloHpPercent": 100,
+      "soloDamagePercent": 100,
+      "boss": "bellKeeper",
+      "bossName": "The Hollow Sexton",
+      "bossHealth": 120,
+      "tollEvery": 3,
+      "fractureEvery": 2,
+      "marchDamage": 15,
+      "shardDamage": 8,
+      "windPower": 6,
+      "tollDamage": 22,
+      "tollName": "Final Toll"
+    },
+    {
+      "id": "wilds",
+      "arena": "BS-ENV-01",
+      "pool": ["thornHart", "veilMoth", "coalLynx"],
+      "hpPercent": 126, "damagePercent": 140,
+      "soloHpPercent": 218, "soloDamagePercent": 207,
+      "eliteChance": 9, "modifiers": ["Omen", "Ironbound"],
+      "boss": ""
+    },
+    {
+      "id": "prism",
+      "arena": "HM-ENV-04",
+      "pool": [
+        "glassRegent",
+        "veilMoth",
+        "eclipseCantor"
+      ],
+      "hpPercent": 82,
+      "damagePercent": 112,
+      "boss": "glassRegent",
+      "bossName": "The Silver Witness",
+      "bossHealth": 87,
+      "tollEvery": 3,
+      "tollDamage": 18,
+      "tollName": "Mirror Break"
+    },
+    {
+      "id": "cinder",
+      "arena": "FC-ENV-04",
+      "pool": [
+        "ashheartDragon",
+        "coalLynx",
+        "gildedKnight"
+      ],
+      "hpPercent": 82,
+      "damagePercent": 105,
+      "boss": "ashheartDragon",
+      "bossName": "The Exiled Drake",
+      "bossHealth": 99,
+      "tollEvery": 4,
+      "tollDamage": 23,
+      "tollName": "Kiln Storm"
+    }
+  ]
+}

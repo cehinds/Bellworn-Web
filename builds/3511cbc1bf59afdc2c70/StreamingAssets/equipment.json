@@ -1,0 +1,1057 @@
+{
+  "baseAttack": 1,
+  "gearDropChance": 42,
+  "gear": [
+    {"id":"wWayfarer","name":"Wayfarer","slot":"weapon","kit":"greatsword","starter":true,"rarity":"common","price":0,"minimumWins":0,"weight":0,"icon":"LegacyGreatsword"},
+    {"id":"wIronwake","name":"Ironwake","slot":"weapon","kit":"greatsword","starter":false,"rarity":"uncommon","effect":"strike","amount":3,"price":16,"minimumWins":1,"weight":18,"icon":"LegacyZweihander"},
+    {"id":"wRedVigil","name":"Red Vigil","slot":"weapon","kit":"greatsword","starter":false,"rarity":"uncommon","effect":"setup","amount":2,"price":27,"minimumWins":2,"weight":14,"icon":"LegacyFlamberge"},
+    {"id":"wRookbreaker","name":"Rookbreaker","slot":"weapon","kit":"greatsword","starter":false,"rarity":"rare","effect":"signature","amount":4,"price":43,"minimumWins":3,"weight":9,"icon":"LegacyBroadsword"},
+    {"id":"wLastEmber","name":"Last Ember","slot":"weapon","kit":"greatsword","starter":false,"rarity":"epic","effect":"combo","amount":3,"price":65,"minimumWins":5,"weight":4,"icon":"LegacyAshenClaymore"},
+    {"id":"wPilgrim","name":"Pilgrim Set","slot":"weapon","kit":"swordShield","starter":true,"rarity":"common","price":0,"minimumWins":0,"weight":0,"icon":"LegacyBuckler"},
+    {"id":"wStoneWatch","name":"Stonewatch","slot":"weapon","kit":"swordShield","starter":false,"rarity":"uncommon","effect":"defend","amount":3,"price":16,"minimumWins":1,"weight":18,"icon":"LegacyRoundShield"},
+    {"id":"wOathkeeper","name":"Oathkeeper","slot":"weapon","kit":"swordShield","starter":false,"rarity":"uncommon","effect":"ward","amount":2,"price":27,"minimumWins":2,"weight":14,"icon":"LegacySpikedShield"},
+    {"id":"wLionheart","name":"Lionheart","slot":"weapon","kit":"swordShield","starter":false,"rarity":"rare","effect":"power","amount":2,"price":43,"minimumWins":3,"weight":9,"icon":"LegacyKiteShieldInventory2026"},
+    {"id":"wCrownWard","name":"Crown Ward","slot":"weapon","kit":"swordShield","starter":false,"rarity":"epic","effect":"payoff","amount":3,"price":65,"minimumWins":5,"weight":4,"icon":"LegacyTowerShield"},
+    {"id":"wRaven","name":"Raven Pair","slot":"weapon","kit":"twinDaggers","starter":true,"rarity":"common","price":0,"minimumWins":0,"weight":0},
+    {"id":"wKestrel","name":"Kestrel Pair","slot":"weapon","kit":"twinDaggers","starter":false,"rarity":"uncommon","effect":"strike","amount":3,"price":16,"minimumWins":1,"weight":18,"icon":"LegacyStiletto"},
+    {"id":"wRedThread","name":"Red Thread","slot":"weapon","kit":"twinDaggers","starter":false,"rarity":"uncommon","effect":"setup","amount":2,"price":27,"minimumWins":2,"weight":14,"icon":"LegacyKris"},
+    {"id":"wNightfall","name":"Nightfall","slot":"weapon","kit":"twinDaggers","starter":false,"rarity":"rare","effect":"payoff","amount":3,"price":43,"minimumWins":3,"weight":9,"icon":"LegacyParryDagger"},
+    {"id":"wTwinMoons","name":"Twin Moons","slot":"weapon","kit":"twinDaggers","starter":false,"rarity":"epic","effect":"signature","amount":5,"price":65,"minimumWins":5,"weight":4,"icon":"LegacyDagger"},
+    {"id":"wWanderer","name":"Highland Ash","slot":"weapon","kit":"stave","starter":true,"rarity":"common","price":0,"minimumWins":0,"weight":0,"icon":"LegacyAshStaff"},
+    {"id":"wHoarfrost","name":"Hoarfrost","slot":"weapon","kit":"stave","starter":false,"rarity":"uncommon","effect":"mana","amount":1,"price":16,"minimumWins":1,"weight":18,"icon":"LegacyStarstoneStaff"},
+    {"id":"wWinterwood","name":"Winterwood","slot":"weapon","kit":"stave","starter":false,"rarity":"uncommon","effect":"setup","amount":2,"price":27,"minimumWins":2,"weight":14,"icon":"LegacyBlightRod"},
+    {"id":"wSkyglass","name":"Skyglass","slot":"weapon","kit":"stave","starter":false,"rarity":"rare","effect":"combo","amount":3,"price":43,"minimumWins":3,"weight":9,"icon":"LegacyWyrmhornStaff"},
+    {"id":"wCloudPiercer","name":"Cloudpiercer","slot":"weapon","kit":"stave","starter":false,"rarity":"epic","effect":"signature","amount":4,"price":65,"minimumWins":5,"weight":4,"icon":"LegacyStormSceptre"},
+    {"id":"wGiltPrimer","name":"Gilt Primer","slot":"weapon","kit":"spellBook","starter":true,"rarity":"common","price":0,"minimumWins":0,"weight":0,"icon":"LegacyPrayerBook"},
+    {"id":"wCinderIndex","name":"Cinder Index","slot":"weapon","kit":"spellBook","starter":false,"rarity":"uncommon","effect":"recovery","amount":1,"price":16,"minimumWins":1,"weight":18,"icon":"LegacyHideBook"},
+    {"id":"wEmberbound","name":"Emberbound","slot":"weapon","kit":"spellBook","starter":false,"rarity":"uncommon","effect":"mana","amount":2,"price":27,"minimumWins":2,"weight":14,"icon":"LegacyGrimoire"},
+    {"id":"wPyreLeaves","name":"Leaves of Fire","slot":"weapon","kit":"spellBook","starter":false,"rarity":"rare","effect":"combo","amount":3,"price":43,"minimumWins":3,"weight":9},
+    {"id":"wSunlessCodex","name":"Sunless Codex","slot":"weapon","kit":"spellBook","starter":false,"rarity":"epic","effect":"payoff","amount":3,"price":65,"minimumWins":5,"weight":4,"icon":"LegacyOnyxBook"},
+    {"id":"aWaycoat","name":"Trail Coat","slot":"armor","kit":"","starter":false,"rarity":"common","effect":"vitality","amount":4,"icon":"LegacyGutterLeathers","price":14,"minimumWins":1,"weight":14},
+    {"id":"aIronMail","name":"Iron Mail","slot":"armor","kit":"","starter":false,"rarity":"uncommon","effect":"defend","amount":2,"icon":"LegacyRingmailHauberk","price":24,"minimumWins":2,"weight":9},
+    {"id":"aLionsMarch","name":"Lion Guard","slot":"armor","kit":"","starter":false,"rarity":"rare","effect":"shield","amount":2,"icon":"LegacyCinderforgedPlate","price":40,"minimumWins":3,"weight":6},
+    {"id":"aStormMantle","name":"Storm Mantle","slot":"armor","kit":"","starter":false,"rarity":"epic","effect":"ward","amount":2,"icon":"LegacyRimeweave","price":58,"minimumWins":5,"weight":3},
+    {"id":"aSilverRing","name":"Silver Ring","slot":"accessory","kit":"","starter":false,"rarity":"common","effect":"strike","amount":2,"icon":"RelicRing","price":14,"minimumWins":1,"weight":14},
+    {"id":"aAster","name":"Aster Brooch","slot":"accessory","kit":"","starter":false,"rarity":"uncommon","effect":"mana","amount":1,"icon":"RelicBrooch","price":24,"minimumWins":2,"weight":9},
+    {"id":"aWolfFang","name":"Wolf Fang","slot":"accessory","kit":"","starter":false,"rarity":"rare","effect":"power","amount":1,"icon":"RelicFang","price":40,"minimumWins":3,"weight":6},
+    {"id":"aAetherEye","name":"Azure Eye","slot":"accessory","kit":"","starter":false,"rarity":"epic","effect":"recovery","amount":1,"icon":"RelicEye","price":58,"minimumWins":5,"weight":3},
+    {"id":"rVerdantKey","name":"Verdant Key","slot":"relic","kit":"","starter":false,"rarity":"common","effect":"signature","amount":2,"icon":"RelicKey","price":14,"minimumWins":1,"weight":14},
+    {"id":"rLastLight","name":"Last Light","slot":"relic","kit":"","starter":false,"rarity":"uncommon","effect":"burn","amount":1,"icon":"RelicLantern","price":24,"minimumWins":2,"weight":9},
+    {"id":"rWindward","name":"Windward Quill","slot":"relic","kit":"","starter":false,"rarity":"rare","effect":"hand","amount":1,"icon":"RelicFeather","price":40,"minimumWins":3,"weight":6},
+    {"id":"rSands","name":"Sands of Dawn","slot":"relic","kit":"","starter":false,"rarity":"epic","effect":"combo","amount":2,"icon":"RelicHourglass","price":58,"minimumWins":5,"weight":3}
+  ],
+  "items": [
+    {
+      "style": "Change from Guard to Attack to set up heavy finishers.",
+      "id": "greatsword",
+      "name": "Greatsword",
+      "passive": "power",
+      "amount": 2,
+      "coreIds": [
+        "strike",
+        "guard",
+        "sweep"
+      ],
+      "techniques": [
+        {
+          "id": "openingCut",
+          "name": "Opening Cut",
+          "art": "strike",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 7,
+          "trigger": "First",
+          "bonusHit": 4,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "technique:greatsword",
+            "accent:keen"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "ironResolve",
+          "name": "Iron Resolve",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "block": 6,
+          "trigger": "Attack",
+          "bonusBlock": 5,
+          "tags": [
+            "steel",
+            "recipe:guard",
+            "accent:ward",
+            "technique:greatsword",
+            "subject:stout"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "checkStep",
+          "name": "Check Step",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Counter",
+          "hit": 4,
+          "block": 2,
+          "trigger": "Guard",
+          "bonusBlock": 4,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "backdrop:guard",
+            "technique:greatsword",
+            "subject:hiddenStep"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "halfGuard",
+          "name": "Half Guard",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "block": 5,
+          "trigger": "Counter",
+          "bonusSp": 1,
+          "tags": [
+            "steel",
+            "recipe:guard",
+            "backdrop:counter",
+            "technique:greatsword",
+            "subject:sheltering"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "executioner",
+          "name": "Executioner",
+          "art": "kilnCleave",
+          "clip": "smash",
+          "sp": 2,
+          "stance": "Attack",
+          "hit": 13,
+          "trigger": "Guard>Attack",
+          "bonusHit": 9,
+          "tags": [
+            "steel",
+            "recipe:smash",
+            "subject:strike",
+            "backdrop:sweep",
+            "technique:greatsword",
+            "accent:duress"
+          ],
+          "group": "payoff"
+        },
+        {
+          "id": "crossReturn",
+          "name": "Cross Return",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Counter",
+          "hit": 5,
+          "trigger": "Attack>Guard",
+          "bonusHit": 6,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "subject:counter",
+            "accent:sweep",
+            "technique:greatsword",
+            "rear:moonSeal"
+          ],
+          "group": "payoff"
+        },
+        {
+          "id": "sweepingArc",
+          "name": "Wide Arc",
+          "art": "kilnCleave",
+          "clip": "sweep",
+          "sp": 2,
+          "stance": "Attack",
+          "hit": 9,
+          "trigger": "Guard",
+          "bonusHit": 3,
+          "all": true,
+          "tags": [
+            "steel",
+            "recipe:sweep",
+            "accent:counter",
+            "technique:greatsword"
+          ],
+          "group": "payoff"
+        },
+        {
+          "id": "breakLine",
+          "name": "Break the Line",
+          "art": "strike",
+          "clip": "smash",
+          "sp": 2,
+          "stance": "Attack",
+          "hit": 14,
+          "trigger": "Counter",
+          "bonusHit": 7,
+          "tags": [
+            "steel",
+            "recipe:smash",
+            "subject:sweep",
+            "technique:greatsword",
+            "accent:kindled"
+          ],
+          "group": "payoff"
+        }
+      ]
+    },
+    {
+      "style": "Build Block, then spend the turn defending or striking back.",
+      "id": "swordShield",
+      "name": "Sword & Shield",
+      "passive": "shield",
+      "amount": 3,
+      "cards": [
+        {
+          "id": "wardStrike",
+          "name": "Bastion Cut",
+          "art": "strike",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Guard",
+          "hit": 6,
+          "block": 2,
+          "tags": [
+            "steel",
+            "subject:strike",
+            "backdrop:ward"
+          ]
+        },
+        {
+          "id": "wardGuard",
+          "name": "Brace",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "block": 9,
+          "tags": [
+            "steel",
+            "recipe:guard",
+            "subject:stout"
+          ]
+        },
+        {
+          "id": "wardSig",
+          "name": "Last Bastion",
+          "art": "guardCounter",
+          "clip": "block",
+          "sp": 2,
+          "stance": "Counter",
+          "block": 16,
+          "tags": [
+            "signature",
+            "accent:ward",
+            "backdrop:ward",
+            "subject:sheltering"
+          ]
+        }
+      ],
+      "techniques": [
+        {
+          "id": "shieldKnot",
+          "name": "Close Ranks",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "block": 6,
+          "trigger": "Blocked",
+          "bonusBlock": 5,
+          "tags": [
+            "steel",
+            "recipe:guard",
+            "accent:ward",
+            "technique:swordShield",
+            "subject:binding"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "wardStep",
+          "name": "Shield Step",
+          "art": "guardCounter",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Guard",
+          "hit": 3,
+          "block": 4,
+          "trigger": "First",
+          "bonusBlock": 4,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "subject:guard",
+            "accent:counter",
+            "technique:swordShield",
+            "rear:hiddenStep"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "lockMail",
+          "name": "Lock Shields",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Counter",
+          "block": 6,
+          "trigger": "Guard",
+          "bonusBlock": 5,
+          "tags": [
+            "steel",
+            "recipe:counter",
+            "accent:ward",
+            "technique:swordShield",
+            "subject:stout"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "standFast",
+          "name": "Stand Fast",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "block": 7,
+          "trigger": "Attack",
+          "bonusBlock": 4,
+          "tags": [
+            "steel",
+            "recipe:guard",
+            "backdrop:counter",
+            "technique:swordShield",
+            "accent:stout"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "shieldBash",
+          "name": "Shield Bash",
+          "art": "guardCounter",
+          "clip": "smash",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 5,
+          "trigger": "Blocked",
+          "bonusHit": 6,
+          "tags": [
+            "steel",
+            "recipe:smash",
+            "technique:swordShield",
+            "subject:duress"
+          ],
+          "group": "payoff"
+        },
+        {
+          "id": "guardCounter",
+          "name": "Guard Counter",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Counter",
+          "hit": 4,
+          "block": 2,
+          "trigger": "Guard",
+          "bonusHit": 4,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "subject:counter",
+            "backdrop:guard",
+            "technique:swordShield"
+          ],
+          "group": "payoff"
+        },
+        {
+          "id": "pressForward",
+          "name": "Shield Press",
+          "art": "guardCounter",
+          "clip": "attack",
+          "sp": 2,
+          "stance": "Attack",
+          "hit": 10,
+          "block": 5,
+          "trigger": "Blocked",
+          "bonusHit": 5,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "subject:guard",
+            "accent:sweep",
+            "technique:swordShield"
+          ],
+          "group": "payoff"
+        },
+        {
+          "id": "unbroken",
+          "name": "Unbroken",
+          "art": "iron",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Guard",
+          "hit": 4,
+          "block": 3,
+          "trigger": "Counter",
+          "bonusBlock": 5,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "accent:ward",
+            "technique:swordShield",
+            "subject:sheltering"
+          ],
+          "group": "payoff"
+        }
+      ]
+    },
+    {
+      "style": "Chain quick plays. Save your strongest payoff for the third.",
+      "id": "twinDaggers",
+      "name": "Twin Daggers",
+      "passive": "hand",
+      "amount": 1,
+      "cards": [
+        {
+          "id": "twinStrike",
+          "name": "First Fang",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 8,
+          "tags": [
+            "steel",
+            "subject:counter"
+          ]
+        },
+        {
+          "id": "twinGuard",
+          "name": "Cross Guard",
+          "art": "riposte",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Counter",
+          "block": 7,
+          "tags": [
+            "steel",
+            "recipe:counter"
+          ]
+        },
+        {
+          "id": "twinSig",
+          "name": "Nightfall",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 5,
+          "tags": [
+            "signature",
+            "subject:counter",
+            "accent:sweep"
+          ],
+          "trigger": "Third",
+          "bonusHit": 8
+        }
+      ],
+      "techniques": [
+        {
+          "id": "quickFeint",
+          "name": "Feint",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 4,
+          "trigger": "First",
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "technique:twinDaggers",
+            "subject:keen"
+          ],
+          "bonusSp": 1,
+          "group": "setup"
+        },
+        {
+          "id": "fadeStep",
+          "name": "Fade Step",
+          "art": "riposte",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Counter",
+          "block": 4,
+          "trigger": "Second",
+          "tags": [
+            "steel",
+            "recipe:counter",
+            "technique:twinDaggers",
+            "subject:hiddenStep"
+          ],
+          "bonusSp": 1,
+          "group": "setup"
+        },
+        {
+          "id": "shortCut",
+          "name": "Quick Cut",
+          "art": "strike",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 5,
+          "trigger": "Second",
+          "bonusSp": 1,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "technique:twinDaggers",
+            "accent:keen"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "pairGuard",
+          "name": "Blade Bind",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Guard",
+          "hit": 2,
+          "block": 4,
+          "trigger": "Second",
+          "bonusBlock": 5,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "technique:twinDaggers",
+            "subject:stout"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "doubleCross",
+          "name": "Double Cross",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 5,
+          "trigger": "Third",
+          "bonusHit": 8,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "subject:counter",
+            "technique:twinDaggers",
+            "accent:duress"
+          ],
+          "group": "payoff"
+        },
+        {
+          "id": "whirlingEdge",
+          "name": "Whirling Edge",
+          "art": "riposte",
+          "clip": "sweep",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 4,
+          "trigger": "Third",
+          "bonusHit": 4,
+          "tags": [
+            "steel",
+            "recipe:sweep",
+            "subject:counter",
+            "technique:twinDaggers",
+            "rear:hiddenStep"
+          ],
+          "all": true,
+          "group": "payoff"
+        },
+        {
+          "id": "veilRiposte",
+          "name": "Veiled Riposte",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Counter",
+          "hit": 4,
+          "block": 2,
+          "trigger": "Third",
+          "bonusBlock": 4,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "technique:twinDaggers",
+            "subject:moonSeal"
+          ],
+          "group": "payoff"
+        },
+        {
+          "id": "needle",
+          "name": "Needle Point",
+          "art": "strike",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 6,
+          "trigger": "Second",
+          "bonusHit": 5,
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "accent:counter",
+            "technique:twinDaggers"
+          ],
+          "group": "payoff"
+        }
+      ]
+    },
+    {
+      "style": "Chill a foe, then switch to Storm for burst damage.",
+      "id": "stave",
+      "name": "Magic Stave",
+      "passive": "recovery",
+      "amount": 1,
+      "cards": [
+        {
+          "id": "rodStrike",
+          "name": "Cold Spark",
+          "art": "frostNova",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 6,
+          "chill": 2,
+          "element": "Frost",
+          "tags": [
+            "frost"
+          ]
+        },
+        {
+          "id": "rodGuard",
+          "name": "Crystal Ward",
+          "art": "frostVeil",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "block": 8,
+          "element": "Frost",
+          "tags": [
+            "frost",
+            "ward"
+          ]
+        },
+        {
+          "id": "rodSig",
+          "name": "Skycall",
+          "art": "astralCleave",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 7,
+          "mp": 2,
+          "all": true,
+          "chain": 5,
+          "element": "Storm",
+          "tags": [
+            "signature",
+            "storm",
+            "subject:stormMark"
+          ]
+        }
+      ],
+      "techniques": [
+        {
+          "id": "rimeTap",
+          "name": "Rime Touch",
+          "art": "frostNova",
+          "clip": "cast",
+          "sp": 0,
+          "stance": "Guard",
+          "hit": 4,
+          "trigger": "Switch",
+          "bonusHit": 2,
+          "element": "Frost",
+          "mp": 2,
+          "chill": 4,
+          "tags": [
+            "frost",
+            "recipe:frost",
+            "technique:stave",
+            "subject:rime"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "snowVeil",
+          "name": "Snow Veil",
+          "art": "frostVeil",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "block": 5,
+          "trigger": "Switch",
+          "bonusBlock": 3,
+          "element": "Frost",
+          "chill": 3,
+          "tags": [
+            "frost",
+            "recipe:ward",
+            "technique:stave",
+            "subject:hiddenStep"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "mistBind",
+          "name": "Mist Bind",
+          "art": "frostNova",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Counter",
+          "hit": 4,
+          "trigger": "Attack",
+          "bonusHit": 2,
+          "element": "Frost",
+          "chill": 3,
+          "tags": [
+            "frost",
+            "recipe:frost",
+            "technique:stave",
+            "subject:binding"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "iceShard",
+          "name": "Ice Shard",
+          "art": "frostNova",
+          "clip": "cast",
+          "sp": 0,
+          "stance": "Guard",
+          "hit": 2,
+          "element": "Frost",
+          "mp": 1,
+          "chill": 3,
+          "tags": [
+            "frost",
+            "recipe:frost",
+            "technique:stave",
+            "subject:iceHeart"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "tempest",
+          "name": "Tempest",
+          "art": "starSlicer",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 5,
+          "trigger": "Chill",
+          "bonusHit": 6,
+          "element": "Storm",
+          "tags": [
+            "storm",
+            "recipe:storm",
+            "technique:stave",
+            "subject:stormMark"
+          ],
+          "group": "payoff"
+        },
+        {
+          "id": "splitSky",
+          "name": "Split Sky",
+          "art": "starSlicer",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 8,
+          "trigger": "Switch",
+          "bonusHit": 4,
+          "element": "Storm",
+          "all": true,
+          "mp": 2,
+          "tags": [
+            "storm",
+            "recipe:storm",
+            "technique:stave",
+            "subject:moonSeal"
+          ],
+          "group": "payoff"
+        },
+        {
+          "id": "blueFlash",
+          "name": "Blue Flash",
+          "art": "starSlicer",
+          "clip": "cast",
+          "sp": 0,
+          "stance": "Attack",
+          "hit": 4,
+          "trigger": "Chill",
+          "bonusHit": 6,
+          "element": "Storm",
+          "mp": 2,
+          "tags": [
+            "storm",
+            "recipe:storm",
+            "technique:stave",
+            "accent:echoing"
+          ],
+          "group": "payoff"
+        },
+        {
+          "id": "stormShelter",
+          "name": "Storm Shelter",
+          "art": "frostVeil",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Counter",
+          "block": 6,
+          "trigger": "Switch",
+          "bonusBlock": 4,
+          "element": "Storm",
+          "tags": [
+            "storm",
+            "recipe:vow",
+            "accent:storm",
+            "technique:stave",
+            "subject:warded"
+          ],
+          "group": "payoff"
+        }
+      ]
+    },
+    {
+      "style": "Spread Burn early. Punish burning foes over several turns.",
+      "id": "spellBook",
+      "name": "Spell Book",
+      "passive": "burn",
+      "amount": 1,
+      "cards": [
+        {
+          "id": "bookStrike",
+          "name": "Ember Script",
+          "art": "gorefireSlash",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 6,
+          "burn": 1,
+          "element": "Fire",
+          "tags": [
+            "fire",
+            "subject:gildedPage"
+          ]
+        },
+        {
+          "id": "bookGuard",
+          "name": "Sealed Page",
+          "art": "aegisOfEmbers",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "block": 8,
+          "element": "Fire",
+          "tags": [
+            "fire",
+            "ward",
+            "subject:vow"
+          ]
+        },
+        {
+          "id": "bookSig",
+          "name": "Last Verse",
+          "art": "starSlicer",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 6,
+          "mp": 1,
+          "chain": 9,
+          "element": "Storm",
+          "tags": [
+            "signature",
+            "storm",
+            "subject:vow"
+          ]
+        }
+      ],
+      "techniques": [
+        {
+          "id": "inkFlame",
+          "name": "Living Ink",
+          "art": "gorefireSlash",
+          "clip": "cast",
+          "sp": 0,
+          "stance": "Attack",
+          "hit": 2,
+          "element": "Fire",
+          "burn": 1,
+          "mp": 1,
+          "tags": [
+            "fire",
+            "recipe:fire",
+            "technique:spellBook",
+            "subject:emberInk"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "emberWard",
+          "name": "Ember Ward",
+          "art": "aegisOfEmbers",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "block": 5,
+          "element": "Fire",
+          "burn": 2,
+          "tags": [
+            "fire",
+            "recipe:vow",
+            "technique:spellBook",
+            "subject:binding"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "cinderScript",
+          "name": "Cinder Script",
+          "art": "gorefireSlash",
+          "clip": "cast",
+          "sp": 0,
+          "stance": "Attack",
+          "hit": 2,
+          "element": "Fire",
+          "mp": 2,
+          "burn": 2,
+          "all": true,
+          "tags": [
+            "fire",
+            "recipe:fire",
+            "technique:spellBook",
+            "subject:gildedPage"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "sealCinders",
+          "name": "Sealed Ember",
+          "art": "gorefireSlash",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Counter",
+          "hit": 4,
+          "element": "Fire",
+          "burn": 2,
+          "tags": [
+            "fire",
+            "recipe:fire",
+            "technique:spellBook",
+            "subject:echoing"
+          ],
+          "group": "setup"
+        },
+        {
+          "id": "redLedger",
+          "name": "Red Ledger",
+          "art": "gorefireSlash",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 6,
+          "trigger": "Burn",
+          "bonusHit": 5,
+          "element": "Fire",
+          "tags": [
+            "fire",
+            "recipe:fire",
+            "accent:storm",
+            "technique:spellBook",
+            "subject:kindled"
+          ],
+          "group": "payoff"
+        },
+        {
+          "id": "blackSeal",
+          "name": "Black Seal",
+          "art": "aegisOfEmbers",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Counter",
+          "block": 6,
+          "trigger": "Burn",
+          "bonusBlock": 5,
+          "element": "Fire",
+          "tags": [
+            "fire",
+            "recipe:vow",
+            "accent:ward",
+            "technique:spellBook",
+            "subject:moonSeal"
+          ],
+          "group": "payoff"
+        },
+        {
+          "id": "flareVerse",
+          "name": "Flare Verse",
+          "art": "gorefireSlash",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 5,
+          "trigger": "Burn",
+          "bonusHit": 4,
+          "element": "Fire",
+          "all": true,
+          "mp": 1,
+          "tags": [
+            "fire",
+            "recipe:fire",
+            "technique:spellBook",
+            "subject:emberInk"
+          ],
+          "group": "payoff"
+        },
+        {
+          "id": "ashMargin",
+          "name": "Ash Margin",
+          "art": "gorefireSlash",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Guard",
+          "hit": 3,
+          "block": 4,
+          "trigger": "Burn",
+          "bonusBlock": 4,
+          "element": "Fire",
+          "tags": [
+            "fire",
+            "recipe:fire",
+            "technique:spellBook",
+            "subject:binding"
+          ],
+          "group": "payoff"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "desktopWidth": 83,
+  "groundLine": 382,
+  "heroInset": 81,
+  "depthScale": 70,
+  "footPanels": false,
+  "separation": 450,
+  "enemyOffset": 22,
+  "enemyDepth": 4,
+  "scale": 124,
+  "smashAt": 13,
+  "turnBannerMs": 500,
+  "turnDim": 26,
+  "turnGrowth": 7,
+  "flash": 50,
+  "squash": 7,
+  "recoil": 15,
+  "sparks": 6,
+  "pop": 128,
+  "shake": 2,
+  "duration": 100,
+  "pitch": 4,
+  "thud": 43,
+  "comboCritical": true,
+  "reduced": false,
+  "autumnGate": true,
+  "compactHud": true,
+  "recipes": [
+    {
+      "id": "counter",
+      "background": "#805445",
+      "rear": "Effects0",
+      "subject": "DuskDuskPair",
+      "effect": "Effects1"
+    },
+    {
+      "id": "guard",
+      "background": "#375371",
+      "rear": "Effects0",
+      "subject": "RelicShield",
+      "effect": "Effects1"
+    },
+    {
+      "id": "sweep",
+      "background": "#905135",
+      "rear": "Effects1",
+      "subject": "DuskAshGreatsword",
+      "effect": "Effects2"
+    },
+    {
+      "id": "strike",
+      "background": "#826447",
+      "rear": "Effects1",
+      "subject": "DuskAshSword",
+      "effect": "Effects0"
+    },
+    {
+      "id": "fire",
+      "background": "#9A392C",
+      "rear": "Effects2",
+      "subject": "RelicLantern",
+      "effect": "Effects1"
+    },
+    {
+      "id": "frost",
+      "background": "#37677C",
+      "rear": "Effects0",
+      "subject": "RelicFeather",
+      "effect": "Effects5"
+    },
+    {
+      "id": "storm",
+      "background": "#585A90",
+      "rear": "Effects5",
+      "subject": "DuskAshStaff",
+      "effect": "Effects3"
+    },
+    {
+      "id": "ward",
+      "background": "#366384",
+      "rear": "Effects0",
+      "subject": "RelicRing",
+      "effect": "Effects5"
+    },
+    {
+      "id": "smash",
+      "background": "#775342",
+      "rear": "Effects1",
+      "subject": "DuskAshMaul",
+      "effect": "Effects3"
+    },
+    {
+      "id": "vow",
+      "background": "#873D32",
+      "rear": "Effects2",
+      "subject": "RelicBook",
+      "effect": "Effects4"
+    },
+    {
+      "id": "HM-ENV-04",
+      "background": "Locations0",
+      "rear": "Effects0",
+      "subject": "Landmarks0",
+      "effect": "Effects5"
+    },
+    {
+      "id": "BS-ENV-01",
+      "background": "Locations1",
+      "rear": "Effects0",
+      "subject": "Landmarks4",
+      "effect": "Effects1"
+    },
+    {
+      "id": "FC-ENV-04",
+      "background": "Locations3",
+      "rear": "Effects1",
+      "subject": "Landmarks5",
+      "effect": "Effects4"
+    },
+    {
+      "id": "hiddenStep",
+      "background": "#345255",
+      "rear": "CueEvade",
+      "subject": "RelicFeather",
+      "effect": "Effects0"
+    },
+    {
+      "id": "stormMark",
+      "background": "#264976",
+      "rear": "CueParalysis",
+      "subject": "LegacyBolt",
+      "effect": "Effects5"
+    },
+    {
+      "id": "moonSeal",
+      "background": "#574375",
+      "rear": "Effects5",
+      "subject": "LegacyMoon",
+      "effect": "CuePrepared"
+    },
+    {
+      "id": "iceHeart",
+      "background": "#306C85",
+      "rear": "CueFrost",
+      "subject": "LegacyStone",
+      "effect": "Effects5"
+    },
+    {
+      "id": "gildedPage",
+      "background": "#805937",
+      "rear": "CueStrength",
+      "subject": "LegacyPrayerBook",
+      "effect": "Effects2"
+    },
+    {
+      "id": "binding",
+      "background": "#7C372E",
+      "rear": "CueBurn",
+      "subject": "RelicChain",
+      "effect": "Effects4"
+    },
+    {
+      "id": "emberInk",
+      "background": "#6F2F25",
+      "rear": "Effects4",
+      "subject": "RelicFeather",
+      "effect": "CueBurn"
+    },
+    {
+      "id": "rime",
+      "background": "#326577",
+      "rear": "Effects5",
+      "subject": "LegacyOrb",
+      "effect": "CueFrost"
+    },
+    {
+      "id": "keen",
+      "background": "#7F6136",
+      "rear": "Effects1",
+      "subject": "LegacyStiletto",
+      "effect": "CuePrecision"
+    },
+    {
+      "id": "stout",
+      "background": "#715938",
+      "rear": "Effects1",
+      "subject": "LegacyRoundShield",
+      "effect": "CueUnbreakable"
+    },
+    {
+      "id": "sheltering",
+      "background": "#345177",
+      "rear": "Effects0",
+      "subject": "LegacyKiteShieldInventory2026",
+      "effect": "CueAstralArmor"
+    },
+    {
+      "id": "duress",
+      "background": "#7C3930",
+      "rear": "Effects2",
+      "subject": "LegacySpikedShield",
+      "effect": "CueStrength"
+    },
+    {
+      "id": "kindled",
+      "background": "#944728",
+      "rear": "Effects1",
+      "subject": "LegacyFlame",
+      "effect": "CueBurn"
+    },
+    {
+      "id": "echoing",
+      "background": "#5F4176",
+      "rear": "Effects5",
+      "subject": "LegacySeal",
+      "effect": "CueStanceShifted"
+    },
+    {
+      "id": "warded",
+      "background": "#2E5E68",
+      "rear": "CueAstralArmor",
+      "subject": "LegacyOrb",
+      "effect": "CueUnbreakable"
+    },
+    {
+      "id": "vanguard",
+      "background": "#366384",
+      "rear": "CueUnbreakable",
+      "subject": "RelicRing",
+      "effect": "Effects5"
+    },
+    {
+      "id": "ravager",
+      "background": "#775342",
+      "rear": "CueStrength",
+      "subject": "DuskAshMaul",
+      "effect": "Effects3"
+    },
+    {
+      "id": "duelist",
+      "background": "#805445",
+      "rear": "CueStanceShifted",
+      "subject": "DuskDuskPair",
+      "effect": "Effects1"
+    },
+    {
+      "id": "assassin",
+      "background": "#7F6136",
+      "rear": "CuePrecision",
+      "subject": "LegacyStiletto",
+      "effect": "CuePrecision"
+    },
+    {
+      "id": "dancer",
+      "background": "#345255",
+      "rear": "CueEvade",
+      "subject": "RelicFeather",
+      "effect": "Effects0"
+    },
+    {
+      "id": "alchemist",
+      "background": "#6F2F25",
+      "rear": "CueBurn",
+      "subject": "RelicFeather",
+      "effect": "CueBurn"
+    },
+    {
+      "id": "elementalist",
+      "background": "#264976",
+      "rear": "CueParalysis",
+      "subject": "LegacyBolt",
+      "effect": "Effects5"
+    },
+    {
+      "id": "invoker",
+      "background": "#805937",
+      "rear": "CuePrepared",
+      "subject": "LegacyPrayerBook",
+      "effect": "Effects2"
+    },
+    {
+      "id": "mystic",
+      "background": "#326577",
+      "rear": "CueAstralArmor",
+      "subject": "LegacyOrb",
+      "effect": "CueFrost"
+    }
+  ]
+}
