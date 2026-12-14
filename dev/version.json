@@ -1,12 +1,12 @@
 {
   "channel": "dev",
-  "source": "7657871e5cf8912701b762bf1834c0498e1a5ea6",
+  "source": "be0ba9ba349c8fbbe9e1fc26b58ed98d95760996",
   "loader": "Web.loader.js",
   "framework": "Web.framework.js.unityweb",
   "wasm": "Web.wasm.unityweb",
   "parts": [
     "Web.data.unityweb"
   ],
-  "version": "0.2.0",
-  "id": "0cc0b5a46550af1c6d16"
+  "version": "0.3.0",
+  "id": "591d9f5450a68f7e2f56"
 }
