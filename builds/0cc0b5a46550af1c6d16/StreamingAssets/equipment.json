@@ -1,0 +1,224 @@
+{
+  "baseAttack": 1,
+  "items": [
+    {
+      "id": "greatsword",
+      "name": "Greatsword",
+      "passive": "power",
+      "amount": 2,
+      "coreIds": [
+        "strike",
+        "guard",
+        "sweep"
+      ]
+    },
+    {
+      "id": "swordShield",
+      "name": "Sword & Shield",
+      "passive": "shield",
+      "amount": 3,
+      "cards": [
+        {
+          "id": "wardStrike",
+          "name": "Bastion Cut",
+          "art": "strike",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Guard",
+          "hit": 6,
+          "block": 2,
+          "tags": [
+            "steel",
+            "subject:strike",
+            "backdrop:ward"
+          ]
+        },
+        {
+          "id": "wardGuard",
+          "name": "Brace",
+          "art": "iron",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "block": 9,
+          "tags": [
+            "steel",
+            "recipe:guard"
+          ]
+        },
+        {
+          "id": "wardSig",
+          "name": "Last Bastion",
+          "art": "guardCounter",
+          "clip": "block",
+          "sp": 2,
+          "stance": "Counter",
+          "block": 16,
+          "tags": [
+            "signature",
+            "subject:guard",
+            "accent:ward",
+            "backdrop:ward"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "twinDaggers",
+      "name": "Twin Daggers",
+      "passive": "hand",
+      "amount": 1,
+      "cards": [
+        {
+          "id": "twinStrike",
+          "name": "First Fang",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 8,
+          "tags": [
+            "steel",
+            "subject:counter"
+          ]
+        },
+        {
+          "id": "twinGuard",
+          "name": "Cross Guard",
+          "art": "riposte",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Counter",
+          "block": 7,
+          "tags": [
+            "steel",
+            "recipe:counter"
+          ]
+        },
+        {
+          "id": "twinSig",
+          "name": "Nightfall",
+          "art": "starSlicer",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 5,
+          "chain": 6,
+          "element": "Storm",
+          "tags": [
+            "signature",
+            "subject:counter",
+            "storm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stave",
+      "name": "Magic Stave",
+      "passive": "recovery",
+      "amount": 1,
+      "cards": [
+        {
+          "id": "rodStrike",
+          "name": "Cold Spark",
+          "art": "frostNova",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 6,
+          "chill": 2,
+          "element": "Frost",
+          "tags": [
+            "frost"
+          ]
+        },
+        {
+          "id": "rodGuard",
+          "name": "Crystal Ward",
+          "art": "frostVeil",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "block": 8,
+          "element": "Frost",
+          "tags": [
+            "frost",
+            "ward"
+          ]
+        },
+        {
+          "id": "rodSig",
+          "name": "Skycall",
+          "art": "astralCleave",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 7,
+          "mp": 2,
+          "all": true,
+          "chain": 5,
+          "element": "Storm",
+          "tags": [
+            "signature",
+            "storm",
+            "subject:smash"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spellBook",
+      "name": "Spell Book",
+      "passive": "burn",
+      "amount": 1,
+      "cards": [
+        {
+          "id": "bookStrike",
+          "name": "Ember Script",
+          "art": "gorefireSlash",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 6,
+          "burn": 1,
+          "element": "Fire",
+          "tags": [
+            "fire"
+          ]
+        },
+        {
+          "id": "bookGuard",
+          "name": "Sealed Page",
+          "art": "aegisOfEmbers",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "block": 8,
+          "element": "Fire",
+          "tags": [
+            "fire",
+            "ward"
+          ]
+        },
+        {
+          "id": "bookSig",
+          "name": "Last Verse",
+          "art": "starSlicer",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 6,
+          "mp": 1,
+          "chain": 9,
+          "element": "Storm",
+          "tags": [
+            "signature",
+            "storm",
+            "subject:vow"
+          ]
+        }
+      ]
+    }
+  ]
+}
