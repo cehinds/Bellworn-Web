@@ -1,0 +1,15 @@
+{
+  "channel": "dev",
+  "source": "50d251abfa3bfc8bcbfb9e0d6edd5887b3d3a559",
+  "loader": "Web.loader.js",
+  "framework": "Web.framework.js.unityweb",
+  "wasm": "Web.wasm.unityweb",
+  "parts": [
+    "data-0.bin",
+    "data-1.bin",
+    "data-2.bin",
+    "data-3.bin"
+  ],
+  "version": "0.1.0",
+  "id": "04db5d84231b438e67b8"
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="../theme.css">
+<title>Bellworn · Release</title>
+<canvas id="game" tabindex="0" aria-label="Bellworn · Release combat"></canvas>
+<div id="load"><main>
+  <div class="eyebrow">Release &nbsp; · &nbsp; 0.1.0</div><h1>Bellworn</h1>
+  <progress max="1" value="0" aria-label="Loading game"></progress>
+  <p role="status">Loading the battlefield…</p>
+  <button id="retry" hidden onclick="location.reload()">Try again</button>
+  <a id="back" href="../">Choose a different build</a>
+</main></div>
+<script type="module">
+const config = {"loader":"Web.loader.js","framework":"Web.framework.js.unityweb","wasm":"Web.wasm.unityweb","parts":["data-0.bin","data-1.bin","data-2.bin","data-3.bin"],"version":"0.1.0","id":"04db5d84231b438e67b8"};
+const canvas=document.querySelector('#game'), loader=document.querySelector('#load');
+const status=document.querySelector('[role=status]'), progress=document.querySelector('progress');
+const retry=document.querySelector('#retry');
+let failed=false;
+function fail(error){
+    failed=true;
+    console.error(error);
+    loader.hidden=false;
+    status.textContent='Could not start the game. '+error.message;
+    retry.hidden=false;
+    progress.hidden=true;
+}
+canvas.addEventListener('contextmenu',event=>event.preventDefault());
+canvas.addEventListener('pointerdown',()=>canvas.focus());
+try {
+    if(!window.WebGL2RenderingContext)throw Error('WebGL 2 is unavailable in this browser.');
+    const base=new URL('../builds/'+config.id+'/',location.href);
+    const url=file=>new URL(file,base).href;
+    const tag=document.createElement('script');
+    const installed=new Promise((resolve,reject)=>{
+        tag.onload=resolve;
+        tag.onerror=()=>reject(Error('The Unity loader was unavailable.'));
+    });
+    tag.src=url(config.loader);
+    document.head.append(tag);
+    await installed;
+    let dataUrl;
+    if(config.parts.length===1) dataUrl=url(config.parts[0]);
+    else {
+        const data=[];
+        for (const part of config.parts){
+            const response=await fetch(url(part));
+            if(!response.ok)throw Error('Missing game data. Refresh to retry.');
+            data.push(await response.blob());
+            progress.value=.52*data.length/config.parts.length;
+        }
+        const zipped=new Blob(data);
+        const body=zipped.stream().pipeThrough(new DecompressionStream('gzip'));
+        dataUrl=URL.createObjectURL(await new Response(body).blob());
+    }
+    const start=progress.value;
+    const instance=await createUnityInstance(canvas,{
+        dataUrl,frameworkUrl:url(config.framework),codeUrl:url(config.wasm),
+        streamingAssetsUrl:url('StreamingAssets'),productName:'Bellworn',
+        companyName:'Bellworn',productVersion:config.version,
+        devicePixelRatio:Math.min(window.devicePixelRatio,1.5),
+        showBanner:(msg,kind)=>{if(kind==='error')fail(Error(msg));else console.warn(msg);},
+        print:msg=>{
+            console.log(msg);
+            if(String(msg).includes('Bellworn ready')&&!failed){
+                loader.hidden=true;canvas.focus();
+            }
+        }
+    },value=>{
+        progress.value=start+(1-start)*value;
+        status.textContent=value>.92?'Preparing the encounter…':'Loading the battlefield · '+Math.round(100*progress.value)+'%';
+    });
+    if(dataUrl.startsWith('blob:')) URL.revokeObjectURL(dataUrl);
+    if(!failed){
+        loader.hidden=true;
+        canvas.focus();
+    }
+} catch(e) {fail(e);}
+</script>
+</html>

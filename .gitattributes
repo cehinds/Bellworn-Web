@@ -1,0 +1,5 @@
+*.unityweb binary
+*.bin binary
+*.loader.js binary
+*.ttf binary
+*.png binary
