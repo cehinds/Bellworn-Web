@@ -13,7 +13,7 @@
   <a id="back" href="../">Choose a different build</a>
 </main></div>
 <script type="module">
-const config = {"loader":"Web.loader.js","framework":"Web.framework.js.unityweb","wasm":"Web.wasm.unityweb","parts":["data-0.bin","data-1.bin","data-2.bin","data-3.bin"],"version":"0.1.0","id":"04db5d84231b438e67b8"};
+const config = {"loader":"Web.loader.js","framework":"Web.framework.js.unityweb","wasm":"Web.wasm.unityweb","parts":["data-0.bin","data-1.bin","data-2.bin","data-3.bin"],"version":"0.1.0","id":"096485736ad11c3bcdee"};
 const canvas=document.querySelector('#game'), loader=document.querySelector('#load');
 const status=document.querySelector('[role=status]'), progress=document.querySelector('progress');
 const retry=document.querySelector('#retry');
@@ -45,9 +45,20 @@ try {
     else {
         const data=[];
         for (const part of config.parts){
-            const response=await fetch(url(part));
-            if(!response.ok)throw Error('Missing game data. Refresh to retry.');
-            data.push(await response.blob());
+            // Retry a single interrupted part without losing the rest of the download.
+            for(let attempt=0;attempt<3;attempt++){
+                try{
+                    const response=await fetch(url(part),{cache:attempt?'reload':'default'});
+                    if(!response.ok)throw Error('Game data unavailable (HTTP '+response.status+').');
+                    data.push(await response.blob());
+                    break;
+                } catch(error){
+                    if(attempt===2)throw error;
+                    status.textContent='Reconnecting…';
+                    await new Promise(done=>setTimeout(done,750*(attempt+1)));
+                }
+            }
+            status.textContent='Loading the battlefield…';
             progress.value=.52*data.length/config.parts.length;
         }
         const zipped=new Blob(data);

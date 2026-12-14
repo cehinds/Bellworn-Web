@@ -1,6 +1,6 @@
 {
   "channel": "test",
-  "source": "50d251abfa3bfc8bcbfb9e0d6edd5887b3d3a559",
+  "source": "e60495a65457f74bf4a3d4fd558ebebd649f4316",
   "loader": "Web.loader.js",
   "framework": "Web.framework.js.unityweb",
   "wasm": "Web.wasm.unityweb",
@@ -11,5 +11,5 @@
     "data-3.bin"
   ],
   "version": "0.1.0",
-  "id": "04db5d84231b438e67b8"
+  "id": "096485736ad11c3bcdee"
 }
