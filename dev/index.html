@@ -4,21 +4,84 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="../theme.css">
 <title>Project Ashened Tower · Dev</title>
-<canvas id="game" tabindex="0" aria-label="Project Ashened Tower · Dev combat"></canvas>
+<canvas id="game" data-build-selector tabindex="0" aria-label="Project Ashened Tower · Dev combat"></canvas>
 <div id="load"><main>
-  <div class="eyebrow">Dev &nbsp; · &nbsp; 0.4.0</div><h1><span>Project</span>Ashened Tower</h1>
+  <div class="eyebrow">Dev &nbsp; · &nbsp; 0.6.0</div><h1><span>Project</span>Ashened Tower</h1>
   <progress max="1" value="0" aria-label="Loading game"></progress>
   <p role="status">Loading the world…</p>
   <button id="retry" hidden onclick="location.reload()">Try again</button>
   <a id="back" href="../">Choose a different build</a>
+  <div class="dev-links">Download Dev · <a href="https://github.com/cehinds/Bellworn-Web/releases/download/dev-crossing-20261214/Project-Ashened-Tower-Setup.exe">Windows installer</a> <a href="https://github.com/cehinds/Bellworn-Web/releases/download/dev-crossing-20261214/Project-Ashened-Tower-Web.zip">Local Web ZIP</a></div>
 </main></div>
 <script type="module">
-const config = {"loader":"Web.loader.js","framework":"Web.framework.js.unityweb","wasm":"Web.wasm.unityweb","parts":["Web.data.unityweb"],"version":"0.4.0","id":"6964f39bed591f373bd6"};
+// Inlined in the channel page by stage.mjs. Unity's loader reads one response
+// and performs its own gzip decoding. Feed it the original bytes exactly once.
+export function installDataFetch(config, url, fail, target=window) {
+    if(config.parts.length===1)return ()=>{};
+    const original=target.fetch;
+    const requestUrl=url(config.data);
+    const restore=()=>{if(target.fetch===intercept)target.fetch=original};
+    const checksum=async bytes=>{
+        const hash=await crypto.subtle.digest('SHA-256',bytes);
+        return Array.from(new Uint8Array(hash),x=>x.toString(16).padStart(2,'0')).join('');
+    };
+    function intercept(input,options){
+        const address=typeof input==='string'?input:input.url??input.href;
+        const method=options?.method??input?.method??'GET';
+        if(method!=='GET'||address!==requestUrl)return original.call(target,input,options);
+        restore();
+        let index=0, active, cancelled=false;
+        async function readPart(i){
+            for(let attempt=0;attempt<3;attempt++){
+                if(cancelled)return;
+                active=new AbortController();
+                const timeout=setTimeout(()=>active.abort(),60000);
+                try{
+                    const response=await original.call(target,url(config.parts[i]),{cache:'no-store',signal:active.signal});
+                    if(!response.ok)throw Error('HTTP '+response.status);
+                    const data=new Uint8Array(await response.arrayBuffer());
+                    if(data.byteLength!==config.partBytes[i])throw Error('incomplete download');
+                    if(await checksum(data)!==config.partSha256[i])throw Error('checksum mismatch');
+                    return data;
+                }catch(error){
+                    if(cancelled)return;
+                    if(attempt===2)throw Error('Game data '+(i+1)+' of '+config.parts.length+' failed ('+error.message+').');
+                    await new Promise(resolve=>setTimeout(resolve,500*(attempt+1)));
+                }finally{clearTimeout(timeout)}
+            }
+        }
+        const stream=new ReadableStream({
+            async pull(controller){
+                try{
+                    const data=await readPart(index);
+                    if(cancelled)return;
+                    controller.enqueue(data);
+                    if(++index===config.parts.length)controller.close();
+                }catch(error){
+                    controller.error(error);
+                    fail(error);
+                }
+            },
+            cancel(){cancelled=true;active?.abort()}
+        });
+        // Setting Content-Encoding here would tell Unity to treat the bytes
+        // as already inflated. Keep the compressed length for its progress UI.
+        return Promise.resolve(new Response(stream,{headers:{
+            'Content-Length':String(config.dataBytes),'Content-Type':'application/octet-stream'
+        }}));
+    }
+    target.fetch=intercept;
+    return restore;
+}
+
+const config = {"loader":"Web.loader.js","framework":"Web.framework.js.unityweb","wasm":"Web.wasm.unityweb","version":"0.6.0","data":"Web.data.unityweb","dataBytes":203814850,"parts":["Web.data.unityweb.000.bin","Web.data.unityweb.001.bin","Web.data.unityweb.002.bin","Web.data.unityweb.003.bin","Web.data.unityweb.004.bin","Web.data.unityweb.005.bin","Web.data.unityweb.006.bin","Web.data.unityweb.007.bin","Web.data.unityweb.008.bin"],"partBytes":[25165824,25165824,25165824,25165824,25165824,25165824,25165824,25165824,2488258],"partSha256":["94a5b97ec6f17a79ca406dd46043e8bc185a6c569aab4541aad9a0e2627ecf32","4eb56d19cb8b99f00b3123b86012c6a6bb2f01bda229068232f643e730e5b1f9","9347e4fcb4a65bfb83c8bbbc9580b35537dc38e09aedf89992bdc7e51cf5e0e6","7a84f88747a9b93853ba7d1550527e61ccc6299cae4fcde635728ad70e3256d3","6e9fa5ca322bf20e30223b87870b23b05df0407e5ea14eb2ef56159f325d4a30","3dbbdfd67c8d571e74622ec85287665bb4e7bfa7506771210d32ffe7af8f0302","c8635e3b79f59814e33a765dbe4662e95ae9c2e3dd7fc52eabcfc28093a291c8","f328ac939c9a7e15dbe65a6af94a96ef92e1dc5b871c045e8a76b520e3d6c4b8","b698aa256ae0b2c9cb74f05694e17cf65abedf247204ac3dd83f53280e78e571"],"id":"1abf4d918b8beb2fd5e3","downloadTag":"dev-crossing-20261214"};
 const canvas=document.querySelector('#game'), loader=document.querySelector('#load');
 const status=document.querySelector('[role=status]'), progress=document.querySelector('progress');
 const retry=document.querySelector('#retry');
-let failed=false;
+let failed=false, restoreFetch=()=>{};
 function fail(error){
+    if(failed)return;
+    restoreFetch();
     failed=true;
     console.error(error);
     loader.hidden=false;
@@ -44,7 +107,8 @@ try {
     tag.src=url(config.loader);
     document.head.append(tag);
     await installed;
-    const dataUrl=url(config.parts[0]);
+    const dataUrl=url(config.data||config.parts[0]);
+    restoreFetch=installDataFetch(config,url,fail);
     await createUnityInstance(canvas,{
         dataUrl,frameworkUrl:url(config.framework),codeUrl:url(config.wasm),
         streamingAssetsUrl:url('StreamingAssets'),productName:'Project Ashened Tower',
@@ -59,6 +123,7 @@ try {
             }
         }
     },value=>{
+        if(failed)return;
         progress.value=value;
         status.textContent=value>.92?'Opening the expedition…':'Loading the world · '+Math.round(100*progress.value)+'%';
     });
@@ -67,5 +132,6 @@ try {
         canvas.focus();
     }
 } catch(e) {fail(e);}
+finally {restoreFetch();}
 </script>
 </html>
