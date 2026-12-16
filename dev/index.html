@@ -170,8 +170,10 @@ try{
 }catch(error){console.warn('Build list unavailable.',error);}
 // A ?build=<id> link (from the portal's dropdown) becomes this channel's remembered pick.
 const asked=new URLSearchParams(location.search).get('build');
-if(asked&&builds.some(build=>build.id===asked))store.set(asked,latest.id);
-let config=latest, chosen=chosenBuild(builds,store.get());
+const listed=asked&&builds.some(build=>build.id===asked);
+if(listed)store.set(asked,latest.id);
+// The URL wins over storage, so a pick still works where localStorage is blocked.
+let config=latest, chosen=chosenBuild(builds,listed?asked:store.get());
 if(chosen.id!==latest.id){
     try{
         const response=await fetch(new URL('../builds/'+chosen.id+'/build.json',location.href),{cache:'no-store'});
@@ -186,8 +188,10 @@ if(chosen.id!==latest.id){
 picker.replaceChildren(...builds.map(build=>new Option(buildLabel(build),build.id,false,build.id===chosen.id)));
 picker.disabled=builds.length<2;
 document.querySelector('#shown-version').textContent='v'+chosen.version+(chosen.lifetimeBuild?' · #'+chosen.lifetimeBuild:'')+(chosen.latest?'':' · earlier build');
-picker.addEventListener('change',()=>{store.set(picker.value,latest.id);location.replace(location.pathname);});
-if(asked)history.replaceState(null,'',location.pathname);
+picker.addEventListener('change',()=>{
+    store.set(picker.value,latest.id);
+    location.replace(location.pathname+(picker.value===latest.id?'':'?build='+picker.value));
+});
 const canvas=document.querySelector('#game'), loader=document.querySelector('#load');
 const status=document.querySelector('[role=status]'), progress=document.querySelector('progress');
 const retry=document.querySelector('#retry');
