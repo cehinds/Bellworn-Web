@@ -105,7 +105,10 @@ if (sections.length) {
 // (from builds.json, newest first) and remembers this browser's pick per channel.
 const buildId=/^[0-9a-f]{20}$/;
 export function channelBuilds(manifest,channel,latest){
-    const seen=new Set([latest.id]), list=[{version:latest.version,lifetimeBuild:latest.lifetimeBuild,id:latest.id,latest:true}];
+    // Older version.json files carry a three-part version; builds.json may know the full one.
+    const known=(manifest?.builds||[]).find(entry=>entry?.channel===channel&&entry.id===latest.id);
+    const full=/^\d+\.\d+\.\d+\.\d+$/.test(String(latest.version))||!known?.version?latest.version:String(known.version);
+    const seen=new Set([latest.id]), list=[{version:full,lifetimeBuild:latest.lifetimeBuild??known?.lifetimeBuild,id:latest.id,latest:true}];
     for(const entry of manifest?.builds||[]){
         if(entry?.channel!==channel||!buildId.test(entry.id)||seen.has(entry.id))continue;
         seen.add(entry.id);
