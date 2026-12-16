@@ -105,16 +105,16 @@ if (sections.length) {
 // (from builds.json, newest first) and remembers this browser's pick per channel.
 const buildId=/^[0-9a-f]{20}$/;
 export function channelBuilds(manifest,channel,latest){
-    const seen=new Set([latest.id]), list=[{version:latest.version,id:latest.id,latest:true}];
+    const seen=new Set([latest.id]), list=[{version:latest.version,lifetimeBuild:latest.lifetimeBuild,id:latest.id,latest:true}];
     for(const entry of manifest?.builds||[]){
         if(entry?.channel!==channel||!buildId.test(entry.id)||seen.has(entry.id))continue;
         seen.add(entry.id);
-        list.push({version:String(entry.version),id:entry.id,staged:entry.staged,milestone:entry.milestone});
+        list.push({version:String(entry.version),lifetimeBuild:entry.lifetimeBuild,id:entry.id,staged:entry.staged,milestone:entry.milestone});
     }
     return list;
 }
 export function buildLabel(build){
-    return 'v'+build.version+(build.milestone?' · '+build.milestone:'')+(build.latest?' · latest':
+    return 'v'+build.version+(build.lifetimeBuild?' · #'+build.lifetimeBuild:'')+(build.milestone?' · '+build.milestone:'')+(build.latest?' · latest':
         build.staged?' · '+String(build.staged).slice(0,10):'');
 }
 // The saved pick wins only while that build is still listed; otherwise serve the newest.
@@ -142,7 +142,7 @@ export async function mountPortalPickers(root,storage,load=fetch){
         let latest=null;
         try{const response=await load('./'+channel+'/version.json',{cache:'no-store'});if(response.ok)latest=await response.json();}catch{}
         if(!latest?.id||!buildId.test(latest.id))return;
-        const builds=channelBuilds(manifest,channel,{version:latest.version,id:latest.id,milestone:latest.milestone});
+        const builds=channelBuilds(manifest,channel,{version:latest.version,lifetimeBuild:latest.lifetimeBuild,id:latest.id,milestone:latest.milestone});
         const store=pickerStore(channel,storage), chosen=chosenBuild(builds,store.get());
         const doc=card.ownerDocument;
         let select=card.querySelector('select.version');
