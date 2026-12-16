@@ -8,7 +8,6 @@
 <main>
   <div class="eyebrow">Project</div>
   <h1>Ashened Tower</h1>
-  <p>Read your enemies. Choose a stance. Survive the encounter.</p>
   <section class="channels" aria-label="Builds by channel">
     <section class="channel" data-channel="dev">
       <span class="rank">1 · Most current</span>
@@ -66,6 +65,31 @@ for (const select of document.querySelectorAll('select.version[data-channel]')) 
     .then(info => { if (info.version && select.options.length === 1 && select.options[0].textContent === 'current')
       select.options[0].textContent = 'v' + info.version + ' (current)'; })
     .catch(() => {});
+}
+// Downloads: each section's links become one dropdown plus a Download button.
+for (const nav of document.querySelectorAll('.downloads nav')) {
+  const links = [...nav.querySelectorAll('a[href]')];
+  if (!links.length) continue;
+  const select = document.createElement('select');
+  select.className = 'download';
+  select.setAttribute('aria-label', nav.getAttribute('aria-label') || 'Downloads');
+  for (const link of links) {
+    const option = document.createElement('option');
+    option.value = link.href;
+    const detail = link.querySelector('small')?.textContent.trim();
+    const name = [...link.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join(' ').replace(/\s+/g, ' ').trim();
+    option.textContent = detail ? name + ' (' + detail + ')' : name;
+    select.append(option);
+  }
+  const go = document.createElement('a');
+  go.className = 'go';
+  go.textContent = 'Download';
+  go.href = select.value;
+  select.addEventListener('change', () => { go.href = select.value; });
+  const row = document.createElement('div');
+  row.className = 'download-row';
+  row.append(select, go);
+  nav.replaceWith(row);
 }
 </script>
 </body>

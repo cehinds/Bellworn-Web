@@ -59,3 +59,8 @@ progress{display:block;margin:20px auto;width:min(330px,75vw);height:7px;accent-
 .channel[data-channel=main]{border-top:3px solid #9a86d1}
 @media(max-width:820px){.channels{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:420px){.channels{grid-template-columns:1fr}}
+.download-row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:11px}
+.download-row select.download{width:300px;max-width:100%;background:#110a06;color:#faedcf;border:1px solid #ac8756;padding:8px;font:14px system-ui,sans-serif;cursor:pointer}
+.download-row select.download:focus-visible{outline:2px solid #ffd79d;outline-offset:2px}
+.download-row .go{font:15px Cinzel,Georgia,serif;color:#fce7ba;text-decoration:none;border:1px solid #ac8756;background:#170f0bd9;padding:8px 18px}
+.download-row .go:hover{border-color:#e7c592;background:#4e3321}
