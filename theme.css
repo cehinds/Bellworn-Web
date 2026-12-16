@@ -41,3 +41,16 @@ progress{display:block;margin:20px auto;width:min(330px,75vw);height:7px;accent-
 .dev-links a:hover{color:#fff}
 #load{overflow:auto}
 @media(max-height:800px){main{padding:12px}.sigil{width:70px}nav,.downloads{margin-top:15px}p{margin-bottom:15px}footer{padding:9px}}
+
+.picker{display:grid;gap:12px;width:min(100%,420px);margin:22px auto 0;padding:20px 22px;background:#170f0bd9;border:1px solid #8d724f88;text-shadow:none;text-align:left}
+.picker .field{display:grid;gap:5px}
+.picker .channel{display:grid;gap:12px}
+.picker select{width:100%;background:#110a06;color:#faedcf;border:1px solid #ac8756;padding:10px;font:15px system-ui,sans-serif;cursor:pointer}
+.picker select.version,.picker .version-pick{font:15px ui-monospace,Consolas,monospace;padding:10px;border-radius:0}
+.picker select.version:disabled{opacity:1;cursor:default}
+.picker select:focus-visible,.download-row select.download:focus-visible{outline:2px solid #ffd79d;outline-offset:2px}
+.picker .note{margin:0;font:13px system-ui,sans-serif;color:#cabda7}
+.picker .go{text-align:center;font:19px Cinzel,Georgia,serif;color:#fce7ba;text-decoration:none;border:1px solid #ac8756;background:linear-gradient(#633825,#361e15);box-shadow:inset 0 0 0 3px #211814;padding:11px 22px}
+.picker .go:hover{border-color:#e7c592;background:#4e3321}
+.downloads-card{margin-top:16px}
+.downloads-card .go{font-size:17px;background:#170f0bd9;box-shadow:none}
