@@ -1,0 +1,11 @@
+{
+  "source": "003dbaa687a30eaaac058a46e716ff2a25a365e9",
+  "loader": "Web.loader.js",
+  "framework": "Web.framework.js.unityweb",
+  "wasm": "Web.wasm.unityweb",
+  "parts": [
+    "Web.data.unityweb"
+  ],
+  "version": "0.1.2.5",
+  "id": "c8f148d2fde538711de9"
+}
