@@ -1,0 +1,52 @@
+{
+  "builds": [
+    {
+      "channel": "test",
+      "branch": "swarm/base",
+      "source": "3950ad69b0f1988fb88a031b79ea3e5744732a09",
+      "version": "0.10.2.15",
+      "id": "cc4740a998b78e80392e",
+      "staged": "2026-12-16T22:12:02.000Z"
+    },
+    {
+      "channel": "dev",
+      "branch": "swarm/base",
+      "source": "158936f79bdc9d8a42f0724e367d4ae55d30012c",
+      "version": "0.10.2.14",
+      "id": "fc40ee1bca1701a601d9",
+      "staged": "2026-12-15T23:04:40.000Z"
+    },
+    {
+      "channel": "main",
+      "branch": "main",
+      "source": "003dbaa687a30eaaac058a46e716ff2a25a365e9",
+      "version": "0.1.2.5",
+      "id": "c8f148d2fde538711de9",
+      "staged": "2026-12-14T02:13:21.000Z"
+    },
+    {
+      "channel": "release",
+      "branch": "main",
+      "source": "003dbaa687a30eaaac058a46e716ff2a25a365e9",
+      "version": "0.1.2.5",
+      "id": "c8f148d2fde538711de9",
+      "staged": "2026-12-14T02:13:21.000Z"
+    },
+    {
+      "channel": "test",
+      "branch": "main",
+      "source": "003dbaa687a30eaaac058a46e716ff2a25a365e9",
+      "version": "0.1.2.5",
+      "id": "c8f148d2fde538711de9",
+      "staged": "2026-12-14T02:13:21.000Z"
+    },
+    {
+      "channel": "dev",
+      "branch": "main",
+      "source": "003dbaa687a30eaaac058a46e716ff2a25a365e9",
+      "version": "0.1.2.5",
+      "id": "c8f148d2fde538711de9",
+      "staged": "2026-12-14T02:13:21.000Z"
+    }
+  ]
+}
