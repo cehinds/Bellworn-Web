@@ -1,0 +1,24 @@
+name: Builds manifest
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            builds.json
+            builds/*/build.json
+            tools
+            dev
+            test
+            release
+            main
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/check-builds.mjs
