@@ -6,43 +6,38 @@
 <link rel="stylesheet" href="theme.css">
 <body class="portal">
 <main>
-  <img class="sigil" src="seal.png" alt="">
   <div class="eyebrow">Project</div>
   <h1>Ashened Tower</h1>
   <p>Read your enemies. Choose a stance. Survive the encounter.</p>
   <section class="channels" aria-label="Builds by channel">
-    <a class="channel" data-channel="dev" href="./dev/">
+    <section class="channel" data-channel="dev">
       <span class="rank">1 · Most current</span>
       <strong>Dev</strong>
       <small>Newest work, updated first. Expect rough edges.</small>
-      <code class="stamp">version …</code>
-      <span class="build"></span>
-      <span class="go">Play Dev ›</span>
-    </a>
-    <a class="channel" data-channel="test" href="./test/">
+      <div class="version-slot"><select class="version" data-channel="dev" aria-label="Dev version"><option value="./dev/">current</option></select></div>
+      <a class="go" href="./dev/">Play Dev ›</a>
+    </section>
+    <section class="channel" data-channel="test">
       <span class="rank">2 · Second most current</span>
       <strong>Test</strong>
       <small>Promoted from Dev for playtesting before release.</small>
-      <code class="stamp">version …</code>
-      <span class="build"></span>
-      <span class="go">Play Test ›</span>
-    </a>
-    <a class="channel" data-channel="release" href="./release/">
+      <div class="version-slot"><select class="version" data-channel="test" aria-label="Test version"><option value="./test/">current</option></select></div>
+      <a class="go" href="./test/">Play Test ›</a>
+    </section>
+    <section class="channel" data-channel="release">
       <span class="rank">3 · Stable</span>
       <strong>Release</strong>
       <small>Stable build for regular play.</small>
-      <code class="stamp">version …</code>
-      <span class="build"></span>
-      <span class="go">Play Release ›</span>
-    </a>
-    <a class="channel" data-channel="main" href="./main/">
+      <div class="version-slot"><select class="version" data-channel="release" aria-label="Release version"><option value="./release/">current</option></select></div>
+      <a class="go" href="./release/">Play Release ›</a>
+    </section>
+    <section class="channel" data-channel="main">
       <span class="rank">4 · Milestone</span>
       <strong>Main</strong>
       <small>Major milestone build.</small>
-      <code class="stamp">version …</code>
-      <span class="build"></span>
-      <span class="go">Play Main ›</span>
-    </a>
+      <div class="version-slot"><select class="version" data-channel="main" aria-label="Main version"><option value="./main/">current</option></select></div>
+      <a class="go" href="./main/">Play Main ›</a>
+    </section>
   </section>
   <section class="downloads" aria-label="Download Dev"><div class="eyebrow">Dev playtest · 0.10.2</div><nav aria-label="Dev downloads"><a href="https://github.com/cehinds/Bellworn-Web/releases/download/dev-crossroads-0102-20261215/Project-Ashened-Tower-Setup.exe">Windows installer</a> <a href="https://github.com/cehinds/Bellworn-Web/releases/download/dev-crossroads-0102-20261215/Project-Ashened-Tower-Web.zip">Local Web ZIP</a></nav></section>
   <section class="downloads" aria-label="Download the playtest">
@@ -59,21 +54,18 @@
 </main>
 <footer>Desktop browser · Mouse and keyboard &nbsp; / &nbsp; <a href="credits.html">Credits</a></footer>
 <script>
-// Each channel's version.json is the source of truth for what it serves.
-// MAJOR.MINOR.PATCH.BUILD shows its build number; older three-part versions show as is.
-for (const card of document.querySelectorAll('.channel[data-channel]')) {
-  const channel = card.dataset.channel;
+// Version slot: each card holds one <select class="version" data-channel="...">.
+// Option values are play URLs; picking one points that card's Play link at it.
+// Until a builds list fills it, the only option is the channel's current build.
+for (const select of document.querySelectorAll('select.version[data-channel]')) {
+  const channel = select.dataset.channel;
+  const play = select.closest('.channel').querySelector('.go');
+  select.addEventListener('change', () => { play.href = select.value; });
   fetch('./' + channel + '/version.json', {cache: 'no-store'})
     .then(r => r.ok ? r.json() : Promise.reject(r.status))
-    .then(info => {
-      const version = String(info.version || '');
-      const parts = version.split('.');
-      card.querySelector('.stamp').textContent = version ? 'v' + version : 'version unknown';
-      card.querySelector('.build').textContent = parts.length === 4 ? 'Build ' + parts[3] :
-        (info.source ? 'Commit ' + String(info.source).slice(0, 7) : '');
-      card.title = channel + ' ' + version + (info.source ? ' · ' + String(info.source).slice(0, 10) : '');
-    })
-    .catch(() => { card.querySelector('.stamp').textContent = 'version unavailable'; });
+    .then(info => { if (info.version && select.options.length === 1 && select.options[0].textContent === 'current')
+      select.options[0].textContent = 'v' + info.version + ' (current)'; })
+    .catch(() => {});
 }
 </script>
 </body>
