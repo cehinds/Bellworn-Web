@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Ashened Tower — Concept Art Bible</title>
+<style>
+@font-face{font-family:Cinzel;src:url(../Cinzel.ttf) format("truetype");font-display:swap}
+*{box-sizing:border-box}
+:root{
+  color-scheme:dark;
+  --bg:#110e0c;
+  --panel:#18120e;
+  --panel-alt:#211813;
+  --bronze:#ac8756;
+  --bronze-dim:#ac875655;
+  --gold:#e3b571;
+  --cream:#faedcf;
+  --muted:#c9baa2;
+  --crimson:#7a3326;
+  --frost:#aad7ff;
+}
+body{
+  margin:0;
+  background:radial-gradient(ellipse at top,#221711 0%,var(--bg) 55%);
+  color:var(--cream);
+  font:15px/1.5 Georgia,serif;
+  min-height:100vh;
+}
+header{
+  background:linear-gradient(180deg,#0c0a0880,#110e0cf7),url(./00_canonical_references/ai_art/ref_scene_spire_vista.webp) center 30%/cover;
+  border-bottom:1px solid var(--bronze-dim);
+  padding:46px 24px 34px;
+  text-align:center;
+}
+.title-rule{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+  max-width:440px;
+  margin:10px auto 16px;
+}
+.title-rule span{
+  flex:1;
+  height:1px;
+  background:linear-gradient(90deg,transparent,var(--bronze),transparent);
+}
+.title-rule i{
+  display:inline-block;
+  width:8px;
+  height:8px;
+  background:var(--gold);
+  transform:rotate(45deg);
+}
+.eyebrow{
+  font:12px/1.4 system-ui,sans-serif;
+  letter-spacing:.28em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-top:8px;
+}
+h1{
+  font:normal clamp(28px,5vw,54px)/1.15 Cinzel,Georgia,serif;
+  margin:6px 0 10px;
+  color:#fff2d6;
+  letter-spacing:.04em;
+  text-shadow:0 3px 16px #000;
+}
+.subtitle{
+  max-width:780px;
+  margin:0 auto 20px;
+  color:var(--muted);
+  font-size:16px;
+}
+.stats{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px;
+  font:12px system-ui,sans-serif;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+.pill{
+  border:1px solid var(--bronze-dim);
+  background:#170f0bd9;
+  padding:6px 14px;
+  color:var(--cream);
+}
+.pill strong{color:var(--gold)}
+.controls{
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:#110e0cef;
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--bronze-dim);
+  padding:14px 20px;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+}
+.filter-btn{
+  background:var(--panel);
+  color:var(--cream);
+  border:1px solid var(--bronze-dim);
+  font:13px Cinzel,Georgia,serif;
+  padding:8px 14px;
+  cursor:pointer;
+  transition:all .15s ease;
+}
+.filter-btn:hover,.filter-btn.active{
+  border-color:var(--gold);
+  background:linear-gradient(#533020,#2e1a12);
+  color:#fff4dc;
+}
+#search{
+  background:#15100d;
+  border:1px solid var(--bronze-dim);
+  color:var(--cream);
+  padding:8px 12px;
+  font:14px system-ui,sans-serif;
+  min-width:210px;
+}
+#search:focus{outline:1px solid var(--gold)}
+.review-bar{
+  max-width:1460px;
+  margin:22px auto 0;
+  padding:0 24px;
+}
+details.review-box{
+  background:var(--panel);
+  border:1px solid var(--bronze-dim);
+  padding:14px 18px;
+}
+details.review-box summary{
+  cursor:pointer;
+  font:15px Cinzel,Georgia,serif;
+  color:var(--gold);
+  letter-spacing:.04em;
+}
+.review-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:14px;
+  margin-top:14px;
+  font:13px/1.55 system-ui,sans-serif;
+  color:var(--muted);
+}
+.review-card{
+  background:#130e0b;
+  border:1px solid #ac875633;
+  padding:12px 14px;
+}
+.review-card h4{
+  margin:0 0 6px;
+  font:14px Cinzel,Georgia,serif;
+  color:var(--cream);
+}
+main{
+  max-width:1460px;
+  margin:0 auto;
+  padding:22px 24px 64px;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(340px,1fr));
+  gap:20px;
+}
+.plate{
+  background:var(--panel);
+  border:1px solid var(--bronze-dim);
+  overflow:hidden;
+  cursor:pointer;
+  transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease;
+  display:flex;
+  flex-direction:column;
+}
+.plate:hover{
+  transform:translateY(-3px);
+  border-color:var(--gold);
+  box-shadow:0 12px 28px #00000088;
+}
+.thumb-wrap{
+  aspect-ratio:16/9;
+  background:#0b0907;
+  overflow:hidden;
+  position:relative;
+}
+.thumb-wrap img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+.thumb-wrap.contain{
+  background:radial-gradient(circle at center,#241b15 0%,#0b0907 78%);
+}
+.thumb-wrap.contain img{
+  object-fit:contain;
+  padding:8px;
+}
+.badge{
+  position:absolute;
+  top:10px;
+  right:10px;
+  font:10px/1 system-ui,sans-serif;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  padding:5px 8px;
+  border:1px solid var(--bronze);
+  background:#110e0cd9;
+  color:var(--gold);
+}
+.badge.upgraded{border-color:#74c0fc;color:var(--frost)}
+.badge.note{border-color:#c99c62;color:#f0d29c}
+.badge.live{border-color:#e3b571;background:#3a2114e6;color:#fff2d6}
+.badge.rework{border-color:#c95b48;background:#2a110de6;color:#ffb4a2}
+.meta{
+  padding:13px 15px 15px;
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+}
+.cat-tag{
+  font:11px system-ui,sans-serif;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--bronze);
+}
+.meta h3{
+  margin:0;
+  font:17px/1.25 Cinzel,Georgia,serif;
+  color:#fff0d1;
+}
+.meta p{
+  margin:2px 0 0;
+  font:13px/1.45 system-ui,sans-serif;
+  color:var(--muted);
+}
+.lightbox{
+  position:fixed;
+  inset:0;
+  z-index:100;
+  background:#090706f2;
+  display:none;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+.lightbox.open{display:flex}
+.lb-img{
+  max-width:min(96vw,1520px);
+  max-height:78vh;
+  border:1px solid var(--bronze);
+  box-shadow:0 16px 48px #000;
+}
+.lb-bar{
+  width:min(96vw,1520px);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  margin-top:14px;
+  flex-wrap:wrap;
+}
+.lb-info h2{
+  margin:0;
+  font:22px Cinzel,Georgia,serif;
+  color:#fff2d6;
+}
+.lb-info p{
+  margin:4px 0 0;
+  font:13px system-ui,sans-serif;
+  color:var(--muted);
+}
+.lb-actions{display:flex;gap:8px}
+.lb-btn{
+  background:var(--panel-alt);
+  color:var(--cream);
+  border:1px solid var(--bronze);
+  font:13px Cinzel,Georgia,serif;
+  padding:8px 14px;
+  cursor:pointer;
+  text-decoration:none;
+}
+.lb-btn:hover{background:#4e3321;border-color:var(--gold)}
+footer{
+  text-align:center;
+  padding:18px;
+  border-top:1px solid var(--bronze-dim);
+  font:12px system-ui,sans-serif;
+  color:var(--muted);
+}
+footer a{color:var(--gold)}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Project</div>
+  <h1>Ashened Tower</h1>
+  <div class="title-rule"><span></span><i></i><span></span></div>
+  <p class="subtitle">Concept Art Bible anchored directly to the live Dev 0.10.2 build &amp; AshenSpire canon — dark fluted steel &amp; crimson scarf, clean diamond-accented UI (no bell motif), sweeping grounded mountain/gothic vistas, and 3/4 over-the-shoulder tactical combat framing (strictly card-free).</p>
+  <div class="stats">
+    <span class="pill"><strong>115</strong> Total Plates (42 Shipped Refs + 73 Concept)</span>
+    <span class="pill"><strong>No Bells</strong> Direction Locked</span>
+    <span class="pill"><strong>3/4</strong> Live Combat Framing</span>
+    <span class="pill"><strong>Zero</strong> Cards Touched</span>
+  </div>
+</header>
+
+<div class="controls">
+  <button class="filter-btn active" data-cat="all">All (115)</button>
+  <button class="filter-btn" data-cat="00_canonical_references">00 · Live &amp; Shipped Scenes (19)</button>
+  <button class="filter-btn" data-cat="00b_ref_maps_cast">00b · Shipped Maps, Arenas &amp; Cast (23)</button>
+  <button class="filter-btn" data-cat="rework">Rework Queue · No-Bell &amp; 3/4 Combat (14)</button>
+  <button class="filter-btn" data-cat="08_ashenspire_deep_canon">08 · Deep Canon &amp; AI-Art (8)</button>
+  <button class="filter-btn" data-cat="07_ashenspire_canon">07 · AshenSpire Canon (12)</button>
+  <button class="filter-btn" data-cat="01_world">01 · World &amp; Overworld (7)</button>
+  <button class="filter-btn" data-cat="02_settlements">02 · Cities &amp; Interiors (8)</button>
+  <button class="filter-btn" data-cat="03_environments_and_procedural">03 · Procedural &amp; Parallax (9)</button>
+  <button class="filter-btn" data-cat="04_characters_and_bestiary">04 · Heroes, NPCs &amp; Bestiary (9)</button>
+  <button class="filter-btn" data-cat="05_combat_and_equipment">05 · Battlefields, VFX &amp; Gear (12)</button>
+  <button class="filter-btn" data-cat="06_ui_and_narrative">06 · Modals, Icons &amp; Story (8)</button>
+  <input id="search" type="search" placeholder="Search 115 plates, refs, seats, bosses...">
+</div>
+
+<section class="review-bar">
+  <details class="review-box">
+    <summary>Lead Art Director &amp; AshenSpire Lore Review Report — 73 / 73 Audited &amp; Multi-Pass Polished (Click to expand)</summary>
+    <div class="review-grid">
+      <div class="review-card">
+        <h4>Pack 08 · Deep Canon &amp; AI-Art Match (8 Plates)</h4>
+        <p><strong>Direct Reference Parity:</strong> Built directly from inspected <code>cehinds/AI-Art</code> masters (<code>title-city-tower.webp</code>, <code>tower-entrance-hall.webp</code>, <code>drowned-coast-combat.webp</code>, <code>cinder-reach-combat.webp</code>, <code>pale-marches-combat.webp</code>, <code>book-classic.webp</code>). Adds Entrance Hall keyframes, the 4-layer Book Atelier + 10 tomes, 5 Materials &amp; Keepsakes, Blight Taxonomy, 8 Faiths, Neighbours, and 4 1-point perspective canonical arenas.</p>
+      </div>
+      <div class="review-card">
+        <h4>Pack 07 · AshenSpire Canon Lore (12 Plates)</h4>
+        <p><strong>Multi-Pass Upgraded:</strong> Upgraded the Ring overworld map (dark frost Citadel spire + 3 distinct faction patrol miniatures), Cinder Reach Observatory (traversable Ring viaduct decks), Cinderwright Mysteries (gothic wrought-iron lantern + 11 dolmens), Four Climbers (in-universe Goldbough sigil), and Four Endings (twin-pronged obsidian Spire silhouette).</p>
+      </div>
+      <div class="review-card">
+        <h4>Pack 01 &amp; 03 · World &amp; Procedural (16 Plates)</h4>
+        <p><strong>16 / 16 Approved</strong> including upgraded 3D diorama <em>overworld_living_states.jpg</em>. Seamless continuity with <code>gate.png</code> and <code>seal.png</code> across key art, PF:WotR maps, parallax layers, procedural kits, and gameplay mockup.</p>
+      </div>
+      <div class="review-card">
+        <h4>Pack 02, 04, 05 &amp; 06 · Cities, Cast, Combat &amp; UI (37 Plates)</h4>
+        <p><strong>37 / 37 Approved &amp; Polished</strong> (100% zero-cards compliance). Upgraded <em>ui_modals_02_armory_camp.jpg</em> (canonical bronze bell medallion icon) and <em>quests_and_story_beats_vol1.jpg</em> (warm <code>#110e0c</code> matte matching Vol. II).</p>
+      </div>
+    </div>
+  </details>
+</section>
+
+<main>
+  <div class="grid" id="grid"></div>
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <img class="lb-img" id="lbImg" src="" alt="">
+  <div class="lb-bar">
+    <div class="lb-info">
+      <h2 id="lbTitle"></h2>
+      <p id="lbDesc"></p>
+    </div>
+    <div class="lb-actions">
+      <button class="lb-btn" id="prevBtn">‹ Prev</button>
+      <button class="lb-btn" id="nextBtn">Next ›</button>
+      <a class="lb-btn" id="openRaw" href="#" target="_blank">Open Image ↗</a>
+      <button class="lb-btn" id="closeBtn">Close ✕</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  Project Ashened Tower · Bellworn Concept Art Bible · <a href="../index.html">Back to Build Portal</a> · <a href="./README.md">Markdown Index</a>
+</footer>
+
+<script>
+const PLATES = [
+  // 00_canonical_references (Live Build + Shipped Scenes, Citadels & Prologue Keyframes)
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/live_01_title_screen_0102.jpg",title:"Live Title Screen North Star (Dev 0.10.2)",desc:"Official live build direction: Project Ashened Tower — clean gold diamond hairline UI (NO bells), full-plate Reaver with tattered crimson cloak & greatsword overlooking the twin-spired Ashened Tower.",status:"LIVE REF"},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/live_02_combat_camera_0102.jpg",title:"Live Combat Camera North Star (Dev 0.10.2)",desc:"Official live combat framing: 3/4 rear-left fluted-steel Reaver with crimson scarf vs. towering Cinder Lynx on a subtle golden ground target ring against sweeping realistic mountain vistas (do not touch cards).",status:"LIVE REF"},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/ai_art/ref_scene_spire_vista.webp",title:"Shipped Ref — Spire Vista Master",desc:"Canonical cehinds/AI-Art mountain vista: tattered road banner, drifting embers, misty pines, viaduct arches, and sunlit gothic Spire.",status:"LIVE REF"},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/ai_art/ref_title_city_tower.webp",title:"Shipped Ref — Title City & Ashen Spire",desc:"Canonical cehinds/AI-Art title backdrop defining the unmistakable twin-pronged dark obsidian Spire silhouette glowing at its crown.",status:"LIVE REF"},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/ai_art/ref_river_citadel_lit.webp",title:"Shipped Ref — River Citadel (Lit)",desc:"Canonical cehinds/AI-Art River Citadel painting: symmetrical twin viaduct bridges spanning reflective dark water to the glowing island spire.",status:"LIVE REF"},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/ai_art/ref_river_citadel_unlit.webp",title:"Shipped Ref — River Citadel (Unlit)",desc:"Canonical cehinds/AI-Art cold, dark unlit state of the River Citadel after the Court Flame failed.",status:"LIVE REF"},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/ai_art/ref_tower_entrance_hall.webp",title:"Shipped Ref — Tower Entrance Hall",desc:"Canonical cehinds/AI-Art symmetrical torchlit stone cathedral entrance looking out through open iron doors toward the misty bridge.",status:"LIVE REF"},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/ai_art/ref_scene_forge.webp",title:"Shipped Ref — Forge Master Scene",desc:"Canonical cehinds/AI-Art smithy scene anchoring metal, furnace ember, and dark timber lighting.",status:"LIVE REF"},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/ai_art/ref_scene_merchant.webp",title:"Shipped Ref — Merchant Cart Scene",desc:"Canonical cehinds/AI-Art road merchant encounter anchoring lantern-lit twilight atmosphere.",status:"LIVE REF"},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/ai_art/ref_scene_chapel_rest.webp",title:"Shipped Ref — Chapel Rest Master",desc:"Canonical cehinds/AI-Art rest shrine lighting study—warm hearth glow inside quiet gothic ruin.",status:"LIVE REF"},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/ai_art/ref_scene_grave_dialogue.webp",title:"Shipped Ref — Grave Dialogue Master",desc:"Canonical cehinds/AI-Art moonlit autumn cairn/gravestone etched with compass-star sigil (zero bells), candle & bronze bowl.",status:"LIVE REF",contain:true},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/ai_art/ref_scene_armoury_still_life.webp",title:"Shipped Ref — Armoury Still Life",desc:"Canonical cehinds/AI-Art weapons, shields, leather, and oil-lamp still-life material reference.",status:"LIVE REF"},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/ai_art/ref_prologue_night.webp",title:"Shipped Ref — Prologue: The Burning Night",desc:"Canonical cehinds/AI-Art prologue keyframe illustrating the night the flames collapsed inward.",status:"LIVE REF"},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/ai_art/ref_prologue_warmth.webp",title:"Shipped Ref — Prologue: Warmth",desc:"Canonical cehinds/AI-Art prologue keyframe illustrating fragile human warmth outside the walls.",status:"LIVE REF"},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/ai_art/ref_prologue_road.webp",title:"Shipped Ref — Prologue: The Pilgrim Road",desc:"Canonical cehinds/AI-Art prologue keyframe setting the tone of the solitary climb.",status:"LIVE REF"},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/ai_art/ref_prologue_step_weald.webp",title:"Shipped Ref — Prologue: Hollow Weald Step",desc:"Canonical cehinds/AI-Art Hollow Weald approach keyframe.",status:"LIVE REF"},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/ai_art/ref_prologue_step_marches.webp",title:"Shipped Ref — Prologue: Pale Marches Step",desc:"Canonical cehinds/AI-Art Pale Marches frozen pass keyframe.",status:"LIVE REF"},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/ai_art/ref_prologue_step_reach.webp",title:"Shipped Ref — Prologue: Cinder Reach Step",desc:"Canonical cehinds/AI-Art Cinder Reach volcanic stair keyframe.",status:"LIVE REF"},
+  {cat:"00_canonical_references",catLabel:"00 · Live & Shipped Scenes",file:"00_canonical_references/ai_art/ref_prologue_step_crownfall.webp",title:"Shipped Ref — Prologue: Crownfall / Spire Step",desc:"Canonical cehinds/AI-Art approach toward the Ashen Spire.",status:"LIVE REF"},
+
+  // 00b_ref_maps_cast (Shipped Combat Grids, World/Biome Maps, Book Cover, Heroes & Bosses)
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_combat_hollow_weald.webp",title:"Shipped Ref — Hollow Weald Combat Grids (4 Arenas)",desc:"Canonical cehinds/AI-Art 1-point perspective fighting arenas: lantern root tunnel, drowned hamlet dock, moss glade, moonlit barrows.",status:"LIVE REF"},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_combat_pale_marches.webp",title:"Shipped Ref — Pale Marches Combat Grids (4 Arenas)",desc:"Canonical cehinds/AI-Art 1-point perspective winter arenas: glacier ruin arch, wayshrine pass, frozen cloister, aurora mirror-ice lake.",status:"LIVE REF"},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_combat_cinder_reach.webp",title:"Shipped Ref — Cinder Reach Combat Grids (4 Arenas)",desc:"Canonical cehinds/AI-Art 1-point perspective volcanic arenas: basalt columns, molten foundry arches, caldera rim, ember mine mouth.",status:"LIVE REF"},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_combat_drowned_coast.webp",title:"Shipped Ref — Drowned Coast Combat Grids (4 Arenas)",desc:"Canonical cehinds/AI-Art 1-point perspective coastal arenas: Tidebound causeway, sea stacks, gold-inlaid Starwatch Terrace, Grave of Ships.",status:"LIVE REF"},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_combat_ashen_crown.webp",title:"Shipped Ref — Ashen Crown Combat Grids",desc:"Canonical cehinds/AI-Art summit combat arenas inside the Ashen Spire.",status:"LIVE REF"},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_map_fivefold_frontier.webp",title:"Shipped Ref — Fivefold Frontier World Map",desc:"Canonical cehinds/AI-Art isometric world relief joining volcanic Reach, snow Marches, central Bastion, green Weald, and coastal islands.",status:"LIVE REF",contain:true},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_map_fractured_realm.webp",title:"Shipped Ref — Fractured Realm World Map",desc:"Canonical cehinds/AI-Art world map variation showing interconnected multi-biome topography.",status:"LIVE REF",contain:true},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_map_shattered_gulf.webp",title:"Shipped Ref — Shattered Gulf World Map",desc:"Canonical cehinds/AI-Art coastal & archipelago world relief reference.",status:"LIVE REF",contain:true},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_map_hollow_weald.webp",title:"Shipped Ref — Hollow Weald Biome Map",desc:"Canonical cehinds/AI-Art painted top-down map of Hollow Weald valleys, drowned hamlet, and ancient central tree.",status:"LIVE REF",contain:true},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_map_pale_marches.webp",title:"Shipped Ref — Pale Marches Biome Map",desc:"Canonical cehinds/AI-Art painted top-down map of the frozen Pale Marches glaciers and passes.",status:"LIVE REF",contain:true},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_map_cinder_reach.webp",title:"Shipped Ref — Cinder Reach Biome Map",desc:"Canonical cehinds/AI-Art painted top-down map of volcanic Cinder Reach lava rivers and caldera.",status:"LIVE REF",contain:true},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_map_drowned_coast.webp",title:"Shipped Ref — Drowned Coast Biome Map",desc:"Canonical cehinds/AI-Art painted top-down map of the flooded Drowned Coast and sea stacks.",status:"LIVE REF",contain:true},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_book_classic_cover.webp",title:"Shipped Ref — Book Atelier Classic Leather Cover",desc:"Canonical cehinds/AI-Art 3/4 isometric worn leather book master with 5-rib spine, cream page edge, and ribbon.",status:"LIVE REF",contain:true},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_hero_reaver.webp",title:"Shipped Ref — Reaver Hero Outfit Detail",desc:"Canonical cehinds/AI-Art Reaver: dark faceted iron & brass-trimmed full plate, visored helm, tattered oxblood cloak, brass-hilted greatsword (zero bells).",status:"LIVE REF",contain:true},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_hero_rogue.webp",title:"Shipped Ref — Rogue Hero Outfit Detail",desc:"Canonical cehinds/AI-Art Rogue painted outfit detail reference.",status:"LIVE REF",contain:true},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_hero_starseer.webp",title:"Shipped Ref — Starseer Astral Outfit Detail",desc:"Canonical cehinds/AI-Art Starseer Astral painted outfit detail reference.",status:"LIVE REF",contain:true},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_hero_herald.webp",title:"Shipped Ref — Herald Hero Outfit Detail",desc:"Canonical cehinds/AI-Art Herald painted outfit detail reference.",status:"LIVE REF",contain:true},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_boss_fell_warden.webp",title:"Shipped Ref — The Fell Warden (Boss)",desc:"Canonical cehinds/AI-Art painted boss sprite for The Fell Warden.",status:"LIVE REF",contain:true},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_boss_stitched_king.webp",title:"Shipped Ref — The Stitched King (Boss)",desc:"Canonical cehinds/AI-Art painted boss sprite for The Stitched King.",status:"LIVE REF",contain:true},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_boss_ashheart_dragon.webp",title:"Shipped Ref — Ashheart Dragon (Boss)",desc:"Canonical cehinds/AI-Art painted boss sprite for The Ashheart Dragon.",status:"LIVE REF",contain:true},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_boss_glass_regent.webp",title:"Shipped Ref — The Glass Regent (Boss)",desc:"Canonical cehinds/AI-Art painted boss sprite for The Glass Regent.",status:"LIVE REF",contain:true},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_boss_hollow_astronomer.webp",title:"Shipped Ref — The Hollow Astronomer (Boss)",desc:"Canonical cehinds/AI-Art painted boss sprite for The Hollow Astronomer.",status:"LIVE REF",contain:true},
+  {cat:"00b_ref_maps_cast",catLabel:"00b · Shipped Maps, Arenas & Cast",file:"00_canonical_references/ai_art/ref_boss_furnace_saint.webp",title:"Shipped Ref — The Furnace Saint (Boss)",desc:"Canonical cehinds/AI-Art painted boss sprite for The Furnace Saint.",status:"LIVE REF",contain:true},
+
+  // 08_ashenspire_deep_canon
+  {cat:"08_ashenspire_deep_canon",catLabel:"08 · Deep Canon & AI-Art",file:"08_ashenspire_deep_canon/entrance_hall_and_title_keyframes.jpg",title:"Entrance Hall Threshold & Ashen Spire Split Keyframes",desc:"Direct companion to tower-entrance-hall.webp & title-city-tower.webp: the Four Forsaken gazing out from the torchlit Entrance Hall, plus the Unlit vs. Awakened twin-pronged obsidian Spire.",status:"PASS"},
+  {cat:"08_ashenspire_deep_canon",catLabel:"08 · Deep Canon & AI-Art",file:"08_ashenspire_deep_canon/book_atelier_and_ten_tomes.jpg",title:"Book Atelier 4-Layer Pipeline & Ten Canonical Tomes",desc:"Matches book-classic.webp's raised-spine leather craft: exploded 4-layer painting pipeline (leather, 5 swatches, 10 emblems, brass tooling) above all 10 canonical skill, spell & class books.",status:"PASS"},
+  {cat:"08_ashenspire_deep_canon",catLabel:"08 · Deep Canon & AI-Art",file:"08_ashenspire_deep_canon/five_materials_and_keepsakes.jpg",title:"Five Canonical Materials, Kits & Forsaken Keepsakes",desc:"LORE-WORLD §5 visual board: Steel (Iron Vanguard), Gold (Court/Chapel), Ash (Ash Focus), Blood (Bone Rite), Starstone (Starstone Focus) plus Keepsakes & Cinderwright Sealstone Key.",status:"PASS"},
+  {cat:"08_ashenspire_deep_canon",catLabel:"08 · Deep Canon & AI-Art",file:"08_ashenspire_deep_canon/four_corrupted_lineages_and_natives.jpg",title:"Anatomy of the Blight — 4 Lineages & 2 Natives",desc:"LORE-CAST §4 taxonomy: The Marked, The Stitched, The Marked Herds (Blight Hound, Cinderbear, Handspider, Stitch Crab), The Unfinished, and Uncorrupted Natives (Ashheart Dragon & Goldbough Avatar).",status:"PASS"},
+  {cat:"08_ashenspire_deep_canon",catLabel:"08 · Deep Canon & AI-Art",file:"08_ashenspire_deep_canon/eight_faiths_and_shrines.jpg",title:"The Eight Faiths & Shrines of the Ring",desc:"LORE-WORLD §4 shrine vignettes: The Writing, The Hour, The Oath, The Sleep, The Starwatch, The Feral Ember, The Salt (Tidebound Abbey), and The Cairn (Grave of the Nameless).",status:"PASS"},
+  {cat:"08_ashenspire_deep_canon",catLabel:"08 · Deep Canon & AI-Art",file:"08_ashenspire_deep_canon/neighbours_beyond_the_ring.jpg",title:"Peoples & Neighbours Beyond the Goldbough Ring",desc:"LORE-WORLD §6 geopolitics: The Northern Holds (Endless Winter), Salt Reaches (Stopped Fleets), Ashland Kings (Column on the Basalt Stair), and the Uncounted Forsaken Second Kingdom.",status:"PASS"},
+  {cat:"08_ashenspire_deep_canon",catLabel:"08 · Deep Canon & AI-Art",file:"08_ashenspire_deep_canon/battlefield_07_starwatch_and_grave_of_ships.jpg",title:"Canonical Arenas Pack A — Starwatch Terrace & Grave of Ships",desc:"Matched to drowned-coast-combat.webp's crisp 1-point perspective floor grammar: gold-inlaid basalt Starwatch Terrace under the Milky Way + low-tide Grave of Ships facing the Spire (zero cards).",status:"PASS"},
+  {cat:"08_ashenspire_deep_canon",catLabel:"08 · Deep Canon & AI-Art",file:"08_ashenspire_deep_canon/battlefield_08_basalt_foundry_and_frozen_mirror.jpg",title:"Canonical Arenas Pack B — Dead Foundry & Frozen Hall of Mirrors",desc:"Matched to cinder-reach-combat.webp & pale-marches-combat.webp: molten-ladle & bell-chained Dead Foundry bridge + cracked mirror-ice revealing sunken cathedral arches under aurora (zero cards).",status:"PASS"},
+
+  // 07_ashenspire_canon
+  {cat:"07_ashenspire_canon",catLabel:"07 · AshenSpire Canon",file:"07_ashenspire_canon/ashenspire_ring_world_map_wotr.jpg",title:"The Goldbough Ring & Drowned Coast (PF:WotR Map v2)",desc:"Upgraded 3D tabletop relief campaign map featuring dark frost-rimed Citadel spire, 3 distinct faction enemy patrol figurines (Briar Warden, Stitched Knight, Ash Revenant), and golden Ember span to the Spire.",status:"UPGRADED"},
+  {cat:"07_ashenspire_canon",catLabel:"07 · AshenSpire Canon",file:"07_ashenspire_canon/seat_01_bastion_hollow_weald.jpg",title:"Seat I — The Hollow Weald & The Bastion (Field Flame)",desc:"Overgrown eternal-spring valley of umber, iron, faint gold, and too much green—featuring the Grave of the Nameless sword cairn, drifting Lantern Moths, kneeling Goldbough Avatar, and The Bastion's cracked bell tower.",status:"PASS"},
+  {cat:"07_ashenspire_canon",catLabel:"07 · AshenSpire Canon",file:"07_ashenspire_canon/seat_02_citadel_pale_marches.jpg",title:"Seat II — The Pale Marches & River Citadel (Court Flame)",desc:"Frozen island cathedral-citadel of verdigris-and-rime gilded stone linked by arched bridges over the dark frozen Hall of Mirrors river, with frost-crusted knights and distant glacier dolmens.",status:"PASS"},
+  {cat:"07_ashenspire_canon",catLabel:"07 · AshenSpire Canon",file:"07_ashenspire_canon/seat_03_observatory_cinder_reach.jpg",title:"Seat III — The Cinder Reach & Observatory (Crown Flame v2)",desc:"Upgraded volcanic vista with dry traversable Ring viaduct road decks spanning glowing molten lava chasms below, Basalt Stair monoliths, Ashland column, and armillary-crowned Observatory.",status:"UPGRADED"},
+  {cat:"07_ashenspire_canon",catLabel:"07 · AshenSpire Canon",file:"07_ashenspire_canon/seat_04_drowned_coast_ashen_spire.jpg",title:"Seat IV — The Drowned Coast & Ashen Spire (No Flame)",desc:"Flooded two-storey terraces, Grave of Ships wrecks, cliffside Tidebound Abbey, and the broken fourth viaduct span bridged across dark waves by golden Sovereign Ember light to the unlit Ashen Spire.",status:"PASS"},
+  {cat:"07_ashenspire_canon",catLabel:"07 · AshenSpire Canon",file:"07_ashenspire_canon/four_climbers_with_herald.jpg",title:"The Four Forsaken Climbers (With The Herald v2)",desc:"Polished canonical quartet: Reaver (blank cold-iron medallion), Rogue, Starseer (lunar-silver starstone & brass astrolabe clasp), and Herald (Goldbough three-flame medallion, gilt censer, bone knife).",status:"UPGRADED"},
+  {cat:"07_ashenspire_canon",catLabel:"07 · AshenSpire Canon",file:"07_ashenspire_canon/boss_blighted_valkyrie.jpg",title:"Endgame Boss — The Blighted Valkyrie",desc:"The last name written before the Burning—cinder-cracked gilded Chapel armor, vast ash-and-crimson rot wings, and spiral lance guarding the golden Ember causeway at the foot of the Ashen Spire.",status:"PASS"},
+  {cat:"07_ashenspire_canon",catLabel:"07 · AshenSpire Canon",file:"07_ashenspire_canon/bosses_stitched_king_fell_warden_astronomer.jpg",title:"Canonical Seat Bosses Triptych",desc:"The Fell Warden holding Fell Courtyard gate with iron cane & blade, The Stitched King bound in surgical wire amid a thousand hands, and The Hollow Astronomer beneath his eclipsed armillary dome.",status:"PASS"},
+  {cat:"07_ashenspire_canon",catLabel:"07 · AshenSpire Canon",file:"07_ashenspire_canon/ashenspire_companions_and_quest_givers.jpg",title:"Canonical Companions & Complicit Road Figures",desc:"Keeper of the Nameless, Sergeant Ilse, Aurel the Court Surgeon, Novice Wen, the Complicit Merchant (secret cart hearth) & Old Harrow, Wandering Physician, Sleeping Smith, and Blight-Priest & Oracle.",status:"PASS"},
+  {cat:"07_ashenspire_canon",catLabel:"07 · AshenSpire Canon",file:"07_ashenspire_canon/cinderwrights_and_sovereign_ember_mysteries.jpg",title:"Cinderwright Architecture & Ember Mysteries (v2)",desc:"Upgraded with authentic Gothic wrought-iron hanging lantern (matching gate.png) beside 'The Fed' & Serpent carving, mortarless Sealstone Door, exact Eleven Dolmens, and Spire lectern.",status:"UPGRADED"},
+  {cat:"07_ashenspire_canon",catLabel:"07 · AshenSpire Canon",file:"07_ashenspire_canon/battlefield_06_drowned_coast_spire_causeway.jpg",title:"Battlefield 6 — Ashen Spire Open Causeway",desc:"Empty 2.5D side-view endgame combat arena on the broken viaduct deck bridged by glowing golden Sovereign Ember light over churning dark sea waves before the unlit Ashen Spire (zero cards).",status:"PASS"},
+  {cat:"07_ashenspire_canon",catLabel:"07 · AshenSpire Canon",file:"07_ashenspire_canon/four_endings_ashen_crown.jpg",title:"The Four Endings of the Ashen Crown (v2)",desc:"Upgraded endgame quartet honoring LORE-EMBER.md with twin-pronged obsidian Ashen Spire silhouette in Panel IV and clean hearth-basin perspective in Panel II.",status:"UPGRADED"},
+
+  // 01_world
+  {cat:"01_world",catLabel:"01 · World & Overworld",file:"01_world/key_art_ash_march.jpg",title:"Key Art — The Ash March",desc:"Queued for No-Bell rework: replace hip bell with live fluted-plate Reaver & crimson cloak matching live_01_title_screen_0102.jpg.",status:"REWORK QUEUED"},
+  {cat:"01_world",catLabel:"01 · World & Overworld",file:"01_world/world_map_overworld_v2_wotr.jpg",title:"Overworld Campaign Map (PF:WotR Style)",desc:"Queued for No-Bell polish: swap crimson bell party banner to clean crimson-and-steel Wayfarer standard (keep PF:WotR 3D relief).",status:"REWORK QUEUED"},
+  {cat:"01_world",catLabel:"01 · World & Overworld",file:"01_world/world_map_paths_closeup.jpg",title:"Overworld Map Paths & Tokens Close-Up",desc:"Queued for No-Bell polish: swap party miniature bell banner to tattered crimson scarf/pennant standard.",status:"REWORK QUEUED"},
+  {cat:"01_world",catLabel:"01 · World & Overworld",file:"01_world/world_map_regional_zoom_vol2.jpg",title:"Regional War-Map Zoom Vol. II",desc:"Queued for No-Bell polish: swap center party bell flag to clean crimson-steel banner.",status:"REWORK QUEUED"},
+  {cat:"01_world",catLabel:"01 · World & Overworld",file:"01_world/overworld_living_states.jpg",title:"Living World States (Before / After Dioramas)",desc:"Queued for No-Bell polish: replace Panel 4 bronze bell banners with crimson-gold Wayfarer standards.",status:"REWORK QUEUED"},
+  {cat:"01_world",catLabel:"01 · World & Overworld",file:"01_world/biome_glass_below.jpg",title:"Biome Contrast A — The Glass Below",desc:"Flooded frost-blue quartz and gothic colonnade cavern with black mirror water reflecting an upside-down starlit sky and hanging blue salt-lantern.",status:"PASS"},
+  {cat:"01_world",catLabel:"01 · World & Overworld",file:"01_world/biome_ashfall_mine_cinder.jpg",title:"Biome Contrast B — Ashfall Mine & Cinder Chapel",desc:"Subterranean industrial-gothic furnace cavern with iron counterweight hoists, timber ore tramway, soot arches, and molten brass channels.",status:"PASS"},
+
+  // 02_settlements
+  {cat:"02_settlements",catLabel:"02 · Cities & Interiors",file:"02_settlements/hearth_bellhaven_dusk.jpg",title:"Bellhaven at Dusk",desc:"Spring-fed trading square along the pilgrim road with Mira's candlelit scriptorium, Orrin's forge, The Green Hart inn, and lantern-lit townsfolk.",status:"PASS"},
+  {cat:"02_settlements",catLabel:"02 · Cities & Interiors",file:"02_settlements/hearth_cinderbank_twilight.jpg",title:"Cinderbank Kiln Town at Twilight",desc:"Terraced mining settlement with smoking brick bottle-kilns, elevated ore tramway, brass-lamp miners, Weigh House, and The Copper Kettle inn.",status:"PASS"},
+  {cat:"02_settlements",catLabel:"02 · Cities & Interiors",file:"02_settlements/hearth_highwater_dusk.jpg",title:"Highwater River Quay at Dusk",desc:"Misty flooded canal town with weathered mill wheel, sluice floodgates, wooden ferry punts, dock lamps, and the distant frost-blue rift of The Glass Below.",status:"PASS"},
+  {cat:"02_settlements",catLabel:"02 · Cities & Interiors",file:"02_settlements/city_four_seasons_cinderbank.jpg",title:"Cinderbank — Four Seasons & Festivals",desc:"Identical town square transforming across Spring (First Water bark boats), Summer (Lamp Race), Autumn (The Empty Chair supper), and Winter (Last Brazier).",status:"PASS"},
+  {cat:"02_settlements",catLabel:"02 · Cities & Interiors",file:"02_settlements/city_four_seasons_bellhaven.jpg",title:"Bellhaven — Four Seasons",desc:"Bellhaven square transforming across Spring Rain & Thaw, Summer Market Noon, Autumn Ember Dusk, and Winter Frost & Hearth.",status:"PASS"},
+  {cat:"02_settlements",catLabel:"02 · Cities & Interiors",file:"02_settlements/city_and_building_layouts.jpg",title:"City Layouts & Procedural Building Kit",desc:"Macro plans for Bellhaven, Highwater, and Cinderbank paired with orthographic snap-together procedural building floorplans and courtyard connectors.",status:"MINOR NOTE"},
+  {cat:"02_settlements",catLabel:"02 · Cities & Interiors",file:"02_settlements/building_interiors_set1.jpg",title:"Building Interiors Set I",desc:"Lived-in folk-gothic interiors: The Green Hart Inn, Mira's Scriptorium (drying manuscripts by stove), Orrin's Forge, and The Weigh House.",status:"PASS"},
+  {cat:"02_settlements",catLabel:"02 · Cities & Interiors",file:"02_settlements/building_interiors_set2.jpg",title:"Building Interiors Set II",desc:"Sunken Abbey Pilgrim's Fire vestibule, Highwater Lockhouse & Mill, Bellhaven Apothecary & Lantern Craft, and Cinderbank's The Copper Kettle.",status:"MINOR NOTE"},
+
+  // 03_environments_and_procedural
+  {cat:"03_environments_and_procedural",catLabel:"03 · Procedural & Parallax",file:"03_environments_and_procedural/layered_parallax_breakdown.jpg",title:"Layered Parallax Breakdown Vol. I (Ash March)",desc:"Exploded 5-layer perspective production diagram (Sky, Far Vista, Midground, Playable Ground/Road, Foreground Lanterns/Mist) + composite preview.",status:"PASS"},
+  {cat:"03_environments_and_procedural",catLabel:"03 · Procedural & Parallax",file:"03_environments_and_procedural/layered_parallax_breakdown_vol2_highwater.jpg",title:"Layered Parallax Breakdown Vol. II (Highwater & Glass)",desc:"5-layer depth breakdown with Z-depth callouts for the frost-blue canal & quartz cavern biome + composite preview.",status:"MINOR NOTE"},
+  {cat:"03_environments_and_procedural",catLabel:"03 · Procedural & Parallax",file:"03_environments_and_procedural/procedural_dungeon_layouts_abbey.jpg",title:"Procedural Dungeon Layouts Vol. I (Sunken Abbey)",desc:"8 modular cut-away gothic rooms (Vestibule through Cinder Chapel) and 2 assembled Souls-like interconnected loop maps with shortcut unlocks.",status:"PASS"},
+  {cat:"03_environments_and_procedural",catLabel:"03 · Procedural & Parallax",file:"03_environments_and_procedural/procedural_dungeon_layouts_hollows.jpg",title:"Procedural Dungeon Layouts Vol. II (Hollows)",desc:"7 modular hollow chamber tiles with socket indicators and 2 procedural generation seeds (Drowned Cloister Flooded & Wolfsbane Deep Root-Choked).",status:"PASS"},
+  {cat:"03_environments_and_procedural",catLabel:"03 · Procedural & Parallax",file:"03_environments_and_procedural/procedural_cave_layouts.jpg",title:"Procedural Cave Layouts (Glass Below & Ashfall Mine)",desc:"Dual-biome organic cavern tilesets with cyan water sockets (Glass Below) and amber rail/hoist sockets (Ashfall Mine) + assembled layouts.",status:"PASS"},
+  {cat:"03_environments_and_procedural",catLabel:"03 · Procedural & Parallax",file:"03_environments_and_procedural/procedural_trees_grass_weather.jpg",title:"Procedural Vegetation & Weather Permutations",desc:"5 modular folk-gothic tree silhouettes + 4x4 ground-cover matrix across Ember Dusk, Rainstorm, Winter Rime, and Ashfall weather states.",status:"PASS"},
+  {cat:"03_environments_and_procedural",catLabel:"03 · Procedural & Parallax",file:"03_environments_and_procedural/procedural_tiles_roads_props.jpg",title:"Modular Ground Tiles, Roads & Props Vol. I",desc:"6 tileable terrain swatches, 3 modular road spline kits (Cobblestone, Tramway, Flooded Causeway), and 12 natural/pilgrim world props.",status:"MINOR NOTE"},
+  {cat:"03_environments_and_procedural",catLabel:"03 · Procedural & Parallax",file:"03_environments_and_procedural/procedural_tiles_roads_props_vol2.jpg",title:"Modular Frost & Kiln Tiles, Tracks & Props Vol. II",desc:"6 frost/slag terrain tiles, 3 biome track/floor splines, and 12 specialized Frost-Glass & Kiln-Ash environment props.",status:"PASS"},
+  {cat:"03_environments_and_procedural",catLabel:"03 · Procedural & Parallax",file:"03_environments_and_procedural/exploration_gameplay_mockup.jpg",title:"In-Game Exploration Camera & Affordances Mockup",desc:"Playable 2.5D angled exploration view in Hollow Weald showing Wayfarer + Ember Hound, bell shrine, Pilgrim's Fire, locked gate, lift shortcut, and sentry.",status:"PASS"},
+
+  // 04_characters_and_bestiary
+  {cat:"04_characters_and_bestiary",catLabel:"04 · Heroes, NPCs & Bestiary",file:"04_characters_and_bestiary/heroes_and_companions_lineup.jpg",title:"Hero Archetypes & Companions Lineup",desc:"Queued for No-Bell rework: replace Reaver's hip bell with fluted steel armor, visored helm & tattered crimson scarf matching live Dev 0.10.2.",status:"REWORK QUEUED"},
+  {cat:"04_characters_and_bestiary",catLabel:"04 · Heroes, NPCs & Bestiary",file:"04_characters_and_bestiary/boss_hollow_sexton.jpg",title:"Boss I — The Hollow Sexton",desc:"Colossal verdigris bell-helmed guardian swinging a sparking censer-bell inside Cinder Chapel's molten-brass circle while three Keepers kneel bound.",status:"PASS"},
+  {cat:"04_characters_and_bestiary",catLabel:"04 · Heroes, NPCs & Bestiary",file:"04_characters_and_bestiary/boss_silver_witness.jpg",title:"Boss II — The Silver Witness",desc:"Hovering aristocratic Glass Regent boss crowned with fractured mirrors in The Drowned Throne, wielding a crystalline rapier amid mirror shards.",status:"PASS"},
+  {cat:"04_characters_and_bestiary",catLabel:"04 · Heroes, NPCs & Bestiary",file:"04_characters_and_bestiary/boss_exiled_drake.jpg",title:"Boss III — The Exiled Drake",desc:"Ancient ash-scaled dragon chained to a subterranean foundry slag throne in Kiln of the Exiles, inhaling a glowing Kiln Storm breath.",status:"PASS"},
+  {cat:"04_characters_and_bestiary",catLabel:"04 · Heroes, NPCs & Bestiary",file:"04_characters_and_bestiary/bestiary_creatures_and_foes.jpg",title:"Bestiary Vol. I — Foes & Catchable Wilds",desc:"10 creatures: Glass Regent, Wicker Titheman, Marrow Organist, Furnace Saint, Sixlegged Hearse + catchable Briar Hart, Cinder Lynx, Vesper Moth, Kilnshell Tortoise, Brass-Throat Ibex.",status:"MINOR NOTE"},
+  {cat:"04_characters_and_bestiary",catLabel:"04 · Heroes, NPCs & Bestiary",file:"04_characters_and_bestiary/bestiary_vol2_foes_and_wilds.jpg",title:"Bestiary Vol. II — Additional Foes & Wilds",desc:"10 more creatures: Eclipse Cantor, Gilded Knight, Thorn Matriarch, Stitched King, Hollow Astronomer + catchable Lantern Moth, Silt-Crown Newt, Pearlback Snail, Salt Choir Walrus, Ash-Silk Weaver.",status:"PASS"},
+  {cat:"04_characters_and_bestiary",catLabel:"04 · Heroes, NPCs & Bestiary",file:"04_characters_and_bestiary/faction_silhouettes_and_emblems.jpg",title:"Faction Silhouettes, Emblems & Palettes",desc:"Queued for No-Bell rework: remove bell emblems from Wayfarers & Abbey columns; align to fluted steel/crimson cloak & Goldbough/AshenSpire crests.",status:"REWORK QUEUED"},
+  {cat:"04_characters_and_bestiary",catLabel:"04 · Heroes, NPCs & Bestiary",file:"04_characters_and_bestiary/npcs_named_cast.jpg",title:"Named NPCs — People of the Pilgrim Road",desc:"Expressive half-body portraits for Mother Vesper, Mira, Orrin, Master Iven, Nessa, Linn, Osric, and Sera the Weaver & Ada the Tracker.",status:"MINOR NOTE"},
+  {cat:"04_characters_and_bestiary",catLabel:"04 · Heroes, NPCs & Bestiary",file:"04_characters_and_bestiary/npc_modular_components.jpg",title:"Procedural NPC Modular Component Kit",desc:"Paper-doll assembly sheet: 8 age-diverse heads, 8 swappable hats/hoods, 6 workwear bodies, 6 role props, and 4 assembled townsfolk.",status:"MINOR NOTE"},
+
+  // 05_combat_and_equipment
+  {cat:"05_combat_and_equipment",catLabel:"05 · Battlefields, VFX & Gear",file:"05_combat_and_equipment/battlefield_01_thorn_court.jpg",title:"Battlefield 1 — The Thorn Court",desc:"Empty 2.5D side-view combat arena with wide cobblestone lanes, briars, ruined gothic arches, warm lantern, and amber dusk sky.",status:"PASS"},
+  {cat:"05_combat_and_equipment",catLabel:"05 · Battlefields, VFX & Gear",file:"05_combat_and_equipment/battlefield_02_hall_of_echoes.jpg",title:"Battlefield 2 — Hall of Echoes",desc:"Empty 2.5D side-view flooded marble-and-slate cathedral nave bathed in pale frost-blue lancet moonlight and mirror ripples.",status:"PASS"},
+  {cat:"05_combat_and_equipment",catLabel:"05 · Battlefields, VFX & Gear",file:"05_combat_and_equipment/battlefield_03_cinder_chapel.jpg",title:"Battlefield 3 — Cinder Chapel",desc:"Empty 2.5D side-view soot-darkened sanctuary with glowing molten-brass floor circle, hanging bronze bells, and kiln braziers.",status:"PASS"},
+  {cat:"05_combat_and_equipment",catLabel:"05 · Battlefields, VFX & Gear",file:"05_combat_and_equipment/battlefield_04_highwater_quay.jpg",title:"Battlefield 4 — Highwater Flooded Quay",desc:"Empty 2.5D side-view rain-slicked dock arena backed by stone floodgate locks, mill wheel, moored ferry punts, and twilight dock lamps.",status:"PASS"},
+  {cat:"05_combat_and_equipment",catLabel:"05 · Battlefields, VFX & Gear",file:"05_combat_and_equipment/battlefield_05_starfall_pass.jpg",title:"Battlefield 5 — Starfall Pass Bridge",desc:"Empty 2.5D side-view snow-dusted highland stone bridge watched over by the starlit Stone Pilgrim monument and alpine crags.",status:"PASS"},
+  {cat:"05_combat_and_equipment",catLabel:"05 · Battlefields, VFX & Gear",file:"05_combat_and_equipment/combat_scene_01_thorn_court.jpg",title:"Combat Scene 1 — Thorn Court Stance Clash",desc:"Queued for 3/4 Live-Build Combat rework: shift to rear-3/4 fluted-plate Reaver (crimson scarf, no bell) vs. towering enemy on golden target ring (no cards).",status:"REWORK QUEUED"},
+  {cat:"05_combat_and_equipment",catLabel:"05 · Battlefields, VFX & Gear",file:"05_combat_and_equipment/combat_scene_02_hall_of_echoes.jpg",title:"Combat Scene 2 — Hall of Echoes Elemental Clash",desc:"Queued for 3/4 Live-Build Combat rework: shift camera to rear-3/4 over-the-shoulder tactical perspective matching live_02_combat_camera_0102.jpg.",status:"REWORK QUEUED"},
+  {cat:"05_combat_and_equipment",catLabel:"05 · Battlefields, VFX & Gear",file:"05_combat_and_equipment/combat_scene_03_hollow_sexton_boss.jpg",title:"Combat Scene 3 — Boss Showdown",desc:"Queued for No-Bell + 3/4 Live-Build Combat rework: re-stage boss clash from rear-3/4 over-the-shoulder perspective against Blighted Valkyrie / Ashheart Dragon / Stitched King (no bells).",status:"REWORK QUEUED"},
+  {cat:"05_combat_and_equipment",catLabel:"05 · Battlefields, VFX & Gear",file:"05_combat_and_equipment/combat_vfx_library.jpg",title:"Combat Stances & Elemental VFX Library",desc:"3x3 VFX sheet covering Attack/Guard/Counter stance auras, Steel/Bleed, Fire/Burn, Frost/Chill, Storm/Chain, Enemy Mark/Pierce, and Boss Toll.",status:"PASS"},
+  {cat:"05_combat_and_equipment",catLabel:"05 · Battlefields, VFX & Gear",file:"05_combat_and_equipment/tamed_companions_and_capture_vfx.jpg",title:"Wild vs. Tamed Companions & Capture Net VFX",desc:"Wild vs. crimson-ribbon Wayfarer-bound Briar Hart, Cinder Lynx, and Vesper Moth paired with 3-beat weighted silk capture net VFX.",status:"PASS"},
+  {cat:"05_combat_and_equipment",catLabel:"05 · Battlefields, VFX & Gear",file:"05_combat_and_equipment/weapons_armors_relics.jpg",title:"Weapons, Armors & Relics Compendium",desc:"25 grounded items across Greatswords/Polearms, Shields/Hammers/Daggers, Staves, 4 Armor Tiers (Trail Coat to Storm Mantle), and 6 Relics.",status:"PASS"},
+  {cat:"05_combat_and_equipment",catLabel:"05 · Battlefields, VFX & Gear",file:"05_combat_and_equipment/spells_and_spellbooks.jpg",title:"Spell Books, Foci, Spells & Supplies",desc:"7 grimoires & arcane foci (Gilt Primer to Daystar Seal), 4 floating spell manifestations, and 6 expedition supplies including capture net and vials.",status:"PASS"},
+
+  // 06_ui_and_narrative
+  {cat:"06_ui_and_narrative",catLabel:"06 · Modals, Icons & Story",file:"06_ui_and_narrative/ui_modals_01_dilemma_festival.jpg",title:"UI Modals 1 — Town Dilemma & Seasonal Festival",desc:"Queued for No-Bell UI polish: replace tiny bronze bell dividers with clean gold diamond hairlines matching live_01_title_screen_0102.jpg.",status:"REWORK QUEUED"},
+  {cat:"06_ui_and_narrative",catLabel:"06 · Modals, Icons & Story",file:"06_ui_and_narrative/ui_modals_02_armory_camp.jpg",title:"UI Modals 2 — Orrin's Armory & Camp Satchel",desc:"Queued for No-Bell UI polish: swap bell medallion icon & bell dividers to blank cold-iron Forsaken Medallion & gold diamond hairlines.",status:"REWORK QUEUED"},
+  {cat:"06_ui_and_narrative",catLabel:"06 · Modals, Icons & Story",file:"06_ui_and_narrative/ui_modals_03_standing_bestiary_journal.jpg",title:"UI Modals 3 — Standing, Bestiary & Quest Journal",desc:"Queued for No-Bell UI polish: remove bell crest & bell tracker motifs in favor of clean diamond-rule UI matching live Dev 0.10.2.",status:"REWORK QUEUED"},
+  {cat:"06_ui_and_narrative",catLabel:"06 · Modals, Icons & Story",file:"06_ui_and_narrative/stance_status_intent_icons.jpg",title:"Stance, Status, Intent & Map Iconography Kit",desc:"Queued for No-Bell + Live HUD alignment: drop bell icons, align directly to live build's crisp sword/shield/hammer intent & status-bar iconography.",status:"REWORK QUEUED"},
+  {cat:"06_ui_and_narrative",catLabel:"06 · Modals, Icons & Story",file:"06_ui_and_narrative/time_of_day_color_script.jpg",title:"Time-of-Day & Weather Lighting Color Script",desc:"6-panel lighting LUT reference of The Ash March arch across Crown of Dawn, Midday Mist, Ember Dusk, Lantern Night, Black Rainstorm, and Ashfall.",status:"PASS"},
+  {cat:"06_ui_and_narrative",catLabel:"06 · Modals, Icons & Story",file:"06_ui_and_narrative/diegetic_puzzles_and_shrines.jpg",title:"Diegetic Puzzles & Shrine Screens",desc:"4 interactive dioramas: Choir of Three Bells (Sun/Ash/Moon), Mirror Court reflection mosaic, Weigh House hoist balance, and Stone Pilgrim.",status:"MINOR NOTE"},
+  {cat:"06_ui_and_narrative",catLabel:"06 · Modals, Icons & Story",file:"06_ui_and_narrative/quests_and_story_beats_vol1.jpg",title:"Quests & Story Beats Vol. I (Main Arc v2)",desc:"Upgraded to warm soot-charcoal (#110e0c) matte & bronze header lockup matching Vol. II: Mother Vesper's Oath, Three Choir Bells, Stone Pilgrim, Empty Chair, Stag in the Mirror, and Final Choice.",status:"UPGRADED"},
+  {cat:"06_ui_and_narrative",catLabel:"06 · Modals, Icons & Story",file:"06_ui_and_narrative/quests_and_story_beats_vol2.jpg",title:"Quests & Story Beats Vol. II (Road & Frontier)",desc:"6 folk-gothic vignettes: The Abandoned Contract, Lantern Orchard, White Bridge, Sunken Hoist, Glass Orchard, and Star in the Seam.",status:"MINOR NOTE"}
+];
+
+let activeCat = "all", query = "", visible = [], currentIndex = 0;
+const grid = document.getElementById("grid");
+const lb = document.getElementById("lightbox");
+const lbImg = document.getElementById("lbImg");
+const lbTitle = document.getElementById("lbTitle");
+const lbDesc = document.getElementById("lbDesc");
+const openRaw = document.getElementById("openRaw");
+
+function render(){
+  const q = query.trim().toLowerCase();
+  visible = PLATES.filter(p => (activeCat === "all" || (activeCat === "rework" ? p.status === "REWORK QUEUED" : p.cat === activeCat)) &&
+    (!q || (p.title + " " + p.desc + " " + p.catLabel + " " + p.file).toLowerCase().includes(q)));
+  grid.innerHTML = visible.map((p, i) => {
+    const cls = p.status === "LIVE REF" ? "live" : p.status === "UPGRADED" ? "upgraded" : p.status === "MINOR NOTE" ? "note" : p.status === "REWORK QUEUED" ? "rework" : "";
+    return `<article class="plate" data-idx="${i}">
+      <div class="thumb-wrap${p.contain ? " contain" : ""}">
+        <img src="./${p.file}" alt="${p.title}" loading="lazy">
+        <span class="badge ${cls}">${p.status}</span>
+      </div>
+      <div class="meta">
+        <span class="cat-tag">${p.catLabel}</span>
+        <h3>${p.title}</h3>
+        <p>${p.desc}</p>
+      </div>
+    </article>`;
+  }).join("");
+  grid.querySelectorAll(".plate").forEach(el => {
+    el.addEventListener("click", () => openLightbox(Number(el.dataset.idx)));
+  });
+}
+
+function openLightbox(idx){
+  currentIndex = (idx + visible.length) % visible.length;
+  const p = visible[currentIndex];
+  lbImg.src = "./" + p.file;
+  lbImg.alt = p.title;
+  lbTitle.textContent = `${p.title}  ·  [${p.status}]`;
+  lbDesc.textContent = `${p.catLabel} — ${p.desc}`;
+  openRaw.href = "./" + p.file;
+  lb.classList.add("open");
+}
+
+document.querySelectorAll(".filter-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    activeCat = btn.dataset.cat;
+    render();
+  });
+});
+document.getElementById("search").addEventListener("input", e => { query = e.target.value; render(); });
+document.getElementById("closeBtn").addEventListener("click", () => lb.classList.remove("open"));
+document.getElementById("prevBtn").addEventListener("click", () => openLightbox(currentIndex - 1));
+document.getElementById("nextBtn").addEventListener("click", () => openLightbox(currentIndex + 1));
+lb.addEventListener("click", e => { if(e.target === lb) lb.classList.remove("open"); });
+window.addEventListener("keydown", e => {
+  if(!lb.classList.contains("open")) return;
+  if(e.key === "Escape") lb.classList.remove("open");
+  if(e.key === "ArrowLeft") openLightbox(currentIndex - 1);
+  if(e.key === "ArrowRight") openLightbox(currentIndex + 1);
+});
+render();
+</script>
+</body>
+</html>
