@@ -5,16 +5,14 @@
       "arena": "BS-ENV-01",
       "tier": 1,
       "pool": [
-        "bellKeeper", "eclipseCantor", "gildedKnight", "wanderingSoldier",
-        "huskBrute", "wyrmAspirant", "briarHermit", "chainScavenger",
-        "reedpipePoacher", "wickerTitheman", "courtSurgeon", "courtMarionette",
-        "livingArmor", "mirrorScribe", "tollgateHookman", "waxsealBailiff",
-        "knellcapSentinel", "ashRevenant", "emberStarvedPilgrim", "slagtongImp"
+        "wanderingSoldier", "huskBrute", "briarHermit", "chainScavenger",
+        "reedpipePoacher", "wickerTitheman", "tollgateHookman", "emberStarvedPilgrim",
+        "waxsealBailiff", "knellcapSentinel", "alderMaskHarvester"
       ],
-      "hpPercent": 96,
-      "damagePercent": 126,
-      "soloHpPercent": 173,
-      "soloDamagePercent": 188,
+      "hpPercent": 70,
+      "damagePercent": 78,
+      "soloHpPercent": 100,
+      "soloDamagePercent": 100,
       "eliteChance": 8,
       "modifiers": ["Ironbound", "Fervent"],
       "boss": ""
@@ -24,22 +22,15 @@
       "arena": "HM-ENV-04",
       "tier": 2,
       "pool": [
-        "glassRegent", "ashheartDragon", "eclipseCantor", "wyrmAspirant",
-        "fellWarden", "thornMatriarch", "siltCrownNewt", "wickerHind",
-        "blackrushStork", "pearlbackSnail", "alderMaskHarvester", "woundwoodTusker",
-        "mireProcessional", "courtDuelist", "stitchedKing", "mirrorScribe",
-        "marrowOrganist", "waxsealBailiff", "carrionHeadsman", "pallidOathCamel",
-        "inkveilNautilus", "mirrorFanAbbess", "saltChoirWalrus", "rimewheelPenitent",
-        "veiledJusticiar", "sixleggedHearse", "ashRevenant", "valkyrieShade",
-        "charredColossus", "wyrmLord", "blightedValkyrie", "cinderMantis",
-        "furnaceSaint", "hollowAstronomer", "kilnshellTortoise", "brassThroatIbex",
-        "kilnbackTerrapin", "slagwingHeron", "ashSilkWeaver", "ferrumVotary",
-        "crucibleNewt"
+        "eclipseCantor", "courtSurgeon", "courtMarionette", "stitchedHound",
+        "coalLynx", "livingArmor", "mirrorScribe", "carrionHeadsman",
+        "ashRevenant", "valkyrieShade", "alderMaskHarvester", "waxsealBailiff",
+        "knellcapSentinel", "courtDuelist", "mirrorFanAbbess"
       ],
-      "hpPercent": 102,
-      "damagePercent": 121,
-      "soloHpPercent": 188,
-      "soloDamagePercent": 186,
+      "hpPercent": 78,
+      "damagePercent": 86,
+      "soloHpPercent": 110,
+      "soloDamagePercent": 105,
       "eliteChance": 15,
       "modifiers": ["Ironbound", "Omen", "Fervent"],
       "boss": ""
@@ -49,17 +40,15 @@
       "arena": "HM-ENV-04",
       "tier": 3,
       "pool": [
-        "bellKeeper", "glassRegent", "gildedKnight", "fellWarden",
-        "thornMatriarch", "alderMaskHarvester", "woundwoodTusker", "mireProcessional",
-        "livingArmor", "courtDuelist", "carrionHeadsman", "knellcapSentinel",
-        "mirrorFanAbbess", "saltChoirWalrus", "rimewheelPenitent", "valkyrieShade",
-        "charredColossus", "brassThroatIbex", "kilnbackTerrapin", "slagwingHeron",
-        "ashSilkWeaver", "ferrumVotary"
+        "bellKeeper", "gildedKnight", "glassRegent", "livingArmor",
+        "carrionHeadsman", "fellWarden", "thornMatriarch", "mireProcessional",
+        "courtDuelist", "mirrorFanAbbess", "rimewheelPenitent", "wyrmAspirant",
+        "charredColossus", "ferrumVotary", "woundwoodTusker", "ashSilkWeaver"
       ],
-      "hpPercent": 101,
-      "damagePercent": 111,
-      "soloHpPercent": 188,
-      "soloDamagePercent": 176,
+      "hpPercent": 85,
+      "damagePercent": 92,
+      "soloHpPercent": 120,
+      "soloDamagePercent": 112,
       "eliteChance": 22,
       "modifiers": ["Ironbound", "Omen", "Fervent"],
       "boss": ""
@@ -70,14 +59,14 @@
       "tier": 4,
       "pool": [
         "ashheartDragon", "glassRegent", "gildedKnight", "wyrmAspirant",
-        "stitchedKing", "marrowOrganist", "veiledJusticiar", "sixleggedHearse",
-        "wyrmLord", "blightedValkyrie", "furnaceSaint", "hollowAstronomer",
-        "crucibleNewt"
+        "fellWarden", "stitchedKing", "marrowOrganist", "veiledJusticiar",
+        "sixleggedHearse", "wyrmLord", "blightedValkyrie", "furnaceSaint",
+        "hollowAstronomer", "crucibleNewt"
       ],
-      "hpPercent": 93,
-      "damagePercent": 91,
-      "soloHpPercent": 176,
-      "soloDamagePercent": 146,
+      "hpPercent": 88,
+      "damagePercent": 90,
+      "soloHpPercent": 130,
+      "soloDamagePercent": 118,
       "eliteChance": 100,
       "modifiers": ["Ironbound", "Omen", "Fervent"],
       "boss": ""
@@ -107,17 +96,14 @@
       "arena": "BS-ENV-01",
       "tier": 1,
       "pool": [
-        "thornHart", "veilMoth", "coalLynx", "blightHound",
-        "graveWisp", "lanternMoth", "brackenTusker", "fenwickToad",
+        "thornHart", "veilMoth", "blightHound", "graveWisp",
+        "lanternMoth", "brackenTusker", "fenwickToad", "sootwingBat",
         "siltCrownNewt", "wickerHind", "blackrushStork", "pearlbackSnail",
-        "woundwoodTusker", "stitchedHound", "stitchCrab", "quarryRam",
-        "pallidOathCamel", "inkveilNautilus", "saltChoirWalrus", "cinderMantis",
-        "kilnshellTortoise", "sootwingBat", "brassThroatIbex", "kilnbackTerrapin",
-        "slagwingHeron", "ashSilkWeaver", "crucibleNewt"
+        "woundwoodTusker", "ashSilkWeaver"
       ],
-      "hpPercent": 140, "damagePercent": 172,
-      "soloHpPercent": 243, "soloDamagePercent": 254,
-      "eliteChance": 9, "modifiers": ["Omen", "Ironbound"],
+      "hpPercent": 78, "damagePercent": 85,
+      "soloHpPercent": 115, "soloDamagePercent": 105,
+      "eliteChance": 8, "modifiers": ["Omen", "Ironbound"],
       "boss": ""
     },
     {
@@ -128,8 +114,8 @@
         "veilMoth",
         "eclipseCantor"
       ],
-      "hpPercent": 96,
-      "damagePercent": 150,
+      "hpPercent": 85,
+      "damagePercent": 105,
       "boss": "glassRegent",
       "bossName": "The Silver Witness",
       "bossHealth": 87,
@@ -145,8 +131,8 @@
         "coalLynx",
         "gildedKnight"
       ],
-      "hpPercent": 93,
-      "damagePercent": 132,
+      "hpPercent": 85,
+      "damagePercent": 105,
       "boss": "ashheartDragon",
       "bossName": "The Exiled Drake",
       "bossHealth": 99,
@@ -160,11 +146,12 @@
       "formation": 3,
       "tier": 2,
       "pool": [
-        "wanderingSoldier", "huskBrute", "chainScavenger", "reedpipePoacher",
-        "wickerTitheman", "alderMaskHarvester", "knellcapSentinel", "waxsealBailiff"
+        "wanderingSoldier", "chainScavenger", "reedpipePoacher", "quarryRam",
+        "stitchCrab", "slagtongImp", "pallidOathCamel", "cinderMantis",
+        "siltCrownNewt", "wickerHind", "blackrushStork", "pearlbackSnail"
       ],
-      "hpPercent": 71, "damagePercent": 101,
-      "soloHpPercent": 160, "soloDamagePercent": 183,
+      "hpPercent": 68, "damagePercent": 82,
+      "soloHpPercent": 110, "soloDamagePercent": 105,
       "boss": ""
     },
     {
@@ -173,11 +160,12 @@
       "formation": 4,
       "tier": 3,
       "pool": [
-        "courtDuelist", "livingArmor", "mirrorScribe", "courtMarionette",
-        "carrionHeadsman", "mirrorFanAbbess", "tollgateHookman", "rimewheelPenitent"
+        "inkveilNautilus", "kilnshellTortoise", "livingArmor", "mirrorScribe",
+        "carrionHeadsman", "saltChoirWalrus", "brassThroatIbex", "kilnbackTerrapin",
+        "slagwingHeron", "courtDuelist", "mirrorFanAbbess", "rimewheelPenitent"
       ],
-      "hpPercent": 67, "damagePercent": 83,
-      "soloHpPercent": 169, "soloDamagePercent": 168,
+      "hpPercent": 62, "damagePercent": 74,
+      "soloHpPercent": 118, "soloDamagePercent": 110,
       "boss": ""
     },
     {
@@ -186,11 +174,12 @@
       "formation": 5,
       "tier": 4,
       "pool": [
-        "ashRevenant", "wyrmAspirant", "fellWarden", "charredColossus",
-        "valkyrieShade", "ferrumVotary", "blightedValkyrie", "veiledJusticiar"
+        "ashRevenant", "valkyrieShade", "wyrmAspirant", "fellWarden",
+        "charredColossus", "ferrumVotary", "kilnbackTerrapin", "brassThroatIbex",
+        "blightedValkyrie", "veiledJusticiar", "crucibleNewt", "cinderMantis"
       ],
       "hpPercent": 54, "damagePercent": 64,
-      "soloHpPercent": 175, "soloDamagePercent": 160,
+      "soloHpPercent": 125, "soloDamagePercent": 115,
       "eliteChance": 40, "modifiers": ["Ironbound", "Fervent"],
       "boss": ""
     },
@@ -200,12 +189,12 @@
       "formation": 6,
       "tier": 4,
       "pool": [
-        "stitchedKing", "marrowOrganist", "veiledJusticiar", "sixleggedHearse",
-        "wyrmLord", "blightedValkyrie", "furnaceSaint", "hollowAstronomer",
-        "charredColossus", "fellWarden"
+        "charredColossus", "fellWarden", "stitchedKing", "marrowOrganist",
+        "veiledJusticiar", "sixleggedHearse", "wyrmLord", "blightedValkyrie",
+        "furnaceSaint", "hollowAstronomer"
       ],
-      "hpPercent": 46, "damagePercent": 49,
-      "soloHpPercent": 197, "soloDamagePercent": 156,
+      "hpPercent": 46, "damagePercent": 48,
+      "soloHpPercent": 132, "soloDamagePercent": 120,
       "eliteChance": 100, "modifiers": ["Ironbound", "Omen", "Fervent"],
       "boss": ""
     }

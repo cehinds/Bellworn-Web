@@ -2,18 +2,18 @@
   "practiceSoloPercent": 50,
   "levelBands": [
     {"match":"town","low":1,"high":1,"tail":2},
-    {"match":"weald","low":1,"high":2,"tail":3},
-    {"match":"atlas.downs","low":1,"high":2,"tail":3},
+    {"match":"weald","low":1,"high":1,"tail":1},
+    {"match":"atlas.downs","low":1,"high":2,"tail":1},
     {"match":"atlas.fen","low":2,"high":4,"tail":4},
     {"match":"atlas.ridge","low":3,"high":5,"tail":4},
     {"match":"starfall","low":4,"high":6,"tail":5},
     {"match":"hollow.","low":4,"high":7,"tail":6},
     {"match":"march","low":2,"high":4,"tail":4},
-    {"match":"wilds","low":2,"high":3,"tail":4},
+    {"match":"wilds","low":1,"high":2,"tail":2},
     {"match":"vault","low":2,"high":4,"tail":3},
     {"match":"mine","low":3,"high":5,"tail":5},
     {"match":"cavern","low":4,"high":6,"tail":5},
-    {"match":"default","low":1,"high":3,"tail":3}
+    {"match":"default","low":1,"high":2,"tail":2}
   ],
   "wayfarers": {
     "hollows": ["Drowned Cloister", "Wolfsbane Deep"],

@@ -10,7 +10,7 @@
       "kit": "greatsword",
       "passive": "counter",
       "amount": 0,
-      "strategy": "Guard, then Strike to empower Smash for 1 SP. Use Hold the Line after an attack for extra Block.",
+      "strategy": "Guard then Strike to empower Smash. Chain Hold the Line 2nd+ to gain Counter and bonus Block.",
       "cards": [
         {
           "id": "turningCut",
@@ -48,6 +48,9 @@
           "block": 5,
           "trigger": "Attack",
           "bonusBlock": 4,
+          "grammar": [
+            "Chain 2+ → Gain Counter 1"
+          ],
           "replaces": "ember",
           "tags": [
             "steel",

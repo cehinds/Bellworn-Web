@@ -287,13 +287,15 @@
         {
           "name": "Toll",
           "attack": 12,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Last Chime",
           "attack": 17,
           "cool": 2,
-          "reach": 2
+          "reach": 2,
+          "kind": "Smash"
         },
         {
           "name": "Sanctuary",
@@ -303,7 +305,8 @@
         {
           "name": "Bronze Skin",
           "shield": 6,
-          "attack": 9
+          "attack": 9,
+          "kind": "Attack"
         },
         {
           "name": "Resonance",
@@ -327,7 +330,40 @@
       "vulnerableResist": 0,
       "fearResist": 1,
       "minLevel": 1,
-      "catchable": false
+      "catchable": false,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Bronze Skin",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Resonance",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Last Chime",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Sanctuary",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Bronze Skin",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "eclipseCantor",
@@ -342,7 +378,8 @@
         {
           "name": "Dusk Ray",
           "attack": 12,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Black Hymn",
@@ -353,13 +390,15 @@
           "name": "Fell Star",
           "attack": 15,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Ill Omen",
           "attack": 8,
           "mark": 4,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Rapture",
@@ -383,7 +422,35 @@
       "vulnerableResist": 0,
       "fearResist": 0,
       "minLevel": 1,
-      "catchable": false
+      "catchable": false,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Dusk Ray",
+          "next": "press",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Fell Star",
+          "next": "weave",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "weave",
+          "move": "Ill Omen",
+          "next": "open",
+          "when": "heroGuard",
+          "branch": "press"
+        },
+        {
+          "id": "mend",
+          "move": "Black Hymn",
+          "next": "press"
+        }
+      ]
     },
     {
       "id": "glassRegent",
@@ -397,29 +464,34 @@
         {
           "name": "Shardfall",
           "attack": 13,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Mirror Step",
           "attack": 9,
-          "shield": 5
+          "shield": 5,
+          "kind": "Attack"
         },
         {
           "name": "Splinter",
           "attack": 10,
           "pierce": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Refraction",
           "attack": 15,
           "cool": 2,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Silver Cut",
           "mark": 3,
-          "attack": 9
+          "attack": 9,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -438,7 +510,33 @@
       "vulnerableResist": 1,
       "fearResist": 0,
       "minLevel": 1,
-      "catchable": false
+      "catchable": false,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Mirror Step",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Silver Cut",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "pierce"
+        },
+        {
+          "id": "burst",
+          "move": "Refraction",
+          "next": "open"
+        },
+        {
+          "id": "pierce",
+          "move": "Splinter",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "ashheartDragon",
@@ -453,11 +551,13 @@
           "name": "Cinder Breath",
           "attack": 17,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Claw",
-          "attack": 13
+          "attack": 13,
+          "kind": "Attack"
         },
         {
           "name": "Enkindle",
@@ -468,12 +568,14 @@
           "name": "Scorch",
           "attack": 9,
           "mark": 4,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Dive",
           "attack": 15,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -492,7 +594,37 @@
       "vulnerableResist": 0,
       "fearResist": 1,
       "minLevel": 1,
-      "catchable": false
+      "catchable": false,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Claw",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Enkindle",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Cinder Breath",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Scorch",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
     },
     {
       "id": "gildedKnight",
@@ -512,23 +644,27 @@
         {
           "name": "Oathbreaker",
           "attack": 15,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Bastion",
           "attack": 9,
-          "shield": 6
+          "shield": 6,
+          "kind": "Attack"
         },
         {
           "name": "Sunlash",
           "attack": 12,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Rebuke",
           "attack": 10,
           "pierce": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -547,7 +683,40 @@
       "vulnerableResist": 1,
       "fearResist": 0,
       "minLevel": 1,
-      "catchable": false
+      "catchable": false,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Bastion",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Bastion",
+          "next": "heavy",
+          "when": "heroBlock",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Rebuke",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Royal Guard",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Bastion",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "thornHart",
@@ -566,23 +735,27 @@
         {
           "name": "Thicket Rush",
           "attack": 9,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Bark Flare",
           "attack": 7,
-          "shield": 3
+          "shield": 3,
+          "kind": "Attack"
         },
         {
           "name": "Crownfall",
           "attack": 12,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Snaring Vine",
           "mark": 2,
           "attack": 5,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -603,7 +776,37 @@
       "vulnerableResist": 0,
       "fearResist": 0,
       "minLevel": 1,
-      "catchable": true
+      "catchable": true,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Bark Flare",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Bramble Crown",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Crownfall",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Snaring Vine",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
     },
     {
       "id": "veilMoth",
@@ -619,7 +822,8 @@
           "attack": 4,
           "mark": 3,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Moon Veil",
@@ -628,7 +832,8 @@
         {
           "name": "Gloaming",
           "attack": 8,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Silk Mend",
@@ -641,7 +846,8 @@
           "name": "Cold Light",
           "attack": 5,
           "pierce": true,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -662,7 +868,38 @@
       "vulnerableResist": 0,
       "fearResist": 0,
       "minLevel": 1,
-      "catchable": true
+      "catchable": true,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Gloaming",
+          "next": "press",
+          "when": "allyHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Pollen",
+          "next": "weave",
+          "when": "heroBlock",
+          "branch": "punish"
+        },
+        {
+          "id": "weave",
+          "move": "Cold Light",
+          "next": "open"
+        },
+        {
+          "id": "mend",
+          "move": "Silk Mend",
+          "next": "press"
+        },
+        {
+          "id": "punish",
+          "move": "Cold Light",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "coalLynx",
@@ -674,7 +911,8 @@
       "deck": [
         {
           "name": "Ash Claw",
-          "attack": 7
+          "attack": 7,
+          "kind": "Attack"
         },
         {
           "name": "Prowl",
@@ -686,17 +924,20 @@
           "name": "Lunge",
           "attack": 11,
           "cool": 2,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Slip Away",
           "attack": 3,
-          "shield": 5
+          "shield": 5,
+          "kind": "Attack"
         },
         {
           "name": "White Heat",
           "attack": 6,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -717,7 +958,42 @@
       "vulnerableResist": 0,
       "fearResist": 0,
       "minLevel": 1,
-      "catchable": true
+      "catchable": true,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Ash Claw",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Prowl",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Lunge",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Slip Away",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "White Heat",
+          "next": "follow"
+        }
+      ]
     },
     {
       "id": "wanderingSoldier",
@@ -730,7 +1006,8 @@
       "deck": [
         {
           "name": "Slash",
-          "attack": 9
+          "attack": 9,
+          "kind": "Attack"
         },
         {
           "name": "Guard",
@@ -745,13 +1022,15 @@
         {
           "name": "Shield Rush",
           "attack": 7,
-          "shield": 4
+          "shield": 4,
+          "kind": "Attack"
         },
         {
           "name": "Long Thrust",
           "attack": 12,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -772,7 +1051,37 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Slash",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "War Cry",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Long Thrust",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Shield Rush",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
     },
     {
       "id": "blightHound",
@@ -784,18 +1093,21 @@
       "deck": [
         {
           "name": "Bite",
-          "attack": 7
+          "attack": 7,
+          "kind": "Attack"
         },
         {
           "name": "Lunge",
           "attack": 10,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Scent Prey",
           "attack": 4,
-          "mark": 2
+          "mark": 2,
+          "kind": "Attack"
         },
         {
           "name": "Pack Howl",
@@ -806,7 +1118,8 @@
         {
           "name": "Fever Snap",
           "attack": 5,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -827,7 +1140,42 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Bite",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Pack Howl",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Lunge",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Scent Prey",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Fever Snap",
+          "next": "follow"
+        }
+      ]
     },
     {
       "id": "huskBrute",
@@ -841,12 +1189,14 @@
         {
           "name": "Club",
           "attack": 14,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Bellow",
           "attack": 5,
-          "mark": 3
+          "mark": 3,
+          "kind": "Attack"
         },
         {
           "name": "Brace",
@@ -857,12 +1207,14 @@
         {
           "name": "Shoulder Check",
           "attack": 9,
-          "shield": 3
+          "shield": 3,
+          "kind": "Attack"
         },
         {
           "name": "Bone Shaker",
           "attack": 10,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -883,7 +1235,37 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Shoulder Check",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Brace",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Club",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Bellow",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
     },
     {
       "id": "graveWisp",
@@ -898,12 +1280,14 @@
           "name": "Curse",
           "attack": 4,
           "mark": 3,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Drain",
           "attack": 7,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Grave Light",
@@ -915,14 +1299,16 @@
           "name": "Gutter",
           "attack": 5,
           "shield": 4,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Cold Ember",
           "attack": 6,
           "pierce": true,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -943,7 +1329,35 @@
       "bleedResist": 1,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Drain",
+          "next": "press",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Cold Ember",
+          "next": "weave",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "weave",
+          "move": "Curse",
+          "next": "open",
+          "when": "heroGuard",
+          "branch": "press"
+        },
+        {
+          "id": "mend",
+          "move": "Grave Light",
+          "next": "press"
+        }
+      ]
     },
     {
       "id": "wyrmAspirant",
@@ -965,12 +1379,14 @@
           "name": "Halberd Sweep",
           "attack": 14,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Tail Slam",
           "attack": 10,
-          "shield": 3
+          "shield": 3,
+          "kind": "Attack"
         },
         {
           "name": "Golden Guard",
@@ -981,7 +1397,8 @@
           "name": "Gilt Point",
           "attack": 9,
           "pierce": true,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -1002,7 +1419,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Tail Slam",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Consecrate",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Halberd Sweep",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Golden Guard",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Tail Slam",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "fellWarden",
@@ -1016,22 +1466,26 @@
         {
           "name": "Cane Strike",
           "attack": 10,
-          "shield": 4
+          "shield": 4,
+          "kind": "Attack"
         },
         {
           "name": "Hammer Toss",
           "attack": 11,
-          "reach": 3
+          "reach": 3,
+          "kind": "Smash"
         },
         {
           "name": "Held Blade",
           "attack": 15,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Twin Daggers",
           "attack": 8,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         },
         {
           "name": "Iron Decree",
@@ -1058,7 +1512,42 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Cane Strike",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Iron Decree",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Held Blade",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Twin Daggers",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        },
+        {
+          "id": "punish",
+          "move": "Hammer Toss",
+          "next": "follow"
+        }
+      ]
     },
     {
       "id": "lanternMoth",
@@ -1073,12 +1562,14 @@
           "name": "Lantern Dust",
           "attack": 4,
           "mark": 2,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Wing Sparks",
           "attack": 8,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Lantern Shade",
@@ -1089,12 +1580,14 @@
           "name": "Flare",
           "attack": 9,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Ember Wing",
           "attack": 5,
-          "shield": 3
+          "shield": 3,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -1115,7 +1608,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Wing Sparks",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Lantern Dust",
+          "next": "heavy",
+          "when": "heroBlock",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Flare",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Lantern Shade",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Ember Wing",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "briarHermit",
@@ -1135,7 +1661,8 @@
           "name": "Briar Cast",
           "attack": 12,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Sap Mend",
@@ -1146,13 +1673,15 @@
         {
           "name": "Vine Lash",
           "attack": 9,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Sting",
           "attack": 6,
           "pierce": true,
-          "mark": 2
+          "mark": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -1173,7 +1702,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Sting",
+          "next": "press",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Briar Cast",
+          "next": "weave",
+          "when": "heroBlock",
+          "branch": "punish"
+        },
+        {
+          "id": "weave",
+          "move": "Vine Lash",
+          "next": "open",
+          "when": "heroGuard",
+          "branch": "punish"
+        },
+        {
+          "id": "mend",
+          "move": "Sap Mend",
+          "next": "press"
+        },
+        {
+          "id": "punish",
+          "move": "Sting",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "chainScavenger",
@@ -1187,29 +1749,34 @@
         {
           "name": "Hook Cast",
           "attack": 10,
-          "reach": 3
+          "reach": 3,
+          "kind": "Attack"
         },
         {
           "name": "Chain Snare",
           "attack": 5,
           "mark": 3,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Dragging Blow",
           "attack": 13,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Iron Loop",
           "attack": 8,
-          "shield": 4
+          "shield": 4,
+          "kind": "Attack"
         },
         {
           "name": "Barbed Hook",
           "attack": 7,
           "pierce": true,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -1230,7 +1797,33 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Iron Loop",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Chain Snare",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "pierce"
+        },
+        {
+          "id": "burst",
+          "move": "Dragging Blow",
+          "next": "open"
+        },
+        {
+          "id": "pierce",
+          "move": "Barbed Hook",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "thornMatriarch",
@@ -1249,13 +1842,15 @@
           "name": "Thorn Needles",
           "attack": 9,
           "pierce": true,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Entwining Roots",
           "attack": 11,
           "mark": 2,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Red Bloom",
@@ -1267,7 +1862,8 @@
           "name": "Briar Throne",
           "attack": 14,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         }
       ],
       "personality": {
@@ -1288,7 +1884,35 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Entwining Roots",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Red Bloom",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Briar Throne",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "ward"
+        },
+        {
+          "id": "ward",
+          "move": "Root Crown",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "brackenTusker",
@@ -1301,7 +1925,8 @@
       "deck": [
         {
           "name": "Gore",
-          "attack": 8
+          "attack": 8,
+          "kind": "Attack"
         },
         {
           "name": "Bristle",
@@ -1313,17 +1938,20 @@
           "name": "Trample",
           "attack": 11,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Bark Scrape",
           "attack": 5,
-          "shield": 4
+          "shield": 4,
+          "kind": "Attack"
         },
         {
           "name": "Hooked Tusk",
           "attack": 6,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -1344,7 +1972,42 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Gore",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Bristle",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Trample",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Bark Scrape",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Hooked Tusk",
+          "next": "follow"
+        }
+      ]
     },
     {
       "id": "fenwickToad",
@@ -1358,13 +2021,15 @@
         {
           "name": "Tongue Lash",
           "attack": 7,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Bile Spit",
           "attack": 5,
           "mark": 2,
-          "reach": 3
+          "reach": 3,
+          "kind": "Attack"
         },
         {
           "name": "Puff Up",
@@ -1374,13 +2039,15 @@
           "name": "Bog Leap",
           "attack": 10,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Acid Droplet",
           "attack": 5,
           "pierce": true,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -1401,7 +2068,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Tongue Lash",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Bile Spit",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "pierce"
+        },
+        {
+          "id": "burst",
+          "move": "Bog Leap",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "guard"
+        },
+        {
+          "id": "pierce",
+          "move": "Acid Droplet",
+          "next": "open"
+        },
+        {
+          "id": "guard",
+          "move": "Puff Up",
+          "next": "combo"
+        }
+      ]
     },
     {
       "id": "reedpipePoacher",
@@ -1416,13 +2116,15 @@
           "name": "Dart",
           "attack": 8,
           "pierce": true,
-          "reach": 3
+          "reach": 3,
+          "kind": "Attack"
         },
         {
           "name": "Snare",
           "attack": 5,
           "mark": 3,
-          "reach": 3
+          "reach": 3,
+          "kind": "Attack"
         },
         {
           "name": "Reed Screen",
@@ -1433,13 +2135,15 @@
           "name": "Horn Bow",
           "attack": 12,
           "reach": 3,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Tripwire",
           "attack": 7,
           "shield": 4,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -1460,7 +2164,42 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Tripwire",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Reed Screen",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Horn Bow",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Snare",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Dart",
+          "next": "follow"
+        }
+      ]
     },
     {
       "id": "wickerTitheman",
@@ -1473,13 +2212,15 @@
       "deck": [
         {
           "name": "Tithe",
-          "attack": 10
+          "attack": 10,
+          "kind": "Attack"
         },
         {
           "name": "Binding Straw",
           "attack": 6,
           "mark": 2,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Kindle Ward",
@@ -1490,12 +2231,14 @@
           "name": "Cinder Rod",
           "attack": 12,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Tax in Kind",
           "attack": 7,
-          "shield": 4
+          "shield": 4,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -1516,7 +2259,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Tithe",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Binding Straw",
+          "next": "heavy",
+          "when": "heroBlock",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Cinder Rod",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Kindle Ward",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Tax in Kind",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "siltCrownNewt",
@@ -1530,16 +2306,19 @@
           "name": "Mire Spit",
           "attack": 5,
           "mark": 2,
-          "reach": 3
+          "reach": 3,
+          "kind": "Attack"
         },
         {
           "name": "Tail Crush",
-          "attack": 9
+          "attack": 9,
+          "kind": "Attack"
         },
         {
           "name": "Drowning Coil",
           "attack": 11,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Silt Shroud",
@@ -1550,7 +2329,8 @@
           "name": "Undertow",
           "attack": 6,
           "pierce": true,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -1571,7 +2351,42 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Tail Crush",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Silt Shroud",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Drowning Coil",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Mire Spit",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Undertow",
+          "next": "follow"
+        }
+      ]
     },
     {
       "id": "wickerHind",
@@ -1584,17 +2399,20 @@
         {
           "name": "Antler Rake",
           "attack": 7,
-          "shield": 3
+          "shield": 3,
+          "kind": "Attack"
         },
         {
           "name": "Hallow Spark",
           "attack": 7,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Hoof Stamp",
           "attack": 11,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Wicker Mend",
@@ -1605,7 +2423,8 @@
         {
           "name": "Briar Leap",
           "attack": 8,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -1626,7 +2445,35 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Antler Rake",
+          "next": "press",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Hoof Stamp",
+          "next": "weave",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "weave",
+          "move": "Hallow Spark",
+          "next": "open",
+          "when": "heroGuard",
+          "branch": "press"
+        },
+        {
+          "id": "mend",
+          "move": "Wicker Mend",
+          "next": "press"
+        }
+      ]
     },
     {
       "id": "blackrushStork",
@@ -1639,20 +2486,23 @@
         {
           "name": "Beak Jab",
           "attack": 6,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         },
         {
           "name": "Spear Dive",
           "attack": 10,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Blackrush Skewer",
           "attack": 8,
           "pierce": true,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Wade Guard",
@@ -1661,7 +2511,8 @@
         {
           "name": "Raking Talon",
           "attack": 5,
-          "mark": 2
+          "mark": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -1682,7 +2533,38 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Raking Talon",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Beak Jab",
+          "next": "burst"
+        },
+        {
+          "id": "burst",
+          "move": "Spear Dive",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "guard"
+        },
+        {
+          "id": "pierce",
+          "move": "Beak Jab",
+          "next": "open"
+        },
+        {
+          "id": "guard",
+          "move": "Wade Guard",
+          "next": "combo"
+        }
+      ]
     },
     {
       "id": "pearlbackSnail",
@@ -1696,17 +2578,20 @@
         {
           "name": "Slime Bash",
           "attack": 6,
-          "mark": 2
+          "mark": 2,
+          "kind": "Attack"
         },
         {
           "name": "Shell Slam",
           "attack": 10,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Pearl Guard",
           "attack": 5,
-          "shield": 6
+          "shield": 6,
+          "kind": "Attack"
         },
         {
           "name": "Nacre Wall",
@@ -1717,7 +2602,8 @@
         {
           "name": "Spiral Rush",
           "attack": 8,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -1738,7 +2624,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 1,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Slime Bash",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Slime Bash",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Shell Slam",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Nacre Wall",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Pearl Guard",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "alderMaskHarvester",
@@ -1752,24 +2671,28 @@
         {
           "name": "Scythe Cut",
           "attack": 9,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         },
         {
           "name": "Reaping Sweep",
           "attack": 11,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Harvest Arc",
           "attack": 8,
           "mark": 3,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Soul Reap",
           "attack": 14,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Alder Veil",
@@ -1795,7 +2718,37 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Scythe Cut",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Alder Veil",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Soul Reap",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Harvest Arc",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
     },
     {
       "id": "woundwoodTusker",
@@ -1809,17 +2762,20 @@
         {
           "name": "Wound Gore",
           "attack": 7,
-          "mark": 2
+          "mark": 2,
+          "kind": "Attack"
         },
         {
           "name": "Timber Charge",
           "attack": 11,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Root Plow",
           "attack": 7,
-          "shield": 4
+          "shield": 4,
+          "kind": "Attack"
         },
         {
           "name": "Bark Hide",
@@ -1830,7 +2786,8 @@
         {
           "name": "Woundwood Rampage",
           "attack": 13,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         }
       ],
       "personality": {
@@ -1851,7 +2808,37 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Wound Gore",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Bark Hide",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Woundwood Rampage",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Root Plow",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
     },
     {
       "id": "mireProcessional",
@@ -1865,13 +2852,15 @@
         {
           "name": "Pall Lash",
           "attack": 10,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Bog Candle",
           "attack": 8,
           "mark": 3,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Grave Murk",
@@ -1888,7 +2877,8 @@
           "name": "Final Requiem",
           "attack": 15,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         }
       ],
       "personality": {
@@ -1909,7 +2899,40 @@
       "bleedResist": 1,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Pall Lash",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Grave Murk",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Final Requiem",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Wake Veil",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Grave Murk",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "courtSurgeon",
@@ -1923,13 +2946,15 @@
         {
           "name": "Scalpel",
           "attack": 7,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         },
         {
           "name": "Sedate",
           "attack": 6,
           "mark": 3,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Stitch",
@@ -1940,12 +2965,14 @@
         {
           "name": "Bone Saw",
           "attack": 11,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Surgical Screen",
           "attack": 7,
-          "shield": 4
+          "shield": 4,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -1966,7 +2993,38 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Surgical Screen",
+          "next": "press",
+          "when": "allyHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Bone Saw",
+          "next": "weave",
+          "when": "heroBlock",
+          "branch": "punish"
+        },
+        {
+          "id": "weave",
+          "move": "Scalpel",
+          "next": "open"
+        },
+        {
+          "id": "mend",
+          "move": "Stitch",
+          "next": "press"
+        },
+        {
+          "id": "punish",
+          "move": "Scalpel",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "stitchedHound",
@@ -1978,19 +3036,22 @@
       "deck": [
         {
           "name": "Maul",
-          "attack": 8
+          "attack": 8,
+          "kind": "Attack"
         },
         {
           "name": "Rend",
           "attack": 5,
           "pierce": true,
-          "mark": 1
+          "mark": 1,
+          "kind": "Attack"
         },
         {
           "name": "Pursuit",
           "attack": 10,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Sewn Hide",
@@ -2000,7 +3061,8 @@
         {
           "name": "Snarl",
           "attack": 4,
-          "mark": 2
+          "mark": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -2021,7 +3083,42 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Maul",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Sewn Hide",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Pursuit",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Rend",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        },
+        {
+          "id": "punish",
+          "move": "Rend",
+          "next": "follow"
+        }
+      ]
     },
     {
       "id": "courtMarionette",
@@ -2035,19 +3132,22 @@
         {
           "name": "Dart",
           "attack": 9,
-          "reach": 3
+          "reach": 3,
+          "kind": "Attack"
         },
         {
           "name": "Blowdart",
           "attack": 6,
           "pierce": true,
-          "reach": 3
+          "reach": 3,
+          "kind": "Attack"
         },
         {
           "name": "Silken Strings",
           "attack": 5,
           "mark": 3,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Curtain Call",
@@ -2058,7 +3158,8 @@
           "name": "Wire Snare",
           "attack": 11,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -2079,7 +3180,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Dart",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Silken Strings",
+          "next": "heavy",
+          "when": "heroBlock",
+          "branch": "punish"
+        },
+        {
+          "id": "heavy",
+          "move": "Wire Snare",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "ward"
+        },
+        {
+          "id": "ward",
+          "move": "Curtain Call",
+          "next": "open"
+        },
+        {
+          "id": "punish",
+          "move": "Blowdart",
+          "next": "ward"
+        }
+      ]
     },
     {
       "id": "livingArmor",
@@ -2093,7 +3227,8 @@
         {
           "name": "Slam",
           "attack": 10,
-          "shield": 4
+          "shield": 4,
+          "kind": "Attack"
         },
         {
           "name": "Fortify",
@@ -2104,18 +3239,21 @@
         {
           "name": "Crush",
           "attack": 14,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Rime Crush",
           "attack": 9,
           "mark": 2,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Gauntlet",
           "attack": 9,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -2136,7 +3274,37 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 1,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Slam",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Fortify",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Crush",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Rime Crush",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
     },
     {
       "id": "courtDuelist",
@@ -2155,24 +3323,28 @@
         },
         {
           "name": "Flurry",
-          "attack": 11
+          "attack": 11,
+          "kind": "Attack"
         },
         {
           "name": "Lunge",
           "attack": 14,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Riposte",
           "attack": 8,
-          "shield": 6
+          "shield": 6,
+          "kind": "Attack"
         },
         {
           "name": "Binding Riposte",
           "attack": 8,
           "pierce": true,
-          "mark": 2
+          "mark": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -2193,7 +3365,37 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Flurry",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "En Garde",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Lunge",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Binding Riposte",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
     },
     {
       "id": "stitchedKing",
@@ -2207,13 +3409,15 @@
         {
           "name": "Scepter Blow",
           "attack": 12,
-          "shield": 4
+          "shield": 4,
+          "kind": "Smash"
         },
         {
           "name": "Grasping Hands",
           "attack": 8,
           "mark": 4,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Courtly Decree",
@@ -2224,7 +3428,8 @@
           "name": "Thousand Hands",
           "attack": 15,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Royal Stitch",
@@ -2251,7 +3456,38 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 1
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Grasping Hands",
+          "next": "press",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Thousand Hands",
+          "next": "weave",
+          "when": "heroBlock",
+          "branch": "punish"
+        },
+        {
+          "id": "weave",
+          "move": "Scepter Blow",
+          "next": "open"
+        },
+        {
+          "id": "mend",
+          "move": "Royal Stitch",
+          "next": "press"
+        },
+        {
+          "id": "punish",
+          "move": "Scepter Blow",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "mirrorScribe",
@@ -2266,13 +3502,15 @@
           "name": "Silver Script",
           "attack": 6,
           "mark": 4,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Shard Volley",
           "attack": 9,
           "pierce": true,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Polished Ward",
@@ -2283,13 +3521,15 @@
           "name": "Quicksilver",
           "attack": 9,
           "shield": 3,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Broken Seal",
           "attack": 13,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -2310,7 +3550,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Quicksilver",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Silver Script",
+          "next": "heavy",
+          "when": "heroBlock",
+          "branch": "punish"
+        },
+        {
+          "id": "heavy",
+          "move": "Broken Seal",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "ward"
+        },
+        {
+          "id": "ward",
+          "move": "Polished Ward",
+          "next": "open"
+        },
+        {
+          "id": "punish",
+          "move": "Shard Volley",
+          "next": "ward"
+        }
+      ]
     },
     {
       "id": "stitchCrab",
@@ -2329,23 +3602,27 @@
         {
           "name": "Seam Shears",
           "attack": 6,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         },
         {
           "name": "Scuttle Rush",
           "attack": 10,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Crimp",
           "attack": 6,
-          "shield": 3
+          "shield": 3,
+          "kind": "Attack"
         },
         {
           "name": "Unravel",
           "attack": 5,
-          "mark": 2
+          "mark": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -2366,7 +3643,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 1,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Crimp",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Unravel",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "pierce"
+        },
+        {
+          "id": "burst",
+          "move": "Scuttle Rush",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "guard"
+        },
+        {
+          "id": "pierce",
+          "move": "Seam Shears",
+          "next": "open"
+        },
+        {
+          "id": "guard",
+          "move": "Shell Fold",
+          "next": "combo"
+        }
+      ]
     },
     {
       "id": "marrowOrganist",
@@ -2383,18 +3693,21 @@
           "name": "Bone Prelude",
           "attack": 8,
           "mark": 4,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Ivory Keys",
           "attack": 11,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Funeral Chord",
           "attack": 16,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Quiet Refrain",
@@ -2406,7 +3719,8 @@
           "name": "Organ Pipes",
           "attack": 8,
           "shield": 6,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -2427,7 +3741,35 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 1
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Ivory Keys",
+          "next": "press",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Funeral Chord",
+          "next": "weave",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "weave",
+          "move": "Bone Prelude",
+          "next": "open",
+          "when": "heroGuard",
+          "branch": "press"
+        },
+        {
+          "id": "mend",
+          "move": "Quiet Refrain",
+          "next": "press"
+        }
+      ]
     },
     {
       "id": "quarryRam",
@@ -2440,13 +3782,15 @@
       "deck": [
         {
           "name": "Headbutt",
-          "attack": 8
+          "attack": 8,
+          "kind": "Attack"
         },
         {
           "name": "Quarry Charge",
           "attack": 11,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Stony Stand",
@@ -2456,12 +3800,14 @@
         {
           "name": "Hoof Scrape",
           "attack": 5,
-          "shield": 4
+          "shield": 4,
+          "kind": "Attack"
         },
         {
           "name": "Shale Horn",
           "attack": 6,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -2482,7 +3828,37 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Headbutt",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Stony Stand",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Quarry Charge",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Hoof Scrape",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
     },
     {
       "id": "tollgateHookman",
@@ -2496,13 +3872,15 @@
         {
           "name": "Toll Jab",
           "attack": 10,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Hook Haul",
           "attack": 7,
           "mark": 2,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Gate Bar",
@@ -2513,12 +3891,14 @@
           "name": "Pike Line",
           "attack": 9,
           "shield": 3,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Drawbridge",
           "attack": 12,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         }
       ],
       "personality": {
@@ -2539,7 +3919,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Toll Jab",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Hook Haul",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Drawbridge",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Gate Bar",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Pike Line",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "waxsealBailiff",
@@ -2553,29 +3966,34 @@
         {
           "name": "Wax Brand",
           "attack": 8,
-          "mark": 2
+          "mark": 2,
+          "kind": "Attack"
         },
         {
           "name": "Writ of Debt",
           "attack": 6,
           "mark": 4,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Seal Press",
           "attack": 14,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Ledger Guard",
           "attack": 8,
-          "shield": 5
+          "shield": 5,
+          "kind": "Attack"
         },
         {
           "name": "Red Notice",
           "attack": 8,
           "pierce": true,
-          "reach": 3
+          "reach": 3,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -2596,7 +4014,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Wax Brand",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Ledger Guard",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "burst"
+        },
+        {
+          "id": "burst",
+          "move": "Seal Press",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "guard"
+        },
+        {
+          "id": "pierce",
+          "move": "Red Notice",
+          "next": "open"
+        },
+        {
+          "id": "guard",
+          "move": "Ledger Guard",
+          "next": "combo"
+        }
+      ]
     },
     {
       "id": "carrionHeadsman",
@@ -2609,17 +4060,20 @@
       "deck": [
         {
           "name": "Cleave Stroke",
-          "attack": 11
+          "attack": 11,
+          "kind": "Attack"
         },
         {
           "name": "Rending Cut",
           "attack": 8,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         },
         {
           "name": "Execution Drop",
           "attack": 15,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Hood Guard",
@@ -2630,7 +4084,8 @@
           "name": "Meat Hook",
           "attack": 7,
           "mark": 2,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -2651,7 +4106,37 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Cleave Stroke",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Hood Guard",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Execution Drop",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Meat Hook",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
     },
     {
       "id": "knellcapSentinel",
@@ -2664,13 +4149,15 @@
       "deck": [
         {
           "name": "Knell Strike",
-          "attack": 10
+          "attack": 10,
+          "kind": "Attack"
         },
         {
           "name": "Bell Ring",
           "attack": 13,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Cap Guard",
@@ -2685,7 +4172,8 @@
         {
           "name": "Rim Bash",
           "attack": 9,
-          "shield": 4
+          "shield": 4,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -2706,7 +4194,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 1,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Knell Strike",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Watch Cry",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Bell Ring",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Cap Guard",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Rim Bash",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "pallidOathCamel",
@@ -2718,18 +4239,21 @@
       "deck": [
         {
           "name": "Oath Kick",
-          "attack": 8
+          "attack": 8,
+          "kind": "Attack"
         },
         {
           "name": "Hallow Spit",
           "attack": 6,
           "mark": 2,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Pack Crush",
           "attack": 10,
-          "shield": 2
+          "shield": 2,
+          "kind": "Attack"
         },
         {
           "name": "Oath Water",
@@ -2741,7 +4265,8 @@
           "name": "Pilgrim Burden",
           "attack": 11,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -2762,7 +4287,35 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Pack Crush",
+          "next": "press",
+          "when": "allyHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Pilgrim Burden",
+          "next": "weave",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "weave",
+          "move": "Oath Kick",
+          "next": "open",
+          "when": "heroGuard",
+          "branch": "press"
+        },
+        {
+          "id": "mend",
+          "move": "Oath Water",
+          "next": "press"
+        }
+      ]
     },
     {
       "id": "inkveilNautilus",
@@ -2776,19 +4329,22 @@
         {
           "name": "Ink Jet",
           "attack": 8,
-          "reach": 3
+          "reach": 3,
+          "kind": "Attack"
         },
         {
           "name": "Veil Cloud",
           "attack": 4,
           "mark": 3,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Inkstorm",
           "attack": 11,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Shell Guard",
@@ -2799,7 +4355,8 @@
           "name": "Needle Jet",
           "attack": 6,
           "pierce": true,
-          "reach": 3
+          "reach": 3,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -2820,7 +4377,42 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Ink Jet",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Shell Guard",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Inkstorm",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Veil Cloud",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Needle Jet",
+          "next": "follow"
+        }
+      ]
     },
     {
       "id": "mirrorFanAbbess",
@@ -2835,18 +4427,21 @@
         {
           "name": "Fan Slash",
           "attack": 11,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Mirror Riposte",
           "attack": 9,
-          "shield": 6
+          "shield": 6,
+          "kind": "Attack"
         },
         {
           "name": "Glass Glare",
           "attack": 14,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Warding Fan",
@@ -2857,7 +4452,8 @@
           "name": "Shatter",
           "attack": 9,
           "pierce": true,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -2878,7 +4474,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Mirror Riposte",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Mirror Riposte",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Glass Glare",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Warding Fan",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Mirror Riposte",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "saltChoirWalrus",
@@ -2892,12 +4521,14 @@
           "name": "Salt Dirge",
           "attack": 7,
           "mark": 2,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Blubber Slam",
           "attack": 12,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Choir Chorus",
@@ -2914,7 +4545,8 @@
         {
           "name": "Tusk Sweep",
           "attack": 9,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -2935,7 +4567,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Tusk Sweep",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Choir Chorus",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Blubber Slam",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Frozen Bulwark",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Choir Chorus",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "rimewheelPenitent",
@@ -2951,13 +4616,15 @@
         {
           "name": "Penance Lash",
           "attack": 10,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Wheel Scourge",
           "attack": 15,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Rime Offering",
@@ -2969,12 +4636,14 @@
           "name": "Frost Guard",
           "attack": 8,
           "shield": 6,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Chain Spike",
           "attack": 8,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -2995,7 +4664,37 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Chain Spike",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Rime Offering",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Wheel Scourge",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Frost Guard",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
     },
     {
       "id": "veiledJusticiar",
@@ -3011,30 +4710,35 @@
         {
           "name": "Verdict Strike",
           "attack": 11,
-          "shield": 4
+          "shield": 4,
+          "kind": "Attack"
         },
         {
           "name": "Gavel Fall",
           "attack": 15,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Righteous Light",
           "attack": 12,
-          "spell": true
+          "spell": true,
+          "kind": "Smash"
         },
         {
           "name": "Sentence Read",
           "attack": 8,
           "mark": 4,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Final Judgement",
           "attack": 11,
           "pierce": true,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -3055,7 +4759,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 1
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Sentence Read",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Verdict Strike",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "burst"
+        },
+        {
+          "id": "burst",
+          "move": "Gavel Fall",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "guard"
+        },
+        {
+          "id": "pierce",
+          "move": "Final Judgement",
+          "next": "open"
+        },
+        {
+          "id": "guard",
+          "move": "Verdict Strike",
+          "next": "combo"
+        }
+      ]
     },
     {
       "id": "sixleggedHearse",
@@ -3070,30 +4807,35 @@
       "deck": [
         {
           "name": "Leg Stomp",
-          "attack": 12
+          "attack": 12,
+          "kind": "Smash"
         },
         {
           "name": "Hearse Charge",
           "attack": 15,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Coffin Shield",
           "attack": 9,
-          "shield": 7
+          "shield": 7,
+          "kind": "Attack"
         },
         {
           "name": "Grave Reek",
           "attack": 7,
           "mark": 4,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Last Rites",
           "attack": 11,
           "pierce": true,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -3114,7 +4856,33 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 1,
-      "fearResist": 1
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Coffin Shield",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Grave Reek",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "pierce"
+        },
+        {
+          "id": "burst",
+          "move": "Hearse Charge",
+          "next": "open"
+        },
+        {
+          "id": "pierce",
+          "move": "Last Rites",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "ashRevenant",
@@ -3128,7 +4896,8 @@
         {
           "name": "Cinder Slash",
           "attack": 9,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         },
         {
           "name": "Reform",
@@ -3139,18 +4908,21 @@
         {
           "name": "Ashen Step",
           "attack": 8,
-          "shield": 4
+          "shield": 4,
+          "kind": "Attack"
         },
         {
           "name": "Brand",
           "attack": 7,
           "mark": 2,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Furnace Edge",
           "attack": 13,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         }
       ],
       "personality": {
@@ -3171,7 +4943,35 @@
       "bleedResist": 1,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Ashen Step",
+          "next": "press",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Furnace Edge",
+          "next": "weave",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "weave",
+          "move": "Cinder Slash",
+          "next": "open",
+          "when": "heroGuard",
+          "branch": "press"
+        },
+        {
+          "id": "mend",
+          "move": "Reform",
+          "next": "press"
+        }
+      ]
     },
     {
       "id": "emberStarvedPilgrim",
@@ -3183,13 +4983,15 @@
       "deck": [
         {
           "name": "Desperate Claw",
-          "attack": 10
+          "attack": 10,
+          "kind": "Attack"
         },
         {
           "name": "Wail",
           "attack": 5,
           "mark": 3,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Last Prayer",
@@ -3200,13 +5002,15 @@
         {
           "name": "Scrabble",
           "attack": 7,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         },
         {
           "name": "Hunger",
           "attack": 12,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -3227,7 +5031,42 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Desperate Claw",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Last Prayer",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Hunger",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Wail",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Scrabble",
+          "next": "follow"
+        }
+      ]
     },
     {
       "id": "valkyrieShade",
@@ -3243,29 +5082,34 @@
           "name": "Spiral Lance",
           "attack": 13,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Blood Feather",
           "attack": 8,
           "pierce": true,
-          "reach": 3
+          "reach": 3,
+          "kind": "Attack"
         },
         {
           "name": "Wings Fold",
           "attack": 8,
-          "shield": 4
+          "shield": 4,
+          "kind": "Attack"
         },
         {
           "name": "Dread Cry",
           "attack": 6,
           "mark": 3,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Ash Dive",
           "attack": 11,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -3286,7 +5130,33 @@
       "bleedResist": 1,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Wings Fold",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Dread Cry",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "burst"
+        },
+        {
+          "id": "burst",
+          "move": "Spiral Lance",
+          "next": "open"
+        },
+        {
+          "id": "pierce",
+          "move": "Blood Feather",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "charredColossus",
@@ -3302,13 +5172,15 @@
         {
           "name": "Smash",
           "attack": 16,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Ash Cloud",
           "attack": 7,
           "mark": 3,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Harden",
@@ -3319,12 +5191,14 @@
         {
           "name": "Coal Fist",
           "attack": 10,
-          "shield": 4
+          "shield": 4,
+          "kind": "Attack"
         },
         {
           "name": "Boulder Toss",
           "attack": 12,
-          "reach": 3
+          "reach": 3,
+          "kind": "Smash"
         }
       ],
       "personality": {
@@ -3345,7 +5219,37 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 1,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Coal Fist",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Harden",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Smash",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Ash Cloud",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
     },
     {
       "id": "wyrmLord",
@@ -3369,12 +5273,14 @@
           "name": "Halberd Reign",
           "attack": 16,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Tail Sweep",
           "attack": 12,
-          "reach": 2
+          "reach": 2,
+          "kind": "Smash"
         },
         {
           "name": "Golden Bulwark",
@@ -3384,7 +5290,8 @@
         {
           "name": "Wyrm Fang",
           "attack": 10,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -3405,7 +5312,42 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 1
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Consecration",
+          "next": "reign",
+          "when": "allyHurt",
+          "branch": "bulwark"
+        },
+        {
+          "id": "reign",
+          "move": "Halberd Reign",
+          "next": "sweep",
+          "when": "heroCounter",
+          "branch": "fang"
+        },
+        {
+          "id": "sweep",
+          "move": "Tail Sweep",
+          "next": "bulwark",
+          "when": "heroAttack",
+          "branch": "bulwark"
+        },
+        {
+          "id": "bulwark",
+          "move": "Golden Bulwark",
+          "next": "open",
+          "when": "heroGuard",
+          "branch": "reign"
+        },
+        {
+          "id": "fang",
+          "move": "Wyrm Fang",
+          "next": "bulwark"
+        }
+      ]
     },
     {
       "id": "blightedValkyrie",
@@ -3421,13 +5363,15 @@
           "name": "Spiral Thrust",
           "attack": 15,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Whirlwind",
           "attack": 11,
           "shield": 3,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Rot Wings",
@@ -3438,13 +5382,15 @@
           "name": "Scarlet Dance",
           "attack": 11,
           "pierce": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Falling Plume",
           "attack": 8,
           "mark": 3,
-          "reach": 3
+          "reach": 3,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -3465,7 +5411,37 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 1
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Whirlwind",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Rot Wings",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Spiral Thrust",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Falling Plume",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
     },
     {
       "id": "cinderMantis",
@@ -3478,13 +5454,15 @@
         {
           "name": "Scythe Pair",
           "attack": 7,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         },
         {
           "name": "Ember Pounce",
           "attack": 11,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Folded Blades",
@@ -3495,11 +5473,13 @@
           "name": "Cinder Flick",
           "attack": 6,
           "mark": 2,
-          "reach": 3
+          "reach": 3,
+          "kind": "Attack"
         },
         {
           "name": "Rake",
-          "attack": 8
+          "attack": 8,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -3520,7 +5500,42 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Rake",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Folded Blades",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Ember Pounce",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Cinder Flick",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Scythe Pair",
+          "next": "follow"
+        }
+      ]
     },
     {
       "id": "furnaceSaint",
@@ -3537,12 +5552,14 @@
           "name": "Open Furnace",
           "attack": 16,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Censer Sweep",
           "attack": 12,
-          "reach": 2
+          "reach": 2,
+          "kind": "Smash"
         },
         {
           "name": "Cooling Ash",
@@ -3554,13 +5571,15 @@
           "name": "Incense",
           "attack": 8,
           "mark": 3,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Coal Halo",
           "attack": 10,
           "pierce": true,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -3581,7 +5600,37 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 1
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Incense",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Cooling Ash",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Open Furnace",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Coal Halo",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
     },
     {
       "id": "hollowAstronomer",
@@ -3598,24 +5647,28 @@
           "name": "Star Chart",
           "attack": 7,
           "mark": 4,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Orbital Shards",
           "attack": 10,
           "pierce": true,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Total Eclipse",
           "attack": 16,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Falling Heavens",
           "attack": 12,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Night Mantle",
@@ -3641,7 +5694,37 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 1
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Falling Heavens",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Night Mantle",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Total Eclipse",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Star Chart",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
     },
     {
       "id": "kilnshellTortoise",
@@ -3654,13 +5737,15 @@
         {
           "name": "Shell Bash",
           "attack": 8,
-          "shield": 3
+          "shield": 3,
+          "kind": "Attack"
         },
         {
           "name": "Kiln Breath",
           "attack": 10,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Shell Tuck",
@@ -3676,7 +5761,8 @@
           "name": "Scald",
           "attack": 6,
           "pierce": true,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -3697,7 +5783,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 1,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Shell Bash",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Shell Tuck",
+          "next": "heavy",
+          "when": "heroBlock",
+          "branch": "punish"
+        },
+        {
+          "id": "heavy",
+          "move": "Kiln Breath",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "ward"
+        },
+        {
+          "id": "ward",
+          "move": "Kiln Plate",
+          "next": "open"
+        },
+        {
+          "id": "punish",
+          "move": "Scald",
+          "next": "ward"
+        }
+      ]
     },
     {
       "id": "slagtongImp",
@@ -3711,13 +5830,15 @@
         {
           "name": "Slag Spit",
           "attack": 8,
-          "reach": 3
+          "reach": 3,
+          "kind": "Attack"
         },
         {
           "name": "Tongue Brand",
           "attack": 7,
           "mark": 2,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Cinder Cackle",
@@ -3728,13 +5849,15 @@
           "name": "Hot Coal",
           "attack": 6,
           "pierce": true,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Kiln Spark",
           "attack": 11,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -3755,7 +5878,42 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Slag Spit",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Cinder Cackle",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Kiln Spark",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Tongue Brand",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Hot Coal",
+          "next": "follow"
+        }
+      ]
     },
     {
       "id": "sootwingBat",
@@ -3768,12 +5926,14 @@
         {
           "name": "Soot Flurry",
           "attack": 7,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Ash Wing Beat",
           "attack": 5,
-          "mark": 2
+          "mark": 2,
+          "kind": "Attack"
         },
         {
           "name": "Soot Screen",
@@ -3782,13 +5942,15 @@
         {
           "name": "Fang",
           "attack": 5,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         },
         {
           "name": "Night Dive",
           "attack": 9,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -3809,7 +5971,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Ash Wing Beat",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Soot Flurry",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "pierce"
+        },
+        {
+          "id": "burst",
+          "move": "Night Dive",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "guard"
+        },
+        {
+          "id": "pierce",
+          "move": "Fang",
+          "next": "open"
+        },
+        {
+          "id": "guard",
+          "move": "Soot Screen",
+          "next": "combo"
+        }
+      ]
     },
     {
       "id": "brassThroatIbex",
@@ -3821,29 +6016,34 @@
       "deck": [
         {
           "name": "Horn Ram",
-          "attack": 9
+          "attack": 9,
+          "kind": "Attack"
         },
         {
           "name": "Brass Call",
           "attack": 6,
           "mark": 3,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Thunder Leap",
           "attack": 11,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Storm Peal",
           "attack": 12,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Charged Horn",
           "attack": 7,
-          "shield": 4
+          "shield": 4,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -3864,7 +6064,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Horn Ram",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Brass Call",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "burst"
+        },
+        {
+          "id": "burst",
+          "move": "Storm Peal",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "guard"
+        },
+        {
+          "id": "pierce",
+          "move": "Brass Call",
+          "next": "open"
+        },
+        {
+          "id": "guard",
+          "move": "Charged Horn",
+          "next": "combo"
+        }
+      ]
     },
     {
       "id": "kilnbackTerrapin",
@@ -3878,18 +6111,21 @@
         {
           "name": "Shell Ram",
           "attack": 10,
-          "shield": 3
+          "shield": 3,
+          "kind": "Attack"
         },
         {
           "name": "Siege Lob",
           "attack": 10,
-          "reach": 3
+          "reach": 3,
+          "kind": "Smash"
         },
         {
           "name": "Ember Volley",
           "attack": 12,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Siege Plate",
@@ -3921,7 +6157,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 1,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Shell Ram",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Siege Plate",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "punish"
+        },
+        {
+          "id": "heavy",
+          "move": "Ember Volley",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "ward"
+        },
+        {
+          "id": "ward",
+          "move": "Bunker Guard",
+          "next": "open"
+        },
+        {
+          "id": "punish",
+          "move": "Siege Lob",
+          "next": "ward"
+        }
+      ]
     },
     {
       "id": "slagwingHeron",
@@ -3934,20 +6203,23 @@
         {
           "name": "Slag Jab",
           "attack": 7,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         },
         {
           "name": "Ember Dive",
           "attack": 11,
           "reach": 2,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Molten Beak",
           "attack": 9,
           "pierce": true,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Heron Ward",
@@ -3958,7 +6230,8 @@
           "name": "Scoria Wind",
           "attack": 6,
           "mark": 2,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         }
       ],
       "personality": {
@@ -3979,7 +6252,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Slag Jab",
+          "next": "charge"
+        },
+        {
+          "id": "charge",
+          "move": "Heron Ward",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Ember Dive",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Scoria Wind",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Slag Jab",
+          "next": "follow"
+        }
+      ]
     },
     {
       "id": "ashSilkWeaver",
@@ -3993,24 +6299,28 @@
         {
           "name": "Venom Fang",
           "attack": 7,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         },
         {
           "name": "Silk Snare",
           "attack": 5,
           "mark": 3,
-          "reach": 3
+          "reach": 3,
+          "kind": "Attack"
         },
         {
           "name": "Cocoon Crush",
           "attack": 10,
-          "shield": 3
+          "shield": 3,
+          "kind": "Attack"
         },
         {
           "name": "Ash Silk Volley",
           "attack": 12,
           "reach": 3,
-          "cool": 2
+          "cool": 2,
+          "kind": "Attack"
         },
         {
           "name": "Thread Guard",
@@ -4036,7 +6346,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Cocoon Crush",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Silk Snare",
+          "next": "heavy",
+          "when": "heroBlock",
+          "branch": "punish"
+        },
+        {
+          "id": "heavy",
+          "move": "Ash Silk Volley",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "ward"
+        },
+        {
+          "id": "ward",
+          "move": "Thread Guard",
+          "next": "open"
+        },
+        {
+          "id": "punish",
+          "move": "Venom Fang",
+          "next": "ward"
+        }
+      ]
     },
     {
       "id": "ferrumVotary",
@@ -4052,18 +6395,21 @@
         {
           "name": "Iron Censure",
           "attack": 10,
-          "shield": 4
+          "shield": 4,
+          "kind": "Attack"
         },
         {
           "name": "Voltaic Prayer",
           "attack": 11,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Anvil Brand",
           "attack": 14,
           "mark": 1,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         },
         {
           "name": "Iron Litany",
@@ -4095,7 +6441,40 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 1,
-      "fearResist": 0
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Iron Censure",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Thunder Oath",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Anvil Brand",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Iron Litany",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Iron Censure",
+          "next": "open"
+        }
+      ]
     },
     {
       "id": "crucibleNewt",
@@ -4108,18 +6487,21 @@
         {
           "name": "Molten Bite",
           "attack": 9,
-          "pierce": true
+          "pierce": true,
+          "kind": "Attack"
         },
         {
           "name": "Crucible Tail",
           "attack": 11,
-          "reach": 2
+          "reach": 2,
+          "kind": "Attack"
         },
         {
           "name": "Slag Breath",
           "attack": 8,
           "mark": 2,
-          "spell": true
+          "spell": true,
+          "kind": "Attack"
         },
         {
           "name": "Molten Hide",
@@ -4131,7 +6513,8 @@
           "name": "Meltdown",
           "attack": 13,
           "spell": true,
-          "cool": 2
+          "cool": 2,
+          "kind": "Smash"
         }
       ],
       "personality": {
@@ -4152,7 +6535,37 @@
       "bleedResist": 0,
       "weakResist": 0,
       "vulnerableResist": 0,
-      "fearResist": 1
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Molten Bite",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Molten Hide",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Meltdown",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Slag Breath",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
     }
   ],
   "ai": {
@@ -4188,19 +6601,86 @@
       "basePower": 2,
       "levelCap": 7,
       "actions": [
-        {"role": "Warden", "name": "Brace", "when": "heroHurt", "target": "weakest", "pose": "block", "block": 1},
-        {"role": "Warden", "name": "Brace", "when": "oddTurn", "target": "weakest", "pose": "block", "block": 1},
-        {"role": "Warden", "name": "Shield bash", "when": "always", "target": "strongest", "pose": "attack", "damage": true, "damageOffset": -1, "weak": 1},
-        {"role": "Arcanist", "name": "Hex", "when": "foeShielded", "target": "strongest", "pose": "cast", "damage": true, "ignoreCover": true, "damageOffset": -2, "vulnerable": 1},
-        {"role": "Arcanist", "name": "Ember", "when": "always", "target": "weakest", "pose": "cast", "damage": true, "ignoreCover": true, "burn": 1},
-        {"role": "Pathfinder", "name": "Harry", "when": "foeShaken", "target": "weakest", "pose": "attack", "damage": true, "ignoreCover": true, "damageOffset": -2, "fear": 2},
-        {"role": "Pathfinder", "name": "Flank", "when": "always", "target": "weakest", "pose": "attack", "damage": true, "ignoreCover": true},
-        {"role": "", "name": "Scout", "when": "always", "target": "weakest", "pose": "attack", "damage": true}
+        {
+          "role": "Warden",
+          "name": "Brace",
+          "when": "heroHurt",
+          "target": "weakest",
+          "pose": "block",
+          "block": 1
+        },
+        {
+          "role": "Warden",
+          "name": "Brace",
+          "when": "oddTurn",
+          "target": "weakest",
+          "pose": "block",
+          "block": 1
+        },
+        {
+          "role": "Warden",
+          "name": "Shield bash",
+          "when": "always",
+          "target": "strongest",
+          "pose": "attack",
+          "damage": true,
+          "damageOffset": -1,
+          "weak": 1
+        },
+        {
+          "role": "Arcanist",
+          "name": "Hex",
+          "when": "foeShielded",
+          "target": "strongest",
+          "pose": "cast",
+          "damage": true,
+          "ignoreCover": true,
+          "damageOffset": -2,
+          "vulnerable": 1
+        },
+        {
+          "role": "Arcanist",
+          "name": "Ember",
+          "when": "always",
+          "target": "weakest",
+          "pose": "cast",
+          "damage": true,
+          "ignoreCover": true,
+          "burn": 1
+        },
+        {
+          "role": "Pathfinder",
+          "name": "Harry",
+          "when": "foeShaken",
+          "target": "weakest",
+          "pose": "attack",
+          "damage": true,
+          "ignoreCover": true,
+          "damageOffset": -2,
+          "fear": 2
+        },
+        {
+          "role": "Pathfinder",
+          "name": "Flank",
+          "when": "always",
+          "target": "weakest",
+          "pose": "attack",
+          "damage": true,
+          "ignoreCover": true
+        },
+        {
+          "role": "",
+          "name": "Scout",
+          "when": "always",
+          "target": "weakest",
+          "pose": "attack",
+          "damage": true
+        }
       ]
     },
     "stanceBonusPercent": 25,
     "smashBreakVulnerable": 2,
-    "smashThreshold": 13,
+    "smashThreshold": 15,
     "powerSpOverflow": 3,
     "stanceMatchups": [
       {
