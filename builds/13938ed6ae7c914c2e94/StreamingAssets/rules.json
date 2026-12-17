@@ -1,0 +1,6757 @@
+{
+  "hero": {
+    "name": "Reaver",
+    "weapon": "Greatsword",
+    "standingHeight": 393,
+    "floorDepth": 56,
+    "hp": 35,
+    "sp": 3,
+    "hand": 5,
+    "mp": 3,
+    "manaPerTurn": 0
+  },
+  "stances": [
+    {
+      "name": "Attack",
+      "icon": "Attack",
+      "text": "Follow-ups deal +3 damage. Deals 1.25x vs Smash (0.8x vs Defend).",
+      "power": 3
+    },
+    {
+      "name": "Smash",
+      "icon": "Smash",
+      "text": "Follow-ups deal +1 damage. 1.25x vs Defend (+2 Vulnerable on Block break). Weak to Attack (1.25x).",
+      "power": 1
+    },
+    {
+      "name": "Guard",
+      "icon": "Defend",
+      "text": "Gain 3 extra Block at turn end. Defend reduces incoming Attack damage by 20% (1.25x).",
+      "shield": 3
+    },
+    {
+      "name": "Counter",
+      "icon": "Defend",
+      "text": "Fully block a hit to return 6 damage. Reduces incoming Attack damage by 20% (1.25x).",
+      "reflect": 6
+    },
+    {
+      "name": "Ready",
+      "icon": "Skill",
+      "text": "Neutral stance. Play a card to enter its stance."
+    }
+  ],
+  "weights": {
+    "hit": 1,
+    "block": 0.96,
+    "burn": 1.8,
+    "chill": 0.8,
+    "chain": 0.65,
+    "all": 1.55,
+    "sp": 8,
+    "tolerance": 1.6,
+    "reflect": 0.22,
+    "mp": 4,
+    "trigger": 0.5,
+    "bleed": 0.75,
+    "weak": 1.65,
+    "vulnerable": 1.5,
+    "fear": 0.95,
+    "magic": 1,
+    "tempHp": 2,
+    "restoreMp": 24,
+    "reach": 0.25,
+    "power": 2.5,
+    "draw": 3.5
+  },
+  "core": [
+    {
+      "id": "strike",
+      "name": "Strike",
+      "art": "strike",
+      "clip": "attack",
+      "sp": 1,
+      "hit": 8,
+      "stance": "Attack",
+      "tags": [
+        "steel",
+        "school:martial",
+        "damage:slashing",
+        "technique:greatsword",
+        "subject:strike",
+        "delivery:melee",
+        "camp:physical"
+      ]
+    },
+    {
+      "id": "guard",
+      "name": "Guard",
+      "art": "iron",
+      "clip": "block",
+      "sp": 1,
+      "block": 8,
+      "stance": "Guard",
+      "tags": [
+        "steel",
+        "school:martial",
+        "technique:greatsword",
+        "camp:physical"
+      ]
+    },
+    {
+      "id": "sweep",
+      "name": "Smash",
+      "art": "kilnCleave",
+      "clip": "smash",
+      "sp": 2,
+      "hit": 5,
+      "all": true,
+      "stance": "Smash",
+      "tags": [
+        "signature",
+        "school:martial",
+        "damage:blunt",
+        "technique:greatsword",
+        "subject:smash",
+        "delivery:melee",
+        "camp:physical"
+      ],
+      "trigger": "Guard>Attack",
+      "comboDiscount": 1,
+      "bonusHit": 6,
+      "reach": 2,
+      "vulnerable": 1
+    },
+    {
+      "id": "reply",
+      "name": "Reprisal",
+      "art": "riposte",
+      "clip": "block",
+      "sp": 0,
+      "block": 3,
+      "stance": "Counter",
+      "tags": [
+        "steel",
+        "school:martial",
+        "role:defend"
+      ],
+      "mp": 1
+    }
+  ],
+  "recipes": [
+    {
+      "id": "brand",
+      "name": "Cinderbrand",
+      "art": "gorefireSlash",
+      "clip": "cast",
+      "sp": 0,
+      "element": "Fire",
+      "roll": "burn",
+      "range": [
+        2,
+        3
+      ],
+      "stance": "Attack",
+      "tags": [
+        "fire",
+        "attack"
+      ],
+      "mp": 2
+    },
+    {
+      "id": "frost",
+      "name": "Pale Winter",
+      "art": "frostNova",
+      "clip": "cast",
+      "sp": 0,
+      "element": "Frost",
+      "roll": "chill",
+      "range": [
+        4,
+        6
+      ],
+      "stance": "Guard",
+      "tags": [
+        "frost",
+        "attack"
+      ],
+      "mp": 2
+    },
+    {
+      "id": "arc",
+      "name": "Stormcall",
+      "art": "starSlicer",
+      "clip": "attack",
+      "sp": 1,
+      "element": "Storm",
+      "roll": "chain",
+      "range": [
+        5,
+        7
+      ],
+      "stance": "Attack",
+      "tags": [
+        "storm",
+        "attack"
+      ]
+    },
+    {
+      "id": "wall",
+      "name": "Rime Ward",
+      "art": "frostVeil",
+      "clip": "block",
+      "sp": 1,
+      "element": "Frost",
+      "roll": "chill",
+      "range": [
+        3,
+        5
+      ],
+      "protect": true,
+      "stance": "Counter",
+      "tags": [
+        "frost",
+        "ward"
+      ]
+    },
+    {
+      "id": "nova",
+      "name": "Starfall",
+      "art": "astralCleave",
+      "clip": "smash",
+      "sp": 2,
+      "element": "Storm",
+      "roll": "chain",
+      "range": [
+        6,
+        9
+      ],
+      "stance": "Smash",
+      "tags": [
+        "storm",
+        "attack"
+      ]
+    },
+    {
+      "id": "ember",
+      "name": "Ember Vow",
+      "art": "aegisOfEmbers",
+      "clip": "cast",
+      "sp": 1,
+      "element": "Fire",
+      "roll": "burn",
+      "range": [
+        1,
+        2
+      ],
+      "protect": true,
+      "stance": "Guard",
+      "tags": [
+        "fire",
+        "ward"
+      ]
+    }
+  ],
+  "arenas": [
+    {
+      "name": "Hall of Echoes",
+      "art": "HM-ENV-04",
+      "floorStart": 0.54,
+      "tint": "#aad7ff"
+    },
+    {
+      "name": "The Thorn Court",
+      "art": "BS-ENV-01",
+      "floorStart": 0.55,
+      "tint": "#ffe0a0"
+    },
+    {
+      "name": "Cinder Chapel",
+      "art": "FC-ENV-04",
+      "floorStart": 0.55,
+      "tint": "#ff9761"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "bellKeeper",
+      "row": "front",
+      "idleCoverage": 0.650390625,
+      "name": "Bell Keeper",
+      "role": "Sentinel",
+      "hp": 59,
+      "size": 1.08,
+      "plan": "Protects a wounded ally. Builds strength between heavy blows.",
+      "deck": [
+        {
+          "name": "Toll",
+          "attack": 12,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Last Chime",
+          "attack": 17,
+          "cool": 2,
+          "reach": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Sanctuary",
+          "shield": 10,
+          "ally": true
+        },
+        {
+          "name": "Bronze Skin",
+          "shield": 6,
+          "attack": 9,
+          "kind": "Attack"
+        },
+        {
+          "name": "Resonance",
+          "power": 5,
+          "shield": 5
+        }
+      ],
+      "personality": {
+        "shield": 1.15,
+        "pierce": 1,
+        "mark": 1,
+        "charge": 1.15,
+        "finish": 1
+      },
+      "weakness": "fire",
+      "weaknessPercent": 25,
+      "bleedLimit": 8,
+      "fearLimit": 8,
+      "bleedResist": 2,
+      "weakResist": 1,
+      "vulnerableResist": 0,
+      "fearResist": 1,
+      "minLevel": 1,
+      "catchable": false,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Bronze Skin",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Resonance",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Last Chime",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Sanctuary",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Bronze Skin",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "eclipseCantor",
+      "row": "rear",
+      "idleCoverage": 0.76171875,
+      "name": "Eclipse Cantor",
+      "role": "Oracle",
+      "hp": 51,
+      "size": 0.87,
+      "plan": "Heals whoever has lost the most health. Marks you for a follow-up.",
+      "deck": [
+        {
+          "name": "Dusk Ray",
+          "attack": 12,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Black Hymn",
+          "heal": 8,
+          "cool": 2
+        },
+        {
+          "name": "Fell Star",
+          "attack": 15,
+          "spell": true,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Ill Omen",
+          "attack": 8,
+          "mark": 4,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Rapture",
+          "power": 6,
+          "shield": 4
+        }
+      ],
+      "personality": {
+        "shield": 0.95,
+        "pierce": 1,
+        "mark": 2,
+        "charge": 1,
+        "finish": 1
+      },
+      "archetype": "mage:arcane",
+      "weakness": "piercing",
+      "weaknessPercent": 25,
+      "bleedLimit": 6,
+      "fearLimit": 4,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "minLevel": 1,
+      "catchable": false,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Dusk Ray",
+          "next": "press",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Fell Star",
+          "next": "weave",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "weave",
+          "move": "Ill Omen",
+          "next": "open",
+          "when": "heroGuard",
+          "branch": "press"
+        },
+        {
+          "id": "mend",
+          "move": "Black Hymn",
+          "next": "press"
+        }
+      ]
+    },
+    {
+      "id": "glassRegent",
+      "idleCoverage": 0.6953125,
+      "name": "Glass Regent",
+      "role": "Duelist",
+      "hp": 54,
+      "size": 1.01,
+      "plan": "Favors piercing attacks after you finish in Guard or Counter.",
+      "deck": [
+        {
+          "name": "Shardfall",
+          "attack": 13,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Mirror Step",
+          "attack": 9,
+          "shield": 5,
+          "kind": "Attack"
+        },
+        {
+          "name": "Splinter",
+          "attack": 10,
+          "pierce": true,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Refraction",
+          "attack": 15,
+          "cool": 2,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Silver Cut",
+          "mark": 3,
+          "attack": 9,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 0.8,
+        "pierce": 1.8,
+        "mark": 1.3,
+        "charge": 1,
+        "finish": 1
+      },
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 5,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 1,
+      "fearResist": 0,
+      "minLevel": 1,
+      "catchable": false,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Mirror Step",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Silver Cut",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "pierce"
+        },
+        {
+          "id": "burst",
+          "move": "Refraction",
+          "next": "open"
+        },
+        {
+          "id": "pierce",
+          "move": "Splinter",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "ashheartDragon",
+      "idleCoverage": 0.798828125,
+      "name": "Ashen Drake",
+      "role": "Ravager",
+      "hp": 62,
+      "size": 1.03,
+      "plan": "Charges a powerful next attack. Exploits a wounded hero.",
+      "deck": [
+        {
+          "name": "Cinder Breath",
+          "attack": 17,
+          "spell": true,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Claw",
+          "attack": 13,
+          "kind": "Attack"
+        },
+        {
+          "name": "Enkindle",
+          "power": 6,
+          "shield": 3
+        },
+        {
+          "name": "Scorch",
+          "attack": 9,
+          "mark": 4,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Dive",
+          "attack": 15,
+          "reach": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 0.8,
+        "pierce": 1,
+        "mark": 1.25,
+        "charge": 2,
+        "finish": 2
+      },
+      "weakness": "frost",
+      "weaknessPercent": 25,
+      "bleedLimit": 9,
+      "fearLimit": 8,
+      "bleedResist": 1,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 1,
+      "minLevel": 1,
+      "catchable": false,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Claw",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Enkindle",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Cinder Breath",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Scorch",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
+    },
+    {
+      "id": "gildedKnight",
+      "row": "front",
+      "idleCoverage": 0.671875,
+      "name": "Gilded Knight",
+      "role": "Keeper",
+      "hp": 57,
+      "size": 1.03,
+      "plan": "Defends a vulnerable ally and pressures you with shielded attacks.",
+      "deck": [
+        {
+          "name": "Royal Guard",
+          "shield": 11,
+          "ally": true
+        },
+        {
+          "name": "Oathbreaker",
+          "attack": 15,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Bastion",
+          "attack": 9,
+          "shield": 6,
+          "kind": "Attack"
+        },
+        {
+          "name": "Sunlash",
+          "attack": 12,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Rebuke",
+          "attack": 10,
+          "pierce": true,
+          "cool": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.35,
+        "pierce": 1,
+        "mark": 1,
+        "charge": 1,
+        "finish": 1
+      },
+      "archetype": "armored",
+      "weakness": "storm",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 1,
+      "fearResist": 0,
+      "minLevel": 1,
+      "catchable": false,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Bastion",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Bastion",
+          "next": "heavy",
+          "when": "heroBlock",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Rebuke",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Royal Guard",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Bastion",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "thornHart",
+      "name": "Briar Hart",
+      "role": "Warden",
+      "hp": 42,
+      "size": 1.06,
+      "plan": "Roots in place, builds strength, then rushes through a thin guard.",
+      "deck": [
+        {
+          "name": "Bramble Crown",
+          "shield": 7,
+          "power": 2,
+          "cool": 2
+        },
+        {
+          "name": "Thicket Rush",
+          "attack": 9,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Bark Flare",
+          "attack": 7,
+          "shield": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Crownfall",
+          "attack": 12,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Snaring Vine",
+          "mark": 2,
+          "attack": 5,
+          "reach": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.1,
+        "pierce": 1,
+        "mark": 0.85,
+        "charge": 1.55,
+        "finish": 1.1
+      },
+      "outdoorOnly": true,
+      "idleCoverage": 0.77,
+      "archetype": "beast",
+      "weakness": "fire",
+      "weaknessPercent": 25,
+      "bleedLimit": 6,
+      "fearLimit": 5,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "minLevel": 1,
+      "catchable": true,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Bark Flare",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Bramble Crown",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Crownfall",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Snaring Vine",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
+    },
+    {
+      "id": "veilMoth",
+      "row": "rear",
+      "name": "Vesper Moth",
+      "role": "Seer",
+      "hp": 29,
+      "size": 0.92,
+      "plan": "Dust exposes a target. Moonlight restores a wounded companion.",
+      "deck": [
+        {
+          "name": "Pollen",
+          "attack": 4,
+          "mark": 3,
+          "spell": true,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Moon Veil",
+          "shield": 6
+        },
+        {
+          "name": "Gloaming",
+          "attack": 8,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Silk Mend",
+          "heal": 6,
+          "ally": true,
+          "cool": 2,
+          "spell": true
+        },
+        {
+          "name": "Cold Light",
+          "attack": 5,
+          "pierce": true,
+          "spell": true,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 0.84,
+        "pierce": 1.2,
+        "mark": 1.75,
+        "charge": 1,
+        "finish": 1.1
+      },
+      "outdoorOnly": true,
+      "idleCoverage": 0.77,
+      "archetype": "beast",
+      "weakness": "slashing",
+      "weaknessPercent": 25,
+      "bleedLimit": 5,
+      "fearLimit": 3,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "minLevel": 1,
+      "catchable": true,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Gloaming",
+          "next": "press",
+          "when": "allyHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Pollen",
+          "next": "weave",
+          "when": "heroBlock",
+          "branch": "punish"
+        },
+        {
+          "id": "weave",
+          "move": "Cold Light",
+          "next": "open"
+        },
+        {
+          "id": "mend",
+          "move": "Silk Mend",
+          "next": "press"
+        },
+        {
+          "id": "punish",
+          "move": "Cold Light",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "coalLynx",
+      "name": "Cinder Lynx",
+      "role": "Stalker",
+      "hp": 34,
+      "size": 0.91,
+      "plan": "Tests your defenses with quick hits, then pounces when you are vulnerable.",
+      "deck": [
+        {
+          "name": "Ash Claw",
+          "attack": 7,
+          "kind": "Attack"
+        },
+        {
+          "name": "Prowl",
+          "power": 3,
+          "shield": 4,
+          "cool": 2
+        },
+        {
+          "name": "Lunge",
+          "attack": 11,
+          "cool": 2,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Slip Away",
+          "attack": 3,
+          "shield": 5,
+          "kind": "Attack"
+        },
+        {
+          "name": "White Heat",
+          "attack": 6,
+          "pierce": true,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 0.8,
+        "pierce": 1.3,
+        "mark": 1,
+        "charge": 1.25,
+        "finish": 1.65
+      },
+      "outdoorOnly": true,
+      "idleCoverage": 0.59,
+      "archetype": "beast",
+      "weakness": "frost",
+      "weaknessPercent": 25,
+      "bleedLimit": 6,
+      "fearLimit": 4,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "minLevel": 1,
+      "catchable": true,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Ash Claw",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Prowl",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Lunge",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Slip Away",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "White Heat",
+          "next": "follow"
+        }
+      ]
+    },
+    {
+      "id": "wanderingSoldier",
+      "row": "front",
+      "name": "Wandering Soldier",
+      "role": "Vanguard",
+      "hp": 46,
+      "size": 0.99,
+      "plan": "Guards between slashes, then spends War Cry on a heavy thrust.",
+      "deck": [
+        {
+          "name": "Slash",
+          "attack": 9,
+          "kind": "Attack"
+        },
+        {
+          "name": "Guard",
+          "shield": 8
+        },
+        {
+          "name": "War Cry",
+          "power": 4,
+          "shield": 3,
+          "cool": 2
+        },
+        {
+          "name": "Shield Rush",
+          "attack": 7,
+          "shield": 4,
+          "kind": "Attack"
+        },
+        {
+          "name": "Long Thrust",
+          "attack": 12,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.52,
+        "pierce": 0.9,
+        "mark": 0.9,
+        "charge": 1.28,
+        "finish": 1.21
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": false,
+      "idleCoverage": 0.6484375,
+      "archetype": "armored",
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Slash",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "War Cry",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Long Thrust",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Shield Rush",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
+    },
+    {
+      "id": "blightHound",
+      "name": "Blight Hound",
+      "role": "Pack hunter",
+      "hp": 30,
+      "size": 0.75,
+      "plan": "Marks its prey for a running bite. Watch for the piercing snap.",
+      "deck": [
+        {
+          "name": "Bite",
+          "attack": 7,
+          "kind": "Attack"
+        },
+        {
+          "name": "Lunge",
+          "attack": 10,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Scent Prey",
+          "attack": 4,
+          "mark": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Pack Howl",
+          "shield": 4,
+          "power": 3,
+          "cool": 2
+        },
+        {
+          "name": "Fever Snap",
+          "attack": 5,
+          "pierce": true,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": true,
+      "idleCoverage": 0.7109375,
+      "archetype": "beast",
+      "weakness": "fire",
+      "weaknessPercent": 25,
+      "bleedLimit": 5,
+      "fearLimit": 4,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Bite",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Pack Howl",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Lunge",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Scent Prey",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Fever Snap",
+          "next": "follow"
+        }
+      ]
+    },
+    {
+      "id": "huskBrute",
+      "row": "front",
+      "name": "Husk Brute",
+      "role": "Bruiser",
+      "hp": 50,
+      "size": 1.12,
+      "plan": "Raises Block while winding up a heavy club swing.",
+      "deck": [
+        {
+          "name": "Club",
+          "attack": 14,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Bellow",
+          "attack": 5,
+          "mark": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Brace",
+          "shield": 8,
+          "power": 3,
+          "cool": 2
+        },
+        {
+          "name": "Shoulder Check",
+          "attack": 9,
+          "shield": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Bone Shaker",
+          "attack": 10,
+          "reach": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.28,
+        "pierce": 0.9,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": false,
+      "idleCoverage": 0.578125,
+      "weakness": "fire",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Shoulder Check",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Brace",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Club",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Bellow",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
+    },
+    {
+      "id": "graveWisp",
+      "row": "rear",
+      "name": "Grave Wisp",
+      "role": "Leech",
+      "hp": 27,
+      "size": 0.78,
+      "plan": "Curses from afar and restores the most wounded foe.",
+      "deck": [
+        {
+          "name": "Curse",
+          "attack": 4,
+          "mark": 3,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Drain",
+          "attack": 7,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Grave Light",
+          "heal": 5,
+          "spell": true,
+          "cool": 2
+        },
+        {
+          "name": "Gutter",
+          "attack": 5,
+          "shield": 4,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Cold Ember",
+          "attack": 6,
+          "pierce": true,
+          "spell": true,
+          "cool": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": true,
+      "idleCoverage": 0.6796875,
+      "archetype": "mage:storm",
+      "weakness": "arcane",
+      "weaknessPercent": 25,
+      "bleedLimit": 8,
+      "fearLimit": 4,
+      "bleedResist": 1,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Drain",
+          "next": "press",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Cold Ember",
+          "next": "weave",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "weave",
+          "move": "Curse",
+          "next": "open",
+          "when": "heroGuard",
+          "branch": "press"
+        },
+        {
+          "id": "mend",
+          "move": "Grave Light",
+          "next": "press"
+        }
+      ]
+    },
+    {
+      "id": "wyrmAspirant",
+      "row": "front",
+      "name": "Wyrm Aspirant",
+      "role": "Lancer",
+      "hp": 58,
+      "size": 1.02,
+      "plan": "Builds power behind a gilded guard. Its halberd reaches past the front rank.",
+      "deck": [
+        {
+          "name": "Consecrate",
+          "power": 5,
+          "shield": 4,
+          "spell": true,
+          "cool": 2
+        },
+        {
+          "name": "Halberd Sweep",
+          "attack": 14,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Tail Slam",
+          "attack": 10,
+          "shield": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Golden Guard",
+          "shield": 11,
+          "ally": true
+        },
+        {
+          "name": "Gilt Point",
+          "attack": 9,
+          "pierce": true,
+          "reach": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.67,
+        "pierce": 1.22,
+        "mark": 0.9,
+        "charge": 1.28,
+        "finish": 1.21
+      },
+      "outdoorOnly": true,
+      "minLevel": 3,
+      "catchable": false,
+      "idleCoverage": 0.75390625,
+      "archetype": "armored",
+      "weakness": "frost",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Tail Slam",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Consecrate",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Halberd Sweep",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Golden Guard",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Tail Slam",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "fellWarden",
+      "row": "front",
+      "name": "The Fell Warden",
+      "role": "Arms master",
+      "hp": 62,
+      "size": 1.12,
+      "plan": "Mixes a long hammer toss with close, piercing follow-ups.",
+      "deck": [
+        {
+          "name": "Cane Strike",
+          "attack": 10,
+          "shield": 4,
+          "kind": "Attack"
+        },
+        {
+          "name": "Hammer Toss",
+          "attack": 11,
+          "reach": 3,
+          "kind": "Smash"
+        },
+        {
+          "name": "Held Blade",
+          "attack": 15,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Twin Daggers",
+          "attack": 8,
+          "pierce": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Iron Decree",
+          "shield": 8,
+          "power": 4,
+          "cool": 2
+        }
+      ],
+      "personality": {
+        "shield": 1.28,
+        "pierce": 1.22,
+        "mark": 0.9,
+        "charge": 1.28,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 3,
+      "catchable": false,
+      "idleCoverage": 0.58203125,
+      "archetype": "armored",
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Cane Strike",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Iron Decree",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Held Blade",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Twin Daggers",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        },
+        {
+          "id": "punish",
+          "move": "Hammer Toss",
+          "next": "follow"
+        }
+      ]
+    },
+    {
+      "id": "lanternMoth",
+      "row": "rear",
+      "name": "Lantern Moth",
+      "role": "Glitterwing",
+      "hp": 28,
+      "size": 0.77,
+      "plan": "Dust marks a target for a spark. Its glow shields a companion.",
+      "deck": [
+        {
+          "name": "Lantern Dust",
+          "attack": 4,
+          "mark": 2,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Wing Sparks",
+          "attack": 8,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Lantern Shade",
+          "shield": 6,
+          "ally": true
+        },
+        {
+          "name": "Flare",
+          "attack": 9,
+          "spell": true,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Ember Wing",
+          "attack": 5,
+          "shield": 3,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.43,
+        "pierce": 0.9,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": true,
+      "idleCoverage": 0.69140625,
+      "archetype": "beast",
+      "weakness": "frost",
+      "weaknessPercent": 25,
+      "bleedLimit": 5,
+      "fearLimit": 4,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Wing Sparks",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Lantern Dust",
+          "next": "heavy",
+          "when": "heroBlock",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Flare",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Lantern Shade",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Ember Wing",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "briarHermit",
+      "row": "rear",
+      "name": "Briar Hermit",
+      "role": "Root tender",
+      "hp": 45,
+      "size": 0.93,
+      "plan": "Alternates root wards and healing with sweeping thorn casts.",
+      "deck": [
+        {
+          "name": "Root Shelter",
+          "shield": 9,
+          "ally": true
+        },
+        {
+          "name": "Briar Cast",
+          "attack": 12,
+          "spell": true,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Sap Mend",
+          "heal": 7,
+          "spell": true,
+          "cool": 2
+        },
+        {
+          "name": "Vine Lash",
+          "attack": 9,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Sting",
+          "attack": 6,
+          "pierce": true,
+          "mark": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.19,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.21
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": false,
+      "idleCoverage": 0.69140625,
+      "archetype": "mage:frost",
+      "weakness": "fire",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Sting",
+          "next": "press",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Briar Cast",
+          "next": "weave",
+          "when": "heroBlock",
+          "branch": "punish"
+        },
+        {
+          "id": "weave",
+          "move": "Vine Lash",
+          "next": "open",
+          "when": "heroGuard",
+          "branch": "punish"
+        },
+        {
+          "id": "mend",
+          "move": "Sap Mend",
+          "next": "press"
+        },
+        {
+          "id": "punish",
+          "move": "Sting",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "chainScavenger",
+      "row": "rear",
+      "name": "Chain Scavenger",
+      "role": "Skirmisher",
+      "hp": 48,
+      "size": 0.98,
+      "plan": "Throws a snare to mark you before pulling the chain tight.",
+      "deck": [
+        {
+          "name": "Hook Cast",
+          "attack": 10,
+          "reach": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Chain Snare",
+          "attack": 5,
+          "mark": 3,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Dragging Blow",
+          "attack": 13,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Iron Loop",
+          "attack": 8,
+          "shield": 4,
+          "kind": "Attack"
+        },
+        {
+          "name": "Barbed Hook",
+          "attack": 7,
+          "pierce": true,
+          "reach": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": false,
+      "idleCoverage": 0.66015625,
+      "weakness": "storm",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Iron Loop",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Chain Snare",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "pierce"
+        },
+        {
+          "id": "burst",
+          "move": "Dragging Blow",
+          "next": "open"
+        },
+        {
+          "id": "pierce",
+          "move": "Barbed Hook",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "thornMatriarch",
+      "name": "The Thorn Matriarch",
+      "role": "Thorn queen",
+      "hp": 58,
+      "size": 1.01,
+      "plan": "Shields her ally with roots and sends needles through Block.",
+      "deck": [
+        {
+          "name": "Root Crown",
+          "shield": 11,
+          "ally": true
+        },
+        {
+          "name": "Thorn Needles",
+          "attack": 9,
+          "pierce": true,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Entwining Roots",
+          "attack": 11,
+          "mark": 2,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Red Bloom",
+          "power": 4,
+          "shield": 6,
+          "cool": 2
+        },
+        {
+          "name": "Briar Throne",
+          "attack": 14,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Smash"
+        }
+      ],
+      "personality": {
+        "shield": 1.43,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.21
+      },
+      "outdoorOnly": true,
+      "minLevel": 3,
+      "catchable": false,
+      "idleCoverage": 0.76171875,
+      "weakness": "fire",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Entwining Roots",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Red Bloom",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Briar Throne",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "ward"
+        },
+        {
+          "id": "ward",
+          "move": "Root Crown",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "brackenTusker",
+      "row": "front",
+      "name": "Bracken Tusker",
+      "role": "Charger",
+      "hp": 37,
+      "size": 0.99,
+      "plan": "Bristles to build strength, then crosses the gap in a single rush.",
+      "deck": [
+        {
+          "name": "Gore",
+          "attack": 8,
+          "kind": "Attack"
+        },
+        {
+          "name": "Bristle",
+          "shield": 6,
+          "power": 2,
+          "cool": 2
+        },
+        {
+          "name": "Trample",
+          "attack": 11,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Bark Scrape",
+          "attack": 5,
+          "shield": 4,
+          "kind": "Attack"
+        },
+        {
+          "name": "Hooked Tusk",
+          "attack": 6,
+          "pierce": true,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.28,
+        "pierce": 1.22,
+        "mark": 0.9,
+        "charge": 1.28,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": true,
+      "idleCoverage": 0.65234375,
+      "archetype": "beast",
+      "weakness": "storm",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Gore",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Bristle",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Trample",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Bark Scrape",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Hooked Tusk",
+          "next": "follow"
+        }
+      ]
+    },
+    {
+      "id": "fenwickToad",
+      "row": "rear",
+      "name": "Fenwick Toad",
+      "role": "Spitter",
+      "hp": 31,
+      "size": 0.8,
+      "plan": "Marks at a distance with bile. Puffs up to absorb the next hit.",
+      "deck": [
+        {
+          "name": "Tongue Lash",
+          "attack": 7,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Bile Spit",
+          "attack": 5,
+          "mark": 2,
+          "reach": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Puff Up",
+          "shield": 7
+        },
+        {
+          "name": "Bog Leap",
+          "attack": 10,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Acid Droplet",
+          "attack": 5,
+          "pierce": true,
+          "spell": true,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": true,
+      "idleCoverage": 0.6640625,
+      "archetype": "beast",
+      "weakness": "fire",
+      "weaknessPercent": 25,
+      "bleedLimit": 5,
+      "fearLimit": 4,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Tongue Lash",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Bile Spit",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "pierce"
+        },
+        {
+          "id": "burst",
+          "move": "Bog Leap",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "guard"
+        },
+        {
+          "id": "pierce",
+          "move": "Acid Droplet",
+          "next": "open"
+        },
+        {
+          "id": "guard",
+          "move": "Puff Up",
+          "next": "combo"
+        }
+      ]
+    },
+    {
+      "id": "reedpipePoacher",
+      "row": "rear",
+      "name": "Reedpipe Poacher",
+      "role": "Trapper",
+      "hp": 42,
+      "size": 0.86,
+      "plan": "Snares from safety and fires darts that can slip past Block.",
+      "deck": [
+        {
+          "name": "Dart",
+          "attack": 8,
+          "pierce": true,
+          "reach": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Snare",
+          "attack": 5,
+          "mark": 3,
+          "reach": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Reed Screen",
+          "shield": 6,
+          "power": 3
+        },
+        {
+          "name": "Horn Bow",
+          "attack": 12,
+          "reach": 3,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Tripwire",
+          "attack": 7,
+          "shield": 4,
+          "reach": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.28,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": false,
+      "idleCoverage": 0.74609375,
+      "weakness": "slashing",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Tripwire",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Reed Screen",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Horn Bow",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Snare",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Dart",
+          "next": "follow"
+        }
+      ]
+    },
+    {
+      "id": "wickerTitheman",
+      "row": "rear",
+      "name": "Wicker Titheman",
+      "role": "Collector",
+      "hp": 46,
+      "size": 0.86,
+      "plan": "Binds you in straw and protects allies with a burning ward.",
+      "deck": [
+        {
+          "name": "Tithe",
+          "attack": 10,
+          "kind": "Attack"
+        },
+        {
+          "name": "Binding Straw",
+          "attack": 6,
+          "mark": 2,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Kindle Ward",
+          "shield": 9,
+          "ally": true
+        },
+        {
+          "name": "Cinder Rod",
+          "attack": 12,
+          "spell": true,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Tax in Kind",
+          "attack": 7,
+          "shield": 4,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.43,
+        "pierce": 0.9,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": false,
+      "idleCoverage": 0.74609375,
+      "weakness": "fire",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Tithe",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Binding Straw",
+          "next": "heavy",
+          "when": "heroBlock",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Cinder Rod",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Kindle Ward",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Tax in Kind",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "siltCrownNewt",
+      "name": "Silt-Crown Newt",
+      "role": "Marsh hunter",
+      "hp": 38,
+      "size": 1.12,
+      "plan": "Spits to mark prey before closing for a crushing coil.",
+      "deck": [
+        {
+          "name": "Mire Spit",
+          "attack": 5,
+          "mark": 2,
+          "reach": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Tail Crush",
+          "attack": 9,
+          "kind": "Attack"
+        },
+        {
+          "name": "Drowning Coil",
+          "attack": 11,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Silt Shroud",
+          "shield": 6,
+          "power": 2
+        },
+        {
+          "name": "Undertow",
+          "attack": 6,
+          "pierce": true,
+          "reach": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 2,
+      "catchable": true,
+      "idleCoverage": 0.54296875,
+      "archetype": "beast",
+      "weakness": "storm",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Tail Crush",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Silt Shroud",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Drowning Coil",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Mire Spit",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Undertow",
+          "next": "follow"
+        }
+      ]
+    },
+    {
+      "id": "wickerHind",
+      "name": "Wicker Hind",
+      "role": "Grove keeper",
+      "hp": 37,
+      "size": 1.12,
+      "plan": "Lashes with antlers and uses wicker to mend the wounded.",
+      "deck": [
+        {
+          "name": "Antler Rake",
+          "attack": 7,
+          "shield": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Hallow Spark",
+          "attack": 7,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Hoof Stamp",
+          "attack": 11,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Wicker Mend",
+          "heal": 6,
+          "spell": true,
+          "cool": 2
+        },
+        {
+          "name": "Briar Leap",
+          "attack": 8,
+          "reach": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 0.9,
+        "mark": 0.9,
+        "charge": 0.9,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 2,
+      "catchable": true,
+      "idleCoverage": 0.58984375,
+      "archetype": "beast",
+      "weakness": "storm",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Antler Rake",
+          "next": "press",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Hoof Stamp",
+          "next": "weave",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "weave",
+          "move": "Hallow Spark",
+          "next": "open",
+          "when": "heroGuard",
+          "branch": "press"
+        },
+        {
+          "id": "mend",
+          "move": "Wicker Mend",
+          "next": "press"
+        }
+      ]
+    },
+    {
+      "id": "blackrushStork",
+      "name": "Blackrush Stork",
+      "role": "Diver",
+      "hp": 34,
+      "size": 1.12,
+      "plan": "Strikes from a distance, then dives through your guard.",
+      "deck": [
+        {
+          "name": "Beak Jab",
+          "attack": 6,
+          "pierce": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Spear Dive",
+          "attack": 10,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Blackrush Skewer",
+          "attack": 8,
+          "pierce": true,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Wade Guard",
+          "shield": 6
+        },
+        {
+          "name": "Raking Talon",
+          "attack": 5,
+          "mark": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.54,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 2,
+      "catchable": true,
+      "idleCoverage": 0.5390625,
+      "archetype": "beast",
+      "weakness": "storm",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Raking Talon",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Beak Jab",
+          "next": "burst"
+        },
+        {
+          "id": "burst",
+          "move": "Spear Dive",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "guard"
+        },
+        {
+          "id": "pierce",
+          "move": "Beak Jab",
+          "next": "open"
+        },
+        {
+          "id": "guard",
+          "move": "Wade Guard",
+          "next": "combo"
+        }
+      ]
+    },
+    {
+      "id": "pearlbackSnail",
+      "row": "front",
+      "name": "Pearlback Snail",
+      "role": "Shell guard",
+      "hp": 41,
+      "size": 1.12,
+      "plan": "Layers Block over its shell and shelters an ally behind a nacre wall.",
+      "deck": [
+        {
+          "name": "Slime Bash",
+          "attack": 6,
+          "mark": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Shell Slam",
+          "attack": 10,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Pearl Guard",
+          "attack": 5,
+          "shield": 6,
+          "kind": "Attack"
+        },
+        {
+          "name": "Nacre Wall",
+          "shield": 8,
+          "ally": true,
+          "cool": 2
+        },
+        {
+          "name": "Spiral Rush",
+          "attack": 8,
+          "reach": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.43,
+        "pierce": 0.9,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 2,
+      "catchable": true,
+      "idleCoverage": 0.61328125,
+      "archetype": "armored",
+      "weakness": "storm",
+      "weaknessPercent": 25,
+      "bleedLimit": 9,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 1,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Slime Bash",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Slime Bash",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Shell Slam",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Nacre Wall",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Pearl Guard",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "alderMaskHarvester",
+      "row": "front",
+      "name": "Alder Mask Harvester",
+      "role": "Reaper",
+      "hp": 55,
+      "size": 1.12,
+      "plan": "Reaches around a guard with a scythe and marks victims for the harvest.",
+      "deck": [
+        {
+          "name": "Scythe Cut",
+          "attack": 9,
+          "pierce": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Reaping Sweep",
+          "attack": 11,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Harvest Arc",
+          "attack": 8,
+          "mark": 3,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Soul Reap",
+          "attack": 14,
+          "spell": true,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Alder Veil",
+          "shield": 8,
+          "power": 3
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 2,
+      "catchable": false,
+      "idleCoverage": 0.51953125,
+      "weakness": "arcane",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Scythe Cut",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Alder Veil",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Soul Reap",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Harvest Arc",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
+    },
+    {
+      "id": "woundwoodTusker",
+      "row": "front",
+      "name": "Woundwood Tusker",
+      "role": "Stampeder",
+      "hp": 44,
+      "size": 0.99,
+      "plan": "Charges behind a wall of bark and follows a marked strike with a rampage.",
+      "deck": [
+        {
+          "name": "Wound Gore",
+          "attack": 7,
+          "mark": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Timber Charge",
+          "attack": 11,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Root Plow",
+          "attack": 7,
+          "shield": 4,
+          "kind": "Attack"
+        },
+        {
+          "name": "Bark Hide",
+          "shield": 8,
+          "power": 2,
+          "cool": 2
+        },
+        {
+          "name": "Woundwood Rampage",
+          "attack": 13,
+          "cool": 2,
+          "kind": "Smash"
+        }
+      ],
+      "personality": {
+        "shield": 1.28,
+        "pierce": 0.9,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 3,
+      "catchable": true,
+      "idleCoverage": 0.77734375,
+      "archetype": "beast",
+      "weakness": "storm",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Wound Gore",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Bark Hide",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Woundwood Rampage",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Root Plow",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
+    },
+    {
+      "id": "mireProcessional",
+      "row": "rear",
+      "name": "The Mire Processional",
+      "role": "Pallbearers",
+      "hp": 59,
+      "size": 0.95,
+      "plan": "Covers its procession in mist and builds power for a final requiem.",
+      "deck": [
+        {
+          "name": "Pall Lash",
+          "attack": 10,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Bog Candle",
+          "attack": 8,
+          "mark": 3,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Grave Murk",
+          "shield": 8,
+          "power": 4,
+          "spell": true
+        },
+        {
+          "name": "Wake Veil",
+          "shield": 11,
+          "ally": true
+        },
+        {
+          "name": "Final Requiem",
+          "attack": 15,
+          "spell": true,
+          "cool": 2,
+          "kind": "Smash"
+        }
+      ],
+      "personality": {
+        "shield": 1.43,
+        "pierce": 0.9,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.21
+      },
+      "outdoorOnly": true,
+      "minLevel": 3,
+      "catchable": false,
+      "idleCoverage": 0.80859375,
+      "weakness": "arcane",
+      "weaknessPercent": 25,
+      "bleedLimit": 8,
+      "fearLimit": 8,
+      "bleedResist": 1,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Pall Lash",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Grave Murk",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Final Requiem",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Wake Veil",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Grave Murk",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "courtSurgeon",
+      "row": "rear",
+      "name": "Court Surgeon",
+      "role": "Chirurgeon",
+      "hp": 43,
+      "size": 0.92,
+      "plan": "Stitches wounded allies and opens your guard with a scalpel.",
+      "deck": [
+        {
+          "name": "Scalpel",
+          "attack": 7,
+          "pierce": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Sedate",
+          "attack": 6,
+          "mark": 3,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Stitch",
+          "heal": 8,
+          "ally": true,
+          "cool": 2
+        },
+        {
+          "name": "Bone Saw",
+          "attack": 11,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Surgical Screen",
+          "attack": 7,
+          "shield": 4,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.19,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": false,
+      "idleCoverage": 0.703125,
+      "weakness": "piercing",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Surgical Screen",
+          "next": "press",
+          "when": "allyHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Bone Saw",
+          "next": "weave",
+          "when": "heroBlock",
+          "branch": "punish"
+        },
+        {
+          "id": "weave",
+          "move": "Scalpel",
+          "next": "open"
+        },
+        {
+          "id": "mend",
+          "move": "Stitch",
+          "next": "press"
+        },
+        {
+          "id": "punish",
+          "move": "Scalpel",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "stitchedHound",
+      "name": "Stitched Hound",
+      "role": "Ravager",
+      "hp": 33,
+      "size": 0.79,
+      "plan": "Claws at weak points and rushes after a powered howl.",
+      "deck": [
+        {
+          "name": "Maul",
+          "attack": 8,
+          "kind": "Attack"
+        },
+        {
+          "name": "Rend",
+          "attack": 5,
+          "pierce": true,
+          "mark": 1,
+          "kind": "Attack"
+        },
+        {
+          "name": "Pursuit",
+          "attack": 10,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Sewn Hide",
+          "shield": 5,
+          "power": 2
+        },
+        {
+          "name": "Snarl",
+          "attack": 4,
+          "mark": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.4,
+        "charge": 1.28,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": true,
+      "idleCoverage": 0.671875,
+      "archetype": "beast",
+      "weakness": "fire",
+      "weaknessPercent": 25,
+      "bleedLimit": 5,
+      "fearLimit": 4,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Maul",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Sewn Hide",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Pursuit",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Rend",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        },
+        {
+          "id": "punish",
+          "move": "Rend",
+          "next": "follow"
+        }
+      ]
+    },
+    {
+      "id": "courtMarionette",
+      "row": "rear",
+      "name": "Court Marionette",
+      "role": "Puppeteer",
+      "hp": 41,
+      "size": 0.68,
+      "plan": "Fires darts from the rear and binds a target for its partner.",
+      "deck": [
+        {
+          "name": "Dart",
+          "attack": 9,
+          "reach": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Blowdart",
+          "attack": 6,
+          "pierce": true,
+          "reach": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Silken Strings",
+          "attack": 5,
+          "mark": 3,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Curtain Call",
+          "shield": 8,
+          "ally": true
+        },
+        {
+          "name": "Wire Snare",
+          "attack": 11,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.19,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": false,
+      "idleCoverage": 0.78125,
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 5,
+      "fearLimit": 4,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Dart",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Silken Strings",
+          "next": "heavy",
+          "when": "heroBlock",
+          "branch": "punish"
+        },
+        {
+          "id": "heavy",
+          "move": "Wire Snare",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "ward"
+        },
+        {
+          "id": "ward",
+          "move": "Curtain Call",
+          "next": "open"
+        },
+        {
+          "id": "punish",
+          "move": "Blowdart",
+          "next": "ward"
+        }
+      ]
+    },
+    {
+      "id": "livingArmor",
+      "row": "front",
+      "name": "Living Armour",
+      "role": "Bulwark",
+      "hp": 56,
+      "size": 0.9,
+      "plan": "Alternates blocks and crushing blows. Its frost attack reaches the back line.",
+      "deck": [
+        {
+          "name": "Slam",
+          "attack": 10,
+          "shield": 4,
+          "kind": "Attack"
+        },
+        {
+          "name": "Fortify",
+          "shield": 11,
+          "power": 2,
+          "cool": 2
+        },
+        {
+          "name": "Crush",
+          "attack": 14,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Rime Crush",
+          "attack": 9,
+          "mark": 2,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Gauntlet",
+          "attack": 9,
+          "pierce": true,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.28,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 2,
+      "catchable": false,
+      "idleCoverage": 0.71484375,
+      "archetype": "armored",
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 9,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 1,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Slam",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Fortify",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Crush",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Rime Crush",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
+    },
+    {
+      "id": "courtDuelist",
+      "row": "front",
+      "name": "Duelist of the Court",
+      "role": "Fencer",
+      "hp": 57,
+      "size": 1.08,
+      "plan": "Sets up a lunge behind a parry. The point of the rapier ignores Block.",
+      "deck": [
+        {
+          "name": "En Garde",
+          "shield": 7,
+          "power": 4,
+          "cool": 2
+        },
+        {
+          "name": "Flurry",
+          "attack": 11,
+          "kind": "Attack"
+        },
+        {
+          "name": "Lunge",
+          "attack": 14,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Riposte",
+          "attack": 8,
+          "shield": 6,
+          "kind": "Attack"
+        },
+        {
+          "name": "Binding Riposte",
+          "attack": 8,
+          "pierce": true,
+          "mark": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.28,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 3,
+      "catchable": false,
+      "idleCoverage": 0.7109375,
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Flurry",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "En Garde",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Lunge",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Binding Riposte",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
+    },
+    {
+      "id": "stitchedKing",
+      "row": "rear",
+      "name": "The Stitched King",
+      "role": "Usurper",
+      "hp": 66,
+      "size": 1.12,
+      "plan": "Guards his court while grasping hands mark the next victim.",
+      "deck": [
+        {
+          "name": "Scepter Blow",
+          "attack": 12,
+          "shield": 4,
+          "kind": "Smash"
+        },
+        {
+          "name": "Grasping Hands",
+          "attack": 8,
+          "mark": 4,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Courtly Decree",
+          "shield": 12,
+          "ally": true
+        },
+        {
+          "name": "Thousand Hands",
+          "attack": 15,
+          "spell": true,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Royal Stitch",
+          "heal": 8,
+          "spell": true,
+          "cool": 2
+        }
+      ],
+      "personality": {
+        "shield": 1.43,
+        "pierce": 0.9,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.42
+      },
+      "outdoorOnly": true,
+      "minLevel": 4,
+      "catchable": false,
+      "idleCoverage": 0.6328125,
+      "weakness": "fire",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Grasping Hands",
+          "next": "press",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Thousand Hands",
+          "next": "weave",
+          "when": "heroBlock",
+          "branch": "punish"
+        },
+        {
+          "id": "weave",
+          "move": "Scepter Blow",
+          "next": "open"
+        },
+        {
+          "id": "mend",
+          "move": "Royal Stitch",
+          "next": "press"
+        },
+        {
+          "id": "punish",
+          "move": "Scepter Blow",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "mirrorScribe",
+      "row": "rear",
+      "name": "Mirror Scribe",
+      "role": "Hexer",
+      "hp": 47,
+      "size": 0.88,
+      "plan": "Writes a mark in silver before a volley of piercing glass.",
+      "deck": [
+        {
+          "name": "Silver Script",
+          "attack": 6,
+          "mark": 4,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Shard Volley",
+          "attack": 9,
+          "pierce": true,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Polished Ward",
+          "shield": 9,
+          "ally": true
+        },
+        {
+          "name": "Quicksilver",
+          "attack": 9,
+          "shield": 3,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Broken Seal",
+          "attack": 13,
+          "spell": true,
+          "cool": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.43,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 2,
+      "catchable": false,
+      "idleCoverage": 0.734375,
+      "archetype": "mage:arcane",
+      "weakness": "piercing",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Quicksilver",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Silver Script",
+          "next": "heavy",
+          "when": "heroBlock",
+          "branch": "punish"
+        },
+        {
+          "id": "heavy",
+          "move": "Broken Seal",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "ward"
+        },
+        {
+          "id": "ward",
+          "move": "Polished Ward",
+          "next": "open"
+        },
+        {
+          "id": "punish",
+          "move": "Shard Volley",
+          "next": "ward"
+        }
+      ]
+    },
+    {
+      "id": "stitchCrab",
+      "row": "front",
+      "name": "Stitch Crab",
+      "role": "Shell guard",
+      "hp": 34,
+      "size": 0.89,
+      "plan": "Folds into its shell between quick, piercing shears.",
+      "deck": [
+        {
+          "name": "Shell Fold",
+          "shield": 8,
+          "cool": 2
+        },
+        {
+          "name": "Seam Shears",
+          "attack": 6,
+          "pierce": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Scuttle Rush",
+          "attack": 10,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Crimp",
+          "attack": 6,
+          "shield": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Unravel",
+          "attack": 5,
+          "mark": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.28,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": true,
+      "idleCoverage": 0.59375,
+      "archetype": "armored",
+      "weakness": "frost",
+      "weaknessPercent": 25,
+      "bleedLimit": 9,
+      "fearLimit": 4,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 1,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Crimp",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Unravel",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "pierce"
+        },
+        {
+          "id": "burst",
+          "move": "Scuttle Rush",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "guard"
+        },
+        {
+          "id": "pierce",
+          "move": "Seam Shears",
+          "next": "open"
+        },
+        {
+          "id": "guard",
+          "move": "Shell Fold",
+          "next": "combo"
+        }
+      ]
+    },
+    {
+      "id": "marrowOrganist",
+      "row": "rear",
+      "resistance": "storm",
+      "resistancePercent": 65,
+      "name": "The Marrow Organist",
+      "role": "Dirge singer",
+      "hp": 61,
+      "size": 1.12,
+      "plan": "A chilling prelude marks you. A quiet refrain heals a wounded ally.",
+      "deck": [
+        {
+          "name": "Bone Prelude",
+          "attack": 8,
+          "mark": 4,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Ivory Keys",
+          "attack": 11,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Funeral Chord",
+          "attack": 16,
+          "spell": true,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Quiet Refrain",
+          "heal": 8,
+          "spell": true,
+          "cool": 2
+        },
+        {
+          "name": "Organ Pipes",
+          "attack": 8,
+          "shield": 6,
+          "spell": true,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 0.9,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 4,
+      "catchable": false,
+      "idleCoverage": 0.6875,
+      "archetype": "mage:storm",
+      "weakness": "arcane",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Ivory Keys",
+          "next": "press",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Funeral Chord",
+          "next": "weave",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "weave",
+          "move": "Bone Prelude",
+          "next": "open",
+          "when": "heroGuard",
+          "branch": "press"
+        },
+        {
+          "id": "mend",
+          "move": "Quiet Refrain",
+          "next": "press"
+        }
+      ]
+    },
+    {
+      "id": "quarryRam",
+      "row": "front",
+      "name": "Quarry Ram",
+      "role": "Rockbreaker",
+      "hp": 37,
+      "size": 0.97,
+      "plan": "Plants its hooves for a stronger charge across the lane.",
+      "deck": [
+        {
+          "name": "Headbutt",
+          "attack": 8,
+          "kind": "Attack"
+        },
+        {
+          "name": "Quarry Charge",
+          "attack": 11,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Stony Stand",
+          "shield": 6,
+          "power": 2
+        },
+        {
+          "name": "Hoof Scrape",
+          "attack": 5,
+          "shield": 4,
+          "kind": "Attack"
+        },
+        {
+          "name": "Shale Horn",
+          "attack": 6,
+          "pierce": true,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.28,
+        "pierce": 1.22,
+        "mark": 0.9,
+        "charge": 1.28,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": true,
+      "idleCoverage": 0.66796875,
+      "archetype": "beast",
+      "weakness": "storm",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Headbutt",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Stony Stand",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Quarry Charge",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Hoof Scrape",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
+    },
+    {
+      "id": "tollgateHookman",
+      "row": "front",
+      "name": "Tollgate Hookman",
+      "role": "Gate guard",
+      "hp": 48,
+      "size": 0.91,
+      "plan": "Hooks targets from behind the line while shielding his partner.",
+      "deck": [
+        {
+          "name": "Toll Jab",
+          "attack": 10,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Hook Haul",
+          "attack": 7,
+          "mark": 2,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Gate Bar",
+          "shield": 9,
+          "ally": true
+        },
+        {
+          "name": "Pike Line",
+          "attack": 9,
+          "shield": 3,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Drawbridge",
+          "attack": 12,
+          "cool": 2,
+          "kind": "Smash"
+        }
+      ],
+      "personality": {
+        "shield": 1.43,
+        "pierce": 0.9,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": false,
+      "idleCoverage": 0.7109375,
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Toll Jab",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Hook Haul",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Drawbridge",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Gate Bar",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Pike Line",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "waxsealBailiff",
+      "row": "front",
+      "name": "Waxseal Bailiff",
+      "role": "Debt keeper",
+      "hp": 50,
+      "size": 0.97,
+      "plan": "Marks a debt, then calls it in with a crushing seal.",
+      "deck": [
+        {
+          "name": "Wax Brand",
+          "attack": 8,
+          "mark": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Writ of Debt",
+          "attack": 6,
+          "mark": 4,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Seal Press",
+          "attack": 14,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Ledger Guard",
+          "attack": 8,
+          "shield": 5,
+          "kind": "Attack"
+        },
+        {
+          "name": "Red Notice",
+          "attack": 8,
+          "pierce": true,
+          "reach": 3,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.4,
+        "charge": 0.9,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 2,
+      "catchable": false,
+      "idleCoverage": 0.66796875,
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Wax Brand",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Ledger Guard",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "burst"
+        },
+        {
+          "id": "burst",
+          "move": "Seal Press",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "guard"
+        },
+        {
+          "id": "pierce",
+          "move": "Red Notice",
+          "next": "open"
+        },
+        {
+          "id": "guard",
+          "move": "Ledger Guard",
+          "next": "combo"
+        }
+      ]
+    },
+    {
+      "id": "carrionHeadsman",
+      "row": "front",
+      "name": "Carrion Headsman",
+      "role": "Executioner",
+      "hp": 55,
+      "size": 1.03,
+      "plan": "Makes a rending cut through Block before dropping the axe.",
+      "deck": [
+        {
+          "name": "Cleave Stroke",
+          "attack": 11,
+          "kind": "Attack"
+        },
+        {
+          "name": "Rending Cut",
+          "attack": 8,
+          "pierce": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Execution Drop",
+          "attack": 15,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Hood Guard",
+          "shield": 7,
+          "power": 3
+        },
+        {
+          "name": "Meat Hook",
+          "attack": 7,
+          "mark": 2,
+          "reach": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 2,
+      "catchable": false,
+      "idleCoverage": 0.625,
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Cleave Stroke",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Hood Guard",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Execution Drop",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Meat Hook",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
+    },
+    {
+      "id": "knellcapSentinel",
+      "row": "front",
+      "name": "Knellcap Sentinel",
+      "role": "Sentry",
+      "hp": 54,
+      "size": 1.12,
+      "plan": "Holds the line for an ally. Its ringing cap throws power into the next hit.",
+      "deck": [
+        {
+          "name": "Knell Strike",
+          "attack": 10,
+          "kind": "Attack"
+        },
+        {
+          "name": "Bell Ring",
+          "attack": 13,
+          "spell": true,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Cap Guard",
+          "shield": 10,
+          "ally": true
+        },
+        {
+          "name": "Watch Cry",
+          "power": 4,
+          "shield": 5
+        },
+        {
+          "name": "Rim Bash",
+          "attack": 9,
+          "shield": 4,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.67,
+        "pierce": 0.9,
+        "mark": 0.9,
+        "charge": 1.28,
+        "finish": 1.21
+      },
+      "outdoorOnly": true,
+      "minLevel": 2,
+      "catchable": false,
+      "idleCoverage": 0.57421875,
+      "archetype": "armored",
+      "weakness": "storm",
+      "weaknessPercent": 25,
+      "bleedLimit": 9,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 1,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Knell Strike",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Watch Cry",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Bell Ring",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Cap Guard",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Rim Bash",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "pallidOathCamel",
+      "name": "Pallid Oath Camel",
+      "role": "Caravan beast",
+      "hp": 40,
+      "size": 1.12,
+      "plan": "Spits from afar and shares its reserve of healing water.",
+      "deck": [
+        {
+          "name": "Oath Kick",
+          "attack": 8,
+          "kind": "Attack"
+        },
+        {
+          "name": "Hallow Spit",
+          "attack": 6,
+          "mark": 2,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Pack Crush",
+          "attack": 10,
+          "shield": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Oath Water",
+          "heal": 7,
+          "ally": true,
+          "cool": 2
+        },
+        {
+          "name": "Pilgrim Burden",
+          "attack": 11,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.19,
+        "pierce": 0.9,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 2,
+      "catchable": true,
+      "idleCoverage": 0.52734375,
+      "archetype": "beast",
+      "weakness": "arcane",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Pack Crush",
+          "next": "press",
+          "when": "allyHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Pilgrim Burden",
+          "next": "weave",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "weave",
+          "move": "Oath Kick",
+          "next": "open",
+          "when": "heroGuard",
+          "branch": "press"
+        },
+        {
+          "id": "mend",
+          "move": "Oath Water",
+          "next": "press"
+        }
+      ]
+    },
+    {
+      "id": "inkveilNautilus",
+      "row": "rear",
+      "name": "Inkveil Nautilus",
+      "role": "Ink caster",
+      "hp": 36,
+      "size": 1.12,
+      "plan": "Hides behind its shell and sprays a marking cloud from a distance.",
+      "deck": [
+        {
+          "name": "Ink Jet",
+          "attack": 8,
+          "reach": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Veil Cloud",
+          "attack": 4,
+          "mark": 3,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Inkstorm",
+          "attack": 11,
+          "spell": true,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Shell Guard",
+          "shield": 7,
+          "power": 2
+        },
+        {
+          "name": "Needle Jet",
+          "attack": 6,
+          "pierce": true,
+          "reach": 3,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 2,
+      "catchable": true,
+      "idleCoverage": 0.60546875,
+      "archetype": "armored",
+      "weakness": "arcane",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Ink Jet",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Shell Guard",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Inkstorm",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Veil Cloud",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Needle Jet",
+          "next": "follow"
+        }
+      ]
+    },
+    {
+      "id": "mirrorFanAbbess",
+      "resistance": "storm",
+      "resistancePercent": 65,
+      "name": "Mirror-Fan Abbess",
+      "role": "Mirror dancer",
+      "hp": 56,
+      "size": 1.09,
+      "plan": "Covers an ally with her fan, then scatters piercing glass.",
+      "deck": [
+        {
+          "name": "Fan Slash",
+          "attack": 11,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Mirror Riposte",
+          "attack": 9,
+          "shield": 6,
+          "kind": "Attack"
+        },
+        {
+          "name": "Glass Glare",
+          "attack": 14,
+          "spell": true,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Warding Fan",
+          "shield": 10,
+          "ally": true
+        },
+        {
+          "name": "Shatter",
+          "attack": 9,
+          "pierce": true,
+          "spell": true,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.43,
+        "pierce": 1.22,
+        "mark": 0.9,
+        "charge": 0.9,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 3,
+      "catchable": false,
+      "idleCoverage": 0.70703125,
+      "archetype": "mage:storm",
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Mirror Riposte",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Mirror Riposte",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Glass Glare",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Warding Fan",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Mirror Riposte",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "saltChoirWalrus",
+      "name": "Salt Choir Walrus",
+      "role": "Choir beast",
+      "hp": 43,
+      "size": 1.12,
+      "plan": "Blocks with ice and calls up a stronger strike with its chorus.",
+      "deck": [
+        {
+          "name": "Salt Dirge",
+          "attack": 7,
+          "mark": 2,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Blubber Slam",
+          "attack": 12,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Choir Chorus",
+          "power": 3,
+          "shield": 5,
+          "spell": true
+        },
+        {
+          "name": "Frozen Bulwark",
+          "shield": 9,
+          "ally": true,
+          "cool": 2
+        },
+        {
+          "name": "Tusk Sweep",
+          "attack": 9,
+          "reach": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.43,
+        "pierce": 0.9,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.21
+      },
+      "outdoorOnly": true,
+      "minLevel": 3,
+      "catchable": true,
+      "idleCoverage": 0.48828125,
+      "archetype": "beast",
+      "weakness": "fire",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Tusk Sweep",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Choir Chorus",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Blubber Slam",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Frozen Bulwark",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Choir Chorus",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "rimewheelPenitent",
+      "row": "front",
+      "resistance": "frost",
+      "resistancePercent": 40,
+      "name": "Rimewheel Penitent",
+      "role": "Flagellant",
+      "hp": 57,
+      "size": 1,
+      "plan": "Winds up the wheel behind a frost guard. Expect a big hit at reach.",
+      "deck": [
+        {
+          "name": "Penance Lash",
+          "attack": 10,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Wheel Scourge",
+          "attack": 15,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Rime Offering",
+          "power": 5,
+          "shield": 4,
+          "spell": true
+        },
+        {
+          "name": "Frost Guard",
+          "attack": 8,
+          "shield": 6,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Chain Spike",
+          "attack": 8,
+          "pierce": true,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.28,
+        "pierce": 1.22,
+        "mark": 0.9,
+        "charge": 1.28,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 3,
+      "catchable": false,
+      "idleCoverage": 0.7734375,
+      "weakness": "fire",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Chain Spike",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Rime Offering",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Wheel Scourge",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Frost Guard",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
+    },
+    {
+      "id": "veiledJusticiar",
+      "row": "rear",
+      "resistance": "storm",
+      "resistancePercent": 65,
+      "name": "The Veiled Justiciar",
+      "role": "Magistrate",
+      "hp": 65,
+      "size": 0.98,
+      "plan": "Reads a sentence to mark you before a piercing judgement falls.",
+      "deck": [
+        {
+          "name": "Verdict Strike",
+          "attack": 11,
+          "shield": 4,
+          "kind": "Attack"
+        },
+        {
+          "name": "Gavel Fall",
+          "attack": 15,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Righteous Light",
+          "attack": 12,
+          "spell": true,
+          "kind": "Smash"
+        },
+        {
+          "name": "Sentence Read",
+          "attack": 8,
+          "mark": 4,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Final Judgement",
+          "attack": 11,
+          "pierce": true,
+          "spell": true,
+          "cool": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.54
+      },
+      "outdoorOnly": true,
+      "minLevel": 4,
+      "catchable": false,
+      "idleCoverage": 0.78515625,
+      "archetype": "mage:storm",
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Sentence Read",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Verdict Strike",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "burst"
+        },
+        {
+          "id": "burst",
+          "move": "Gavel Fall",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "guard"
+        },
+        {
+          "id": "pierce",
+          "move": "Final Judgement",
+          "next": "open"
+        },
+        {
+          "id": "guard",
+          "move": "Verdict Strike",
+          "next": "combo"
+        }
+      ]
+    },
+    {
+      "id": "sixleggedHearse",
+      "row": "front",
+      "resistance": "storm",
+      "resistancePercent": 65,
+      "name": "The Sixlegged Hearse",
+      "role": "Funeral cart",
+      "hp": 68,
+      "size": 1.12,
+      "plan": "Crashes through the front line behind a coffin lid and calls down last rites.",
+      "deck": [
+        {
+          "name": "Leg Stomp",
+          "attack": 12,
+          "kind": "Smash"
+        },
+        {
+          "name": "Hearse Charge",
+          "attack": 15,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Coffin Shield",
+          "attack": 9,
+          "shield": 7,
+          "kind": "Attack"
+        },
+        {
+          "name": "Grave Reek",
+          "attack": 7,
+          "mark": 4,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Last Rites",
+          "attack": 11,
+          "pierce": true,
+          "spell": true,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.54
+      },
+      "outdoorOnly": true,
+      "minLevel": 4,
+      "catchable": false,
+      "idleCoverage": 0.67578125,
+      "weakness": "arcane",
+      "weaknessPercent": 25,
+      "bleedLimit": 9,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 1,
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Coffin Shield",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Grave Reek",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "pierce"
+        },
+        {
+          "id": "burst",
+          "move": "Hearse Charge",
+          "next": "open"
+        },
+        {
+          "id": "pierce",
+          "move": "Last Rites",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "ashRevenant",
+      "row": "front",
+      "name": "Ash Revenant",
+      "role": "Revenant",
+      "hp": 50,
+      "size": 0.87,
+      "plan": "Reforms between attacks, then swings a blade of cinders through Block.",
+      "deck": [
+        {
+          "name": "Cinder Slash",
+          "attack": 9,
+          "pierce": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Reform",
+          "heal": 7,
+          "spell": true,
+          "cool": 2
+        },
+        {
+          "name": "Ashen Step",
+          "attack": 8,
+          "shield": 4,
+          "kind": "Attack"
+        },
+        {
+          "name": "Brand",
+          "attack": 7,
+          "mark": 2,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Furnace Edge",
+          "attack": 13,
+          "cool": 2,
+          "kind": "Smash"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 2,
+      "catchable": false,
+      "idleCoverage": 0.7421875,
+      "weakness": "arcane",
+      "weaknessPercent": 25,
+      "bleedLimit": 8,
+      "fearLimit": 6,
+      "bleedResist": 1,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Ashen Step",
+          "next": "press",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "press",
+          "move": "Furnace Edge",
+          "next": "weave",
+          "when": "selfHurt",
+          "branch": "mend"
+        },
+        {
+          "id": "weave",
+          "move": "Cinder Slash",
+          "next": "open",
+          "when": "heroGuard",
+          "branch": "press"
+        },
+        {
+          "id": "mend",
+          "move": "Reform",
+          "next": "press"
+        }
+      ]
+    },
+    {
+      "id": "emberStarvedPilgrim",
+      "name": "Ember-Starved Pilgrim",
+      "role": "Fanatic",
+      "hp": 43,
+      "size": 0.75,
+      "plan": "Marks you with a wail and gathers strength behind a prayer.",
+      "deck": [
+        {
+          "name": "Desperate Claw",
+          "attack": 10,
+          "kind": "Attack"
+        },
+        {
+          "name": "Wail",
+          "attack": 5,
+          "mark": 3,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Last Prayer",
+          "power": 4,
+          "shield": 4,
+          "cool": 2
+        },
+        {
+          "name": "Scrabble",
+          "attack": 7,
+          "pierce": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Hunger",
+          "attack": 12,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": false,
+      "idleCoverage": 0.703125,
+      "archetype": "mage:fire",
+      "weakness": "frost",
+      "weaknessPercent": 25,
+      "bleedLimit": 5,
+      "fearLimit": 4,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Desperate Claw",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Last Prayer",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Hunger",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Wail",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Scrabble",
+          "next": "follow"
+        }
+      ]
+    },
+    {
+      "id": "valkyrieShade",
+      "resistance": "storm",
+      "resistancePercent": 65,
+      "name": "Valkyrie Shade",
+      "role": "Sky lancer",
+      "hp": 52,
+      "size": 0.98,
+      "plan": "Fires a bleeding feather from the rear before diving with the lance.",
+      "deck": [
+        {
+          "name": "Spiral Lance",
+          "attack": 13,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Blood Feather",
+          "attack": 8,
+          "pierce": true,
+          "reach": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Wings Fold",
+          "attack": 8,
+          "shield": 4,
+          "kind": "Attack"
+        },
+        {
+          "name": "Dread Cry",
+          "attack": 6,
+          "mark": 3,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Ash Dive",
+          "attack": 11,
+          "reach": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 2,
+      "catchable": false,
+      "idleCoverage": 0.66015625,
+      "weakness": "arcane",
+      "weaknessPercent": 25,
+      "bleedLimit": 8,
+      "fearLimit": 6,
+      "bleedResist": 1,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Wings Fold",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Dread Cry",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "burst"
+        },
+        {
+          "id": "burst",
+          "move": "Spiral Lance",
+          "next": "open"
+        },
+        {
+          "id": "pierce",
+          "move": "Blood Feather",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "charredColossus",
+      "row": "front",
+      "resistance": "fire",
+      "resistancePercent": 40,
+      "name": "Charred Colossus",
+      "role": "Juggernaut",
+      "hp": 63,
+      "size": 1.12,
+      "plan": "Hardens into a wall of charcoal, then strikes through a marking ash cloud.",
+      "deck": [
+        {
+          "name": "Smash",
+          "attack": 16,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Ash Cloud",
+          "attack": 7,
+          "mark": 3,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Harden",
+          "shield": 11,
+          "power": 3,
+          "cool": 2
+        },
+        {
+          "name": "Coal Fist",
+          "attack": 10,
+          "shield": 4,
+          "kind": "Attack"
+        },
+        {
+          "name": "Boulder Toss",
+          "attack": 12,
+          "reach": 3,
+          "kind": "Smash"
+        }
+      ],
+      "personality": {
+        "shield": 1.28,
+        "pierce": 0.9,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.54
+      },
+      "outdoorOnly": true,
+      "minLevel": 3,
+      "catchable": false,
+      "idleCoverage": 0.56640625,
+      "archetype": "armored",
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 9,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 1,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Coal Fist",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Harden",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Smash",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Ash Cloud",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
+    },
+    {
+      "id": "wyrmLord",
+      "row": "front",
+      "resistance": "fire",
+      "resistancePercent": 40,
+      "name": "Wyrm Lord",
+      "role": "High lancer",
+      "hp": 66,
+      "size": 1.05,
+      "plan": "Charges behind a great shield and sweeps the lane with its halberd.",
+      "deck": [
+        {
+          "name": "Consecration",
+          "power": 6,
+          "shield": 4,
+          "spell": true,
+          "cool": 2
+        },
+        {
+          "name": "Halberd Reign",
+          "attack": 16,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Tail Sweep",
+          "attack": 12,
+          "reach": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Golden Bulwark",
+          "shield": 12,
+          "ally": true
+        },
+        {
+          "name": "Wyrm Fang",
+          "attack": 10,
+          "pierce": true,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.43,
+        "pierce": 1.22,
+        "mark": 0.9,
+        "charge": 1.28,
+        "finish": 1.42
+      },
+      "outdoorOnly": true,
+      "minLevel": 4,
+      "catchable": false,
+      "idleCoverage": 0.73046875,
+      "archetype": "armored",
+      "weakness": "frost",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Consecration",
+          "next": "reign",
+          "when": "allyHurt",
+          "branch": "bulwark"
+        },
+        {
+          "id": "reign",
+          "move": "Halberd Reign",
+          "next": "sweep",
+          "when": "heroCounter",
+          "branch": "fang"
+        },
+        {
+          "id": "sweep",
+          "move": "Tail Sweep",
+          "next": "bulwark",
+          "when": "heroAttack",
+          "branch": "bulwark"
+        },
+        {
+          "id": "bulwark",
+          "move": "Golden Bulwark",
+          "next": "open",
+          "when": "heroGuard",
+          "branch": "reign"
+        },
+        {
+          "id": "fang",
+          "move": "Wyrm Fang",
+          "next": "bulwark"
+        }
+      ]
+    },
+    {
+      "id": "blightedValkyrie",
+      "resistance": "storm",
+      "resistancePercent": 65,
+      "name": "The Blighted Valkyrie",
+      "role": "Winged reaper",
+      "hp": 61,
+      "size": 1.12,
+      "plan": "Dives at marked targets, mixing long thrusts with piercing strikes.",
+      "deck": [
+        {
+          "name": "Spiral Thrust",
+          "attack": 15,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Whirlwind",
+          "attack": 11,
+          "shield": 3,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Rot Wings",
+          "shield": 8,
+          "power": 4
+        },
+        {
+          "name": "Scarlet Dance",
+          "attack": 11,
+          "pierce": true,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Falling Plume",
+          "attack": 8,
+          "mark": 3,
+          "reach": 3,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.28,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 4,
+      "catchable": false,
+      "idleCoverage": 0.60546875,
+      "weakness": "arcane",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Whirlwind",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Rot Wings",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Spiral Thrust",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Falling Plume",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
+    },
+    {
+      "id": "cinderMantis",
+      "name": "Cinder Mantis",
+      "role": "Ambusher",
+      "hp": 36,
+      "size": 0.94,
+      "plan": "Folds its blades to guard, then pounces from the back line.",
+      "deck": [
+        {
+          "name": "Scythe Pair",
+          "attack": 7,
+          "pierce": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Ember Pounce",
+          "attack": 11,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Folded Blades",
+          "shield": 6,
+          "power": 2
+        },
+        {
+          "name": "Cinder Flick",
+          "attack": 6,
+          "mark": 2,
+          "reach": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Rake",
+          "attack": 8,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 2,
+      "catchable": true,
+      "idleCoverage": 0.6875,
+      "archetype": "beast",
+      "weakness": "frost",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Rake",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Folded Blades",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Ember Pounce",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Cinder Flick",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Scythe Pair",
+          "next": "follow"
+        }
+      ]
+    },
+    {
+      "id": "furnaceSaint",
+      "row": "rear",
+      "resistance": "fire",
+      "resistancePercent": 40,
+      "name": "The Furnace Saint",
+      "role": "Flame keeper",
+      "hp": 65,
+      "size": 1.12,
+      "plan": "Banks heat under a shield of ash before opening the furnace.",
+      "deck": [
+        {
+          "name": "Open Furnace",
+          "attack": 16,
+          "spell": true,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Censer Sweep",
+          "attack": 12,
+          "reach": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Cooling Ash",
+          "shield": 11,
+          "power": 2,
+          "cool": 2
+        },
+        {
+          "name": "Incense",
+          "attack": 8,
+          "mark": 3,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Coal Halo",
+          "attack": 10,
+          "pierce": true,
+          "spell": true,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.54
+      },
+      "outdoorOnly": true,
+      "minLevel": 4,
+      "catchable": false,
+      "idleCoverage": 0.65234375,
+      "archetype": "mage:fire",
+      "weakness": "frost",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Incense",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Cooling Ash",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Open Furnace",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Coal Halo",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
+    },
+    {
+      "id": "hollowAstronomer",
+      "row": "rear",
+      "resistance": "storm",
+      "resistancePercent": 65,
+      "name": "The Hollow Astronomer",
+      "role": "Stargazer",
+      "hp": 60,
+      "size": 1.12,
+      "plan": "Marks a target on a star chart. Orbital shards cut through Block.",
+      "deck": [
+        {
+          "name": "Star Chart",
+          "attack": 7,
+          "mark": 4,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Orbital Shards",
+          "attack": 10,
+          "pierce": true,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Total Eclipse",
+          "attack": 16,
+          "spell": true,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Falling Heavens",
+          "attack": 12,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Night Mantle",
+          "shield": 8,
+          "power": 4
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.54
+      },
+      "outdoorOnly": true,
+      "minLevel": 4,
+      "catchable": false,
+      "idleCoverage": 0.6796875,
+      "archetype": "mage:storm",
+      "weakness": "arcane",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Falling Heavens",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Night Mantle",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Total Eclipse",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Star Chart",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
+    },
+    {
+      "id": "kilnshellTortoise",
+      "name": "Kilnshell Tortoise",
+      "role": "Kiln guard",
+      "hp": 40,
+      "size": 0.92,
+      "plan": "Withdraws to charge up, then breathes flame over the front line.",
+      "deck": [
+        {
+          "name": "Shell Bash",
+          "attack": 8,
+          "shield": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Kiln Breath",
+          "attack": 10,
+          "spell": true,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Shell Tuck",
+          "shield": 7,
+          "power": 2
+        },
+        {
+          "name": "Kiln Plate",
+          "shield": 8,
+          "ally": true
+        },
+        {
+          "name": "Scald",
+          "attack": 6,
+          "pierce": true,
+          "spell": true,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.67,
+        "pierce": 1.22,
+        "mark": 0.9,
+        "charge": 1.28,
+        "finish": 1
+      },
+      "outdoorOnly": true,
+      "minLevel": 2,
+      "catchable": true,
+      "idleCoverage": 0.69921875,
+      "archetype": "armored",
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 9,
+      "fearLimit": 6,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 1,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Shell Bash",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Shell Tuck",
+          "next": "heavy",
+          "when": "heroBlock",
+          "branch": "punish"
+        },
+        {
+          "id": "heavy",
+          "move": "Kiln Breath",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "ward"
+        },
+        {
+          "id": "ward",
+          "move": "Kiln Plate",
+          "next": "open"
+        },
+        {
+          "id": "punish",
+          "move": "Scald",
+          "next": "ward"
+        }
+      ]
+    },
+    {
+      "id": "slagtongImp",
+      "row": "rear",
+      "name": "Slagtong Imp",
+      "role": "Firebrand",
+      "hp": 40,
+      "size": 0.8,
+      "plan": "Brands its prey from range and slips a hot coal past Block.",
+      "deck": [
+        {
+          "name": "Slag Spit",
+          "attack": 8,
+          "reach": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Tongue Brand",
+          "attack": 7,
+          "mark": 2,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Cinder Cackle",
+          "power": 4,
+          "shield": 3
+        },
+        {
+          "name": "Hot Coal",
+          "attack": 6,
+          "pierce": true,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Kiln Spark",
+          "attack": 11,
+          "spell": true,
+          "cool": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": false,
+      "idleCoverage": 0.66015625,
+      "archetype": "mage:fire",
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 5,
+      "fearLimit": 4,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Slag Spit",
+          "next": "charge",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "charge",
+          "move": "Cinder Cackle",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Kiln Spark",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Tongue Brand",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Hot Coal",
+          "next": "follow"
+        }
+      ]
+    },
+    {
+      "id": "sootwingBat",
+      "name": "Sootwing Bat",
+      "role": "Night flier",
+      "hp": 28,
+      "size": 0.93,
+      "plan": "Drifts out of reach behind a soot screen, then attacks from above.",
+      "deck": [
+        {
+          "name": "Soot Flurry",
+          "attack": 7,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Ash Wing Beat",
+          "attack": 5,
+          "mark": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Soot Screen",
+          "shield": 6
+        },
+        {
+          "name": "Fang",
+          "attack": 5,
+          "pierce": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Night Dive",
+          "attack": 9,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 1,
+      "catchable": true,
+      "idleCoverage": 0.5703125,
+      "archetype": "beast",
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 5,
+      "fearLimit": 4,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Ash Wing Beat",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Soot Flurry",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "pierce"
+        },
+        {
+          "id": "burst",
+          "move": "Night Dive",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "guard"
+        },
+        {
+          "id": "pierce",
+          "move": "Fang",
+          "next": "open"
+        },
+        {
+          "id": "guard",
+          "move": "Soot Screen",
+          "next": "combo"
+        }
+      ]
+    },
+    {
+      "id": "brassThroatIbex",
+      "name": "Brass-Throat Ibex",
+      "role": "Storm caller",
+      "hp": 41,
+      "size": 1.08,
+      "plan": "Marks a target with a brass call and answers with thunder.",
+      "deck": [
+        {
+          "name": "Horn Ram",
+          "attack": 9,
+          "kind": "Attack"
+        },
+        {
+          "name": "Brass Call",
+          "attack": 6,
+          "mark": 3,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Thunder Leap",
+          "attack": 11,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Storm Peal",
+          "attack": 12,
+          "spell": true,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Charged Horn",
+          "attack": 7,
+          "shield": 4,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 0.9,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 3,
+      "catchable": true,
+      "idleCoverage": 0.7109375,
+      "archetype": "beast",
+      "weakness": "frost",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Horn Ram",
+          "next": "combo",
+          "when": "heroCounter",
+          "branch": "pierce"
+        },
+        {
+          "id": "combo",
+          "move": "Brass Call",
+          "next": "burst",
+          "when": "heroGuard",
+          "branch": "burst"
+        },
+        {
+          "id": "burst",
+          "move": "Storm Peal",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "guard"
+        },
+        {
+          "id": "pierce",
+          "move": "Brass Call",
+          "next": "open"
+        },
+        {
+          "id": "guard",
+          "move": "Charged Horn",
+          "next": "combo"
+        }
+      ]
+    },
+    {
+      "id": "kilnbackTerrapin",
+      "row": "rear",
+      "name": "Kilnback Terrapin",
+      "role": "Siege beast",
+      "hp": 44,
+      "size": 1.12,
+      "plan": "Blocks for its ally and lobs embers over the front line.",
+      "deck": [
+        {
+          "name": "Shell Ram",
+          "attack": 10,
+          "shield": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Siege Lob",
+          "attack": 10,
+          "reach": 3,
+          "kind": "Smash"
+        },
+        {
+          "name": "Ember Volley",
+          "attack": 12,
+          "spell": true,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Siege Plate",
+          "shield": 9,
+          "power": 2,
+          "cool": 2
+        },
+        {
+          "name": "Bunker Guard",
+          "shield": 8,
+          "ally": true
+        }
+      ],
+      "personality": {
+        "shield": 1.67,
+        "pierce": 0.9,
+        "mark": 0.9,
+        "charge": 1.28,
+        "finish": 1.21
+      },
+      "outdoorOnly": true,
+      "minLevel": 3,
+      "catchable": true,
+      "idleCoverage": 0.6015625,
+      "archetype": "armored",
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 9,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 1,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Shell Ram",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Siege Plate",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "punish"
+        },
+        {
+          "id": "heavy",
+          "move": "Ember Volley",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "ward"
+        },
+        {
+          "id": "ward",
+          "move": "Bunker Guard",
+          "next": "open"
+        },
+        {
+          "id": "punish",
+          "move": "Siege Lob",
+          "next": "ward"
+        }
+      ]
+    },
+    {
+      "id": "slagwingHeron",
+      "name": "Slagwing Heron",
+      "role": "Flame diver",
+      "hp": 38,
+      "size": 1.12,
+      "plan": "Dives from range and jabs through Block with a molten beak.",
+      "deck": [
+        {
+          "name": "Slag Jab",
+          "attack": 7,
+          "pierce": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Ember Dive",
+          "attack": 11,
+          "reach": 2,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Molten Beak",
+          "attack": 9,
+          "pierce": true,
+          "spell": true,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Heron Ward",
+          "shield": 6,
+          "power": 2
+        },
+        {
+          "name": "Scoria Wind",
+          "attack": 6,
+          "mark": 2,
+          "spell": true,
+          "kind": "Attack"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.54,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.12
+      },
+      "outdoorOnly": true,
+      "minLevel": 3,
+      "catchable": true,
+      "idleCoverage": 0.58203125,
+      "archetype": "beast",
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Slag Jab",
+          "next": "charge"
+        },
+        {
+          "id": "charge",
+          "move": "Heron Ward",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Ember Dive",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Scoria Wind",
+          "next": "open",
+          "when": "heroCounter",
+          "branch": "punish"
+        },
+        {
+          "id": "punish",
+          "move": "Slag Jab",
+          "next": "follow"
+        }
+      ]
+    },
+    {
+      "id": "ashSilkWeaver",
+      "row": "rear",
+      "name": "Ash-Silk Weaver",
+      "role": "Web spinner",
+      "hp": 39,
+      "size": 1.12,
+      "plan": "Binds a target in silk and follows with piercing venom.",
+      "deck": [
+        {
+          "name": "Venom Fang",
+          "attack": 7,
+          "pierce": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Silk Snare",
+          "attack": 5,
+          "mark": 3,
+          "reach": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Cocoon Crush",
+          "attack": 10,
+          "shield": 3,
+          "kind": "Attack"
+        },
+        {
+          "name": "Ash Silk Volley",
+          "attack": 12,
+          "reach": 3,
+          "cool": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Thread Guard",
+          "shield": 7,
+          "ally": true
+        }
+      ],
+      "personality": {
+        "shield": 1.43,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 0.9,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 3,
+      "catchable": true,
+      "idleCoverage": 0.46484375,
+      "archetype": "beast",
+      "weakness": "fire",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Cocoon Crush",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Silk Snare",
+          "next": "heavy",
+          "when": "heroBlock",
+          "branch": "punish"
+        },
+        {
+          "id": "heavy",
+          "move": "Ash Silk Volley",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "ward"
+        },
+        {
+          "id": "ward",
+          "move": "Thread Guard",
+          "next": "open"
+        },
+        {
+          "id": "punish",
+          "move": "Venom Fang",
+          "next": "ward"
+        }
+      ]
+    },
+    {
+      "id": "ferrumVotary",
+      "row": "rear",
+      "resistance": "storm",
+      "resistancePercent": 65,
+      "name": "Ferrum Votary",
+      "role": "Iron priest",
+      "hp": 58,
+      "size": 1.12,
+      "plan": "Protects an ally with iron and gathers power for a lightning strike.",
+      "deck": [
+        {
+          "name": "Iron Censure",
+          "attack": 10,
+          "shield": 4,
+          "kind": "Attack"
+        },
+        {
+          "name": "Voltaic Prayer",
+          "attack": 11,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Anvil Brand",
+          "attack": 14,
+          "mark": 1,
+          "cool": 2,
+          "kind": "Smash"
+        },
+        {
+          "name": "Iron Litany",
+          "shield": 11,
+          "ally": true
+        },
+        {
+          "name": "Thunder Oath",
+          "power": 5,
+          "shield": 4,
+          "spell": true
+        }
+      ],
+      "personality": {
+        "shield": 1.67,
+        "pierce": 0.9,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.21
+      },
+      "outdoorOnly": true,
+      "minLevel": 3,
+      "catchable": false,
+      "idleCoverage": 0.515625,
+      "archetype": "mage:storm",
+      "weakness": "frost",
+      "weaknessPercent": 25,
+      "bleedLimit": 9,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 1,
+      "fearResist": 0,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Iron Censure",
+          "next": "setup",
+          "when": "allyHurt",
+          "branch": "ward"
+        },
+        {
+          "id": "setup",
+          "move": "Thunder Oath",
+          "next": "heavy",
+          "when": "heroGuard",
+          "branch": "heavy"
+        },
+        {
+          "id": "heavy",
+          "move": "Anvil Brand",
+          "next": "ward",
+          "when": "heroAttack",
+          "branch": "brace"
+        },
+        {
+          "id": "ward",
+          "move": "Iron Litany",
+          "next": "open"
+        },
+        {
+          "id": "brace",
+          "move": "Iron Censure",
+          "next": "open"
+        }
+      ]
+    },
+    {
+      "id": "crucibleNewt",
+      "name": "The Crucible Newt",
+      "role": "Magma beast",
+      "hp": 46,
+      "size": 1.12,
+      "plan": "Hides behind a molten shell and spits a burst of fire across the lane.",
+      "deck": [
+        {
+          "name": "Molten Bite",
+          "attack": 9,
+          "pierce": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Crucible Tail",
+          "attack": 11,
+          "reach": 2,
+          "kind": "Attack"
+        },
+        {
+          "name": "Slag Breath",
+          "attack": 8,
+          "mark": 2,
+          "spell": true,
+          "kind": "Attack"
+        },
+        {
+          "name": "Molten Hide",
+          "shield": 8,
+          "power": 3,
+          "cool": 2
+        },
+        {
+          "name": "Meltdown",
+          "attack": 13,
+          "spell": true,
+          "cool": 2,
+          "kind": "Smash"
+        }
+      ],
+      "personality": {
+        "shield": 1.04,
+        "pierce": 1.22,
+        "mark": 1.15,
+        "charge": 1.28,
+        "finish": 1.33
+      },
+      "outdoorOnly": true,
+      "minLevel": 4,
+      "catchable": true,
+      "idleCoverage": 0.4140625,
+      "archetype": "beast",
+      "weakness": "blunt",
+      "weaknessPercent": 25,
+      "bleedLimit": 7,
+      "fearLimit": 8,
+      "bleedResist": 0,
+      "weakResist": 0,
+      "vulnerableResist": 0,
+      "fearResist": 1,
+      "pattern": [
+        {
+          "id": "open",
+          "move": "Molten Bite",
+          "next": "charge",
+          "when": "heroGuard",
+          "branch": "finisher"
+        },
+        {
+          "id": "charge",
+          "move": "Molten Hide",
+          "next": "finisher",
+          "when": "heroHurt",
+          "branch": "finisher"
+        },
+        {
+          "id": "finisher",
+          "move": "Meltdown",
+          "next": "follow",
+          "when": "selfHurt",
+          "branch": "charge"
+        },
+        {
+          "id": "follow",
+          "move": "Slag Breath",
+          "next": "open",
+          "when": "heroAttack",
+          "branch": "charge"
+        }
+      ]
+    }
+  ],
+  "ai": {
+    "lethal": 24,
+    "wound": 4,
+    "allyDanger": 9,
+    "pierce": 7,
+    "mark": 3,
+    "charge": 3.4,
+    "repeatPenalty": 9,
+    "variance": 2.8,
+    "hand": 3,
+    "care": 2.2,
+    "shield": 0.6,
+    "power": 0.65,
+    "exposed": 0.58,
+    "lowHp": 0.4
+  },
+  "burnTurns": 2,
+  "combat": {
+    "$noteEnemyStrength": "enemyHpPercent and enemyDamagePercent scale every enemy and boss after encounter and region scaling. 150 = +50%.",
+    "enemyHpPercent": 150,
+    "enemyDamagePercent": 150,
+    "weakPercent": 25,
+    "vulnerablePercent": 25,
+    "affinityPercent": 25,
+    "bleedPercent": 15,
+    "bleedMin": 3,
+    "bleedMax": 30,
+    "bleedRecovery": 1,
+    "advanceCost": 1,
+    "rearCoverPercent": 35,
+    "pressureFear": 1,
+    "allyFallFear": 2,
+    "fearWeakPercent": 50,
+    "fearVulnerablePercent": 50,
+    "fearFleePercent": 50,
+    "companion": {
+      "$note": "Companion turns. The first action whose role and condition match is taken; power is basePower plus level up to levelCap.",
+      "basePower": 2,
+      "levelCap": 7,
+      "actions": [
+        {
+          "role": "Warden",
+          "name": "Brace",
+          "when": "heroHurt",
+          "target": "weakest",
+          "pose": "block",
+          "block": 1
+        },
+        {
+          "role": "Warden",
+          "name": "Brace",
+          "when": "oddTurn",
+          "target": "weakest",
+          "pose": "block",
+          "block": 1
+        },
+        {
+          "role": "Warden",
+          "name": "Shield bash",
+          "when": "always",
+          "target": "strongest",
+          "pose": "attack",
+          "damage": true,
+          "damageOffset": -1,
+          "weak": 1
+        },
+        {
+          "role": "Arcanist",
+          "name": "Hex",
+          "when": "foeShielded",
+          "target": "strongest",
+          "pose": "cast",
+          "damage": true,
+          "ignoreCover": true,
+          "damageOffset": -2,
+          "vulnerable": 1
+        },
+        {
+          "role": "Arcanist",
+          "name": "Ember",
+          "when": "always",
+          "target": "weakest",
+          "pose": "cast",
+          "damage": true,
+          "ignoreCover": true,
+          "burn": 1
+        },
+        {
+          "role": "Pathfinder",
+          "name": "Harry",
+          "when": "foeShaken",
+          "target": "weakest",
+          "pose": "attack",
+          "damage": true,
+          "ignoreCover": true,
+          "damageOffset": -2,
+          "fear": 2
+        },
+        {
+          "role": "Pathfinder",
+          "name": "Flank",
+          "when": "always",
+          "target": "weakest",
+          "pose": "attack",
+          "damage": true,
+          "ignoreCover": true
+        },
+        {
+          "role": "",
+          "name": "Scout",
+          "when": "always",
+          "target": "weakest",
+          "pose": "attack",
+          "damage": true
+        }
+      ]
+    },
+    "stanceBonusPercent": 25,
+    "smashBreakVulnerable": 2,
+    "smashThreshold": 15,
+    "powerSpOverflow": 3,
+    "stanceMatchups": [
+      {
+        "attacker": "Attack",
+        "defender": "Smash",
+        "percent": 125
+      },
+      {
+        "attacker": "Smash",
+        "defender": "Defend",
+        "percent": 125,
+        "onBlock": true,
+        "breakVulnerable": true
+      },
+      {
+        "attacker": "Attack",
+        "defender": "Defend",
+        "percent": 80
+      }
+    ]
+  }
+}

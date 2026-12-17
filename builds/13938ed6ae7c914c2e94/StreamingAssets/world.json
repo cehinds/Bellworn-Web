@@ -1,0 +1,2711 @@
+{
+  "paintedGround": [
+    {"theme":"forest","variant":0,"walls":[{"x":150,"y":255,"w":100,"h":220},{"x":430,"y":255,"w":420,"h":40},{"x":1150,"y":255,"w":360,"h":60},{"x":1730,"y":255,"w":120,"h":220},{"x":450,"y":295,"w":400,"h":40},{"x":1150,"y":315,"w":340,"h":40},{"x":470,"y":335,"w":380,"h":20},{"x":250,"y":355,"w":20,"h":120},{"x":490,"y":355,"w":360,"h":40},{"x":1150,"y":355,"w":320,"h":40},{"x":510,"y":395,"w":340,"h":40},{"x":1150,"y":395,"w":300,"h":20},{"x":270,"y":415,"w":20,"h":60},{"x":1150,"y":415,"w":280,"h":20},{"x":530,"y":435,"w":320,"h":40},{"x":1150,"y":435,"w":260,"h":40},{"x":150,"y":795,"w":300,"h":40},{"x":730,"y":795,"w":120,"h":285},{"x":1150,"y":795,"w":300,"h":285},{"x":1610,"y":795,"w":240,"h":40},{"x":710,"y":815,"w":20,"h":265},{"x":150,"y":835,"w":280,"h":40},{"x":670,"y":835,"w":40,"h":245},{"x":1630,"y":835,"w":220,"h":20},{"x":650,"y":855,"w":20,"h":225},{"x":1670,"y":855,"w":180,"h":20},{"x":150,"y":875,"w":260,"h":80},{"x":630,"y":875,"w":20,"h":205},{"x":1690,"y":875,"w":160,"h":205},{"x":610,"y":895,"w":20,"h":185},{"x":1450,"y":895,"w":20,"h":185},{"x":590,"y":935,"w":20,"h":145},{"x":1470,"y":935,"w":20,"h":145},{"x":150,"y":955,"w":240,"h":125},{"x":1490,"y":975,"w":20,"h":105},{"x":1510,"y":995,"w":100,"h":85},{"x":1610,"y":1015,"w":80,"h":65}]}
+  ],
+  "practiceSoloPercent": 50,
+  "levelBands": [
+    {"match":"town","low":1,"high":1,"tail":2},
+    {"match":"weald","low":1,"high":1,"tail":1},
+    {"match":"atlas.downs","low":1,"high":2,"tail":1},
+    {"match":"atlas.fen","low":2,"high":4,"tail":4},
+    {"match":"atlas.ridge","low":3,"high":5,"tail":4},
+    {"match":"starfall","low":4,"high":6,"tail":5},
+    {"match":"hollow.","low":4,"high":7,"tail":6},
+    {"match":"march","low":2,"high":4,"tail":4},
+    {"match":"wilds","low":1,"high":2,"tail":2},
+    {"match":"vault","low":2,"high":4,"tail":3},
+    {"match":"mine","low":3,"high":5,"tail":5},
+    {"match":"cavern","low":4,"high":6,"tail":5},
+    {"match":"default","low":1,"high":2,"tail":2}
+  ],
+  "wayfarers": {
+    "hollows": ["Drowned Cloister", "Wolfsbane Deep"],
+    "chambers": ["The Landing", "Cartwright’s Rest", "The Cinder Lock", "Sunken Chapel", "Gutter Stair", "Pilgrim’s Vein", "The Long Grotto"],
+    "minChambers": 4, "maxChambers": 7,
+    "minBuildings": 10, "maxBuildings": 50,
+    "deliveries": [0, 1, 2, 3, 4, 5, 6],
+    "firstShift": 0, "lastShift": 2, "lossPercent": 16, "purchasePercent": 55,
+    "partyRanks": ["Wayfarers", "Roadsworn", "Free Blades", "Wardens", "Household Guard"],
+    "partyWins": [0, 9, 27, 60, 105],
+    "noticeAt": [3, 5, 6], "recoveryGold": 15,
+    "fieldActions": 3, "meditationXP": 3, "maxPreparation": 3,
+    "quarrel": "patrol", "retaliation": [8, 15, 26, 78, 59, 53, 14, 39],
+    "champions": ["wanderingSoldier", "tollgateHookman", "gildedKnight"]
+  },
+  "society": {
+    "names": ["Hale", "Tessa", "Irin", "Fen", "Corin", "Wren", "Arden", "Runa", "Kellan", "Nia", "Elian", "Sorrel", "Maeve", "Vern", "Elva", "Aster"],
+    "ages": [24, 38, 9, 61, 20, 28, 46, 75],
+    "ranks": ["Outsider", "Initiate", "Scout", "Vanguard", "Marshal"],
+    "standing": [0, 1, 4, 9, 16],
+    "contractGold": 9, "challengeGold": 5, "practiceGold": 2, "crewWins": 3,
+    "coachFare": 5, "courierSeconds": 55,
+    "friendAffinity": 4, "journeysPerLevel": 3, "shortageDispute": 40, "settledDispute": 12,
+    "roadFightPercent": 22, "roadAmbushPercent": 30, "roadGrowthPercent": 40, "roadDeathPercent": 12,
+    "escortBaseHp": 20, "escortHpPerLevel": 4, "escortExposure": 20, "escortLootBase": 6, "escortLootPerLevel": 3, "escortLootSpread": 6,
+    "escortFailRenown": 1, "escortWatchRoad": 60, "escortWatchWilds": 25, "escortWatchDeep": 10,
+    "roadFightSeconds": 24, "roadWoundDays": 2, "mourningDays": 7, "marketMourning": 2,
+    "roadEncounters": ["wilds", "wilds", "patrol"]
+  },
+  "dilemmas": [
+    {
+      "hub": "town",
+      "role": "Artisan",
+      "problem": "The last oak in {town} is a school bench. Should I cut it up to mend the grain cart?",
+      "label": "Spare the bench",
+      "advice": "Patch the axle with scrap from the yard. The children need their seats.",
+      "reply": "There’s a length of oak under my lathe. A little planing and the children can keep their bench.",
+      "proposal": "Pay a sawyer to fit an axle without cutting up the bench.",
+      "paid": "That pays the sawyer to fit a new axle. The bench stays in the school.",
+      "lesson": "I marked the grain in red. Split oak along those lines and it won’t tear."
+    },
+    {
+      "hub": "town",
+      "role": "Archivist",
+      "problem": "The roof’s leaking. I can get the farmers’ petitions upstairs, but the survey maps will be ruined. Can we hire a porter for the second box?",
+      "label": "Save the petitions",
+      "advice": "Save the claims first. Those families could lose their fields.",
+      "reply": "I’ll take the petitions upstairs. Nobody should lose a field over a leaking roof.",
+      "proposal": "Pay a porter so both the petitions and the maps go upstairs.",
+      "paid": "With a second pair of hands I can get both boxes upstairs before the ink runs.",
+      "lesson": "The old surveyors marked every safe crossing. I copied their signs for you."
+    },
+    {
+      "hub": "town",
+      "role": "Merchant",
+      "problem": "Half my cart is empty. If I wait for more sacks, {town} runs out of flour by dusk.",
+      "label": "Send the cart now",
+      "advice": "Send what you have. The baker can stretch the dough.",
+      "reply": "I’ll send the half load. The baker can start kneading before sunset.",
+      "proposal": "Hire a second driver to collect the remaining sacks.",
+      "paid": "That buys a second driver. We can send half now and still collect the rest.",
+      "lesson": "The margins show my worst bargains. Start there and spare yourself the same losses."
+    },
+    {
+      "hub": "town",
+      "role": "Warden",
+      "problem": "The river patrol came back soaked. Who takes first watch so they can sleep by the fire?",
+      "label": "Cover first watch",
+      "advice": "Take the first shift. Let the river patrol relieve you at dawn.",
+      "reply": "I’ll take first watch. By dawn they’ll have dry boots and clear eyes.",
+      "proposal": "Pay the gatekeeper to stand watch while both patrols rest.",
+      "paid": "I can pay the gatekeeper to cover the first shift. Both patrols get a full night.",
+      "lesson": "See those long gaps in the watch log? That’s where tired eyes missed a signal."
+    },
+    {
+      "hub": "town",
+      "role": "Arcanist",
+      "problem": "My apprentice spoiled the guild ink. If I report it, they could lose their place.",
+      "label": "Admit your own mistake",
+      "advice": "Tell the guild how you ruined your first batch. Ask for the same second chance.",
+      "reply": "I still keep the page I spoiled. I’ll show it to the guild before they judge my apprentice.",
+      "proposal": "Hire a copyist to teach the apprentice as they restore the pages.",
+      "paid": "That pays a copyist to redo the ruined pages. My apprentice can learn beside them.",
+      "lesson": "My first formula is crossed out. Read the correction before you try it."
+    },
+    {
+      "hub": "town",
+      "role": "Pathfinder",
+      "problem": "The ford shifted overnight. Do I risk the mail crossing here or lose a day on the ridge?",
+      "label": "Mark the ford and detour",
+      "advice": "Leave willow switches as a warning. Take the letters over the ridge.",
+      "reply": "A day late is better than a sack of wet letters. I’ll cut a few willow switches.",
+      "proposal": "Send a runner to warn travelers away from the ford.",
+      "paid": "That pays a runner to mark the ford while I take the mail over the ridge.",
+      "lesson": "I sketched the river at low water. Notice where the reeds bend against the current."
+    },
+    {
+      "hub": "town",
+      "role": "Apprentice",
+      "problem": "I have to read the mileposts tomorrow. What if I send the drovers the wrong way?",
+      "label": "Read a milepost together",
+      "advice": "Start with the first letter of {town}. We’ll trace it on the table.",
+      "reply": "I can pick out {town} now. Let me try the next one on my own.",
+      "proposal": "Hire a tutor to walk the route with you.",
+      "paid": "The tutor will walk the route with me before the drovers arrive.",
+      "lesson": "I copied the mileposts into my notebook. You can practice with it too."
+    },
+    {
+      "hub": "town",
+      "role": "Steward",
+      "problem": "Three families need the last wagon seat out of {town}. How do I keep the peace?",
+      "label": "Draw lots in the square",
+      "advice": "Let each family draw a token where everyone can see.",
+      "reply": "Three tokens in a bowl, then. I’ll give the other two families first pick tomorrow.",
+      "proposal": "Hire a second cart so all three families can travel.",
+      "paid": "That hires a cart for the two families I’d have left behind.",
+      "lesson": "I penciled in the loading order. A few seconds at the gate can save hours in the square."
+    },
+    {
+      "hub": "atlas.town",
+      "role": "Artisan",
+      "problem": "The flood bent the teeth on our mill wheel. Do I shut it down with grain still in the hopper?",
+      "label": "Use the hand mills",
+      "advice": "Lend the quay crews the old hand mills. They can grind flour while the wheel is still.",
+      "reply": "My grandmother kept one under the stairs. I’ll ask the other houses to bring out theirs.",
+      "proposal": "Hire a wheelwright from the dry dock to shape new teeth before the next tide.",
+      "paid": "The shipwright has some seasoned elm. We’ll have the wheel turning by the evening tide.",
+      "lesson": "Run your thumb across this little gear. Feel the one tooth that catches? That’s where the trouble began."
+    },
+    {
+      "hub": "atlas.town",
+      "role": "Archivist",
+      "problem": "The river gave us a brass nameplate from a lost ferry. Two widows have come to claim it.",
+      "label": "Make two rubbings",
+      "advice": "Press paper to the letters, then rub with charcoal. Keep the plate here for both families.",
+      "reply": "I’ve charcoal from the lamp. Will you hold the paper still while I work?",
+      "proposal": "Hire the engraver to strike a second plate with the same names.",
+      "paid": "Two plates, then. I’ll have the engraver put the same little dent in both. Neither name matters less.",
+      "lesson": "See those marks beside the names? The ferrymen used them to mark channels safe after dark."
+    },
+    {
+      "hub": "atlas.town",
+      "role": "Merchant",
+      "problem": "The ferryman wants half my salt for passage. Without it the catch will spoil on the quay.",
+      "label": "Pool the crossing",
+      "advice": "Ask the other fishers to fill one punt together. Split the fare.",
+      "reply": "A full boat earns him more. I’ll go find the woman who brought in those silver eels.",
+      "proposal": "Hire a punt to carry the catch and keep the salt on this bank.",
+      "paid": "Our own punt! We can take the fish straight to the smokehouse.",
+      "lesson": "Weigh the basket empty first. I learned the price of wet wicker the hard way."
+    },
+    {
+      "hub": "atlas.town",
+      "role": "Warden",
+      "problem": "I can hear someone under the floodgate. If we lift it, the current will scour the whole quay.",
+      "label": "Lower a rope",
+      "advice": "Keep the sluice closed. Send a loop down through the inspection hatch.",
+      "reply": "There’s a hatch behind the old winch. I’ll bring a lamp and all the line we have.",
+      "proposal": "Pay a lock keeper to divert the flow into the reserve channel.",
+      "paid": "The lock keeper can turn the water aside. At last we can open the gate.",
+      "lesson": "Here’s how we read the foam. A still patch in running water is rarely safe."
+    },
+    {
+      "hub": "atlas.town",
+      "role": "Arcanist",
+      "problem": "There’s a light below the river ice. Every night it comes closer to the nursery window.",
+      "label": "Trace the old banks",
+      "advice": "Compare its course with the old flood marks. It may be following a buried stream.",
+      "reply": "The old channel ran under that very house. I’ll lay a line of river stones leading away.",
+      "proposal": "Ask a glassworker to build a covered lamp to guide the light downstream.",
+      "paid": "The glassworker knows the old blue glass. We can draw it back out onto the river.",
+      "lesson": "Hold the shard up to the flame. See how the second shadow points to water?"
+    },
+    {
+      "hub": "atlas.town",
+      "role": "Pathfinder",
+      "problem": "Mist has swallowed the causeway. The post boat is due, and the beacon has gone out.",
+      "label": "Lay a trail of lamps",
+      "advice": "Space the dock lamps along the near bank. Keep the dangerous bank dark.",
+      "reply": "Good. A line of lights instead of one. I can manage that with what’s on the quay.",
+      "proposal": "Hire a pilot who knows the channel by the sound of its current.",
+      "paid": "The pilot has taken the tiller. She could find this landing with her eyes shut.",
+      "lesson": "Look downriver. Where the reeds part, there’s a stone step just under the surface."
+    },
+    {
+      "hub": "atlas.town",
+      "role": "Apprentice",
+      "problem": "My practice boat floats perfectly. Why does it sink as soon as I put the little sacks aboard?",
+      "label": "Balance the cargo",
+      "advice": "Set one sack at either end. Try the heavier ones in the middle.",
+      "reply": "It’s staying up! Wait till I show the boatwright.",
+      "proposal": "Pay the boatwright to help test the little hull in the shallows.",
+      "paid": "The boatwright found a leak in the seam. It’ll float now.",
+      "lesson": "I wrote down how many stones it could carry. You can borrow my notes."
+    },
+    {
+      "hub": "atlas.town",
+      "role": "Steward",
+      "problem": "The fever boats are back. There’s room for six patients in the dry hall, and twelve are waiting.",
+      "label": "Open the loft",
+      "advice": "Move the cloth bales to the docks. Make room for the rest in the loft.",
+      "reply": "The weavers will grumble, but the loft is dry. I’ll have the blankets brought over.",
+      "proposal": "Pay the innkeeper to open six spare beds away from the common room.",
+      "paid": "That gives us six beds at the inn. Nobody has to spend the night aboard.",
+      "lesson": "This is the old ward register. We followed the ink from house to house until we found the bad well."
+    }
+  ],
+  "seasons": {
+    "loftPrice": 24, "loftSeasons": 2, "loftDiscount": 2,
+    "reliefGold": 4, "glazingGold": 8, "glazingDelay": 3, "glazingDiscount": 2,
+    "glazingNeed": "I dry the books by the stove, one page at a time. Will you bring glass for the windows?",
+    "glazingGift": "Keep your gold. I owe you for the days you bought ink when nobody else would.",
+    "glazingDone": "Listen. The rain stays outside. I can put the books back on the sill.",
+    "restsPerSeason": 24, "aidGold": 12, "npcDelay": 2,
+    "recoverySeasons": 1, "peaceSeasons": 3, "trustThreshold": 3, "marketDiscount": 2,
+    "freightGold": 9, "reserveSeasons": 1,
+    "claimStory": "emptyChair", "secondWitness": "confession",
+    "charterDiscount": 3, "reliefDiscount": 1,
+    "tallyOffer": "Three nights of lamp oil, all signed out to the night crew. Take my copy to the weigh house.",
+    "tallyReply": "The oil dates match the cart stamps. They cut three shifts from every slip. I'll sign this.",
+    "payroll": 16, "petitionSeasons": 2, "walkoutSeasons": 2, "scarcityCost": 2
+  },
+  "settlement": {
+    "id": "kiln", "name": "Cinderbank", "host": "march", "entryX": 235, "entryY": 995,
+    "inn": "The Copper Kettle", "keeper": "Nessa", "price": 12,
+    "hostFigure": 1,
+    "cards": ["learned_bronze","learned_briar","learned_rime"], "stories": ["rations","powder"],
+    "festivals": ["thawGate","lampRace","emptyChair","lastBrazier"]
+  },
+  "atlas": {
+    "town": "Highwater", "inn": "The Brindle Hart", "forge": "Ironroot Forge", "market": "The Thread Exchange",
+    "roads": ["Lantern Downs", "Sable Fen", "White Fir Ridge"],
+    "caves": ["Flooded Cut", "Crown Gallery", "Starwell", "The King’s Cistern"],
+    "seals": ["Crown", "Reed", "Sun"],
+    "lessons": ["learned_rime", "learned_oath", "learned_coal"],
+    "stories": ["hive", "silk", "cart", "cistern"],
+    "encounters": ["ambush", "warden"], "soloPercent": 55,
+    "price": 10, "forgePrice": 8, "cacheGold": 4, "gold": 18
+  },
+  "frontier": {
+    "id": "veil", "host": "starfall", "entryX": 235, "entryY": 690,
+    "hinterland": "The Sootway", "haven": "Iris Hollow",
+    "darkStories": ["powder","hoist"], "lightStories": ["starStag","glassOrchard"],
+    "encounters": ["patrol","ambush"], "soloPercent": 65, "gold": 12
+  },
+  "supplies": {
+    "netPrice": 4, "weaponPrice": 18, "captureChance": 45, "captureBonus": 8,
+    "redRefill": 3, "blueRefill": 1, "redHealing": 14, "blueMana": 2, "cap": 8, "overflowGold": 4,
+    "scrollDamage": 9, "scrollWeaken": 2, "potDamage": 5, "potBurn": 2,
+    "companionBattles": 3, "squireBlock": 5, "houndDamage": 4
+  },
+  "activities": [
+    {
+      "id": "cart", "name": "The abandoned contract", "icon": "satchel",
+      "text": "A cart lies on its side. Under the axle, a hand moves. The drover whispers, “My guild left me. Lift it, or buy out my contract. I can crawl if I leave their goods.”",
+      "stat": 0, "need": 3, "xp": 7,
+      "pass": {"label":"Lift the axle","note":"He slips free. The guild stamp goes into the ditch. He insists you take the fittings.","gift":"gear","amount":1,"cost":0},
+      "miss": {"label":"Brace the wheel","note":"You wedge the wheel long enough for him to crawl clear. He presses a red vial into your hand.","gift":"hp","amount":1,"cost":0},
+      "other": {"label":"Buy his freedom","note":"He tears his name off the contract and signs the cargo over to you.","gift":"scroll","amount":1,"cost":5}
+    },
+    {
+      "id": "ledger", "name": "The unburnt page", "icon": "scroll",
+      "text": "A page floats above the archive fire. A clerk's margin reads, “Names are fuel.” Under it, in a child's hand, “Then why is my mother still cold?”",
+      "stat": 3, "need": 2, "xp": 7,
+      "pass": {"label":"Trace the erased line","note":"Beneath the names lies a second list. Coal deliveries, all charged twice. A seal peels off with the page.","gift":"scroll","amount":1,"cost":0},
+      "miss": {"label":"Trace what remains","note":"The ink lifts with the smoke. A chipped vial of suspended starstone survives in the spine.","gift":"mp","amount":1,"cost":0},
+      "other": {"label":"Return the page","note":"You lay it in a blank ledger. Someone left a few old coins where the book should be.","gift":"gold","amount":4,"cost":0}
+    },
+    {
+      "id": "constellation", "name": "The sky below", "icon": "star",
+      "text": "The pool holds a second sky, bright at noon. A woman's voice rises from the far bank. “Turn the stones as they stood before the river froze. I want to see the swallows again.”",
+      "stat": 3, "need": 3, "xp": 8,
+      "pass": {"label":"Align the stars","note":"A thousand swallows break from the ice. The woman waves as the river takes her reflection. Her chart stays dry.","gift":"scroll","amount":2,"cost":0},
+      "miss": {"label":"Read the stars","note":"The pool turns the sky a little. One blue star drops into your hand and melts.","gift":"mp","amount":1,"cost":0},
+      "other": {"label":"Skip a stone","note":"For a moment the swallows fly in every ripple. Something bright rolls onto the bank.","gift":"gold","amount":4,"cost":0}
+    },
+    {
+      "id": "squire", "name": "Hollow Squire", "icon": "squire",
+      "text": "A suit of mail kneels beside an empty cloak. “He said hold this place until the frost lets go.” The ground is white. The arms have long since rusted shut.",
+      "stat": 0, "need": 3, "xp": 8,
+      "pass": {"label":"Lift the frozen shield","note":"“I remember the road.” The squire stands and takes the exposed side of the path.","gift":"hollowSquire","amount":1,"cost":0},
+      "miss": {"label":"Test the ice","note":"The shield holds. The squire pays you for saving him a cold swim.","gift":"gold","amount":4,"cost":0},
+      "other": {"label":"Buy a charcoal fire","note":"A little heat frees both hands. “Then let me carry your colors for a while.”","gift":"hollowSquire","amount":1,"cost":6}
+    },
+    {
+      "id": "hound", "name": "Ember Hound", "icon": "hound",
+      "text": "A kennel dog with a heart of banked coals circles a broken snare. The old Field Flame brand shows under its fur. Every time you look away, it edges closer.",
+      "stat": 1, "need": 2, "xp": 8,
+      "pass": {"label":"Slip the knot","note":"The wire slips off. The hound runs ahead, turns, and waits for you to catch up.","gift":"emberHound","amount":1,"cost":0},
+      "miss": {"label":"Pull the wire","note":"The snare snaps open. The dog bolts, leaving a collar with coins sewn into its lining.","gift":"gold","amount":4,"cost":0},
+      "other": {"label":"Offer a warm meal","note":"The hound eats from your palm. It pads after you like an old friend.","gift":"emberHound","amount":1,"cost":4}
+    },
+    {
+      "id": "hive", "name": "The lantern orchard", "icon": "star",
+      "text": "Lantern moths cling to the pear trees like ripe fruit. The crofter cups a nest between her palms. “I need one light in the window. My son is walking home tonight.”",
+      "stat": 1, "need": 2, "xp": 6,
+      "pass": {"label":"Catch a drifting light","note":"A moth lands on her sleeve. Behind it, the whole orchard rises. She gives you the oil she no longer needs.","gift":"firepot","amount":2,"cost":0},
+      "miss": {"label":"Reach for a moth","note":"The branch springs back. In the dim light the crofter spots her son's red scarf. She shares her supper.","gift":"hp","amount":1,"cost":0},
+      "other": {"label":"Leave your lamp","note":"She hangs it in her window. A single moth curls up inside your empty flask.","gift":"mp","amount":1,"cost":0}
+    },
+    {
+      "id": "cistern", "name": "The last water bearer", "icon": "cache",
+      "text": "Black rain has filled the cistern. A water bearer bends over the crank. “The lower ward has clean water. If I can keep this open, they can get it out.”",
+      "stat": 2, "need": 2, "xp": 7,
+      "pass": {"label":"Hold the crank","note":"The line of buckets comes back full. A mason opens the tool chest for you.","gift":"gear","amount":1,"cost":0},
+      "miss": {"label":"Take one shift","note":"Your arms shake. The bearer takes over as the first bucket comes up. He hands you his wages.","gift":"gold","amount":4,"cost":0},
+      "other": {"label":"Hire another pair of hands","note":"An apprentice takes your place. The bearer offers two flasks for the road.","gift":"hp","amount":2,"cost":3}
+    },
+    {
+      "id": "powder", "name": "The miner's warning", "icon": "cache",
+      "hostFigure": 2,
+      "text": "A yellow handprint marks a seam of hot stone. Beneath it, a slate reads, “Air turns bad after twelve breaths. The powder wagon went over here.”",
+      "stat": 2, "need": 3, "xp": 6,
+      "pass": {"label":"Haul out the crate","note":"You reach clean air with a sealed crate. Two firepots inside still carry the furnace seal.","gift":"firepot","amount":2,"cost":0},
+      "miss": {"label":"Reach for the crate","note":"The smoke forces you back. One firepot rolls free as the wagon shifts.","gift":"firepot","amount":1,"cost":0},
+      "other": {"label":"Follow the draft","note":"A dry pocket in the wall holds a miner's spare blue flask.","gift":"mp","amount":1,"cost":0}
+    },
+    {
+      "id": "silk", "name": "The white bridge", "icon": "satchel",
+      "text": "An old spinner stands beside a bridge of moonlit thread. Her shuttle dangles above the dark. “I can always make another. That one knows my daughter's hands.”",
+      "stat": 1, "need": 3, "xp": 7,
+      "pass": {"label":"Cross the threads","note":"The shuttle hums as the spinner takes it. Her first weaving is yours.","gift":"gear","amount":1,"cost":0},
+      "miss": {"label":"Try the crossing","note":"The thread sags. You retreat with a fistful of silver thread. The spinner buys it back.","gift":"gold","amount":4,"cost":0},
+      "other": {"label":"Trade for a new shuttle","note":"She knots a map of the old viaducts into a length of silk for you.","gift":"scroll","amount":1,"cost":4}
+    },
+    {
+      "id": "confession", "name": "The borrowed signature", "icon": "scroll",
+      "text": "“They paid me to copy names into the registry,” a former clerk says. “The furnace went out the night I stopped. I don't know if those things belong together.”",
+      "stat": 3, "need": 2, "xp": 6,
+      "pass": {"label":"Compare the dates","note":"The furnace had been cold a week before his last shift. He opens a lockbox of unclaimed wages.","gift":"gold","amount":12,"cost":0},
+      "miss": {"label":"Search the records","note":"The last dates are gone. The clerk lets you keep the clerk’s fee.","gift":"gold","amount":2,"cost":0},
+      "other": {"label":"Burn your own receipt","note":"The clerk laughs for the first time in years. He passes you a bottle from under his desk.","gift":"hp","amount":1,"cost":0}
+    },
+    {
+      "id": "hoist", "name": "The sunken hoist", "icon": "cache",
+      "text": "The pit cage still holds a lamp and a pair of boots. Someone has cut the counterweight loose. A boy beside the shaft says, “It took four men to get my father up. He came back alone.”",
+      "stat": 0, "need": 4, "xp": 8,
+      "pass": {"label":"Turn the iron drum","note":"The cage rises, leaking rust. A company strongbox lies open among the boots. The boy takes the lamp.","gift":"gear","amount":1,"cost":0},
+      "miss": {"label":"Take up the slack","note":"The brake slips. You catch the lamp and a tin of blasting oil before the cage drops out of sight.","gift":"firepot","amount":1,"cost":0},
+      "other": {"label":"Sit with the boy","note":"He tells you which timbers can still be trusted. A red vial changes hands as the last lamp goes out.","gift":"hp","amount":1,"cost":0}
+    },
+    {
+      "id": "rations", "name": "The last bread line", "icon": "satchel",
+      "hostFigure": 2,
+      "text": "Forty tin bowls hang from the wall of an empty mess. Someone has put out fresh bread. A woman stirring a cold pot says, “You can still earn a place here. Take a shift.”",
+      "stat": 2, "need": 2, "xp": 6,
+      "pass": {"label":"Work until dawn","note":"By first light the bowls have gone. Forty coins lie on the table. The cook counts your share into your hand.","gift":"gold","amount":11,"cost":0},
+      "miss": {"label":"Work one hour","note":"Your hands go numb before the first pot boils. The cook waves you to a seat and fills your flask.","gift":"hp","amount":1,"cost":0},
+      "other": {"label":"Pay for the next meal","note":"She wraps a warm loaf for the road. In the paper you find the old miners’ ward.","gift":"scroll","amount":1,"cost":4}
+    },
+    {
+      "id": "draw", "name": "The star in the seam", "icon": "star",
+      "text": "A pinprick of light shines in the coal. When you cover it, the roof fills with constellations. Someone has scratched a warning across the rock. “Draw through the seal. Leave the star where it is.”",
+      "stat": 3, "need": 2, "xp": 7,
+      "pass": {"label":"Follow the seal","note":"A river of blue light fills the channel beside you. The stars go out one at a time as you fill your flasks.","gift":"mp","amount":2,"cost":0},
+      "miss": {"label":"Read the seal","note":"The last letter sends a chill through your teeth. Two coins fall out of the folded page.","gift":"gold","amount":2,"cost":0},
+      "other": {"label":"Cover the seam","note":"The stars fade. In the dark you can make out a little parcel of wages tucked into the crack.","gift":"gold","amount":6,"cost":0}
+    },
+    {
+      "id": "thawGate", "name": "Spring · First water", "icon": "satchel",
+      "hostFigure": 3,
+      "text": "Every thaw, the oldest miner opens the sluice and the children race bark boats to the mill. This year her hands shake. She slides you the iron bar while the crowd looks away.",
+      "stat": 0, "need": 3, "xp": 8,
+      "pass": {"label":"Lift the sluice with her","note":"The gate rises. Her granddaughter’s crooked little boat wins by a nail. The miller presses your share of the purse into your palm.","gift":"gold","amount":14,"cost":0},
+      "miss": {"label":"Help brace the gate","note":"The bar slips. Half the shift leans in beside you. As the boats catch the current, the old miner hands you a cordial for your shoulder.","gift":"hp","amount":1,"cost":0},
+      "other": {"label":"Join the rescue crew","note":"You walk the bank with a long pole, fishing out wrecks. The last comes up heavy with a handful of coins.","gift":"gold","amount":4,"cost":0}
+    },
+    {
+      "id": "lampRace", "name": "Summer · Lamp race", "icon": "fire",
+      "hostFigure": 4,
+      "text": "At midsummer the apprentices run the old tramway carrying lamps above their heads. A copper token goes to each flame that reaches the weigh house. One runner needs a partner.",
+      "stat": 1, "need": 2, "xp": 8,
+      "pass": {"label":"Run the last bend","note":"You clear the loose sleepers without spilling a drop of oil. The quartermaster trades your tokens for a pair of sealed cinder pots.","gift":"firepot","amount":2,"cost":0},
+      "miss": {"label":"Take the shorter leg","note":"Your wick gutters on the bridge. The apprentice cups both hands around it in time. One token, one pot, and a cheer from the yard.","gift":"firepot","amount":1,"cost":0},
+      "other": {"label":"Mend the tramway","note":"You spend the race pinning down loose boards. The foreman pays you when the last lamp comes home.","gift":"gold","amount":9,"cost":0}
+    },
+    {
+      "id": "emptyChair", "name": "Autumn · The empty chair", "icon": "scroll",
+      "hostFigure": 5,
+      "text": "At the autumn supper, an empty chair holds the pay slips of miners lost below. A widow points out three marks by her husband’s name. The clerk insists they mean debt.",
+      "stat": 3, "need": 2, "xp": 9,
+      "pass": {"label":"Compare the shift ledgers","note":"Three night shifts, all unpaid. The clerk counts out her wages under forty pairs of eyes. She gives you two of her husband’s frost wards.","gift":"scroll","amount":2,"cost":0},
+      "miss": {"label":"Read the old tally","note":"The ink runs under your thumb. A retired digger offers to testify at dawn. The widow folds one frost ward into your hand.","gift":"scroll","amount":1,"cost":0},
+      "other": {"label":"Cover the family’s supper","note":"The cook sets a place for the widow’s son. He insists you take a blue vial he found in his father’s lunch tin.","gift":"mp","amount":1,"cost":3}
+    },
+    {
+      "id": "lastBrazier", "name": "Winter · Last brazier", "icon": "fire",
+      "hostFigure": 6,
+      "text": "On the longest night a single brazier burns above the sealed shaft. A miner takes a turn for every family still waiting. The watchman’s beard is stiff with ice.",
+      "stat": 2, "need": 2, "xp": 9,
+      "pass": {"label":"Stand watch until dawn","note":"At sunrise the watchman returns with his daughter. She buckles a piece of her father’s old travelling kit to your pack.","gift":"gear","amount":1,"cost":0},
+      "miss": {"label":"Share the midnight watch","note":"The cold drives you back before dawn. Inside, the watchman squeezes your arm and pours a measure of winter cordial.","gift":"hp","amount":1,"cost":0},
+      "other": {"label":"Bring coal from the yard","note":"A chain of hands passes each bucket up the slope. The apothecary fills two flasks for your journey.","gift":"hp","amount":2,"cost":0}
+    },
+    {
+      "id": "starStag", "name": "The stag in the mirror", "icon": "star",
+      "text": "A white stag walks upside down beneath the pool. A hound with embers in its fur claws at the surface. A silver snare tightens around the stag’s antlers each time the hound moves.",
+      "stat": 3, "need": 2, "xp": 8,
+      "pass": {"label":"Unbind the reflected knot","note":"You reach for the knot in the sky. It falls loose in the water. The stag bounds away, leaving two frost wards drifting on the surface.","gift":"scroll","amount":2,"cost":0},
+      "miss": {"label":"Cut the silver thread","note":"The knot takes your knife with it. As the stag slips free, a small purse falls from its antlers.","gift":"gold","amount":4,"cost":0},
+      "other": {"label":"Call the hound to heel","note":"The water stills. The stag steps out of its reflection and disappears among the reeds. The Ember Hound waits for you at the road.","gift":"emberHound","amount":1,"cost":0}
+    },
+    {
+      "id": "glassOrchard", "name": "The glass orchard", "icon": "satchel",
+      "text": "A squire stands beneath branches of blue glass, catching falling fruit in a torn cloak. “Each one holds a morning from before the fire. I promised my sister I would bring her one.”",
+      "stat": 1, "need": 2, "xp": 8,
+      "pass": {"label":"Catch the fruit together","note":"You catch two. The squire takes the one that smells of bread. The other opens onto a sunlit forge and leaves a piece of travelling gear in your hands.","gift":"gear","amount":1,"cost":0},
+      "miss": {"label":"Spread your cloak","note":"One fruit lands safely in the folds. The squire wraps it in wool and hands you a pair of blue flasks.","gift":"mp","amount":2,"cost":0},
+      "other": {"label":"Offer to share the road","note":"You shake a single low branch over the squire’s pack. A little dawn glows through the canvas. The Hollow Squire shoulders a shield and joins you.","gift":"hollowSquire","amount":1,"cost":0}
+    }
+  ],
+  "fieldSites": [
+    {"id":"cart","place":"weald","x":889,"y":834,"pool":["cart"]},
+    {"id":"register","place":"archive","x":1225,"y":487,"pool":["ledger"]},
+    {"id":"pool","place":"starfall","x":1585,"y":623,"pool":["constellation"]},
+    {"id":"northroad","place":"march","x":3094,"y":1506,"pool":["squire","confession"]},
+    {"id":"orchard","place":"wilds.ridge","x":781,"y":726,"pool":["hound","hive"]},
+    {"id":"cistern","place":"glass.fork","x":1290,"y":602,"pool":["cistern","silk"]},
+    {"id":"wagon","place":"coal.fork","x":792,"y":630,"pool":["powder","hoist"]},
+    {"id":"coalhouse","place":"coal.side","x":1260,"y":793,"pool":["rations","draw"]}
+  ],
+  "camp": {
+    "shortHours": 2,
+    "longHours": 8,
+    "ambushPerHour": 4,
+    "maxPercent": 60,
+    "roadPercent": 45,
+    "settlementPercent": 20,
+    "dangerousPercent": 170,
+    "shortagePercent": 125,
+    "roadRange": 700,
+    "shortHealPercent": 30,
+    "intro": "Something stirs at the edge of your camp."
+  },
+  "containers": {
+    "roomPercent": 70, "countWeights": [50, 35, 15], "fillPercent": 55,
+    "pityAfter": 3, "dangerRare": 6, "trapPercent": 20, "mimicPercent": 15, "trapWounds": 4, "mimicEncounter": "ambush",
+    "types": [
+      {"art":"chest","name":"Weathered chest","weight":4,"settings":["open","underground"],"anchors":["back","leftWall","rightWall"],
+       "loot":[{"gift":"gold","weight":6},{"gift":"hp","amount":1,"weight":2},{"gift":"scroll","amount":1,"weight":1,"minRarity":"uncommon"},{"gift":"gear","amount":1,"weight":2,"minRarity":"rare"}]},
+      {"art":"stock","name":"Dropped satchel","weight":3,"settings":["open","underground"],"anchors":["back","leftWall","rightWall","open"],
+       "loot":[{"gift":"gold","weight":4},{"gift":"hp","amount":1,"weight":3},{"gift":"mp","amount":1,"weight":2}]},
+      {"art":"pack","name":"Forgotten pack","weight":2,"settings":["open"],"themes":["forest","wilds","march"],"anchors":["surface"],
+       "loot":[{"gift":"gold","weight":3},{"gift":"hp","amount":1,"weight":2},{"gift":"firepot","amount":1,"weight":1,"minRarity":"uncommon"}]},
+      {"art":"tome","name":"Rain-soaked journal","weight":1,"settings":["open"],"themes":["forest","march"],"anchors":["surface"],
+       "loot":[{"gift":"scroll","amount":1,"weight":3},{"gift":"gold","weight":1}]},
+      {"art":"rubble","name":"Tumbled stones","weight":3,"settings":["open","underground"],"anchors":["back","open"],
+       "loot":[{"gift":"gold","weight":5},{"gift":"firepot","amount":1,"weight":1}]},
+      {"art":"barrel","name":"Old barrel","weight":2,"settings":["underground"],"themes":["mine"],"anchors":["back","leftWall","rightWall"],
+       "loot":[{"gift":"gold","weight":3},{"gift":"firepot","amount":1,"weight":2},{"gift":"hp","amount":1,"weight":1}]},
+      {"art":"chest","name":"Sunken coffer","weight":2,"settings":["underground"],"themes":["cavern"],"anchors":["back","leftWall","rightWall"],
+       "loot":[{"gift":"gold","weight":4},{"gift":"mp","amount":1,"weight":2},{"gift":"gear","amount":1,"weight":1,"minRarity":"rare"}]}
+    ],
+    "rarities": [
+      {"id":"common","label":"","weight":70,"minGold":2,"maxGold":5},
+      {"id":"uncommon","label":"Someone hid this well.","weight":24,"minGold":6,"maxGold":10},
+      {"id":"rare","label":"A rare find.","weight":6,"minGold":12,"maxGold":20}
+    ],
+    "emptyLines": ["Empty.", "Empty. Someone got here first.", "Nothing inside but dust. Empty.", "Empty. Only roots and old leaves."]
+  },
+  "byways": [
+    {"place":"weald","x":330,"y":300,"vertical":true,"opensWith":"patrol",
+     "reason":"A rockslide buries the old charcoal-burners’ trail. Boulders the size of carts block the way.",
+     "opened":"With the pilgrim watch broken, monks from the abbey have dug through the rockslide. The north-west trail is open."},
+    {"place":"weald","x":1600,"y":935,
+     "reason":"A storm-felled oak and a wall of bramble choke this deer track. Nothing larger than a fox gets through."},
+    {"place":"march","x":260,"y":1440,"opensWith":"marchWatch",
+     "reason":"Felled pines lie across the west road, trimmed and stacked like a barricade. Someone wanted this road shut.",
+     "opened":"With the watch routed, drovers have dragged the felled pines off the west road."}
+  ],
+  "bywayTrails": ["Charcoal Burners’ Way","Old Drovers’ Track","Lantern-Moss Path","Hollowbrook Trail","Pilgrims’ Byway","Cairnline Track"],
+  "bywayEnds": ["Forgotten Cairn","Hermit’s Clearing","Abandoned Charcoal Camp","Fallen Waystation","Silent Spring","Woodcutters’ Rest"],
+  "bywaySeals": [
+    "A rockslide has closed this path. Loose scree still trickles down.",
+    "A fallen oak lies across the road, far too heavy to shift.",
+    "Floodwater covers the road here, too deep and cold to wade.",
+    "Brambles have swallowed this road whole.",
+    "The bridge beyond has collapsed into the ravine."
+  ],
+  "outdoors": {
+    "patrolPercent": 24,
+    "dangerousRoutes": ["atlas.fen", "atlas.ridge"],
+    "patrols": ["guildSkirmish", "guildRaid", "guildVanguard", "guildSiege"],
+    "dungeonEncounters": ["patrol", "ambush"],
+    "rooms": [
+      "Lantern Ford", "Pilgrim's Rest", "The Green Cut", "Rowan Hollow",
+      "Fallow Crossing", "Sable Grove", "Hart's Refuge", "Thornbank",
+      "Mossgate", "Bramble Run", "Owlwatch Glade", "Fernreach",
+      "Kestrel Bend", "Wychelm Dell", "Ashen Copse", "Briarwell"
+    ],
+    "encounters": ["wilds", "wilds", "wilds", "wilds", "patrol", "ambush"],
+    "chancePercent": 30,
+    "soloPercent": 65,
+    "stepDistance": 560,
+    "cooldownDistance": 900,
+    "cacheGold": 24
+  },
+  "figureRoles": [
+    {"kind": "visitor", "role": "Wandering stranger"},
+    {"kind": "broker", "role": "Guild broker"},
+    {"kind": "mentor", "role": "Hidden teacher"},
+    {"kind": "quest", "role": "Worried elder"},
+    {"kind": "smith", "role": "Smith at the forge"},
+    {"kind": "merchant", "role": "Trader with a cart"},
+    {"kind": "rumor", "role": "Gossiping local"},
+    {"kind": "trainer", "role": "Sparring master"},
+    {"kind": "citizen", "role": "Local resident"}
+  ],
+  "quest": {
+    "title": "Keepers of the Ash",
+    "summary": "Find the three missing keepers in the Sunken Abbey and return to Mother Vesper.",
+    "choiceA": "Relight the beacon",
+    "choiceB": "Free the keepers",
+    "endingA": "The keepers take up the watch. The forge burns bright again. Orrin charges four gold less.",
+    "endingB": "The keepers leave their posts and open a school. Mira lowers her price by four gold.",
+    "gold": 22,
+    "letter": "Three keepers went down to the abbey. Only their horses came back. If you’ll go after them, the commission is yours. If you’d rather hear it from me first, find me in Bellhaven’s north square. The offer stays open.",
+    "letterAccept": "Accept the commission now",
+    "letterDefer": "Talk to Vesper before deciding",
+    "letterDeferNote": "Offer still open   ·   Next: Mother Vesper, north square of Bellhaven",
+    "melody": [
+      "Sun",
+      "Ash",
+      "Moon"
+    ]
+  },
+  "floors": [
+    {
+      "id": "abbey.lower",
+      "name": "Sunken Abbey",
+      "theme": "vault",
+      "entryRoom": "entry",
+      "width": 4900,
+      "height": 2900,
+      "rooms": [
+        {
+          "id": "entry",
+          "name": "Vestibule",
+          "description": "The west aisle holds the key. To the east, listen for three bells.",
+          "variant": 0,
+          "x": 1700,
+          "y": 1460,
+          "w": 1100,
+          "h": 1080,
+          "spawnX": 2250,
+          "spawnY": 2300,
+          "legacyWidth": 2000,
+          "legacyHeight": 1200,
+          "alcoves": [],
+          "obstacles": [
+            { "x": 1930, "y": 1820, "w": 120, "h": 100 },
+            { "x": 2450, "y": 1820, "w": 120, "h": 100 }
+          ]
+        },
+        {
+          "id": "relic",
+          "name": "Reliquary",
+          "description": "A silver key glints between the bones of a pilgrim.",
+          "variant": 1,
+          "x": 260,
+          "y": 1380,
+          "w": 1120,
+          "h": 960,
+          "spawnX": 1160,
+          "spawnY": 2040,
+          "legacyWidth": 2000,
+          "legacyHeight": 1200,
+          "alcoves": [],
+          "obstacles": [
+            { "x": 470, "y": 1760, "w": 120, "h": 100 },
+            { "x": 1050, "y": 1760, "w": 120, "h": 100 }
+          ]
+        },
+        {
+          "id": "choir",
+          "name": "East Chapel",
+          "description": "The inscription on the lectern holds the order of the bells.",
+          "variant": 2,
+          "x": 3500,
+          "y": 1380,
+          "w": 1120,
+          "h": 980,
+          "spawnX": 3700,
+          "spawnY": 2130,
+          "legacyWidth": 2000,
+          "legacyHeight": 1200,
+          "alcoves": [
+            { "x": 4100, "y": 2360, "w": 360, "h": 300 }
+          ],
+          "obstacles": [
+            { "x": 3725, "y": 1830, "w": 110, "h": 96 },
+            { "x": 4265, "y": 1830, "w": 110, "h": 96 }
+          ]
+        },
+        {
+          "id": "ossuary",
+          "name": "Ossuary",
+          "description": "An optional trial. Turn back freely or challenge the keeper.",
+          "variant": 3,
+          "x": 3420,
+          "y": 320,
+          "w": 1180,
+          "h": 760,
+          "spawnX": 4050,
+          "spawnY": 920,
+          "legacyWidth": 2000,
+          "legacyHeight": 1200,
+          "alcoves": [],
+          "obstacles": [
+            { "x": 3685, "y": 652, "w": 110, "h": 96 },
+            { "x": 4305, "y": 652, "w": 110, "h": 96 }
+          ]
+        },
+        {
+          "id": "cell",
+          "name": "Anchorite’s Cell",
+          "description": "A sealed cell above the Reliquary. Someone kept vigil here long after the bells fell silent.",
+          "variant": 1,
+          "x": 420,
+          "y": 380,
+          "w": 960,
+          "h": 700,
+          "spawnX": 900,
+          "spawnY": 880,
+          "legacyWidth": 2000,
+          "legacyHeight": 1200,
+          "alcoves": [],
+          "obstacles": [
+            { "x": 640, "y": 600, "w": 110, "h": 96 },
+            { "x": 1060, "y": 600, "w": 110, "h": 96 }
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "id": "entry-relic",
+          "from": "entry",
+          "to": "relic",
+          "requires": "",
+          "lockText": "",
+          "segments": [
+            { "x": 1380, "y": 1940, "w": 320, "h": 200 }
+          ]
+        },
+        {
+          "id": "entry-choir",
+          "from": "entry",
+          "to": "choir",
+          "requires": "",
+          "lockText": "",
+          "segments": [
+            { "x": 2800, "y": 2300, "w": 420, "h": 180 },
+            { "x": 3040, "y": 2040, "w": 180, "h": 440 },
+            { "x": 3040, "y": 2040, "w": 460, "h": 180 }
+          ]
+        },
+        {
+          "id": "abbey-shortcut",
+          "from": "entry",
+          "to": "choir",
+          "requires": "abbeyShortcut",
+          "lockText": "Barred from the East Chapel.",
+          "segments": [
+            { "x": 2800, "y": 1510, "w": 700, "h": 180 }
+          ],
+          "gate": { "x": 3220, "y": 1510, "w": 60, "h": 180 }
+        },
+        {
+          "id": "choir-ossuary",
+          "from": "choir",
+          "to": "ossuary",
+          "requires": "",
+          "lockText": "",
+          "segments": [
+            { "x": 3950, "y": 1080, "w": 200, "h": 300 }
+          ]
+        },
+        {
+          "id": "relic-cell",
+          "from": "relic",
+          "to": "cell",
+          "requires": "cellStone",
+          "lockText": "Cold air seeps between the stones here.",
+          "hidden": true,
+          "segments": [
+            { "x": 1120, "y": 1080, "w": 180, "h": 300 }
+          ],
+          "gate": { "x": 1120, "y": 1320, "w": 180, "h": 60 }
+        },
+        {
+          "id": "bone-walk",
+          "from": "cell",
+          "to": "ossuary",
+          "requires": "cellBolt",
+          "lockText": "Bone shelving bars the walk. It can be shifted from either end.",
+          "segments": [
+            { "x": 1380, "y": 410, "w": 2040, "h": 180 }
+          ],
+          "gate": { "x": 3330, "y": 410, "w": 60, "h": 180 }
+        }
+      ]
+    },
+    {
+      "id": "coal.mine",
+      "name": "Ashfall Mine",
+      "theme": "mine",
+      "route": "coal",
+      "entryRoom": "coal.mouth",
+      "width": 5200,
+      "height": 3400,
+      "rooms": [
+        {
+          "id": "coal.mouth",
+          "name": "",
+          "description": "",
+          "role": "mouth",
+          "variant": 0,
+          "x": 3420,
+          "y": 360,
+          "w": 1420,
+          "h": 820,
+          "spawnX": 4600,
+          "spawnY": 760,
+          "alcoves": [],
+          "obstacles": [
+            { "x": 4140, "y": 560, "w": 130, "h": 110 }
+          ],
+          "anchors": [
+            { "key": "carving", "x": 3880, "y": 740 },
+            { "key": "exit.town", "x": 4814, "y": 760 },
+            { "key": "hoist.bay", "x": 4320, "y": 1020 }
+          ]
+        },
+        {
+          "id": "coal.side",
+          "name": "",
+          "description": "",
+          "role": "side",
+          "variant": 0,
+          "x": 520,
+          "y": 360,
+          "w": 980,
+          "h": 660,
+          "spawnX": 1180,
+          "spawnY": 680,
+          "alcoves": [
+            { "x": 260, "y": 480, "w": 260, "h": 400 }
+          ],
+          "obstacles": [
+            { "x": 860, "y": 560, "w": 110, "h": 100 }
+          ],
+          "anchors": [
+            { "key": "find", "x": 430, "y": 680 },
+            { "key": "coalhouse", "x": 1220, "y": 740 }
+          ]
+        },
+        {
+          "id": "coal.watch",
+          "name": "",
+          "description": "",
+          "role": "watch",
+          "variant": 0,
+          "x": 340,
+          "y": 1440,
+          "w": 1160,
+          "h": 760,
+          "spawnX": 1260,
+          "spawnY": 1820,
+          "alcoves": [],
+          "obstacles": [],
+          "anchors": [
+            { "key": "duel.guard", "x": 980, "y": 1820 },
+            { "key": "key", "x": 720, "y": 1620 },
+            { "key": "exit.trial", "x": 366, "y": 1820 },
+            { "key": "exit.return", "x": 760, "y": 2174 }
+          ]
+        },
+        {
+          "id": "coal.fork",
+          "name": "",
+          "description": "",
+          "role": "fork",
+          "variant": 0,
+          "x": 1960,
+          "y": 1360,
+          "w": 1260,
+          "h": 840,
+          "spawnX": 2760,
+          "spawnY": 1620,
+          "alcoves": [],
+          "obstacles": [
+            { "x": 2360, "y": 1550, "w": 120, "h": 100 },
+            { "x": 2860, "y": 1910, "w": 130, "h": 100 }
+          ],
+          "anchors": [
+            { "key": "wagon", "x": 2980, "y": 1640 },
+            { "key": "switch", "x": 2240, "y": 1820 }
+          ]
+        },
+        {
+          "id": "coal.deep",
+          "name": "",
+          "description": "",
+          "role": "deep",
+          "variant": 0,
+          "x": 1500,
+          "y": 2560,
+          "w": 1280,
+          "h": 660,
+          "spawnX": 2240,
+          "spawnY": 2680,
+          "alcoves": [],
+          "obstacles": [
+            { "x": 1880, "y": 2750, "w": 110, "h": 96 }
+          ],
+          "anchors": [
+            { "key": "test", "x": 2240, "y": 2860 },
+            { "key": "duel.chief", "x": 2580, "y": 2920 },
+            { "key": "exit.trial", "x": 1526, "y": 2900 },
+            { "key": "exit.return", "x": 1840, "y": 3194 }
+          ]
+        },
+        {
+          "id": "coal.end",
+          "name": "",
+          "description": "",
+          "role": "end",
+          "variant": 0,
+          "x": 3480,
+          "y": 2280,
+          "w": 1360,
+          "h": 940,
+          "spawnX": 3680,
+          "spawnY": 2550,
+          "alcoves": [],
+          "obstacles": [
+            { "x": 4050, "y": 2600, "w": 220, "h": 160 }
+          ],
+          "anchors": [
+            { "key": "seal", "x": 4160, "y": 2980 },
+            { "key": "exit.trial", "x": 4814, "y": 2740 }
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "id": "mouth-fork",
+          "from": "coal.mouth",
+          "to": "coal.fork",
+          "branch": -1,
+          "requires": "",
+          "lockText": "",
+          "gateStyle": "",
+          "seeThrough": false,
+          "segments": [
+            { "x": 2640, "y": 880, "w": 780, "h": 240 },
+            { "x": 2640, "y": 880, "w": 240, "h": 480 }
+          ]
+        },
+        {
+          "id": "fork-watch",
+          "from": "coal.fork",
+          "to": "coal.watch",
+          "branch": -1,
+          "requires": "",
+          "lockText": "",
+          "gateStyle": "",
+          "seeThrough": false,
+          "segments": [
+            { "x": 1500, "y": 1700, "w": 460, "h": 240 }
+          ]
+        },
+        {
+          "id": "fork-deep",
+          "from": "coal.fork",
+          "to": "coal.deep",
+          "branch": -1,
+          "requires": "coal.key",
+          "lockText": "The watch holds the key.",
+          "gateStyle": "bars",
+          "seeThrough": true,
+          "segments": [
+            { "x": 2120, "y": 2200, "w": 240, "h": 360 }
+          ],
+          "gate": { "x": 2120, "y": 2348, "w": 240, "h": 64 }
+        },
+        {
+          "id": "deep-end",
+          "from": "coal.deep",
+          "to": "coal.end",
+          "branch": -1,
+          "requires": "coal.chief",
+          "lockText": "Defeat the lower guard.",
+          "gateStyle": "bars",
+          "seeThrough": true,
+          "segments": [
+            { "x": 2780, "y": 2880, "w": 440, "h": 220 },
+            { "x": 3000, "y": 2440, "w": 220, "h": 660 },
+            { "x": 3000, "y": 2440, "w": 480, "h": 220 }
+          ],
+          "gate": { "x": 2860, "y": 2880, "w": 64, "h": 220 }
+        },
+        {
+          "id": "end-mouth",
+          "from": "coal.end",
+          "to": "coal.mouth",
+          "branch": -1,
+          "requires": "coal.seal",
+          "lockText": "Take the seal to power the hoist.",
+          "gateStyle": "hoist",
+          "seeThrough": true,
+          "segments": [
+            { "x": 4200, "y": 1180, "w": 240, "h": 1100 }
+          ],
+          "gate": { "x": 4200, "y": 1240, "w": 240, "h": 72 }
+        },
+        {
+          "id": "mouth-side",
+          "from": "coal.mouth",
+          "to": "coal.side",
+          "branch": 0,
+          "requires": "",
+          "lockText": "",
+          "gateStyle": "",
+          "seeThrough": false,
+          "segments": [
+            { "x": 1500, "y": 420, "w": 1920, "h": 200 }
+          ]
+        },
+        {
+          "id": "fork-side",
+          "from": "coal.fork",
+          "to": "coal.side",
+          "branch": 1,
+          "requires": "",
+          "lockText": "",
+          "gateStyle": "",
+          "seeThrough": false,
+          "segments": [
+            { "x": 2040, "y": 620, "w": 200, "h": 740 },
+            { "x": 1500, "y": 620, "w": 740, "h": 200 }
+          ]
+        },
+        {
+          "id": "watch-side",
+          "from": "coal.watch",
+          "to": "coal.side",
+          "branch": 2,
+          "requires": "",
+          "lockText": "",
+          "gateStyle": "",
+          "seeThrough": false,
+          "segments": [
+            { "x": 840, "y": 1020, "w": 200, "h": 420 }
+          ]
+        }
+      ],
+      "rails": [
+        { "id": "rail-mouth-main", "kind": "track", "x1": 4480, "y1": 1000, "x2": 2760, "y2": 1000 },
+        { "id": "rail-mouth-hoist", "kind": "hoist", "x1": 4320, "y1": 1000, "x2": 4320, "y2": 1230 },
+        { "id": "rail-mouth-drop", "kind": "track", "x1": 2760, "y1": 1000, "x2": 2760, "y2": 1820 },
+        { "id": "rail-fork-cross", "kind": "track", "x1": 2760, "y1": 1820, "x2": 2240, "y2": 1820 },
+        { "id": "rail-fork-switch", "kind": "switch", "x1": 2320, "y1": 1820, "x2": 2240, "y2": 1900 },
+        { "id": "rail-watch-branch", "kind": "track", "x1": 2240, "y1": 1820, "x2": 1120, "y2": 1820 },
+        { "id": "rail-fork-deep", "kind": "track", "x1": 2240, "y1": 1820, "x2": 2240, "y2": 2720 },
+        { "id": "rail-deep-broken", "kind": "broken", "x1": 2240, "y1": 2720, "x2": 2240, "y2": 2990 },
+        { "id": "rail-deep-east", "kind": "track", "x1": 2240, "y1": 2990, "x2": 3110, "y2": 2990 },
+        { "id": "rail-deep-bend", "kind": "track", "x1": 3110, "y1": 2990, "x2": 3110, "y2": 2550 },
+        { "id": "rail-end-entry", "kind": "track", "x1": 3110, "y1": 2550, "x2": 3960, "y2": 2550 },
+        { "id": "rail-end-hoist", "kind": "hoist", "x1": 4320, "y1": 2550, "x2": 4320, "y2": 1320 }
+      ],
+      "features": [
+        { "id": "forge-deep", "roomId": "coal.end", "kind": "forge", "x": 4050, "y": 2600, "w": 220, "h": 160, "variant": 0 },
+        { "id": "hoist-north", "roomId": "coal.mouth", "kind": "hoistFrame", "x": 4180, "y": 1140, "w": 280, "h": 80, "variant": 0 },
+        { "id": "hoist-south", "roomId": "coal.end", "kind": "hoistFrame", "x": 4180, "y": 2240, "w": 280, "h": 80, "variant": 1 },
+        { "id": "switch-fork", "roomId": "coal.fork", "kind": "switch", "x": 2190, "y": 1770, "w": 100, "h": 100, "variant": 0 },
+        { "id": "timber-mouth-w", "roomId": "coal.mouth", "kind": "timber", "x": 3400, "y": 872, "w": 44, "h": 256, "variant": 0 },
+        { "id": "timber-fork-n", "roomId": "coal.fork", "kind": "timber", "x": 2632, "y": 1340, "w": 256, "h": 44, "variant": 1 },
+        { "id": "timber-fork-w", "roomId": "coal.fork", "kind": "timber", "x": 1940, "y": 1692, "w": 44, "h": 256, "variant": 0 },
+        { "id": "timber-watch-e", "roomId": "coal.watch", "kind": "timber", "x": 1480, "y": 1692, "w": 44, "h": 256, "variant": 0 },
+        { "id": "timber-fork-s", "roomId": "coal.fork", "kind": "timber", "x": 2112, "y": 2180, "w": 256, "h": 44, "variant": 1 },
+        { "id": "timber-deep-n", "roomId": "coal.deep", "kind": "timber", "x": 2112, "y": 2540, "w": 256, "h": 44, "variant": 1 },
+        { "id": "timber-deep-e", "roomId": "coal.deep", "kind": "timber", "x": 2760, "y": 2872, "w": 44, "h": 236, "variant": 0 },
+        { "id": "timber-end-w", "roomId": "coal.end", "kind": "timber", "x": 3460, "y": 2432, "w": 44, "h": 236, "variant": 0 },
+        { "id": "lantern-mouth-entry", "roomId": "coal.mouth", "kind": "lantern", "x": 4560, "y": 400, "w": 48, "h": 48, "variant": 0 },
+        { "id": "lantern-mouth-hoist", "roomId": "coal.mouth", "kind": "lantern", "x": 4050, "y": 1090, "w": 48, "h": 48, "variant": 1 },
+        { "id": "lantern-fork-hub", "roomId": "coal.fork", "kind": "lantern", "x": 2490, "y": 1400, "w": 48, "h": 48, "variant": 0 },
+        { "id": "lantern-fork-south", "roomId": "coal.fork", "kind": "lantern", "x": 2470, "y": 2110, "w": 48, "h": 48, "variant": 1 },
+        { "id": "lantern-watch-nw", "roomId": "coal.watch", "kind": "lantern", "x": 540, "y": 1480, "w": 48, "h": 48, "variant": 0 },
+        { "id": "lantern-watch-se", "roomId": "coal.watch", "kind": "lantern", "x": 1340, "y": 2100, "w": 48, "h": 48, "variant": 1 },
+        { "id": "lantern-deep-cross", "roomId": "coal.deep", "kind": "lantern", "x": 2460, "y": 2610, "w": 48, "h": 48, "variant": 0 },
+        { "id": "lantern-end-forge-w", "roomId": "coal.end", "kind": "lantern", "x": 3880, "y": 2340, "w": 48, "h": 48, "variant": 0 },
+        { "id": "lantern-end-forge-e", "roomId": "coal.end", "kind": "lantern", "x": 4560, "y": 2340, "w": 48, "h": 48, "variant": 1 },
+        { "id": "cart-mouth", "roomId": "coal.mouth", "kind": "cart", "x": 3560, "y": 395, "w": 104, "h": 74, "variant": 0 },
+        { "id": "cart-fork", "roomId": "coal.fork", "kind": "cart", "x": 3040, "y": 2060, "w": 104, "h": 74, "variant": 1 },
+        { "id": "cart-end", "roomId": "coal.end", "kind": "cart", "x": 3560, "y": 3070, "w": 104, "h": 74, "variant": 0 },
+        { "id": "crates-mouth", "roomId": "coal.mouth", "kind": "crates", "x": 4650, "y": 1050, "w": 96, "h": 72, "variant": 0 },
+        { "id": "crates-watch", "roomId": "coal.watch", "kind": "crates", "x": 410, "y": 2070, "w": 96, "h": 72, "variant": 1 },
+        { "id": "crates-side", "roomId": "coal.side", "kind": "crates", "x": 600, "y": 900, "w": 96, "h": 72, "variant": 0 },
+        { "id": "coalpile-mouth", "roomId": "coal.mouth", "kind": "coalPile", "x": 3620, "y": 1060, "w": 120, "h": 76, "variant": 0 },
+        { "id": "coalpile-side", "roomId": "coal.side", "kind": "coalPile", "x": 1100, "y": 390, "w": 120, "h": 76, "variant": 1 },
+        { "id": "coalpile-deep", "roomId": "coal.deep", "kind": "coalPile", "x": 2580, "y": 2595, "w": 120, "h": 76, "variant": 0 },
+        { "id": "coalpile-end", "roomId": "coal.end", "kind": "coalPile", "x": 4580, "y": 3070, "w": 120, "h": 76, "variant": 1 }
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "id": "town",
+      "name": "Bellhaven",
+      "theme": "town",
+      "variant": 0,
+      "description": "A spring-fed trading post on the old pilgrim road.",
+      "x": 1000,
+      "y": 815,
+      "obstacles": [
+        {
+          "x": 880,
+          "y": 545,
+          "w": 240,
+          "h": 140
+        }
+      ],
+      "points": [
+        {
+          "id": "mira",
+          "kind": "merchant",
+          "name": "Mira",
+          "x": 460,
+          "y": 355,
+          "text": "A storm broke the scriptorium windows. I saved one page. A little silver will put a roof over the rest.",
+          "price": 8,
+          "card": "learned_shard"
+        },
+        {
+          "id": "vesper",
+          "kind": "quest",
+          "name": "Mother Vesper",
+          "x": 1000,
+          "y": 355,
+          "text": "At dawn the tower went dark. Three keepers crossed the flooded causeway to relight the beacon. None came back.",
+          "grant": "oath"
+        },
+        {
+          "id": "orrin",
+          "kind": "smith",
+          "name": "Orrin",
+          "x": 1540,
+          "y": 355,
+          "text": "I can temper your weapon and strengthen its signature move.",
+          "price": 8
+        },
+        {
+          "id": "town-weald",
+          "kind": "gate",
+          "name": "Hollow Weald",
+          "x": 1760,
+          "y": 790,
+          "text": "Speak to Mother Vesper in the north square.",
+          "to": "weald",
+          "requires": "oath",
+          "entryWidth": 144,
+          "entryHeight": 228
+        },
+        {
+          "id": "linn",
+          "kind": "rumor",
+          "name": "Linn",
+          "x": 650,
+          "y": 794,
+          "route": "glass"
+        },
+        {
+          "id": "osric",
+          "kind": "rumor",
+          "name": "Osric",
+          "x": 1370,
+          "y": 783,
+          "route": "coal"
+        },
+        {
+          "id": "sage",
+          "kind": "trainer",
+          "name": "Master Iven",
+          "x": 750,
+          "y": 389,
+          "text": "Choose a discipline to practise, or let me teach you a ward.",
+          "card": "learned_oath",
+          "price": 15
+        },
+        {
+          "id": "town-march",
+          "kind": "exit",
+          "name": "The Ash March",
+          "x": 235,
+          "y": 491,
+          "to": "march",
+          "requires": "",
+          "text": "",
+          "entryWidth": 144,
+          "entryHeight": 196
+        },
+        {
+          "id": "town-inn",
+          "kind": "rest",
+          "name": "The Green Hart",
+          "icon": "inn",
+          "x": 1278,
+          "y": 421,
+          "text": "A bowl of broth waits beside the stove. The keeper slides over a key. “Vesper paid for the room all winter. Yours if you need it.”"
+        }
+      ]
+    },
+    {
+      "id": "weald",
+      "name": "Hollow Weald",
+      "theme": "forest",
+      "variant": 0,
+      "description": "Wild creatures roam the paths beyond the lanterns.",
+      "x": 370,
+      "y": 690,
+      "obstacles": [
+        {
+          "x": 560,
+          "y": 360,
+          "w": 180,
+          "h": 110
+        },
+        {
+          "x": 1210,
+          "y": 665,
+          "w": 250,
+          "h": 205
+        }
+      ],
+      "points": [
+        {
+          "id": "weald-town",
+          "kind": "exit",
+          "name": "Bellhaven",
+          "x": 240,
+          "y": 640,
+          "text": "",
+          "to": "town",
+          "entryWidth": 144,
+          "entryHeight": 228
+        },
+        {
+          "id": "weald-entry",
+          "kind": "gate",
+          "name": "Sunken Abbey",
+          "x": 1000,
+          "y": 300,
+          "text": "Defeat the watch on the pilgrim road.",
+          "to": "entry",
+          "requires": "patrol",
+          "entryWidth": 228,
+          "entryHeight": 100
+        },
+        {
+          "id": "weald-chapel",
+          "kind": "gate",
+          "name": "Abbey lift",
+          "x": 1760,
+          "y": 640,
+          "text": "Open the lift from the Cinder Chapel.",
+          "to": "chapel",
+          "requires": "lift",
+          "entryWidth": 144,
+          "entryHeight": 228
+        },
+        {
+          "id": "duel-patrol",
+          "kind": "fight",
+          "name": "Pilgrim watch",
+          "x": 1060,
+          "y": 568,
+          "text": "A lantern swings where the road narrows. Break through to reach the abbey.",
+          "encounter": "patrol",
+          "grant": "patrol",
+          "soloPercent": 75
+        },
+        {
+          "id": "tome",
+          "kind": "book",
+          "name": "Rain-soaked folio",
+          "x": 300,
+          "y": 530,
+          "text": "A monk has inked a ward in the margin. The page flakes to dust as you trace it.",
+          "card": "learned_bronze",
+          "grant": "folio"
+        },
+        {
+          "id": "hollow",
+          "kind": "cache",
+          "name": "Hollow oak",
+          "x": 1600,
+          "y": 475,
+          "text": "A purse beneath a carved name. Someone meant to come back.",
+          "gold": 10,
+          "grant": "oak"
+        },
+        {
+          "id": "weald-pass",
+          "kind": "gate",
+          "name": "Starfall Pass",
+          "x": 1640,
+          "y": 305,
+          "to": "starfall",
+          "requires": "marchStar",
+          "text": "Restore the star high in the pass west of Bellhaven.",
+          "entryWidth": 226,
+          "entryHeight": 104,
+          "verticalEntry": true
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "name": "Vestibule",
+      "theme": "vault",
+      "variant": 0,
+      "description": "The west aisle holds the key. To the east, listen for three bells.",
+      "x": 2250,
+      "y": 2300,
+      "obstacles": [
+        {
+          "x": 1930,
+          "y": 1820,
+          "w": 120,
+          "h": 100
+        },
+        {
+          "x": 2450,
+          "y": 1820,
+          "w": 120,
+          "h": 100
+        }
+      ],
+      "points": [
+        {
+          "id": "entry-weald",
+          "kind": "exit",
+          "name": "Hollow Weald",
+          "x": 2250,
+          "y": 2514,
+          "text": "",
+          "to": "weald",
+          "entryWidth": 228,
+          "entryHeight": 36,
+          "verticalEntry": true
+        },
+        {
+          "id": "entry-relic",
+          "kind": "exit",
+          "name": "Reliquary",
+          "x": 1760,
+          "y": 2040,
+          "text": "",
+          "to": "relic",
+          "entryWidth": 144,
+          "entryHeight": 228
+        },
+        {
+          "id": "entry-choir",
+          "kind": "exit",
+          "name": "East Chapel",
+          "x": 2740,
+          "y": 2390,
+          "text": "",
+          "to": "choir",
+          "entryWidth": 144,
+          "entryHeight": 228
+        },
+        {
+          "id": "entry-stair",
+          "kind": "gate",
+          "name": "Belfry Stair",
+          "x": 2250,
+          "y": 1488,
+          "text": "Find the key in the Reliquary and pull the bell levers in the East Chapel.",
+          "to": "stair",
+          "requires": "key,chord",
+          "entryWidth": 228,
+          "entryHeight": 44,
+          "verticalEntry": true
+        },
+        {
+          "id": "abbey-fire",
+          "kind": "rest",
+          "name": "Pilgrim’s Fire",
+          "icon": "fire",
+          "x": 1960,
+          "y": 2240,
+          "text": "Someone left a stack of dry wood under the steps. The ash is warm. A chalk mark on the wall asks only that you leave some wood for the next traveler."
+        }
+      ]
+    },
+    {
+      "id": "relic",
+      "name": "Reliquary",
+      "theme": "vault",
+      "variant": 1,
+      "description": "A silver key glints between the bones of a pilgrim.",
+      "x": 1160,
+      "y": 2040,
+      "obstacles": [
+        {
+          "x": 470,
+          "y": 1760,
+          "w": 120,
+          "h": 100
+        },
+        {
+          "x": 1050,
+          "y": 1760,
+          "w": 120,
+          "h": 100
+        }
+      ],
+      "points": [
+        {
+          "id": "relic-entry",
+          "kind": "exit",
+          "name": "Vestibule",
+          "x": 1340,
+          "y": 2040,
+          "text": "",
+          "to": "entry",
+          "entryWidth": 144,
+          "entryHeight": 228
+        },
+        {
+          "id": "duel-ambush",
+          "kind": "fight",
+          "name": "Reliquary sentries",
+          "x": 820,
+          "y": 1940,
+          "text": "The sentries still obey their final order. Protect the abbey key.",
+          "encounter": "ambush",
+          "grant": "ambush",
+          "soloPercent": 20
+        },
+        {
+          "id": "coffer",
+          "kind": "chest",
+          "name": "Abbey key",
+          "x": 530,
+          "y": 1560,
+          "text": "A key, warm to the touch. Three tiny marks are etched into the bow.",
+          "grant": "key",
+          "requires": "ambush",
+          "gold": 4
+        },
+        {
+          "id": "relic-flagstone",
+          "kind": "lore",
+          "name": "Hollow flagstone",
+          "x": 1210,
+          "y": 1520,
+          "text": "Your steps ring hollow by the north wall. Cold air rises between two flagstones, and worn steps climb into the dark behind them.",
+          "grant": "cellStone"
+        },
+        {
+          "id": "relic-archive",
+          "kind": "gate",
+          "name": "Hall of Names",
+          "x": 820,
+          "y": 1408,
+          "to": "archive",
+          "text": "The coffer holds the abbey key.",
+          "requires": "key",
+          "entryWidth": 180,
+          "entryHeight": 44,
+          "verticalEntry": true
+        }
+      ]
+    },
+    {
+      "id": "choir",
+      "name": "East Chapel",
+      "theme": "vault",
+      "variant": 2,
+      "description": "The inscription on the lectern holds the order of the bells.",
+      "x": 3700,
+      "y": 2130,
+      "obstacles": [
+        {
+          "x": 3725,
+          "y": 1830,
+          "w": 110,
+          "h": 96
+        },
+        {
+          "x": 4265,
+          "y": 1830,
+          "w": 110,
+          "h": 96
+        }
+      ],
+      "points": [
+        {
+          "id": "choir-entry",
+          "kind": "exit",
+          "name": "Vestibule",
+          "x": 3540,
+          "y": 2130,
+          "text": "",
+          "to": "entry",
+          "entryWidth": 144,
+          "entryHeight": 228
+        },
+        {
+          "id": "choir-ossuary",
+          "kind": "exit",
+          "name": "Ossuary",
+          "x": 4050,
+          "y": 1410,
+          "text": "",
+          "to": "ossuary",
+          "entryWidth": 228,
+          "entryHeight": 100
+        },
+        {
+          "id": "inscription",
+          "kind": "shrine",
+          "name": "Chapel inscription",
+          "x": 3780,
+          "y": 2020,
+          "text": "Pull the three bell levers in this order to open the stair."
+        },
+        {
+          "id": "bell0",
+          "kind": "bell",
+          "name": "Ash lever",
+          "x": 3780,
+          "y": 1590,
+          "text": "The note carries down the gallery.",
+          "grant": "Ash"
+        },
+        {
+          "id": "bell1",
+          "kind": "bell",
+          "name": "Moon lever",
+          "x": 4050,
+          "y": 1590,
+          "text": "The note carries down the gallery.",
+          "grant": "Moon"
+        },
+        {
+          "id": "bell2",
+          "kind": "bell",
+          "name": "Sun lever",
+          "x": 4320,
+          "y": 1590,
+          "text": "The note carries down the gallery.",
+          "grant": "Sun"
+        },
+        {
+          "id": "choir-offering",
+          "kind": "cache",
+          "name": "Chancel offering",
+          "icon": "coffer",
+          "x": 4280,
+          "y": 2510,
+          "text": "A gilded offering bowl tucked in the south chancel alcove.",
+          "gold": 8,
+          "grant": "choirOffering"
+        },
+        {
+          "id": "choir-latch",
+          "kind": "lever",
+          "name": "Cloister bolt",
+          "x": 3580,
+          "y": 1600,
+          "text": "An iron bar seals the cloister gate. The Vestibule lies just beyond.",
+          "action": "Draw the bar",
+          "result": "The bar slides free. The direct passage to the Vestibule is open.",
+          "grant": "abbeyShortcut"
+        }
+      ]
+    },
+    {
+      "id": "ossuary",
+      "name": "Ossuary",
+      "theme": "vault",
+      "variant": 3,
+      "description": "An optional trial. Turn back freely or challenge the keeper.",
+      "x": 4050,
+      "y": 920,
+      "obstacles": [
+        {
+          "x": 3685,
+          "y": 652,
+          "w": 110,
+          "h": 96
+        },
+        {
+          "x": 4305,
+          "y": 652,
+          "w": 110,
+          "h": 96
+        }
+      ],
+      "points": [
+        {
+          "id": "ossuary-choir",
+          "kind": "exit",
+          "name": "East Chapel",
+          "x": 4050,
+          "y": 1050,
+          "text": "",
+          "to": "choir",
+          "entryWidth": 228,
+          "entryHeight": 100
+        },
+        {
+          "id": "duel-elite",
+          "kind": "fight",
+          "name": "The bone guard",
+          "x": 4050,
+          "y": 700,
+          "text": "Elite trial. The guard stands between you and a tempered pair of blades.",
+          "encounter": "elite",
+          "grant": "elite",
+          "soloPercent": 65
+        },
+        {
+          "id": "relicCase",
+          "kind": "chest",
+          "name": "Votive case",
+          "x": 4360,
+          "y": 460,
+          "text": "Two blades, set aside for the lost keepers.",
+          "kit": "twinDaggers",
+          "grant": "blades",
+          "requires": "elite"
+        },
+        {
+          "id": "ossuary-shelving",
+          "kind": "lever",
+          "name": "Bone shelving",
+          "x": 3530,
+          "y": 500,
+          "text": "Shelves of skulls lean against a low arch in the west wall. With the guard gone, they could be shifted.",
+          "action": "Shift the shelving",
+          "result": "The shelving grinds aside. A long walk leads west into the dark.",
+          "requires": "elite",
+          "grant": "cellBolt"
+        },
+        {
+          "id": "ossuary-archive",
+          "kind": "exit",
+          "name": "Hall of Names",
+          "x": 3446,
+          "y": 820,
+          "to": "archive",
+          "text": "",
+          "entryWidth": 36,
+          "entryHeight": 180,
+          "verticalEntry": false
+        }
+      ]
+    },
+    {
+      "id": "cell",
+      "name": "Anchorite’s Cell",
+      "theme": "vault",
+      "variant": 1,
+      "description": "A sealed cell above the Reliquary. Someone kept vigil here long after the bells fell silent.",
+      "x": 900,
+      "y": 880,
+      "obstacles": [
+        {
+          "x": 640,
+          "y": 600,
+          "w": 110,
+          "h": 96
+        },
+        {
+          "x": 1060,
+          "y": 600,
+          "w": 110,
+          "h": 96
+        }
+      ],
+      "points": [
+        {
+          "id": "cell-psalter",
+          "kind": "shrine",
+          "name": "Anchorite’s psalter",
+          "x": 695,
+          "y": 790,
+          "text": "Scratched into the cot frame: “The Sun wakes the Ash. The Moon lays it down.” Below it, someone tallied days and then stopped."
+        },
+        {
+          "id": "cell-alms",
+          "kind": "cache",
+          "name": "Anchorite’s alms",
+          "x": 520,
+          "y": 960,
+          "text": "A clay bowl of pilgrim coins, saved for keepers who never came.",
+          "gold": 10,
+          "grant": "cellAlms"
+        },
+        {
+          "id": "cell-trapdoor",
+          "kind": "lever",
+          "name": "Stair bolt",
+          "x": 980,
+          "y": 990,
+          "text": "A bolt holds the flagstone stair shut from above.",
+          "action": "Draw the bolt",
+          "result": "The flagstone drops. The stair down to the Reliquary is open.",
+          "grant": "cellStone"
+        },
+        {
+          "id": "cell-bolt",
+          "kind": "lever",
+          "name": "Shelving bolt",
+          "x": 1290,
+          "y": 690,
+          "text": "An iron bolt pins the bone shelving at the far end of a long, dark walk.",
+          "action": "Draw the bolt",
+          "result": "Bones rattle down the walk. The way to the Ossuary is open.",
+          "grant": "cellBolt"
+        }
+      ]
+    },
+    {
+      "id": "stair",
+      "name": "Belfry Stair",
+      "theme": "vault",
+      "variant": 4,
+      "description": "Ash falls up the shaft. The last sentries bar your way.",
+      "x": 1000,
+      "y": 850,
+      "obstacles": [
+        {
+          "x": 490,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        },
+        {
+          "x": 1325,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        }
+      ],
+      "points": [
+        {
+          "id": "stair-entry",
+          "kind": "exit",
+          "name": "Vestibule",
+          "x": 1000,
+          "y": 1020,
+          "text": "",
+          "to": "entry",
+          "entryWidth": 228,
+          "entryHeight": 100
+        },
+        {
+          "id": "stair-chapel",
+          "kind": "gate",
+          "name": "Cinder Chapel",
+          "x": 1000,
+          "y": 300,
+          "text": "Overcome the stair wardens first.",
+          "to": "chapel",
+          "requires": "warden",
+          "entryWidth": 228,
+          "entryHeight": 100
+        },
+        {
+          "id": "duel-warden",
+          "kind": "fight",
+          "name": "Stair wardens",
+          "x": 993,
+          "y": 595,
+          "text": "The last watch before the chapel. Preserve your guard and read their intent.",
+          "encounter": "warden",
+          "grant": "warden",
+          "soloPercent": 30
+        },
+        {
+          "id": "stair-gallery",
+          "kind": "gate",
+          "name": "Wind Gallery",
+          "x": 240,
+          "y": 790,
+          "to": "gallery",
+          "text": "Unbar the gate in the Wind Gallery.",
+          "requires": "wardPath",
+          "entryWidth": 140,
+          "entryHeight": 116
+        }
+      ]
+    },
+    {
+      "id": "chapel",
+      "name": "Cinder Chapel",
+      "theme": "vault",
+      "variant": 5,
+      "description": "The keepers kneel inside a circle of molten brass.",
+      "x": 1000,
+      "y": 850,
+      "obstacles": [
+        {
+          "x": 490,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        },
+        {
+          "x": 1325,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        }
+      ],
+      "points": [
+        {
+          "id": "chapel-stair",
+          "kind": "exit",
+          "name": "Belfry Stair",
+          "x": 1000,
+          "y": 1020,
+          "text": "",
+          "to": "stair",
+          "entryWidth": 228,
+          "entryHeight": 100
+        },
+        {
+          "id": "chapel-weald",
+          "kind": "gate",
+          "name": "Abbey lift",
+          "x": 1760,
+          "y": 790,
+          "text": "Pull the lift lever to open a shortcut home.",
+          "to": "weald",
+          "requires": "lift",
+          "entryWidth": 144,
+          "entryHeight": 228
+        },
+        {
+          "id": "duel-boss",
+          "kind": "fight",
+          "name": "The Hollow Sexton",
+          "x": 930,
+          "y": 471,
+          "text": "The keepers are bound to the cold hearth. Silence the Sexton and bring them home.",
+          "encounter": "boss",
+          "grant": "boss",
+          "soloPercent": 100
+        },
+        {
+          "id": "winch",
+          "kind": "lever",
+          "name": "Lift lever",
+          "x": 1450,
+          "y": 405,
+          "text": "An old counterweight lift runs straight back into the Weald.",
+          "action": "Pull the lever",
+          "result": "The counterweight stirs. The abbey lift is open in both directions.",
+          "requires": "boss",
+          "grant": "lift"
+        },
+        {
+          "id": "legacy",
+          "kind": "chest",
+          "name": "Sexton’s legacy",
+          "x": 518,
+          "y": 383,
+          "text": "Two offerings sit in the ash. Take one and the other returns to the ashes.",
+          "requires": "boss",
+          "grant": "legacy",
+          "card": "learned_coal",
+          "kit": "spellBook"
+        },
+        {
+          "id": "chapel-gallery",
+          "kind": "gate",
+          "name": "Wind Gallery",
+          "x": 240,
+          "y": 790,
+          "to": "gallery",
+          "text": "Silence the Sexton to reach the latch.",
+          "requires": "boss",
+          "entryWidth": 140,
+          "entryHeight": 116
+        },
+        {
+          "id": "chapel-bar",
+          "kind": "lore",
+          "name": "Bronze latch",
+          "x": 626,
+          "y": 778,
+          "text": "The latch falls. The Wind Gallery now opens directly to the chapel.",
+          "grant": "backgate",
+          "requires": "boss"
+        }
+      ]
+    },
+    {
+      "id": "archive",
+      "name": "Hall of Names",
+      "theme": "vault",
+      "variant": 1,
+      "description": "An open channel carries a whisper from the stair.",
+      "x": 1000,
+      "y": 843,
+      "obstacles": [
+        {
+          "x": 490,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        },
+        {
+          "x": 1325,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        }
+      ],
+      "points": [
+        {
+          "id": "archive-relic",
+          "kind": "exit",
+          "name": "Reliquary",
+          "x": 1000,
+          "y": 1020,
+          "to": "relic",
+          "text": "",
+          "entryWidth": 140,
+          "entryHeight": 116
+        },
+        {
+          "id": "archive-ossuary",
+          "kind": "exit",
+          "name": "Ossuary",
+          "x": 1760,
+          "y": 790,
+          "to": "ossuary",
+          "text": "",
+          "entryWidth": 140,
+          "entryHeight": 116
+        },
+        {
+          "id": "archive-gallery",
+          "kind": "gate",
+          "name": "Wind Gallery",
+          "x": 1000,
+          "y": 300,
+          "to": "gallery",
+          "text": "Search the Hall of Names for the seal.",
+          "requires": "archiveSigil",
+          "entryWidth": 140,
+          "entryHeight": 116
+        },
+        {
+          "id": "archive-book",
+          "kind": "lore",
+          "name": "Book of names",
+          "x": 705,
+          "y": 756,
+          "text": "A small seal falls from the last page. The mason cut another path through the Wind Gallery, beyond the flooded chapel.",
+          "grant": "archiveSigil"
+        }
+      ]
+    },
+    {
+      "id": "gallery",
+      "name": "Wind Gallery",
+      "theme": "vault",
+      "variant": 2,
+      "description": "A draught slips through the sealed bronze door.",
+      "x": 1000,
+      "y": 843,
+      "obstacles": [
+        {
+          "x": 490,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        },
+        {
+          "x": 1325,
+          "y": 545,
+          "w": 185,
+          "h": 140
+        }
+      ],
+      "points": [
+        {
+          "id": "gallery-archive",
+          "kind": "exit",
+          "name": "Hall of Names",
+          "x": 1000,
+          "y": 1020,
+          "to": "archive",
+          "text": "",
+          "entryWidth": 140,
+          "entryHeight": 116
+        },
+        {
+          "id": "gallery-stair",
+          "kind": "gate",
+          "name": "Belfry Stair",
+          "x": 1760,
+          "y": 790,
+          "to": "stair",
+          "text": "Both seals are needed.",
+          "requires": "archiveSigil,key",
+          "entryWidth": 140,
+          "entryHeight": 116
+        },
+        {
+          "id": "gallery-chapel",
+          "kind": "gate",
+          "name": "Cinder Chapel",
+          "x": 1000,
+          "y": 300,
+          "to": "chapel",
+          "text": "Unbar this door from the chapel.",
+          "requires": "backgate",
+          "entryWidth": 140,
+          "entryHeight": 116
+        },
+        {
+          "id": "gallery-bar",
+          "kind": "lore",
+          "name": "Counterweight",
+          "x": 848,
+          "y": 651,
+          "text": "You raise the stair grille. The scratched inscription reads “When the beacon fades, look behind the altar.”",
+          "grant": "wardPath"
+        }
+      ]
+    },
+    {
+      "id": "march",
+      "name": "The Ash March",
+      "theme": "march",
+      "variant": 0,
+      "width": 4000,
+      "height": 2400,
+      "x": 3475,
+      "y": 1850,
+      "description": "The courier vanished on the road between Bellhaven and Starfall Pass.",
+      "obstacles": [
+        {
+          "x": 180,
+          "y": 205,
+          "w": 910,
+          "h": 489
+        },
+        {
+          "x": 2440,
+          "y": 597,
+          "w": 315,
+          "h": 222
+        },
+        {
+          "x": 3260,
+          "y": 299,
+          "w": 378,
+          "h": 245
+        },
+        {
+          "x": 235,
+          "y": 1410,
+          "w": 475,
+          "h": 195
+        },
+        {
+          "x": 1475,
+          "y": 1560,
+          "w": 820,
+          "h": 262
+        },
+        {
+          "x": 1720,
+          "y": 1470,
+          "w": 340,
+          "h": 90
+        },
+        {
+          "x": 3540,
+          "y": 1158,
+          "w": 380,
+          "h": 268
+        },
+        {
+          "x": 1050,
+          "y": 2050,
+          "w": 415,
+          "h": 200
+        }
+      ],
+      "points": [
+        {
+          "id": "march-town",
+          "kind": "exit",
+          "name": "Bellhaven",
+          "x": 3760,
+          "y": 1930,
+          "to": "town",
+          "requires": "",
+          "text": "",
+          "entryWidth": 144,
+          "entryHeight": 196
+        },
+        {
+          "id": "march-pass",
+          "kind": "exit",
+          "name": "Starfall Pass",
+          "x": 1950,
+          "y": 318,
+          "to": "starfall",
+          "requires": "",
+          "text": "",
+          "entryWidth": 226,
+          "entryHeight": 104,
+          "verticalEntry": true
+        },
+        {
+          "id": "march-camp",
+          "kind": "dispatch",
+          "name": "Cold Hearth",
+          "icon": "fire",
+          "x": 3270,
+          "y": 711,
+          "text": "The courier never came home. A child's drawing shows a star cut in two. Find the other half beneath the watchtower, west of the fork.",
+          "grant": "marchLetter"
+        },
+        {
+          "id": "march-watch",
+          "kind": "fight",
+          "name": "Watchtower guard",
+          "x": 818,
+          "y": 832,
+          "text": "A silver star glints beneath the ruined arch. Something stirs between you and the steps.",
+          "encounter": "patrol",
+          "soloPercent": 85,
+          "grant": "marchWatch"
+        },
+        {
+          "id": "march-stones",
+          "kind": "cache",
+          "name": "Fallen milestone",
+          "x": 425,
+          "y": 1301,
+          "text": "Someone has left the day's toll in a cracked stone bowl.",
+          "gold": 6,
+          "grant": "marchPurse"
+        }
+      ]
+    },
+    {
+      "id": "starfall",
+      "name": "Starfall Pass",
+      "theme": "march",
+      "variant": 1,
+      "width": 2600,
+      "height": 1560,
+      "x": 1170,
+      "y": 1190,
+      "description": "The stone pilgrim watches the path to the Weald.",
+      "obstacles": [
+        {
+          "x": 200,
+          "y": 80,
+          "w": 723,
+          "h": 372
+        },
+        {
+          "x": 2054,
+          "y": 159,
+          "w": 449,
+          "h": 211
+        },
+        {
+          "x": 244,
+          "y": 890,
+          "w": 317,
+          "h": 82
+        },
+        {
+          "x": 1390,
+          "y": 1090,
+          "w": 247,
+          "h": 90
+        }
+      ],
+      "points": [
+        {
+          "id": "pass-march",
+          "kind": "exit",
+          "name": "The Ash March",
+          "x": 1220,
+          "y": 1372,
+          "to": "march",
+          "requires": "",
+          "text": "",
+          "entryWidth": 226,
+          "entryHeight": 104,
+          "verticalEntry": true
+        },
+        {
+          "id": "pass-weald",
+          "kind": "gate",
+          "name": "Hollow Weald",
+          "x": 2310,
+          "y": 491,
+          "to": "weald",
+          "requires": "marchStar,oath",
+          "text": "Restore the pilgrim's star and take Vesper's oath to enter the Weald.",
+          "entryWidth": 144,
+          "entryHeight": 196
+        },
+        {
+          "id": "pass-pilgrim",
+          "kind": "memorial",
+          "name": "The stone pilgrim",
+          "x": 660,
+          "y": 568,
+          "text": "The two halves fit the pilgrim's empty hands. A lamp flares beneath the eastern arch. In the hollow you find the courier's last lesson and his wages. Take one.",
+          "requires": "marchLetter,marchWatch",
+          "grant": "marchStar",
+          "gold": 14,
+          "card": "learned_briar"
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "glass",
+      "title": "The Glass Below",
+      "theme": "cavern",
+      "host": "weald",
+      "entry": 2,
+      "after": "oath",
+      "author": "Linn",
+      "soloPercent": 68,
+      "elitePercent": 30,
+      "bonus": 17,
+      "cacheCheck": 2, "cacheSupplies": 2,
+      "price": 4,
+      "wound": 4,
+      "gold": 18,
+      "kit": "stave",
+      "card": "learned_fallen",
+      "encounters": [
+        "patrol",
+        "ambush"
+      ],
+      "bossPool": [
+        "warden",
+        "elite"
+      ],
+      "rooms": [
+        "Salt Lantern",
+        "Sunless Well",
+        "Quartz Garden",
+        "Silent Pool",
+        "Frost Vein",
+        "Shale Shelf",
+        "Mirror Vault",
+        "Blue Gorge"
+      ],
+      "hazards": [
+        "A ridge of glass cuts across the old road.",
+        "A chill rises from the flooded steps."
+      ],
+      "rumors": [
+        {
+          "title": "Light Below the Tide",
+          "tag": "find",
+          "request": "My sister left a blue lantern on the salt path. Find it before the tide rises.",
+          "object": "Blue lantern",
+          "ending": "Your lantern guides three missing miners home."
+        },
+        {
+          "title": "Water for the Sick",
+          "tag": "guard",
+          "request": "The spring below the watch is clear. Drive the sentry off and bring me a vial.",
+          "object": "Spring vial",
+          "ending": "Fresh water reaches the infirmary again."
+        }
+      ]
+    },
+    {
+      "id": "coal",
+      "title": "Ashfall Mine",
+      "theme": "mine",
+      "host": "town",
+      "entry": 3,
+      "after": "glass.done",
+      "author": "Osric",
+      "soloPercent": 45,
+      "elitePercent": 35,
+      "bonus": 26,
+      "cacheCheck": 3, "cacheSupplies": 2,
+      "price": 6,
+      "wound": 6,
+      "gold": 27,
+      "kit": "swordShield",
+      "card": "learned_oath",
+      "encounters": [
+        "patrol",
+        "warden"
+      ],
+      "bossPool": [
+        "elite",
+        "warden"
+      ],
+      "rooms": [
+        "Drop Shaft",
+        "Ash Bridge",
+        "Breaker Yard",
+        "Kiln House",
+        "Dry Cistern",
+        "Coal Drift",
+        "Deep Forge",
+        "Old Hoist"
+      ],
+      "hazards": [
+        "A shower of hot cinders blocks the gallery.",
+        "A frayed winch hangs over the exposed crossing."
+      ],
+      "rumors": [
+        {
+          "title": "The Names of the Lost",
+          "tag": "find",
+          "request": "A brass ledger lies beyond the slag. Bring it back so we can remember every name.",
+          "object": "Brass ledger",
+          "ending": "Osric carves the names above the forge."
+        },
+        {
+          "title": "A Dying Fire",
+          "tag": "guard",
+          "request": "The lower guard holds the last live ember. Recover it for the foundry.",
+          "object": "Foundry ember",
+          "ending": "Warmth returns to the western houses."
+        }
+      ]
+    }
+  ],
+  "lessonInterval": 3,
+  "dropPerThousand": 4,
+  "routines": [
+    {
+      "flag": "oath",
+      "period": "Afternoon",
+      "npc": "linn",
+      "dx": -116,
+      "dy": -119
+    },
+    {
+      "flag": "oath",
+      "period": "Afternoon",
+      "npc": "osric",
+      "dx": 116,
+      "dy": -119
+    },
+    {
+      "flag": "patrol",
+      "period": "Evening",
+      "npc": "sage",
+      "dx": -50,
+      "dy": 138
+    },
+    {
+      "flag": "boss",
+      "period": "Dusk",
+      "npc": "linn",
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "flag": "boss",
+      "period": "Dusk",
+      "npc": "osric",
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "flag": "home",
+      "period": "Night",
+      "npc": "sage",
+      "dx": 0,
+      "dy": 0
+    }
+  ],
+  "stories": {
+    "travelers": [
+      {
+        "id": "weaver",
+        "name": "Sera, the Weaver",
+        "portrait": 0,
+        "request": "The dyers brought me a torn coat with a map stitched into its lining. Help me mend it or carry the map onward.",
+        "parcel": "the silk map",
+        "recipient": "Kelm",
+        "arrival": "These red stitches mark the ford where my sister went missing. I can bring her home.",
+        "teacher": "Warden Esme",
+        "lesson": "You carried a stranger’s hope through the thorns. Let the forest give you something back.",
+        "card": "learned_briar",
+        "gold": 12,
+        "price": 10,
+        "lessonGold": 8,
+        "safeDistance": 1260
+      },
+      {
+        "id": "runner",
+        "name": "Tovin, the Runner",
+        "portrait": 1,
+        "request": "I lost a whole caravan in the white rain. The last lantern still burns. I need hands here or a guide for the survivors.",
+        "parcel": "the lantern",
+        "recipient": "Iria",
+        "arrival": "Three faces in a pane of frost. One of them is my son. The others can stay with us tonight.",
+        "teacher": "Maren of the Mist",
+        "lesson": "Still water hides the depth of a pool. Frost can hide the weight of a spell.",
+        "card": "learned_rime",
+        "gold": 16,
+        "price": 14,
+        "lessonGold": 12,
+        "safeDistance": 1480
+      },
+      {
+        "id": "tracker",
+        "name": "Ada, the Tracker",
+        "portrait": 2,
+        "request": "The ash cats left their den before dawn. I need someone to move the snares or carry this warning to the herders.",
+        "parcel": "the warning",
+        "recipient": "Oren",
+        "arrival": "You saved the flock. I left a trail of carved stones to the hill where the cats hunt.",
+        "teacher": "Ewan of the Hills",
+        "lesson": "I spent seven winters studying the cinder lynx. What you learn here will follow you home.",
+        "card": "learned_pounce",
+        "gold": 14,
+        "price": 12,
+        "lessonGold": 8,
+        "safeDistance": 1380
+      }
+    ],
+    "trials": [
+      {
+        "route": "glass",
+        "entry": "Mirror Court",
+        "chamber": "Hall of Reflections",
+        "arena": "The Drowned Throne",
+        "encounter": "prism",
+        "relic": "Silver circlet",
+        "soloPercent": 80,
+        "gold": 46,
+        "bankGold": 20,
+        "puzzles": [
+          {
+            "clue": "The flooded mosaic shows a moon, a star and a leaf from left to right. Its silver reflection is reversed. Which sign touches its left edge?",
+            "answer": "Leaf",
+            "decoy": "Moon",
+            "hint": "Trace the mosaic from right to left in the reflection."
+          },
+          {
+            "clue": "Two mirrors face each other. A painted bird looks east. After two reflections, which way does it face?",
+            "answer": "East",
+            "decoy": "West",
+            "hint": "Each reflection reverses the direction of the previous image."
+          },
+          {
+            "clue": "A cracked floor reflects only the taller of two trees. The ash stands above the willow. Which tree appears in the pool?",
+            "answer": "Ash",
+            "decoy": "Willow",
+            "hint": "The mark belongs to the tree that rises higher."
+          }
+        ]
+      },
+      {
+        "route": "coal",
+        "entry": "Ember Works",
+        "chamber": "The Weigh House",
+        "arena": "Kiln of the Exiles",
+        "encounter": "cinder",
+        "relic": "Furnace core",
+        "soloPercent": 65,
+        "gold": 60,
+        "bankGold": 24,
+        "puzzles": [
+          {
+            "clue": "The north pan holds seven stones. The south pan holds two. How many stones must you add to the south to balance the hoist?",
+            "answer": "Five stones",
+            "decoy": "Nine stones",
+            "hint": "Subtract the lighter load from the heavier load."
+          },
+          {
+            "clue": "A red cart balances two grey carts. The left track carries three red carts. How many grey carts balance them on the right?",
+            "answer": "Six carts",
+            "decoy": "Five carts",
+            "hint": "Each red cart counts twice."
+          },
+          {
+            "clue": "The foreman carved a sequence into the wheel. One tooth, two, four, eight. How far should the next ratchet move?",
+            "answer": "Sixteen teeth",
+            "decoy": "Twelve teeth",
+            "hint": "Each step doubles the last."
+          }
+        ]
+      }
+    ]
+  },
+  "wanderers": {
+    "pace": 3,
+    "heroRoles": [
+      { "hero": "reaver", "role": "Warden" },
+      { "hero": "rogue", "role": "Pathfinder" },
+      { "hero": "starseer", "role": "Arcanist" }
+    ],
+    "paths": [
+      {
+        "traveler": "weaver",
+        "role": "Arcanist",
+        "age": 34,
+        "level": 2,
+        "origin": "the Weald villages",
+        "stops": ["atlas.homeInn", "atlas.guild", "atlas.riverGuild", "atlas.inn"],
+        "goal": "return",
+        "goalText": "Sera has promised to be home at the Highwater inn before her looms go cold.",
+        "farewell": "“Highwater was always the end of my road. Come by the inn.”",
+        "renown": 0,
+        "trust": 2,
+        "patience": 9,
+        "wins": 0
+      },
+      {
+        "traveler": "runner",
+        "role": "Pathfinder",
+        "age": 22,
+        "level": 1,
+        "origin": "the eastern passes",
+        "stops": ["atlas.guild", "atlas.homeInn", "atlas.riverGuild"],
+        "goal": "arrive",
+        "goalText": "Tovin carries word from the passes and must reach the river guild in Highwater.",
+        "farewell": "“The river guild has my message. Thank you for the company.”",
+        "renown": 1,
+        "trust": 2,
+        "patience": 12,
+        "wins": 0
+      },
+      {
+        "traveler": "tracker",
+        "role": "Warden",
+        "age": 41,
+        "level": 3,
+        "origin": "Ashfall Mine",
+        "stops": ["atlas.inn", "atlas.riverGuild", "atlas.homeInn", "atlas.guild"],
+        "goal": "prove",
+        "goalText": "Ada wants a few hard victories with a sworn company to win back her guild seal.",
+        "farewell": "“Bellhaven’s guild will take me back now. Look for me there.”",
+        "renown": 3,
+        "trust": 3,
+        "patience": 15,
+        "wins": 2
+      }
+    ]
+  },
+  "intrigue": {
+    "knacks": {
+      "knacks": [
+        {
+          "id": "lockpicking",
+          "name": "Lockpicking",
+          "methods": ["use", "practice", "trainer"]
+        },
+        {
+          "id": "traps",
+          "name": "Traps",
+          "methods": ["use", "trainer"]
+        },
+        {
+          "id": "perception",
+          "name": "Perception",
+          "methods": ["use", "trainer"]
+        },
+        {
+          "id": "stealth",
+          "name": "Stealth",
+          "methods": ["use", "trainer"]
+        },
+        {
+          "id": "lore",
+          "name": "Lore",
+          "methods": ["use", "study", "trainer"]
+        }
+      ],
+      "maxLevel": 15,
+      "levelStep": 40,
+      "useXP": 24,
+      "practiceXP": 12,
+      "studyXP": 30,
+      "trainerXP": 45,
+      "failPercent": 40,
+      "studyFadePercent": 60,
+      "trainerGold": 4
+    },
+    "locks": {
+      "tierNames": ["", "Simple", "Sturdy", "Masterwork", "Warded"],
+      "lockPercent": [8, 25, 50, 75],
+      "dangerLock": 6,
+      "keyPercent": 40,
+      "trapPercent": [4, 10, 20, 30],
+      "lockedTrapBonus": 10,
+      "traps": [
+        {
+          "id": "needle",
+          "name": "Needle trap",
+          "spotLine": "A dark bead of oil glistens on a pin in the keyhole.",
+          "springLine": "A needle springs from the lock.",
+          "disarmLine": "You snap the needle off at the root.",
+          "effect": "wound",
+          "tier": 1,
+          "wounds": 3,
+          "weight": 5
+        },
+        {
+          "id": "blade",
+          "name": "Blade trap",
+          "spotLine": "There is a hairline seam along the lid, and a taut wire behind it.",
+          "springLine": "A blade scythes out of the lid.",
+          "disarmLine": "You wedge the blade's slot shut and cut the wire.",
+          "effect": "wound",
+          "tier": 2,
+          "wounds": 5,
+          "weight": 3
+        },
+        {
+          "id": "bell",
+          "name": "Alarm",
+          "spotLine": "A thread runs from the hasp to a cluster of tiny bells.",
+          "springLine": "Bells jangle. Something heard that.",
+          "disarmLine": "You pinch the thread and tie the bells silent.",
+          "effect": "alarm",
+          "tier": 1,
+          "wounds": 0,
+          "weight": 3
+        },
+        {
+          "id": "rune",
+          "name": "Warding rune",
+          "spotLine": "A faint rune is cut into the underside of the lid. Lore says it bites.",
+          "springLine": "The rune flares and burns your hands.",
+          "disarmLine": "You scratch a counter-mark through the rune.",
+          "effect": "wound",
+          "tier": 3,
+          "wounds": 7,
+          "weight": 1
+        }
+      ],
+      "heights": 5,
+      "breakBase": 30,
+      "breakPerTier": 8,
+      "breakPerLevel": 3,
+      "breakMin": 5,
+      "feelLevel": 3,
+      "senseLevel": 6,
+      "forceNeed": [0, 6, 8, 10, 13],
+      "forceWounds": 2,
+      "spotBase": 35,
+      "spotPerLevel": 7,
+      "spotPerTier": 15,
+      "disarmBase": 55,
+      "disarmPerLevel": 7,
+      "disarmPerTier": 15,
+      "loreRunePerLevel": 4,
+      "springMargin": 25,
+      "pickGold": 3,
+      "pickCap": 12
+    },
+    "crime": {
+      "crimes": [
+        {
+          "id": "trespass",
+          "name": "Trespass",
+          "severity": 1,
+          "witness": 20,
+          "heat": 1
+        },
+        {
+          "id": "tampering",
+          "name": "Tampering with a lock",
+          "severity": 1,
+          "witness": 30,
+          "heat": 2
+        },
+        {
+          "id": "theft",
+          "name": "Theft",
+          "severity": 2,
+          "witness": 35,
+          "heat": 3
+        },
+        {
+          "id": "graverobbing",
+          "name": "Robbing the dead",
+          "severity": 2,
+          "witness": 30,
+          "heat": 3
+        },
+        {
+          "id": "burglary",
+          "name": "Burglary",
+          "severity": 3,
+          "witness": 40,
+          "heat": 5
+        },
+        {
+          "id": "assault",
+          "name": "Assault",
+          "severity": 4,
+          "witness": 60,
+          "heat": 8
+        },
+        {
+          "id": "murder",
+          "name": "Murder",
+          "severity": 6,
+          "witness": 70,
+          "heat": 15
+        }
+      ],
+      "sentences": [
+        {
+          "id": "warning",
+          "label": "Warning",
+          "line": "The watch takes your name and lets you go, this time.",
+          "weights": [45, 25, 5, 0, 0, 0]
+        },
+        {
+          "id": "fine",
+          "label": "Fine",
+          "line": "The watch writes out a fine.",
+          "weights": [50, 60, 50, 25, 5, 0]
+        },
+        {
+          "id": "jail",
+          "label": "Jail",
+          "line": "The watch marches you to the cells.",
+          "weights": [3, 10, 35, 55, 55, 50]
+        },
+        {
+          "id": "banished",
+          "label": "Banished",
+          "line": "The magistrate bars you from the town.",
+          "weights": [0, 0, 5, 10, 15, 20]
+        },
+        {
+          "id": "bounty",
+          "label": "Bounty",
+          "line": "You slip the first grab, and a price goes on your head.",
+          "weights": [2, 5, 5, 10, 25, 30]
+        }
+      ],
+      "periodPercent": [100, 120, 80, 45],
+      "stealthPerLevel": 5,
+      "noisePercent": 3,
+      "heatPercent": 2,
+      "minWitness": 3,
+      "maxWitness": 95,
+      "fineGold": [5, 12, 25, 45, 80, 150],
+      "jailDays": [1, 1, 2, 4, 7, 14],
+      "banishDays": [2, 3, 5, 7, 10, 20],
+      "renownLoss": [0, 0, 1, 2, 3, 5],
+      "trustLoss": [0, 1, 1, 2, 3, 4],
+      "revokePercent": [0, 5, 20, 40, 70, 100],
+      "barredDays": [0, 1, 2, 4, 7, 14],
+      "pleaPercent": [8, 12, 20, 25, 30, 35],
+      "patronPercent": [0, 5, 15, 20, 20, 20],
+      "heatDecay": 1,
+      "bountyFines": 2,
+      "fleeBase": 30,
+      "fleePerLevel": 8,
+      "fleePerSeverity": 6,
+      "pleadBase": 15,
+      "pleadPerMind": 6,
+      "pleadPerSeverity": 8,
+      "favorDays": 5
+    }
+  }
+}
