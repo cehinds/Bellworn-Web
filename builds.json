@@ -1,6 +1,15 @@
 {
   "builds": [
     {
+      "channel": "test",
+      "branch": "test",
+      "source": "637d0b43fabca822ba7790dc1fd3f6d72a5cfdd0",
+      "lifetimeBuild": 244,
+      "version": "0.1.4.0",
+      "id": "1b231c0064254c4dc040",
+      "staged": "2026-12-17T22:54:02.612Z"
+    },
+    {
       "channel": "dev",
       "branch": "dev",
       "source": "b4437a28c02e141d508eccd83b52c4be21c0d32d",
