@@ -3,6 +3,15 @@
     {
       "channel": "dev",
       "branch": "dev",
+      "source": "c484c888c1d297ac993b7bc173c319d245f8fe82",
+      "lifetimeBuild": 212,
+      "version": "0.1.3.50",
+      "id": "d541f59bdf3c239e9ac1",
+      "staged": "2026-12-17T17:22:53.694Z"
+    },
+    {
+      "channel": "dev",
+      "branch": "dev",
       "source": "be66f88e2e4f2482454fe10548f6dd33cb715f62",
       "lifetimeBuild": 208,
       "version": "0.1.3.46",
