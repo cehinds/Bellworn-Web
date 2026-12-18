@@ -118,8 +118,10 @@ export function chosenBuild(builds,saved){
 export function pickerStore(channel,storage){
     const key='ashened.build.'+channel;
     return {
-        get(){try{return storage?.getItem(key)||null;}catch{return null;}},
-        set(id,latestId){try{id===latestId?storage?.removeItem(key):storage?.setItem(key,id);}catch{}}
+        // A pick is kept with the newest build it was made against. Once the channel
+        // gets a newer build, the old pick lapses and the newest plays again.
+        get(latestId){try{const [id,newest]=String(storage?.getItem(key)||'').split('@');return id&&newest===latestId?id:null;}catch{return null;}},
+        set(id,latestId){try{!id||id===latestId?storage?.removeItem(key):storage?.setItem(key,id+'@'+latestId);}catch{}}
     };
 }
 // Portal cards: fills each card's version dropdown (select.version in .version-slot) with that
@@ -137,7 +139,7 @@ export async function mountPortalPickers(root,storage,load=fetch){
         try{const response=await load('./'+channel+'/version.json',{cache:'no-store'});if(response.ok)latest=await response.json();}catch{}
         if(!latest?.id||!buildId.test(latest.id))return;
         const builds=channelBuilds(manifest,channel,{version:latest.version,lifetimeBuild:latest.lifetimeBuild,id:latest.id,milestone:latest.milestone});
-        const store=pickerStore(channel,storage), chosen=chosenBuild(builds,store.get());
+        const store=pickerStore(channel,storage), chosen=chosenBuild(builds,store.get(latest.id));
         const doc=card.ownerDocument;
         let select=card.querySelector('select.version');
         if(!select){
@@ -184,7 +186,7 @@ const asked=new URLSearchParams(location.search).get('build');
 const listed=asked&&builds.some(build=>build.id===asked);
 if(listed)store.set(asked,latest.id);
 // The URL wins over storage, so a pick still works where localStorage is blocked.
-let config=latest, chosen=chosenBuild(builds,listed?asked:store.get());
+let config=latest, chosen=chosenBuild(builds,listed?asked:store.get(latest.id));
 if(chosen.id!==latest.id){
     try{
         const response=await fetch(new URL('../builds/'+chosen.id+'/build.json',location.href),{cache:'no-store'});
