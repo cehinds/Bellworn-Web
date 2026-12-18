@@ -1,0 +1,604 @@
+{
+  "minimumDeckSize": 5,
+  "maximumDeckSize": 0,
+  "firstSession": {
+    "maxNewPerMilestone": 2,
+    "milestones": [
+      { "id": "oath", "flag": "oath", "wins": 0, "title": "Vesper’s oath   ·   Bellhaven’s crafters will talk shop", "opens": ["lessons"] },
+      { "id": "patrol", "flag": "patrol", "wins": 3, "title": "The pilgrim watch is beaten   ·   Bellhaven opens up", "opens": ["march", "errands"] },
+      { "id": "key", "flag": "key", "wins": 5, "title": "Word of the abbey key spreads", "opens": ["requests", "favors"] },
+      { "id": "chord", "flag": "chord", "wins": 7, "title": "The bell rings again   ·   the town finds its voice", "opens": ["aims", "stirs"] }
+    ],
+    "systems": [
+      { "id": "lessons", "notice": "New · Lessons: residents with a craft offer to teach when you talk to them." },
+      { "id": "march", "notice": "New · The Ash March: the west road is open. A courier’s star waits there (Journal › Side quests)." },
+      { "id": "errands", "notice": "New · Errands: freight, market windows and workyards now show in the Journal." },
+      { "id": "requests", "notice": "New · Guild requests: residents post what Bellhaven needs at the guild hall." },
+      { "id": "favors", "notice": "New · Favors: those you owe, or who owe you, can now call on you." },
+      { "id": "aims", "notice": "New · Approaches: residents may walk up to ask for training, a bout or a place in your company." },
+      { "id": "stirs", "notice": "New · Town stirs: feuds, panics and volunteers now come and go in the square." }
+    ]
+  },
+  "combatTips": {
+    "$note": "In-play teaching for the first fights (Docs/CombatTips.md). Each tip fires once per save, the first time its concept appears in a fight played by hand, at most one per turn, in this order. Never in Auto fights.",
+    "fights": 4,
+    "tips": [
+      { "id": "intent", "text": "The icon over a foe shows its next move. It lands after you end your turn, so plan around it." },
+      { "id": "block", "text": "Block soaks damage before your HP. It fades when your next turn begins, so raise it each turn." },
+      { "id": "status", "text": "Status marks sit under a health bar. Hover or Inspect one to read what it does each turn." },
+      { "id": "weakness", "text": "That hit found a weakness and dealt extra damage. Foes you study show their weaknesses." }
+    ]
+  },
+  "growth": {
+    "ratePercent": 5,
+    "$noteXP": "Hero XP is whole numbers. Level L costs (firstXP + (L-1) x extraXP + min(L-1,rampCap)^2 x rampXP) x levelPercent%. A won fight pays victoryXP (bossXP for bosses and elites) x level% x challenge% x place%, where level% = 100 + levelPercent x (L-1), challenge% = 100 + (foe CR - hero CR) / hero CR x 50 clamped to challengeMinPercent..challengeMaxPercent, place% = 100 + placePercent x (place level - 1). Road events, lessons and contracts pay studyXP per authored point x level%. The formula is never shown to the player.",
+    "firstXP": 300,
+    "extraXP": 120,
+    "rampXP": 50,
+    "rampCap": 5,
+    "victoryXP": 55,
+    "bossXP": 165,
+    "studyXP": 5,
+    "levelPercent": 10,
+    "placePercent": 5,
+    "challengeMinPercent": 50,
+    "challengeMaxPercent": 150,
+    "attributeEvery": 4,
+    "lateAttributeFrom": 6,
+    "lateAttributeEvery": 2,
+    "steadyAttributeFrom": 9,
+    "milestoneEvery": 4,
+    "practiceStep": 32,
+    "practiceExtra": 16,
+    "practicePerFight": 3,
+    "crossover": 3,
+    "mindLearning": 5,
+    "affinityWeight": 24,
+    "links": [
+      {"from":"effect:damage","to":"effect:bleed","strength":22},
+      {"from":"effect:damage","to":"effect:vulnerable","strength":24},
+      {"from":"effect:multi","to":"effect:bleed","strength":65},
+      {"from":"effect:block","to":"effect:weak","strength":45},
+      {"from":"effect:fear","to":"effect:weak","strength":65},
+      {"from":"effect:weak","to":"effect:vulnerable","strength":45},
+      {"from":"element:fire","to":"effect:burn","strength":90},
+      {"from":"element:frost","to":"effect:chill","strength":90},
+      {"from":"effect:burn","to":"effect:magic","strength":55},
+      {"from":"effect:chill","to":"effect:magic","strength":55},
+      {"from":"effect:chain","to":"effect:magic","strength":50}
+    ],
+    "mutationBudget": 4,
+    "rarityBudget": 1,
+    "milestoneBudget": 3,
+    "minChoices": 1,
+    "maxChoices": 3,
+    "baseQuality": 10,
+    "rarityBonus": 12,
+    "skillBonus": 3,
+    "rareMagicChance": 4,
+    "rankMilestone": 3,
+    "practiceRatePercent": 15,
+    "catchupGap": 2,
+    "catchupPercent": 50,
+    "mutations": [
+      {
+        "id": "keenEdge",
+        "name": "Keen blade",
+        "stat": "hit",
+        "amount": 1,
+        "weight": 22
+      },
+      {
+        "id": "brace",
+        "name": "Brace",
+        "stat": "block",
+        "amount": 1,
+        "weight": 25
+      },
+      {
+        "id": "deepCut",
+        "name": "Deep cut",
+        "stat": "bleed",
+        "amount": 1,
+        "weight": 25
+      },
+      {
+        "id": "disrupt",
+        "name": "Disrupt",
+        "stat": "weak",
+        "amount": 1,
+        "weight": 22
+      },
+      {
+        "id": "expose",
+        "name": "Expose",
+        "stat": "vulnerable",
+        "amount": 1,
+        "weight": 20
+      },
+      {
+        "id": "starbound",
+        "name": "Starbound",
+        "stat": "magic",
+        "amount": 1,
+        "weight": 16
+      },
+      {
+        "id": "kindle",
+        "name": "Kindle",
+        "stat": "burn",
+        "amount": 1,
+        "weight": 12
+      },
+      {
+        "id": "rime",
+        "name": "Rime",
+        "stat": "chill",
+        "amount": 1,
+        "weight": 12
+      },
+      {"id": "enduring", "name": "Enduring", "grammar": "adjective:Unfading", "requires": ["verb:Gain|Carry", "noun:Block|Ward|Edge"], "amount": 1, "weight": 6},
+      {"id": "exalted", "name": "Exalted", "grammar": "adjective:Grand", "requires": ["verb:Deal|Inflict|Gain"], "amount": 1, "weight": 5},
+      {"id": "lancing", "name": "Lancing", "grammar": "adjective:Piercing", "requires": ["verb:Deal"], "amount": 1, "weight": 4},
+      {"id": "twinned", "name": "Twinned", "grammar": "adverb:Twice", "requires": ["verb:Inflict"], "amount": 1, "weight": 4},
+      {"id": "flurried", "name": "Flurried", "grammar": "adverb:Multi 2", "requires": ["verb:Gain|Retaliate", "noun:Ward|Edge|Counter"], "amount": 1, "weight": 3},
+      {"id": "sweeping", "name": "Sweeping", "grammar": "target:widen", "requires": ["verb:Deal|Inflict", "single"], "amount": 1, "weight": 5},
+      {"id": "unbound", "name": "Unbound", "grammar": "clause:loosen", "requires": ["clause"], "amount": 1, "weight": 5},
+      {"id": "seeking", "name": "Seeking", "grammar": "add:Against weakness → Deal 2", "requires": ["damage"], "amount": 1, "weight": 6},
+      {"id": "vengeful", "name": "Vengeful", "grammar": "add:When hit → Gain Edge 2", "requires": ["stat:block"], "amount": 1, "weight": 5},
+      {"id": "abiding", "name": "Abiding", "grammar": "add:Gain Unfading Block 2", "requires": ["stat:block"], "amount": 1, "weight": 5},
+      {"id": "cleaving", "name": "Cleaving", "grammar": "add:Deal 2 → Adjacent", "requires": ["damage", "targeted"], "amount": 1, "weight": 4},
+      {"id": "opportune", "name": "Opportune", "grammar": "add:If target has Vulnerable → Deal 3", "requires": ["stat:vulnerable"], "amount": 1, "weight": 3}
+    ]
+  },
+  "goldMin": 14,
+  "goldRange": 8,
+  "maxRank": 3,
+  "masteryStep": 1,
+  "rankPower": 1,
+  "gearChance": 2,
+  "signatureBonus": 2,
+  "learnChancePerThousand": 12,
+  "heroTags": [
+    "class:reaver",
+    "discipline:steel",
+    "discipline:arcane"
+  ],
+  "paths": [
+    {
+      "id": "vanguard",
+      "name": "Vanguard",
+      "hero": "reaver",
+      "trigger": "Attack",
+      "stat": "block",
+      "amount": 4,
+      "description": "Leave Attack with extra protection."
+    },
+    {
+      "id": "ravager",
+      "name": "Ravager",
+      "hero": "reaver",
+      "trigger": "Guard>Attack",
+      "stat": "hit",
+      "amount": 6,
+      "description": "Build momentum through Guard, then Attack."
+    },
+    {
+      "id": "duelist",
+      "name": "Duelist",
+      "hero": "reaver",
+      "trigger": "Counter",
+      "stat": "sp",
+      "amount": 1,
+      "description": "Recover SP when leaving Counter."
+    },
+    {
+      "id": "assassin",
+      "name": "Assassin",
+      "hero": "rogue",
+      "trigger": "Third",
+      "stat": "hit",
+      "amount": 6,
+      "description": "Save your best strike for the third play."
+    },
+    {
+      "id": "dancer",
+      "name": "Dancer",
+      "hero": "rogue",
+      "trigger": "Second",
+      "stat": "sp",
+      "amount": 1,
+      "description": "Keep your sequence moving."
+    },
+    {
+      "id": "alchemist",
+      "name": "Alchemist",
+      "hero": "rogue",
+      "trigger": "Burn",
+      "stat": "hit",
+      "amount": 5,
+      "description": "Punish a target already burning."
+    },
+    {
+      "id": "elementalist",
+      "name": "Elementalist",
+      "hero": "starseer",
+      "trigger": "Switch",
+      "stat": "hit",
+      "amount": 5,
+      "description": "Change elements to amplify the next spell."
+    },
+    {
+      "id": "invoker",
+      "name": "Invoker",
+      "hero": "starseer",
+      "trigger": "First",
+      "stat": "hit",
+      "amount": 4,
+      "description": "Lead a turn with a strong opening spell."
+    },
+    {
+      "id": "mystic",
+      "name": "Mystic",
+      "hero": "starseer",
+      "trigger": "Switch",
+      "stat": "block",
+      "amount": 4,
+      "description": "Changing elements grants protection."
+    }
+  ],
+  "affixes": [
+    {
+      "id": "keen",
+      "name": "Keen",
+      "requires": "effect:damage",
+      "stat": "hit",
+      "min": 1,
+      "max": 1,
+      "weight": 30,
+      "rarity": "common"
+    },
+    {
+      "id": "stout",
+      "name": "Stout",
+      "requires": "effect:block",
+      "stat": "block",
+      "min": 1,
+      "max": 1,
+      "weight": 30,
+      "rarity": "common"
+    },
+    {
+      "id": "sheltering",
+      "name": "Sheltering",
+      "requires": "effect:damage",
+      "stat": "block",
+      "min": 2,
+      "max": 3,
+      "weight": 20,
+      "rarity": "uncommon"
+    },
+    {
+      "id": "duress",
+      "name": "Thorned",
+      "requires": "effect:block",
+      "stat": "hit",
+      "min": 2,
+      "max": 3,
+      "weight": 12,
+      "rarity": "uncommon"
+    },
+    {
+      "id": "rime",
+      "name": "Rimed",
+      "requires": "effect:damage",
+      "stat": "chill",
+      "min": 2,
+      "max": 4,
+      "weight": 9,
+      "rarity": "rare"
+    },
+    {
+      "id": "kindled",
+      "name": "Kindled",
+      "requires": "effect:damage",
+      "stat": "burn",
+      "min": 1,
+      "max": 2,
+      "weight": 10,
+      "rarity": "rare"
+    },
+    {
+      "id": "echoing",
+      "name": "Resounding",
+      "requires": "effect:damage",
+      "stat": "chain",
+      "min": 3,
+      "max": 4,
+      "weight": 6,
+      "rarity": "epic"
+    },
+    {
+      "id": "warded",
+      "name": "Fortified",
+      "requires": "*",
+      "stat": "block",
+      "min": 2,
+      "max": 3,
+      "weight": 7,
+      "rarity": "rare"
+    }
+  ],
+  "affixBudget": 4,
+  "theme": "dusk",
+  "themes": [
+    {
+      "id": "dusk",
+      "name": "Ember dusk",
+      "ambient": "#FFFFFF",
+      "accent": "#E4C184",
+      "paper": "#F6E4CD",
+      "artTint": "#FFFFFF",
+      "brightness": 1,
+      "regionTitle": "The Wildwood",
+      "combatTitle": "Trial of Ash",
+      "explorationTrack": "",
+      "combatTrack": ""
+    },
+    {
+      "id": "dawn",
+      "name": "Crown of dawn",
+      "ambient": "#D5F4FF",
+      "accent": "#F4DA87",
+      "paper": "#EFFAFF",
+      "artTint": "#DBF8FF",
+      "brightness": 1.17,
+      "regionTitle": "The Radiant Vale",
+      "combatTitle": "Trial of Light",
+      "explorationTrack": "Score/Road",
+      "combatTrack": "Score/Duel"
+    }
+  ],
+  "lessons": [
+    {"enemy": "bellKeeper", "action": "Final Toll", "requires": ["tome:abbey"], "card": {"id": "learned_hush", "name": "Hush the Bell", "art": "guardCounter", "stance": "Counter", "hit": 3, "block": 3, "sp": 1, "clip": "attack", "grammar": ["Inflict Stun 3"], "tags": ["learned", "steel", "counter:bellKeeper"]}},
+    {"enemy": "bellKeeper", "action": "Last Chime", "requires": ["tome:abbey"], "card": {"id": "learned_hearth", "name": "Hearth Brand", "element": "Fire", "art": "gorefireSlash", "stance": "Attack", "hit": 5, "sp": 1, "clip": "cast", "grammar": ["Against weakness → Deal 2"], "tags": ["learned", "arcane", "element:fire", "counter:bellKeeper"]}},
+    {"enemy": "glassRegent", "action": "Splinter", "requires": ["tome:glass"], "card": {"id": "learned_mirror", "name": "Shatter Note", "art": "frostNova", "stance": "Attack", "hit": 6, "block": 0, "sp": 1, "clip": "cast", "grammar": ["Inflict Stun 5"], "tags": ["learned", "arcane", "counter:glassRegent"]}},
+    {"enemy": "ashheartDragon", "action": "Kiln Storm", "requires": ["tome:coal"], "card": {"id": "learned_quench", "name": "Quench the Kiln", "element": "Frost", "art": "frostNova", "stance": "Attack", "hit": 3, "chill": 2, "sp": 1, "clip": "cast", "tags": ["learned", "arcane", "element:frost", "counter:ashheartDragon"]}},
+    {
+      "enemy": "bellKeeper",
+      "action": "Bronze Skin",
+      "requires": [
+        "class:reaver",
+        "discipline:steel"
+      ],
+      "card": {
+        "id": "learned_bronze",
+        "name": "Bronze Mantle",
+        "art": "iron",
+        "stance": "Guard",
+        "hit": 0,
+        "block": 9,
+        "sp": 1,
+        "burn": 0,
+        "clip": "block",
+        "tags": [
+          "learned",
+          "steel"
+        ]
+      }
+    },
+    {
+      "enemy": "eclipseCantor",
+      "action": "Fell Star",
+      "requires": [
+        "class:reaver",
+        "discipline:arcane"
+      ],
+      "card": {
+        "id": "learned_fallen",
+        "grammar": ["Against weakness → Deal 3"],
+        "name": "Fallen Light",
+        "art": "starSlicer",
+        "stance": "Attack",
+        "hit": 7,
+        "block": 0,
+        "sp": 1,
+        "burn": 0,
+        "clip": "cast",
+        "tags": [
+          "learned",
+          "arcane"
+        ]
+      }
+    },
+    {
+      "enemy": "glassRegent",
+      "action": "Silver Cut",
+      "requires": [
+        "class:reaver",
+        "discipline:steel"
+      ],
+      "card": {
+        "id": "learned_shard",
+        "name": "Silver Echo",
+        "art": "riposte",
+        "stance": "Counter",
+        "hit": 5,
+        "block": 3,
+        "sp": 1,
+        "burn": 0,
+        "clip": "attack",
+        "tags": [
+          "learned",
+          "steel"
+        ]
+      }
+    },
+    {
+      "enemy": "ashheartDragon",
+      "action": "Cinder Breath",
+      "requires": [
+        "class:reaver",
+        "discipline:arcane"
+      ],
+      "card": {
+        "id": "learned_coal",
+        "name": "Cinder Wake",
+          "element": "Fire",
+        "art": "gorefireSlash",
+        "stance": "Attack",
+        "hit": 5,
+        "block": 0,
+        "sp": 1,
+        "burn": 2,
+        "clip": "cast",
+        "tags": [
+          "learned",
+          "arcane"
+        ]
+      }
+    },
+    {
+      "enemy": "gildedKnight",
+      "action": "Oathbreaker",
+      "requires": [
+        "class:reaver",
+        "discipline:steel"
+      ],
+      "card": {
+        "id": "learned_oath",
+        "grammar": ["Inflict Posture 3"],
+        "name": "Oathsplitter",
+        "art": "astralCleave",
+        "stance": "Attack",
+        "hit": 7,
+        "block": 0,
+        "sp": 1,
+        "burn": 0,
+        "clip": "attack",
+        "tags": [
+          "learned",
+          "steel"
+        ]
+      }
+    },
+    {
+      "enemy": "thornHart",
+      "action": "Bark Flare",
+      "requires": [
+        "class:reaver",
+        "discipline:steel"
+      ],
+      "card": {
+        "id": "learned_briar",
+        "grammar": ["Inflict Poison 2"],
+        "name": "Briar Riposte",
+        "art": "guardCounter",
+        "stance": "Counter",
+        "hit": 2,
+        "block": 3,
+        "sp": 1,
+        "clip": "attack",
+        "tags": [
+          "learned",
+          "steel",
+          "subject:guard",
+          "rear:fire"
+        ]
+      }
+    },
+    {
+      "enemy": "veilMoth",
+      "action": "Cold Light",
+      "requires": [
+        "class:reaver",
+        "discipline:arcane"
+      ],
+      "card": {
+        "id": "learned_rime",
+        "name": "Rime Dust",
+        "art": "frostNova",
+        "stance": "Attack",
+        "hit": 2,
+        "chill": 3,
+        "mp": 1,
+        "element": "Frost",
+        "clip": "cast",
+        "tags": [
+          "learned",
+          "arcane",
+          "element:frost"
+        ]
+      }
+    },
+    {
+      "enemy": "coalLynx",
+      "action": "Lunge",
+      "requires": [
+        "class:reaver",
+        "discipline:steel"
+      ],
+      "card": {
+        "id": "learned_pounce",
+        "name": "Ash Pounce",
+        "art": "starSlicer",
+        "stance": "Attack",
+        "hit": 6,
+        "chain": 3,
+        "sp": 1,
+        "element": "Storm",
+        "clip": "attack",
+        "tags": [
+          "learned",
+          "steel",
+          "element:storm",
+          "delivery:melee",
+          "subject:counter"
+        ]
+      }
+      },
+      {
+        "enemy": "eclipseCantor",
+        "action": "Ill Omen",
+        "requires": ["class:reaver","discipline:arcane"],
+        "card": {
+          "id": "learned_omen", "name": "Ashen Omen", "art": "starSlicer",
+          "stance": "Attack", "hit": 4, "weak": 3, "sp": 1, "mp": 1, "clip": "cast",
+          "tags": ["learned","arcane","school:arcane","effect:weak","source:spell"]
+        }
+      },
+      {
+        "enemy": "graveWisp",
+        "action": "Curse",
+        "requires": ["class:reaver","discipline:arcane"],
+        "card": {
+          "id": "learned_veil", "name": "Fracture Veil", "art": "frostNova",
+          "stance": "Attack", "hit": 3, "vulnerable": 2, "sp": 1, "mp": 1, "clip": "cast",
+          "tags": ["learned","arcane","school:arcane","effect:vulnerable","source:spell"]
+        }
+    },
+      {"enemy": "blightHound", "action": "Scent Prey", "requires": ["class:reaver","discipline:steel"], "card": {"id": "learned_scent", "name": "Blood Scent", "art": "riposte", "stance": "Attack", "hit": 3, "sp": 1, "clip": "attack", "grammar": ["Search Bleed 1 from Discard"], "tags": ["learned", "steel", "rare"]}},
+      {"enemy": "glassRegent", "action": "Mirror Step", "requires": ["class:reaver","discipline:arcane"], "card": {"id": "learned_mirrorstep", "name": "Mirror Step", "kind": "Skill", "art": "frostNova", "stance": "Ready", "sp": 1, "clip": "cast", "grammar": ["Copy Attack 1"], "tags": ["learned", "arcane", "rare"]}},
+      {"enemy": "woundwoodTusker", "action": "Woundwood Rampage", "requires": ["class:reaver","discipline:steel"], "card": {"id": "learned_rampage", "name": "Gathering Rampage", "art": "astralCleave", "stance": "Attack", "hit": 4, "sp": 1, "clip": "attack", "grammar": ["Grow 2"], "tags": ["learned", "steel", "rare"]}},
+      {"enemy": "graveWisp", "action": "Grave Light", "requires": ["class:reaver","discipline:arcane"], "card": {"id": "learned_gravearms", "name": "Grave Arms", "kind": "Skill", "art": "frostNova", "stance": "Ready", "sp": 1, "mp": 1, "clip": "cast", "exhaust": true, "grammar": ["Conjure Attack 2"], "tags": ["learned", "arcane", "rare"]}},
+      {"enemy": "ashRevenant", "action": "Furnace Edge", "requires": ["class:reaver","discipline:steel"], "card": {"id": "learned_furnace", "name": "Furnace Whet", "kind": "Skill", "art": "gorefireSlash", "stance": "Ready", "sp": 1, "clip": "cast", "exhaust": true, "grammar": ["Gain Whetted 2"], "tags": ["learned", "steel", "school:martial", "rare"]}},
+      {"enemy": "kilnshellTortoise", "action": "Kiln Plate", "requires": ["class:reaver","discipline:steel"], "card": {"id": "learned_kilnplate", "name": "Kiln Plating", "kind": "Defend", "art": "iron", "stance": "Guard", "block": 3, "sp": 1, "clip": "block", "exhaust": true, "grammar": ["Gain Plated 1"], "tags": ["learned", "steel", "rare"]}},
+      {"enemy": "huskBrute", "action": "Bellow", "requires": ["class:reaver","discipline:steel"], "card": {"id": "learned_bellow", "name": "Brute's Bellow", "kind": "Skill", "art": "iron", "stance": "Ready", "sp": 1, "clip": "cast", "exhaust": true, "grammar": ["Gain Might 1", "Gain Constitution 1"], "tags": ["learned", "steel", "school:martial", "rare"]}},
+      {"enemy": "ashheartDragon", "action": "Enkindle", "requires": ["class:reaver","discipline:arcane"], "card": {"id": "learned_enkindle", "name": "Enkindled Arms", "kind": "Skill", "element": "Fire", "art": "gorefireSlash", "stance": "Ready", "sp": 1, "clip": "cast", "exhaust": true, "grammar": ["Wield Fire"], "tags": ["learned", "arcane", "rare"]}},
+      {"enemy": "pearlbackSnail", "action": "Nacre Wall", "requires": ["class:reaver","discipline:steel"], "card": {"id": "learned_nacre", "name": "Nacre Coat", "kind": "Defend", "art": "iron", "stance": "Guard", "block": 3, "sp": 1, "clip": "block", "exhaust": true, "grammar": ["Don Piercing"], "tags": ["learned", "steel", "rare"]}},
+      {"enemy": "stitchedHound", "action": "Sewn Hide", "requires": ["class:reaver","discipline:steel"], "card": {"id": "learned_sewnhide", "name": "Sewn Hide", "kind": "Defend", "art": "iron", "stance": "Guard", "block": 4, "sp": 1, "clip": "block", "grammar": ["Steel Bleed 4"], "tags": ["learned", "steel", "rare"]}},
+      {"enemy": "coalLynx", "action": "Slip Away", "requires": ["class:reaver","discipline:steel"], "card": {"id": "learned_slipaway", "name": "Slip Away", "kind": "Skill", "art": "riposte", "stance": "Ready", "sp": 2, "clip": "cast", "exhaust": true, "grammar": ["Escape"], "tags": ["learned", "steel", "school:martial", "rare"]}},
+      {"enemy": "mireProcessional", "action": "Wake Veil", "requires": ["class:reaver","discipline:arcane"], "card": {"id": "learned_wake", "name": "Wake the Spent", "kind": "Skill", "art": "frostNova", "stance": "Ready", "sp": 1, "clip": "cast", "grammar": ["Search Card 1 from Exhaust"], "tags": ["learned", "arcane", "rare"]}}
+  ]
+,
+  "autoPreferences": {
+    "families": [
+      { "family": "greatsword", "opening": "auto" },
+      { "family": "swordShield", "opening": "auto" },
+      { "family": "twinDaggers", "opening": "auto" },
+      { "family": "stave", "opening": "auto" },
+      { "family": "spellBook", "opening": "auto" },
+      { "family": "unarmed", "opening": "auto" }
+    ]
+  }
+}
