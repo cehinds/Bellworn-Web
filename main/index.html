@@ -23,6 +23,14 @@
 <script type="module">
 // Inlined in the channel page by stage.mjs. Unity's loader reads one response
 // and performs its own gzip decoding. Feed it the original bytes exactly once.
+
+// Everything under builds/<id>/ is content-addressed: stage.mjs derives the id from
+// the bytes and never overwrites a payload. Unity may serve those files from its
+// browser cache without revalidating. Mutable pointers (version.json, builds.json,
+// build.json) and anything else stay uncached.
+export function cacheFor(address, base) {
+    return String(address).startsWith(String(base))?'immutable':'no-store';
+}
 export function installDataFetch(config, url, fail, target=window) {
     if(config.parts.length===1)return ()=>{};
     const original=target.fetch;
@@ -44,7 +52,10 @@ export function installDataFetch(config, url, fail, target=window) {
                 active=new AbortController();
                 const timeout=setTimeout(()=>active.abort(),60000);
                 try{
-                    const response=await original.call(target,url(config.parts[i]),{cache:'no-store',signal:active.signal});
+                    // Parts are immutable, so the HTTP cache may answer the first try. A retry
+                    // (bad length or checksum) goes to the network and refreshes the cache entry.
+                    const cache=attempt===0?'force-cache':'reload';
+                    const response=await original.call(target,url(config.parts[i]),{cache,signal:active.signal});
                     if(!response.ok)throw Error('HTTP '+response.status);
                     const data=new Uint8Array(await response.arrayBuffer());
                     if(data.byteLength!==config.partBytes[i])throw Error('incomplete download');
@@ -231,7 +242,7 @@ try {
         dataUrl,frameworkUrl:url(config.framework),codeUrl:url(config.wasm),
         streamingAssetsUrl:url('StreamingAssets'),productName:'Project Ashened Tower',
         companyName:'Bellworn',productVersion:config.version,
-        cacheControl:()=> 'no-store',
+        cacheControl:address=>cacheFor(address,base),
         devicePixelRatio:Math.min(window.devicePixelRatio,1.5),
         showBanner:(msg,kind)=>{if(kind==='error')fail(Error(msg));else console.warn(msg);},
         print:msg=>{
