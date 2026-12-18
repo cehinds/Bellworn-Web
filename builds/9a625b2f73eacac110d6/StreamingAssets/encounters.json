@@ -1,0 +1,246 @@
+{
+  "$noteChallenge": "crMin to crMax is the CR budget a random fight here rolls; Combat Power lifts the top toward crCap. Omit all three for fixed or boss fights.",
+  "$notePlace": "Danger comes from the place, never the hero's level: tier (raised by the region's level outdoors) admits foes up to that minLevel, and bossLevel fixes a boss's escorts, so a boss left behind is the same boss on return.",
+  "items": [
+    {
+      "id": "patrol",
+      "crMin": 3,
+      "crMax": 7,
+      "crCap": 12,
+      "arena": "BS-ENV-01",
+      "tier": 1,
+      "pool": [
+        "wanderingSoldier", "huskBrute", "briarHermit", "chainScavenger",
+        "reedpipePoacher", "wickerTitheman", "tollgateHookman", "emberStarvedPilgrim",
+        "waxsealBailiff", "knellcapSentinel", "alderMaskHarvester"
+      ],
+      "hpPercent": 70,
+      "damagePercent": 78,
+      "soloHpPercent": 100,
+      "soloDamagePercent": 100,
+      "eliteChance": 8,
+      "modifiers": ["Ironbound", "Fervent"],
+      "boss": ""
+    },
+    {
+      "id": "ambush",
+      "crMin": 4,
+      "crMax": 10,
+      "crCap": 15,
+      "arena": "HM-ENV-04",
+      "tier": 2,
+      "pool": [
+        "eclipseCantor", "courtSurgeon", "courtMarionette", "stitchedHound",
+        "coalLynx", "livingArmor", "mirrorScribe", "carrionHeadsman",
+        "ashRevenant", "valkyrieShade", "alderMaskHarvester", "waxsealBailiff",
+        "knellcapSentinel", "courtDuelist", "mirrorFanAbbess"
+      ],
+      "hpPercent": 72,
+      "damagePercent": 80,
+      "soloHpPercent": 110,
+      "soloDamagePercent": 105,
+      "eliteChance": 15,
+      "modifiers": ["Ironbound", "Omen", "Fervent"],
+      "boss": ""
+    },
+    {
+      "id": "warden",
+      "crMin": 5,
+      "crMax": 12,
+      "crCap": 17,
+      "arena": "HM-ENV-04",
+      "tier": 3,
+      "pool": [
+        "bellKeeper", "gildedKnight", "glassRegent", "livingArmor",
+        "carrionHeadsman", "fellWarden", "thornMatriarch", "mireProcessional",
+        "courtDuelist", "mirrorFanAbbess", "rimewheelPenitent", "wyrmAspirant",
+        "charredColossus", "ferrumVotary", "woundwoodTusker", "ashSilkWeaver"
+      ],
+      "hpPercent": 66,
+      "damagePercent": 72,
+      "soloHpPercent": 120,
+      "soloDamagePercent": 112,
+      "eliteChance": 22,
+      "modifiers": ["Ironbound", "Omen", "Fervent"],
+      "boss": ""
+    },
+    {
+      "id": "elite",
+      "crMin": 6,
+      "crMax": 14,
+      "crCap": 19,
+      "arena": "FC-ENV-04",
+      "tier": 4,
+      "pool": [
+        "ashheartDragon", "glassRegent", "gildedKnight", "wyrmAspirant",
+        "fellWarden", "stitchedKing", "marrowOrganist", "veiledJusticiar",
+        "sixleggedHearse", "wyrmLord", "blightedValkyrie", "furnaceSaint",
+        "hollowAstronomer", "crucibleNewt"
+      ],
+      "hpPercent": 40,
+      "damagePercent": 44,
+      "soloHpPercent": 130,
+      "soloDamagePercent": 112,
+      "eliteChance": 100,
+      "modifiers": ["Ironbound", "Omen", "Fervent"],
+      "boss": ""
+    },
+    {
+      "id": "boss",
+      "arena": "FC-ENV-04",
+      "pool": ["bellKeeper", "eclipseCantor", "gildedKnight"],
+      "hpPercent": 76,
+      "damagePercent": 86,
+      "soloHpPercent": 100,
+      "soloDamagePercent": 90,
+      "boss": "bellKeeper",
+      "bossLevel": 2, "reach": 7,
+      "bossName": "The Hollow Sexton",
+      "bossHealth": 72,
+      "tollEvery": 3,
+      "fractureEvery": 2,
+      "marchDamage": 12,
+      "shardDamage": 16,
+      "windPower": 6,
+      "tollDamage": 18,
+      "tollName": "Final Toll",
+      "tollType": "blunt",
+      "windDamage": 15,
+      "phases": [
+        {"atHpPercent": 100, "name": "Vigil"},
+        {"atHpPercent": 55, "name": "Fracture", "rule": "resonance", "amount": 2,
+         "text": "The cracked bell resonates: each card you play adds {n} to the next Final Toll."},
+        {"atHpPercent": 25, "name": "Last Peal", "rule": "resonance", "amount": 3,
+         "text": "The bell sings louder: each card you play adds {n} to the next Final Toll."}
+      ]
+    },
+    {
+      "id": "wilds",
+      "crMin": 2,
+      "crMax": 5,
+      "crCap": 9,
+      "arena": "BS-ENV-01",
+      "tier": 1,
+      "pool": [
+        "thornHart", "veilMoth", "blightHound", "graveWisp",
+        "lanternMoth", "brackenTusker", "fenwickToad", "sootwingBat",
+        "siltCrownNewt", "wickerHind", "blackrushStork", "pearlbackSnail",
+        "woundwoodTusker", "ashSilkWeaver"
+      ],
+      "hpPercent": 100, "damagePercent": 105,
+      "soloHpPercent": 115, "soloDamagePercent": 105,
+      "eliteChance": 8, "modifiers": ["Omen", "Ironbound"],
+      "boss": ""
+    },
+    {
+      "id": "prism",
+      "arena": "HM-ENV-04",
+      "pool": [
+        "glassRegent",
+        "veilMoth",
+        "eclipseCantor"
+      ],
+      "hpPercent": 85,
+      "damagePercent": 105,
+      "boss": "glassRegent",
+      "bossLevel": 3, "reach": 4,
+      "bossName": "The Silver Witness",
+      "bossHealth": 52,
+      "tollEvery": 3,
+      "tollDamage": 18,
+      "tollName": "Mirror Break",
+      "tollType": "piercing",
+      "phases": [
+        {"atHpPercent": 100, "name": "Duel"},
+        {"atHpPercent": 50, "name": "Mirror Court", "rule": "mirror", "amount": 50,
+         "text": "Your first attack each turn strikes a mirror: no damage, and {n}% of it rebounds on you."},
+        {"atHpPercent": 25, "name": "Shattered Court", "rule": "mirror", "amount": 100,
+         "text": "The first attack each turn strikes a mirror, and all of it rebounds on you."}
+      ]
+    },
+    {
+      "id": "cinder",
+      "arena": "FC-ENV-04",
+      "pool": [
+        "ashheartDragon",
+        "coalLynx",
+        "gildedKnight"
+      ],
+      "hpPercent": 85,
+      "damagePercent": 105,
+      "boss": "ashheartDragon",
+      "bossLevel": 4, "reach": 5,
+      "bossName": "The Exiled Drake",
+      "bossHealth": 76,
+      "tollEvery": 4,
+      "tollDamage": 23,
+      "tollName": "Kiln Storm",
+      "tollType": "magic",
+      "phases": [
+        {"atHpPercent": 100, "name": "Exile"},
+        {"atHpPercent": 60, "name": "Kiln Heat", "rule": "kiln", "amount": 2,
+         "text": "After each of its moves the arena scorches you for {n}, ignoring Block, unless the Drake is Chilled."},
+        {"atHpPercent": 30, "name": "Firestorm", "rule": "kiln", "amount": 4,
+         "text": "The kiln roars: the scorch rises to {n} unless the Drake is Chilled."}
+      ]
+    },
+    {
+      "id": "guildSkirmish",
+      "arena": "BS-ENV-01",
+      "formation": 3,
+      "tier": 2,
+      "pool": [
+        "wanderingSoldier", "chainScavenger", "reedpipePoacher", "quarryRam",
+        "stitchCrab", "slagtongImp", "pallidOathCamel", "cinderMantis",
+        "siltCrownNewt", "wickerHind", "blackrushStork", "pearlbackSnail"
+      ],
+      "hpPercent": 68, "damagePercent": 82,
+      "soloHpPercent": 110, "soloDamagePercent": 105,
+      "boss": ""
+    },
+    {
+      "id": "guildRaid",
+      "arena": "HM-ENV-04",
+      "formation": 4,
+      "tier": 3,
+      "pool": [
+        "inkveilNautilus", "kilnshellTortoise", "livingArmor", "mirrorScribe",
+        "carrionHeadsman", "saltChoirWalrus", "brassThroatIbex", "kilnbackTerrapin",
+        "slagwingHeron", "courtDuelist", "mirrorFanAbbess", "rimewheelPenitent"
+      ],
+      "hpPercent": 52, "damagePercent": 57,
+      "soloHpPercent": 118, "soloDamagePercent": 110,
+      "boss": ""
+    },
+    {
+      "id": "guildVanguard",
+      "arena": "FC-ENV-04",
+      "formation": 5,
+      "tier": 4,
+      "pool": [
+        "ashRevenant", "valkyrieShade", "wyrmAspirant", "fellWarden",
+        "charredColossus", "ferrumVotary", "kilnbackTerrapin", "brassThroatIbex",
+        "blightedValkyrie", "veiledJusticiar", "crucibleNewt", "cinderMantis"
+      ],
+      "hpPercent": 40, "damagePercent": 41,
+      "soloHpPercent": 125, "soloDamagePercent": 115,
+      "eliteChance": 40, "modifiers": ["Ironbound", "Fervent"],
+      "boss": ""
+    },
+    {
+      "id": "guildSiege",
+      "arena": "FC-ENV-04",
+      "formation": 6,
+      "tier": 4,
+      "pool": [
+        "charredColossus", "fellWarden", "stitchedKing", "marrowOrganist",
+        "veiledJusticiar", "sixleggedHearse", "wyrmLord", "blightedValkyrie",
+        "furnaceSaint", "hollowAstronomer"
+      ],
+      "hpPercent": 34, "damagePercent": 32,
+      "soloHpPercent": 132, "soloDamagePercent": 120,
+      "eliteChance": 100, "modifiers": ["Ironbound", "Omen", "Fervent"],
+      "boss": ""
+    }
+  ]
+}
