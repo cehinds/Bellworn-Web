@@ -1272,7 +1272,7 @@
   "activities": [
     {
       "id": "cart", "name": "The abandoned contract", "icon": "satchel",
-      "text": "A cart lies on its side. Under the axle, a hand moves. The drover whispers, “My guild left me. Lift it, or buy out my contract. I can crawl if I leave their goods.”",
+      "text": "A cart lies on its side, a hand moving under the axle. The drover whispers, “My guild left me. Lift it, or buy out my contract.”",
       "stat": 0, "need": 3, "xp": 7,
       "pass": {"label":"Lift the axle","note":"He slips free. The guild stamp goes into the ditch. He insists you take the fittings.","gift":"gear","amount":1,"cost":0},
       "miss": {"label":"Brace the wheel","note":"You wedge the wheel long enough for him to crawl clear. He presses a red vial into your hand.","gift":"hp","amount":1,"cost":0},
@@ -1288,7 +1288,7 @@
     },
     {
       "id": "constellation", "name": "The sky below", "icon": "star",
-      "text": "The pool holds a second sky, bright at noon. A woman's voice rises from the far bank. “Turn the stones as they stood before the river froze. I want to see the swallows again.”",
+      "text": "The pool holds a second sky, bright at noon. A woman calls, “Turn the stones back. I want to see the swallows again.”",
       "stat": 3, "need": 3, "xp": 8,
       "pass": {"label":"Align the stars","note":"A thousand swallows break from the ice. The woman waves as the river takes her reflection. Her chart stays dry.","gift":"scroll","amount":2,"cost":0},
       "miss": {"label":"Read the stars","note":"The pool turns the sky a little. One blue star drops into your hand and melts.","gift":"mp","amount":1,"cost":0},
@@ -1296,7 +1296,7 @@
     },
     {
       "id": "squire", "name": "Hollow Squire", "icon": "squire",
-      "text": "A suit of mail kneels beside an empty cloak. “He said hold this place until the frost lets go.” The ground is white. The arms have long since rusted shut.",
+      "text": "A suit of mail kneels beside an empty cloak. “He said hold this place until the frost lets go.”",
       "stat": 0, "need": 3, "xp": 8,
       "pass": {"label":"Lift the frozen shield","note":"“I remember the road.” The squire stands and takes the exposed side of the path.","gift":"hollowSquire","amount":1,"cost":0},
       "miss": {"label":"Test the ice","note":"The shield holds. The squire pays you for saving him a cold swim.","gift":"gold","amount":4,"cost":0},
@@ -1312,7 +1312,7 @@
     },
     {
       "id": "hive", "name": "The lantern orchard", "icon": "star",
-      "text": "Lantern moths cling to the pear trees like ripe fruit. The crofter cups a nest between her palms. “I need one light in the window. My son is walking home tonight.”",
+      "text": "Lantern moths cling to the pear trees. The crofter cups a nest: “I need one light in the window. My son walks home tonight.”",
       "hostFigure": 3, "stat": 1, "need": 2, "xp": 6,
       "pass": {"label":"Catch a drifting light","note":"A moth lands on her sleeve. Behind it, the whole orchard rises. She gives you the oil she no longer needs.","gift":"firepot","amount":2,"cost":0},
       "miss": {"label":"Reach for a moth","note":"The branch springs back. In the dim light the crofter spots her son's red scarf. She shares her supper.","gift":"hp","amount":1,"cost":0},
@@ -1320,7 +1320,7 @@
     },
     {
       "id": "cistern", "name": "The last water bearer", "icon": "cache",
-      "text": "Black rain has filled the cistern. A water bearer bends over the crank. “The lower ward has clean water. If I can keep this open, they can get it out.”",
+      "text": "Black rain has filled the cistern. A water bearer at the crank says, “Keep this open, and the lower ward gets clean water.”",
       "stat": 2, "need": 2, "xp": 7,
       "pass": {"label":"Hold the crank","note":"The line of buckets comes back full. A mason opens the tool chest for you.","gift":"gear","amount":1,"cost":0},
       "miss": {"label":"Take one shift","note":"Your arms shake. The bearer takes over as the first bucket comes up. He hands you his wages.","gift":"gold","amount":4,"cost":0},
@@ -1337,7 +1337,7 @@
     },
     {
       "id": "silk", "name": "The white bridge", "icon": "satchel",
-      "text": "An old spinner stands beside a bridge of moonlit thread. Her shuttle dangles above the dark. “I can always make another. That one knows my daughter's hands.”",
+      "text": "An old spinner stands by a bridge of moonlit thread. “I can always make another. That one knows my daughter's hands.”",
       "stat": 1, "need": 3, "xp": 7,
       "pass": {"label":"Cross the threads","note":"The shuttle hums as the spinner takes it. Her first weaving is yours.","gift":"gear","amount":1,"cost":0},
       "miss": {"label":"Try the crossing","note":"The thread sags. You retreat with a fistful of silver thread. The spinner buys it back.","gift":"gold","amount":4,"cost":0},
@@ -1353,7 +1353,7 @@
     },
     {
       "id": "hoist", "name": "The sunken hoist", "icon": "cache",
-      "text": "The pit cage still holds a lamp and a pair of boots. Someone has cut the counterweight loose. A boy beside the shaft says, “It took four men to get my father up. He came back alone.”",
+      "text": "The pit cage’s counterweight is cut loose. A boy by the shaft says, “It took four men to get my father up. He came back alone.”",
       "stat": 0, "need": 4, "xp": 8,
       "pass": {"label":"Turn the iron drum","note":"The cage rises, leaking rust. A company strongbox lies open among the boots. The boy takes the lamp.","gift":"gear","amount":1,"cost":0},
       "miss": {"label":"Take up the slack","note":"The brake slips. You catch the lamp and a tin of blasting oil before the cage drops out of sight.","gift":"firepot","amount":1,"cost":0},
@@ -1362,7 +1362,7 @@
     {
       "id": "rations", "name": "The last bread line", "icon": "satchel",
       "hostFigure": 2,
-      "text": "Forty tin bowls hang from the wall of an empty mess. Someone has put out fresh bread. A woman stirring a cold pot says, “You can still earn a place here. Take a shift.”",
+      "text": "Forty tin bowls hang in an empty mess. A woman at a cold pot says, “You can still earn a place here. Take a shift.”",
       "stat": 2, "need": 2, "xp": 6,
       "pass": {"label":"Work until dawn","note":"By first light the bowls have gone. Forty coins lie on the table. The cook counts your share into your hand.","gift":"gold","amount":11,"cost":0},
       "miss": {"label":"Work one hour","note":"Your hands go numb before the first pot boils. The cook waves you to a seat and fills your flask.","gift":"hp","amount":1,"cost":0},
@@ -1370,7 +1370,7 @@
     },
     {
       "id": "draw", "name": "The star in the seam", "icon": "star",
-      "text": "A pinprick of light shines in the coal. When you cover it, the roof fills with constellations. Someone has scratched a warning across the rock. “Draw through the seal. Leave the star where it is.”",
+      "text": "A pinprick of light shines in the coal. Scratched on the rock: “Draw through the seal. Leave the star where it is.”",
       "stat": 3, "need": 2, "xp": 7,
       "pass": {"label":"Follow the seal","note":"A river of blue light fills the channel beside you. The stars go out one at a time as you fill your flasks.","gift":"mp","amount":2,"cost":0},
       "miss": {"label":"Read the seal","note":"The last letter sends a chill through your teeth. Two coins fall out of the folded page.","gift":"gold","amount":2,"cost":0},
@@ -1474,10 +1474,11 @@
     "shortagePercent": 125,
     "roadRange": 700,
     "shortHealPercent": 30,
-    "hourSeconds": 600, "restSpeed": 20, "standAmbushPerHour": 2, "standRollsPerHour": 10,
+    "hourSeconds": 600, "restSeconds": 10, "standAmbushPerHour": 2, "standRollsPerHour": 1, "restDC": 2, "standDC": 2, "restNat20Percent": 200,
+    "shelterModifier": 1, "settlementModifier": 0, "roadModifier": 0, "dangerousModifier": -2, "shortageModifier": -1,
     "hpPerHour": 12, "fatiguePerHour": 20, "vigorMinutes": 1, "mpHours": 2, "windedSlow": 5,
-    "restBonusPercent": 10, "bedPercent": 220, "restFillHours": 1, "innXpPercent": 15, "innXp": 8, "innInsightPercent": 200,
-    "restSkillHours": 8, "restSkillPercent": 60, "restSkillDecay": 50,
+    "restBonusPercent": 10, "bedPercent": 220, "restFillHours": 1, "restMinHours": 1, "restMaxHours": 12, "innXpPercent": 15, "innXp": 8, "innInsightPercent": 200,
+    "restSkillHours": 8, "restSkillPercent": 60, "restSkillDecay": 50, "restSkillBedPercent": 150,
     "robPerHour": 2, "robRoadPercent": 150, "robSettlementPercent": 200, "robShelterPercent": 100,
     "thiefSkill": 12, "robMindStep": 2, "robGoldPercent": 20,
     "intro": "Something stirs at the edge of your camp."
@@ -1594,7 +1595,7 @@
     "letterAccept": "Accept the commission now",
     "letterDefer": "Talk to Vesper before deciding",
     "letterDeferNote": "Offer still open   ·   Next: Mother Vesper, north square of Bellhaven",
-    "visit": "Good, you’re awake. At dawn the tower went dark. Three keepers rode down to the abbey to relight the beacon. Only their horses came back. If you’ll go after them, the commission is yours. If you need time, I’ll be in the north square.",
+    "visit": "Good, you’re awake. The tower went dark, and the keepers I sent never came back. Go after them, or find me in the north square.",
     "visitAccept": "Accept the commission",
     "visitDefer": "Let me think it over",
     "visitAccepted": "Thank you. The road to the abbey runs through the Hollow Weald. Bring my keepers home.",
@@ -2120,7 +2121,7 @@
           "name": "Mother Vesper",
           "x": 1000,
           "y": 355,
-          "text": "At dawn the tower went dark. Three keepers rode down to the abbey to relight the beacon. Only their horses came back.",
+          "text": "The tower went dark, and the keepers I sent never came back.",
           "grant": "oath"
         },
         {
@@ -2189,7 +2190,7 @@
           "icon": "inn",
           "x": 1278,
           "y": 421,
-          "text": "A bowl of broth waits beside the stove. The keeper slides over a key. “Vesper paid for the room all winter. Yours if you need it.”"
+          "text": "The keeper slides over a key. “Vesper paid for the room all winter. Yours if you need it.”"
         }
       ]
     },
@@ -3229,7 +3230,7 @@
           "name": "The stone pilgrim",
           "x": 660,
           "y": 568,
-          "text": "The two halves fit the pilgrim's empty hands. A lamp flares beneath the eastern arch. In the hollow you find the courier's last lesson and his wages. Take one.",
+          "text": "The two halves fit the pilgrim's empty hands. Beneath them lie the courier's last lesson and his wages. Take one.",
           "requires": "marchLetter,marchWatch",
           "grant": "marchStar",
           "gold": 14,
@@ -3935,7 +3936,7 @@
           "task": 3,
           "rests": 3,
           "target": "{owner}'s ledger",
-          "ask": "There's a ledger with my name in it: {target}. Second shelf, locked. Bring me the page. Tonight would be best.",
+          "ask": "There's a ledger with my name in it: {target}. Bring me the page tonight.",
           "done": "The page is torn out and in your coat before the candle gutters.",
           "reward": "contact"
         },
