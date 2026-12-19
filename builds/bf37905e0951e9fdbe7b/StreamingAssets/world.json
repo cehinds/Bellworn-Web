@@ -1474,6 +1474,12 @@
     "shortagePercent": 125,
     "roadRange": 700,
     "shortHealPercent": 30,
+    "hourSeconds": 600, "restSpeed": 20, "standAmbushPerHour": 2, "standRollsPerHour": 10,
+    "hpPerHour": 12, "fatiguePerHour": 20, "vigorMinutes": 1, "mpHours": 2, "windedSlow": 5,
+    "restBonusPercent": 10, "bedPercent": 220, "restFillHours": 1, "innXpPercent": 15, "innXp": 8, "innInsightPercent": 200,
+    "restSkillHours": 8, "restSkillPercent": 60, "restSkillDecay": 50,
+    "robPerHour": 2, "robRoadPercent": 150, "robSettlementPercent": 200, "robShelterPercent": 100,
+    "thiefSkill": 12, "robMindStep": 2, "robGoldPercent": 20,
     "intro": "Something stirs at the edge of your camp."
   },
   "containers": {
