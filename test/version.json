@@ -84,5 +84,9 @@
     "e438c1814edcf164468d11fdc7e4d58562abb42491ee092b634de1aca0da1ee1",
     "d90bd5d66728934c11b119e4394cc37ef34c6ad3223a5de58043c691f5eb4b90"
   ],
-  "id": "e8d85116aa51b31ce6cc"
+  "id": "e8d85116aa51b31ce6cc",
+  "downloadTag": "test-0.1.9.1-428",
+  "downloadVersion": "0.1.9.1 #428",
+  "installerBytes": 600769003,
+  "installerSha256": "8b25acb2582cdf8a9579e18a59099b1d3a6d5bf11357d61e70ee166a0d45cf6a"
 }
