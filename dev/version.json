@@ -1,14 +1,14 @@
 {
   "channel": "dev",
   "branch": "dev",
-  "source": "c5a038b61db0708dd58a309014e6dee6e7eba7f8",
+  "source": "d196fe0e83f3de96f4717729f15829a9d2730a0b",
   "loader": "Web.loader.js",
   "framework": "Web.framework.js.unityweb",
   "wasm": "Web.wasm.unityweb",
-  "version": "0.1.9.42",
-  "lifetimeBuild": 469,
+  "version": "0.1.9.43",
+  "lifetimeBuild": 470,
   "data": "Web.data.unityweb",
-  "dataBytes": 557505462,
+  "dataBytes": 557505464,
   "parts": [
     "Web.data.unityweb.000.bin",
     "Web.data.unityweb.001.bin",
@@ -57,10 +57,10 @@
     25165824,
     25165824,
     25165824,
-    3857334
+    3857336
   ],
   "partSha256": [
-    "8a08ad12c2c907118cf3bbb578d68fb18d91043746fe870e42f9a0d864f41b93",
+    "c761d2e8243264608f74527907f21ec4538ddded09b5e8401783eb711505f2ff",
     "805160091bfc2b7a00fda635091e868997ce5a6e04c4b3bbe103878b48e03774",
     "ff4b2cc60656b8f1e5f23a490a774d7a577d30b8a5bd53ca508c37e4ea08f851",
     "7cf450256936d384a6af1b4caf35b48e46280100954a92fe38add552b072c15d",
@@ -81,8 +81,8 @@
     "692fd9ef1f533b789c07e447acdb4ff3a1fbe69fae1b4d49e20b15bf0fb040b0",
     "e415abbfcdf147f145efa2a9d169df27616cab8e6dde41f15393313cc03f5347",
     "3aea72f1ee9da9a1ecc08692e4df35de648d7111f5513f699c399e873072eee4",
-    "c9e8e425166284eab1bad7d796c8f368c50c5d851ae3a2f7584716232817448b",
-    "eb00a24ce97a83063b018476869b4f5daaedc52419d825bada70aa4d1aad447f"
+    "4ef9654543f23300f4a63994746a5a2b5298efe415096d535d7cb84bc0914fbb",
+    "9505bd0c2cd80255dae5b5220e749f94fd8f9b3e42db725368e723b139169953"
   ],
-  "id": "f264529535d3f2cdef4e"
+  "id": "771ad4377f00b079761c"
 }
