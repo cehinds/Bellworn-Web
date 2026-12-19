@@ -1,0 +1,30 @@
+{
+  "resumeWindowSec": 240,
+  "gainRatePerSec": 0.5,
+  "danger": {
+    "level": 0.35, "levelFloor": 1, "levelCeil": 7,
+    "boss": 0.4, "ambush": 0.25,
+    "lowHp": 0.4, "lowHpBelow": 0.45,
+    "turns": 0.15, "turnsFull": 7,
+    "surgeAt": 0.6
+  },
+  "tracks": [
+    { "id": "Longhouse", "scene": "town", "clip": "Ridges/Longhouse", "seconds": 72, "barSec": 3, "phraseBars": 4,
+      "resume": true, "fadeInSec": 1.4, "fadeOutSec": 1.4, "surgeBar": -1 },
+    { "id": "Snowline", "scene": "road", "clip": "Ridges/Snowline", "seconds": 84, "barSec": 3.5, "phraseBars": 4,
+      "resume": true, "fadeInSec": 1.4, "fadeOutSec": 1.4, "surgeBar": -1 },
+    { "id": "Ridgerun", "scene": "fight", "clip": "Ridges/Ridgerun", "seconds": 74.66665625, "barSec": 2.3333333, "phraseBars": 4,
+      "resume": false, "fadeInSec": 0.8, "fadeOutSec": 0.8, "surgeBar": 24,
+      "layers": [
+        { "id": "bed",  "clip": "Ridges/RidgerunBed",  "gain0": 0.45, "gain1": 0 },
+        { "id": "full", "clip": "Ridges/Ridgerun",     "gain0": 0.55, "gain1": 1 },
+        { "id": "edge", "clip": "Ridges/RidgerunEdge", "gain0": 0,    "gain1": 0.9 }
+      ] },
+    { "id": "Understone", "scene": "boss", "clip": "Ridges/Understone", "seconds": 76.8, "barSec": 2.4, "phraseBars": 4,
+      "resume": false, "fadeInSec": 0.8, "fadeOutSec": 0.8, "surgeBar": 24 }
+  ],
+  "stingers": [
+    { "id": "victory", "clip": "Ridges/StingVictory", "seconds": 4.2333, "gain": 0.9, "cutSec": 0.35, "handoffSec": 2.33, "nextFadeInSec": 2.4 },
+    { "id": "defeat",  "clip": "Ridges/StingDefeat",  "seconds": 5.1063, "gain": 0.9, "cutSec": 0.5,  "handoffSec": 3.1,  "nextFadeInSec": 3.0 }
+  ]
+}
