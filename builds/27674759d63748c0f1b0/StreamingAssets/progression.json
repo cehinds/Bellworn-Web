@@ -12,8 +12,8 @@
     ],
     "systems": [
       { "id": "lessons", "notice": "New · Lessons: residents with a craft offer to teach when you talk to them." },
-      { "id": "march", "notice": "New · The Ash March: the west road is open. A courier’s star waits there (Journal › Side quests)." },
-      { "id": "errands", "notice": "New · Errands: freight, market windows and workyards now show in the Journal." },
+      { "id": "march", "notice": "New Quest: The Ash March", "detail": "Take the west road and find both halves of the courier’s star for the stone pilgrim. It is under Journal › Side quests." },
+      { "id": "errands", "notice": "" },
       { "id": "requests", "notice": "New · Guild requests: residents post what Bellhaven needs at the guild hall." },
       { "id": "favors", "notice": "New · Favors: those you owe, or who owe you, can now call on you." },
       { "id": "aims", "notice": "New · Approaches: residents may walk up to ask for training, a bout or a place in your company." },
