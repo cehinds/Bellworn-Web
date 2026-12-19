@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "contractGold": [14, 22, 32],
+  "postEvery": 3,
+  "lasts": 4,
+  "perPost": 2,
+  "trainerGold": 4,
+  "rivalContracts": 1,
+  "rivalDiscountCut": 10,
+  "cards": [
+    {"id": "guild_frostbind", "name": "Frostbind", "art": "frostNova", "clip": "cast", "stance": "Attack", "hit": 3, "chill": 2, "sp": 1, "mp": 1, "element": "Frost",
+     "tags": ["learned", "arcane", "element:frost"]},
+    {"id": "guild_glacier", "name": "Glacial Ward", "art": "frostVeil", "clip": "block", "stance": "Guard", "block": 7, "sp": 1, "mp": 1, "element": "Frost",
+     "tags": ["learned", "frost", "ward", "element:frost", "school:arcane", "camp:spell"]},
+    {"id": "guild_shieldbash", "name": "Shield Bash", "art": "guardCounter", "clip": "attack", "stance": "Counter", "hit": 4, "block": 4, "sp": 1,
+     "tags": ["learned", "steel"]},
+    {"id": "guild_spellblade", "name": "Spellblade", "art": "starSlicer", "clip": "attack", "stance": "Attack", "hit": 4, "magic": 3, "sp": 1, "element": "Storm",
+     "tags": ["learned", "steel", "element:storm"]}
+  ],
+  "guilds": [
+    {
+      "id": "frost",
+      "name": "The Rimewright Circle",
+      "halls": ["atlas.town"],
+      "chapter": "the cold room behind the Rivermen’s Lodge",
+      "school": "arcane",
+      "tag": "element:frost",
+      "stance": "",
+      "discipline": "Frost magic: chill that slows a foe until a single blow ends it.",
+      "temper": {"aggression": -30, "openness": 10, "nerves": -40, "courage": 20},
+      "greeting": "“Cold is patience you can hold in your hand. Sit, and let your breath slow.”",
+      "welcome": "“The Circle keeps its own counsel. Learn the slow cold, and it will keep you.”",
+      "rivals": [],
+      "kinds": ["survey", "hunt"],
+      "jobs": {
+        "survey": {"title": "Read the rime", "ask": "Walk {place} and note where the frost lies unseasonably thick."},
+        "hunt": {"title": "Still the burning", "ask": "Put down {count} creatures that carry fire into the cold country."},
+        "dispatch": {"title": "", "ask": ""}
+      },
+      "ranks": [
+        {"name": "Initiate", "level": 2, "schoolLevel": 1, "tagLevel": 1, "stanceLevel": 0, "stances": 0, "deedCount": 0, "contracts": 0, "discount": 15, "trainerRank": 2, "contractTier": 1},
+        {"name": "Adept", "level": 4, "schoolLevel": 2, "tagLevel": 2, "stanceLevel": 0, "stances": 0, "deedCount": 1, "contracts": 2, "discount": 25, "trainerRank": 4, "contractTier": 2},
+        {"name": "Rimewright", "level": 6, "schoolLevel": 3, "tagLevel": 3, "stanceLevel": 0, "stances": 0, "deedCount": 3, "contracts": 5, "discount": 35, "trainerRank": 6, "contractTier": 3}
+      ],
+      "deeds": ["boss", "rescued", "escortSaved", "spared"],
+      "lessons": [
+        {"card": "guild_frostbind", "rank": 0, "gold": 36},
+        {"card": "guild_glacier", "rank": 2, "gold": 48}
+      ]
+    },
+    {
+      "id": "fencing",
+      "name": "The Salle of the Quiet Edge",
+      "halls": ["town"],
+      "chapter": "the long practice floor above the Wayfarers’ Hall",
+      "school": "martial",
+      "tag": "",
+      "stance": "Counter",
+      "discipline": "Fencing: parry, wait, answer. Every opening a foe leaves is a gift.",
+      "temper": {"aggression": 10, "openness": 30, "nerves": -30, "courage": 30},
+      "greeting": "“Feet first, then the point. Show me your guard and I’ll tell you who taught you.”",
+      "welcome": "“You have joined the Salle. A blade that answers is worth two that ask.”",
+      "rivals": ["fighters"],
+      "kinds": ["hunt", "dispatch"],
+      "jobs": {
+        "survey": {"title": "", "ask": ""},
+        "hunt": {"title": "Answer a challenge", "ask": "Win {count} bouts on the road. The Salle wants its name spoken well."},
+        "dispatch": {"title": "Carry the cartel", "ask": "Take the Salle’s formal challenge to the fencers of {place}."}
+      },
+      "ranks": [
+        {"name": "Pupil", "level": 2, "schoolLevel": 1, "tagLevel": 0, "stanceLevel": 1, "stances": 0, "deedCount": 0, "contracts": 0, "discount": 15, "trainerRank": 2, "contractTier": 1},
+        {"name": "Provost", "level": 4, "schoolLevel": 2, "tagLevel": 0, "stanceLevel": 2, "stances": 0, "deedCount": 1, "contracts": 2, "discount": 25, "trainerRank": 4, "contractTier": 2},
+        {"name": "Master of Arms", "level": 6, "schoolLevel": 3, "tagLevel": 0, "stanceLevel": 3, "stances": 0, "deedCount": 3, "contracts": 5, "discount": 35, "trainerRank": 6, "contractTier": 3}
+      ],
+      "deeds": ["boss", "spared", "escortHeeded", "favorKept"],
+      "lessons": [
+        {"card": "learned_shard", "rank": 0, "gold": 36},
+        {"card": "learned_briar", "rank": 2, "gold": 48}
+      ]
+    },
+    {
+      "id": "fighters",
+      "name": "The Ironhand Company",
+      "halls": ["town", "atlas.town"],
+      "chapter": "the weapon racks along the hall’s east wall",
+      "school": "martial",
+      "tag": "",
+      "stance": "",
+      "discipline": "Fighting: hold the line, hit hard, and bring everyone home.",
+      "temper": {"aggression": 30, "openness": -20, "nerves": -10, "courage": 40},
+      "greeting": "“Shoulders square. If you can carry a shield all day, you can carry a friend.”",
+      "welcome": "“You’re Ironhand now. We stand where the line breaks.”",
+      "rivals": ["fencing"],
+      "kinds": ["hunt", "survey"],
+      "jobs": {
+        "survey": {"title": "Walk the picket", "ask": "Hold a watch over {place} and report what moves there."},
+        "hunt": {"title": "Clear the roads", "ask": "Win {count} fights against whatever troubles the roads."},
+        "dispatch": {"title": "", "ask": ""}
+      },
+      "ranks": [
+        {"name": "Recruit", "level": 2, "schoolLevel": 1, "tagLevel": 0, "stanceLevel": 0, "stances": 0, "deedCount": 0, "contracts": 0, "discount": 15, "trainerRank": 2, "contractTier": 1},
+        {"name": "Shield-hand", "level": 4, "schoolLevel": 2, "tagLevel": 0, "stanceLevel": 0, "stances": 0, "deedCount": 1, "contracts": 2, "discount": 25, "trainerRank": 4, "contractTier": 2},
+        {"name": "Captain", "level": 6, "schoolLevel": 3, "tagLevel": 0, "stanceLevel": 0, "stances": 0, "deedCount": 3, "contracts": 5, "discount": 35, "trainerRank": 6, "contractTier": 3}
+      ],
+      "deeds": ["boss", "rescued", "escortSaved", "escortGoods"],
+      "lessons": [
+        {"card": "guild_shieldbash", "rank": 0, "gold": 36},
+        {"card": "learned_oath", "rank": 2, "gold": 48}
+      ]
+    },
+    {
+      "id": "mixed",
+      "name": "The Lodge of Many Roads",
+      "halls": ["atlas.town"],
+      "chapter": "the map room upstairs in the Rivermen’s Lodge",
+      "school": "",
+      "tag": "",
+      "stance": "",
+      "discipline": "Several disciplines: steel and spell together, whichever the road asks for.",
+      "temper": {"aggression": 0, "openness": 45, "nerves": -10, "courage": 15},
+      "greeting": "“A sword, a spell, a song, a map. We never ask which. We ask how many.”",
+      "welcome": "“Welcome to the Lodge. Bring us something we haven’t seen.”",
+      "rivals": [],
+      "kinds": ["survey", "hunt", "dispatch"],
+      "jobs": {
+        "survey": {"title": "Chart the strange", "ask": "Go to {place} and bring back anything the other guilds missed."},
+        "hunt": {"title": "Test a new form", "ask": "Win {count} fights mixing steel and spell, and tell us how it went."},
+        "dispatch": {"title": "Trade notes", "ask": "Carry the Lodge’s notebooks to our friends in {place}."}
+      },
+      "ranks": [
+        {"name": "Wanderer", "level": 2, "schoolLevel": 1, "tagLevel": 0, "stanceLevel": 0, "stances": 2, "deedCount": 0, "contracts": 0, "discount": 15, "trainerRank": 2, "contractTier": 1},
+        {"name": "Journeyman", "level": 4, "schoolLevel": 2, "tagLevel": 0, "stanceLevel": 0, "stances": 3, "deedCount": 1, "contracts": 2, "discount": 25, "trainerRank": 4, "contractTier": 2},
+        {"name": "Polymath", "level": 6, "schoolLevel": 3, "tagLevel": 0, "stanceLevel": 0, "stances": 4, "deedCount": 3, "contracts": 5, "discount": 35, "trainerRank": 6, "contractTier": 3}
+      ],
+      "deeds": [],
+      "lessons": [
+        {"card": "guild_spellblade", "rank": 0, "gold": 36},
+        {"card": "learned_pounce", "rank": 2, "gold": 48}
+      ]
+    }
+  ]
+}
