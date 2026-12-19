@@ -3,6 +3,15 @@
     {
       "channel": "dev",
       "branch": "dev",
+      "source": "201f7e6b50c7c7a0c6e95ff1a7791b3222b525f3",
+      "lifetimeBuild": 420,
+      "version": "0.1.8.9",
+      "id": "0f7016bfc5c1a5d9eb40",
+      "staged": "2026-12-19T08:42:24.352Z"
+    },
+    {
+      "channel": "dev",
+      "branch": "dev",
       "source": "b91b7dc5e0cbd1b24be061641cfe1f4c5c861fd5",
       "lifetimeBuild": 419,
       "version": "0.1.8.8",
@@ -62,15 +71,6 @@
       "version": "0.1.7.54",
       "id": "0d50853023e0ab22b6c1",
       "staged": "2026-12-19T03:57:01.421Z"
-    },
-    {
-      "channel": "dev",
-      "branch": "dev",
-      "source": "25a2b4049e96ccf012b564bb3ac6e6de56b92482",
-      "lifetimeBuild": 384,
-      "version": "0.1.7.30",
-      "id": "e74f0cc48f777561f358",
-      "staged": "2026-12-18T23:29:58.398Z"
     },
     {
       "channel": "test",
