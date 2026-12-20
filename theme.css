@@ -2,7 +2,7 @@
 *{box-sizing:border-box}
 :root{color-scheme:dark;background:#110e0c;color:#faedcf;font:17px/1.45 Georgia,serif}
 body{margin:0}
-.portal,#load{background:linear-gradient(180deg,#100c0980,#110a05b8 55%,#100c09f7),url(gate.png) center/cover fixed;display:grid;min-height:100svh;place-items:center;text-align:center}
+.portal,#load{background:linear-gradient(180deg,#100c0980,#110a05b8 55%,#100c09f7),var(--gate,url(gate.png)) center/cover fixed;display:grid;min-height:100svh;place-items:center;text-align:center}
 .portal{grid-template-rows:1fr auto}
 main{padding:5vh 14px 3vh;width:min(96%,730px);text-shadow:0 2px 10px #000}
 .sigil{width:clamp(66px,15vh,150px);filter:drop-shadow(0 7px 20px #000)}
@@ -23,7 +23,7 @@ footer{padding:16px}
 #game{position:fixed;inset:0;width:100%;height:100%;outline:0;touch-action:none}
 #load{position:fixed;inset:0;z-index:1}
 #load[hidden]{display:none}
-progress{display:block;margin:20px auto;width:min(330px,75vw);height:7px;accent-color:#e3b571}
+progress{display:block;margin:20px auto;width:min(330px,75vw);height:4px;accent-color:#d2ad77}
 #load h1{font-size:clamp(27px,7vw,66px)}
 #load h1 span{display:block;font:14px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.32em;margin:12px}
 #load p{margin:16px 0}
