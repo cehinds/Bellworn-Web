@@ -64,6 +64,9 @@ const malformed = {
     'fractional bytes': t=>{ t.dataBytes+=0.5; t.parts[1].bytes+=0.5; },
     'over 24 MiB': t=>{ t.dataBytes+=limit+1-t.parts[1].bytes; t.parts[1].bytes=limit+1; },
     'over 1 GiB': t=>{ t.parts=Array(43).fill({...t.parts[0],bytes:limit}); t.dataBytes=43*limit; },
+    'archive branch': t=>{ t.archiveCommit='main'; },
+    'archive path': t=>{ t.archiveCommit='../'.repeat(12)+'abcd'; },
+    'archive type': t=>{ t.archiveCommit=['a'.repeat(40)]; },
     'wrong total': t=>{ t.dataBytes++; }
 };
 
@@ -97,6 +100,13 @@ async function run(browser,channel) {
         await ctx.route('**/*',async route=>{
             const req=route.request(), u=new URL(req.url()), f=u.pathname;
             const reject=()=>{ unexpected.push(u.href); return route.abort('blockedbyclient'); };
+            const archive='https://raw.githubusercontent.com/cehinds/Bellworn-Dev/'+'a'.repeat(40)+'/objects/';
+            if(channel==='dev' && fault==='archived' && req.method()==='GET' && u.href.startsWith(archive)){
+                const i=pieces.findIndex(p=>u.href===archive+p.sha256+'.bin');
+                if(i<0)return reject();
+                requests.push('A'+i);
+                return route.fulfill({body:chunks[i],headers:{'access-control-allow-origin':'*'}});
+            }
             if(u.origin!==origin || req.method()!=='GET' || (u.search && u.href!==href))return reject();
             if(files.has(f))return route.fulfill({path:path.join(root,files.get(f))});
             if(f==='/'+site+'/version.json')return route.fulfill({json:local?{}:config});
@@ -159,7 +169,10 @@ async function run(browser,channel) {
         await check('one bad channel attempt after offline','transient',['C0','S1','C1','C1','C2','C3']);
         await check('both corrupt','both',['C0','S1','C1','C1'],/Game data 2 of 4 failed.*checksum mismatch/);
         await check('Retry after repair','hit',hit,null,null,true);
+        const pin=t=>{ t.archiveCommit='a'.repeat(40); };
+        if(channel==='test')await check('no Test archive','invalid',[],/Invalid game data manifest/,pin);
         if(channel==='dev'){
+            await check('pinned Dev data','archived',['A0','S1','A2','S3'],null,pin);
             await check('private part truncated','private-short',['C0','S1','C2','C2','C2'],/Game data 3 of 4 failed.*incomplete download/);
             for(const [name,mutate] of Object.entries(malformed))
                 await check(name,'invalid',[],/Invalid game data manifest/,mutate);
