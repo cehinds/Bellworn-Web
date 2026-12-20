@@ -20,7 +20,10 @@
     <div class="channel" data-channel="dev" hidden>
       <label class="field"><span class="eyebrow">Version</span>
         <span class="version-slot"><select class="version" aria-label="Dev version"><option value="./dev/">latest</option></select></span></label>
-      <p class="note">Newest work, updated first. Expect rough edges.</p>
+      <div class="dev-preview" role="status" aria-atomic="true" hidden>
+        <div><strong></strong><span>Content ID <code></code></span></div>
+        <p></p>
+      </div>
       <a class="go" href="./dev/">Play Dev ›</a>
     </div>
     <div class="channel" data-channel="test" hidden>
