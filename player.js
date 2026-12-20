@@ -10,13 +10,39 @@ export function cacheFor(address, base) {
 
 // The Unity loader continues to its decoder after a rejected data fetch. Verify
 // every split part before calling createUnityInstance so it never sees a partial file.
+// The original Unity export still owns the build ID. A packed transfer
+// changes only Deflate boundaries. The publisher verifies identical decoded
+// bytes, and the browser verifies every fragment before the loader starts.
+function transfer(config, base) {
+    const t = config.transport;
+    if (t === undefined) return {...config, sharing:false};
+    const hash = h => typeof h === 'string' && /^[a-f0-9]{64}$/.test(h);
+    const site = config.channel === 'dev' ? 'Bellworn-Dev' : config.channel === 'test' ? 'Bellworn-Test' : '';
+    if (!site || base.origin !== location.origin || base.pathname !== '/' + site + '/builds/' + config.id + '/' ||
+        t?.format !== 'unity-gzip-v1' || t.id !== config.id || !hash(t.rawSha256) ||
+        !Array.isArray(t.parts) || t.parts.length < 2 || t.parts.length > 256 ||
+        !t.parts.every(p => hash(p?.sha256) && Number.isSafeInteger(p.bytes) &&
+            p.bytes > 0 && p.bytes <= 24 * 1024 * 1024 && typeof p.shared === 'boolean') ||
+        t.dataBytes !== t.parts.reduce((n, p) => n + p.bytes, 0) || t.dataBytes > 1024 ** 3)
+        throw Error('Invalid game data manifest.');
+    return {
+        dataBytes:t.dataBytes,
+        parts:t.parts.map(p => '/' + site + '/objects/' + p.sha256 + '.bin'),
+        partBytes:t.parts.map(p => p.bytes),
+        partSha256:t.parts.map(p => p.sha256),
+        sharedUrls:t.parts.map(p => p.shared ? '/Bellworn-Assets/objects/' + p.sha256 + '.bin' : null),
+        sharing:true
+    };
+}
+
 async function readPart(config, url, index) {
     for (let attempt = 0; attempt < 3; attempt++) {
         const controller = new AbortController();
-        const timeout = setTimeout(() => controller.abort(), 60000);
+        const shared = config.sharing === true && Array.isArray(config.sharedUrls) && config.sharedUrls[index];
+        const timeout = setTimeout(() => controller.abort(), shared ? 12000 : 60000);
         try {
-            const response = await fetch(url(config.parts[index]), {
-                cache:attempt ? 'reload' : 'force-cache', signal:controller.signal
+            const response = await fetch(url(shared || config.parts[index]), {
+                cache:attempt ? 'reload' : 'force-cache', signal:controller.signal, redirect:'error'
             });
             if (!response.ok) throw Error('HTTP ' + response.status);
             const part = await response.blob();
@@ -26,6 +52,9 @@ async function readPart(config, url, index) {
             if (hash !== config.partSha256[index]) throw Error('checksum mismatch');
             return part;
         } catch (error) {
+            // Every shared part also lives on this channel. Stop trying the
+            // shared site after one failure, retaining this build and save path.
+            if (shared) { config.sharing = false; continue; }
             if (attempt === 2) {
                 throw Error('Game data ' + (index + 1) + ' of ' + config.parts.length + ' failed (' + error.message + ').');
             }
@@ -95,7 +124,7 @@ async function pickBuild() {
         const next = builds.find(item => item.id === picker.value);
         if (!next) return;
         choose(next, builds[0]);
-        if (next.latest) page.searchParams.delete('build');
+        if (channel !== 'dev' && channel !== 'test' && next.latest) page.searchParams.delete('build');
         else page.searchParams.set('build', next.id);
         location.replace(page.href);
     };
@@ -111,7 +140,7 @@ async function pickBuild() {
     return {chosen, latest:builds[0]};
 }
 
-function installLoader({base, config, title, files}) {
+function showFiles({title, files}) {
     const links = document.querySelector('.dev-links');
     links.hidden = !files.length;
     links.replaceChildren(title, ...files.map(file => {
@@ -120,6 +149,10 @@ function installLoader({base, config, title, files}) {
         link.href = file.href;
         return link;
     }));
+}
+
+function installLoader({base, config, title, files}) {
+    showFiles({title, files});
     return new Promise((resolve, reject) => {
         const tag = document.createElement('script');
         tag.onload = resolve;
@@ -129,9 +162,16 @@ function installLoader({base, config, title, files}) {
     });
 }
 
-try {
+async function loadSelection() {
     const {chosen, latest} = await pickBuild();
     let resolved = await resolveBuild(chosen);
+    if (resolved.archived) {
+        showFiles(resolved);
+        status.textContent = 'This build is available as a download. Choose another build to play here.';
+        status.hidden = false;
+        progress.hidden = retry.hidden = true;
+        return;
+    }
     if (page.searchParams.has('build')) choose(chosen, latest);
     if (!window.WebGL2RenderingContext) throw Error('WebGL 2 is unavailable in this browser.');
     try {
@@ -143,9 +183,10 @@ try {
     }
     const {base, config} = resolved;
     const url = file => new URL(file, base).href;
-    const downloadShare = config.parts.length > 1 ? 0.65 : 0;
+    const dataTransfer = transfer(config, base);
+    const downloadShare = dataTransfer.parts.length > 1 ? 0.65 : 0;
     if (downloadShare) {
-        const data = await verifiedData(config, url, value => { progress.value = downloadShare * value; });
+        const data = await verifiedData(dataTransfer, url, value => { progress.value = downloadShare * value; });
         dataObjectUrl = URL.createObjectURL(data);
     }
     const dataUrl = dataObjectUrl || url(config.data || config.parts[0]);
@@ -166,7 +207,10 @@ try {
         progress.value = downloadShare + (1 - downloadShare) * value;
     });
     ready();
-} catch(e) {fail(e);}
+}
+
+try { await loadSelection(); }
+catch(e) {fail(e);}
 finally {
     if (dataObjectUrl) URL.revokeObjectURL(dataObjectUrl);
 }

@@ -25,7 +25,7 @@ function showPreview(preview, config) {
 
 function playUrl(build) {
     const params = new URLSearchParams();
-    if (!build.latest) params.set('build', build.id);
+    if (build.channel === 'dev' || build.channel === 'test' || !build.latest) params.set('build', build.id);
     if (silent) params.set('silent', '1');
     return './' + build.channel + '/' + (params.size ? '?' + params : '');
 }
@@ -67,7 +67,7 @@ async function showBranch() {
     select.replaceChildren(...builds.map(build => {
         // Keep the native picker legible on narrow screens, including same-version history.
         const number = build.lifetimeBuild ? ' #' + build.lifetimeBuild : '';
-        const suffix = build.latest ? 'latest' : build.id.slice(0, 10);
+        const suffix = build.latest ? 'latest' : (build.archive ? 'download · ' : '') + build.id.slice(0, 10);
         const title = preview ? 'v' + build.version + number + ' · ' + suffix : label(build);
         const option = new Option(title, playUrl(build), false, build.id === pick.id);
         if (preview) option.title = label(build);
@@ -79,12 +79,15 @@ async function showBranch() {
         const pending = ++revision;
         clear();
         try {
-            const {config, title, files} = await resolveBuild(build);
+            const {config, title, files, archived} = await resolveBuild(build);
             if (pending !== revision) return;
             if (preview) showPreview(preview, config);
-            play.href = playUrl(build);
-            play.hidden = false;
-            showDownloads(title + (files.length ? '' : ' · No installer or local Web ZIP available.'), files);
+            if (!archived) {
+                play.href = playUrl(build);
+                play.hidden = false;
+            }
+            showDownloads(title + (archived ? ' · Download only' :
+                files.length ? '' : ' · No installer or local Web ZIP available.'), files);
         } catch (error) {
             if (pending === revision) showDownloads(error.message);
         }

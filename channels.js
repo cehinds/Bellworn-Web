@@ -28,6 +28,24 @@ function matches(a, b) {
         (a.lifetimeBuild == null || b.lifetimeBuild == null || a.lifetimeBuild === b.lifetimeBuild);
 }
 
+// A retired distribution is a release download only. It never supplies a
+// loader or a remote base. Version strings alone cannot identify playtests.
+function archived(value, channel, repo) {
+    if (!['dev','test'].includes(channel) || repo !== repos.get(channel)) return;
+    const row = entry(value, channel);
+    if (!row || !row.lifetimeBuild || row.lifetimeBuild < 1 ||
+        row.downloadRepo !== repo || row.downloadVersion !== row.version + ' #' + row.lifetimeBuild ||
+        row.downloadTag !== [channel,row.version,row.lifetimeBuild,row.id.slice(0,10)].join('-') ||
+        !Array.isArray(row.downloads) || row.downloads.length !== 2 ||
+        row.downloads[0] !== 'installer' || row.downloads[1] !== 'zip' ||
+        !['installer','zip'].every(kind => Number.isSafeInteger(row[kind+'Bytes']) &&
+            row[kind+'Bytes'] > 0 && /^[0-9a-f]{64}$/.test(row[kind+'Sha256']))) return;
+    return {id:row.id, channel, version:row.version, lifetimeBuild:row.lifetimeBuild,
+        milestone:row.milestone, staged:row.staged, whereToLook:row.whereToLook,
+        downloadRepo:repo, downloadTag:row.downloadTag, downloadVersion:row.downloadVersion,
+        downloads:['installer','zip']};
+}
+
 async function source(channel, repo, embedded) {
     const root = repo === webRepo ? portal : new URL('/' + repo + '/', portal);
     const [pointer, manifest] = await Promise.all([
@@ -38,7 +56,15 @@ async function source(channel, repo, embedded) {
     const rows = Array.isArray(manifest?.builds) ? manifest.builds.map(v => entry(v, channel)).filter(Boolean) : [];
     const known = rows.find(row => matches(current, row));
     if (current) rows.unshift({...known, ...current});
-    return {root, repo, current, rows};
+    const history = Array.isArray(manifest?.downloadHistory)
+        ? manifest.downloadHistory.map(v => archived(v,channel,repo)).filter(Boolean) : [];
+    // If the pointer and listing came from different caches, a known retired
+    // pointer cannot start a player whose bytes have already left this site.
+    if (current && history.some(row => row.id === current.id)) {
+        const active = rows.filter(item => !history.some(row => row.id === item.id));
+        return {root, repo, current:active[0], rows:active, history};
+    }
+    return {root, repo, current, rows, history};
 }
 
 export async function catalog(channel, embedded) {
@@ -54,12 +80,17 @@ export async function catalog(channel, embedded) {
     const newest = remote?.current || local.current || remote?.rows[0] || local.rows[0];
     for (const {root, repo, rows} of sources) {
         for (const row of rows) {
-            if (!byId.has(row.id)) byId.set(row.id, {...row, latest:row.id === newest.id, candidates:[]});
+            if (!byId.has(row.id)) byId.set(row.id, {...row, archive:null, latest:row.id === newest.id, candidates:[]});
             const build = byId.get(row.id);
             if (matches(row, build) && !build.candidates.some(item => item.repo === repo)) {
                 build.candidates.push({row, repo, base:new URL('builds/' + row.id + '/', root)});
             }
         }
+    }
+    // Retain existing Bellworn-Web playables, even when the distribution appends
+    // a download entry for the same exact content ID. No cross-ID fallback.
+    for (const row of remote?.history || []) {
+        if (!byId.has(row.id)) byId.set(row.id, {...row, latest:false, archive:row, candidates:[]});
     }
     return [...byId.values()].sort((a,b) => Number(b.latest) - Number(a.latest));
 }
@@ -74,6 +105,10 @@ function payload(config) {
 }
 
 export async function resolveBuild(build, localOnly = false) {
+    if (build.archive && !localOnly) {
+        const config = build.archive;
+        return {config, archived:true, remote:true, ...downloads(config, config.downloadRepo)};
+    }
     for (const {row, repo, base} of build.candidates) {
         if (localOnly && repo !== webRepo) continue;
         let config = row, listing = row;
@@ -93,7 +128,8 @@ export async function resolveBuild(build, localOnly = false) {
 export function label(build) {
     return 'v' + build.version + (build.lifetimeBuild ? ' · #' + build.lifetimeBuild : '') +
         (build.milestone ? ' · ' + build.milestone : '') +
-        (build.latest ? ' · latest' : build.staged ? ' · ' + String(build.staged).slice(0,10) : '');
+        (build.latest ? ' · latest' : build.staged ? ' · ' + String(build.staged).slice(0,10) : '') +
+        (build.archive ? ' · download · ' + build.id.slice(0,10) : '');
 }
 
 export function saved(key) {
@@ -111,10 +147,11 @@ export function selected(builds) {
     // Older preferences expire when a newer pointer is published.
     const latest = builds[0];
     const pick = saved('build.' + latest.channel);
-    return builds.find(item => pick === item.id + '@' + latest.id) || latest;
+    return builds.find(item => !item.archive && item.id + '@' + latest.id === pick) || latest;
 }
 
 export function choose(build, latest) {
+    if (build.archive) return;
     remember('build.' + build.channel, build.latest ? null : build.id + '@' + latest.id);
 }
 
@@ -133,6 +170,12 @@ export function downloads(config, sourceRepo) {
             tag = 'test-0.1.9.1-428';
         }
         const expected = config.version + (config.lifetimeBuild ? ' #' + config.lifetimeBuild : '');
+        // Development playtests can share a public version and build number.
+        // A download for a different snapshot must never inherit this selection.
+        if ((config.channel === 'dev' || config.channel === 'test') &&
+            sourceRepo === repos.get(config.channel) && config.lifetimeBuild >= 529 &&
+            (repo !== sourceRepo || tag !== [config.channel, config.version, config.lifetimeBuild,
+                config.id.slice(0,10)].join('-'))) return {title, files};
         const tagged = typeof tag === 'string' && tag.match(/(\d+\.\d+\.\d+(?:\.\d+)?)(?:-(\d+))?/);
         if ((repo !== webRepo && repo !== repos.get(config.channel)) ||
             typeof tag !== 'string' || !/^[a-z0-9][a-z0-9._-]*$/i.test(tag) ||
