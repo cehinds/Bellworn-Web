@@ -1,0 +1,120 @@
+{
+  "resumeWindowSec": 240,
+  "gainRatePerSec": 0.5,
+  "danger": {
+    "level": 0.35,
+    "levelFloor": 1,
+    "levelCeil": 7,
+    "boss": 0.4,
+    "ambush": 0.25,
+    "lowHp": 0.4,
+    "lowHpBelow": 0.45,
+    "turns": 0.15,
+    "turnsFull": 7,
+    "surgeAt": 0.6
+  },
+  "tracks": [
+    {
+      "id": "LastLamp",
+      "scene": "town",
+      "clip": "Vigil/LastLamp",
+      "seconds": 96,
+      "barSec": 3,
+      "phraseBars": 4,
+      "resume": true,
+      "fadeInSec": 1.6,
+      "fadeOutSec": 1.4,
+      "surgeBar": -1
+    },
+    {
+      "id": "WhiteRoad",
+      "scene": "road",
+      "clip": "Vigil/WhiteRoad",
+      "seconds": 104,
+      "barSec": 3.25,
+      "phraseBars": 4,
+      "resume": true,
+      "fadeInSec": 1.7,
+      "fadeOutSec": 1.5,
+      "surgeBar": -1
+    },
+    {
+      "id": "BrokenSeal",
+      "scene": "fight",
+      "clip": "Vigil/BrokenSeal",
+      "seconds": 80,
+      "barSec": 2,
+      "phraseBars": 4,
+      "resume": false,
+      "fadeInSec": 0.6,
+      "fadeOutSec": 0.85,
+      "surgeBar": 24,
+      "layers": [
+        {
+          "id": "bed",
+          "clip": "Vigil/BrokenSealBed",
+          "gain0": 0.47,
+          "gain1": 0
+        },
+        {
+          "id": "full",
+          "clip": "Vigil/BrokenSeal",
+          "gain0": 0.87,
+          "gain1": 0.97
+        },
+        {
+          "id": "edge",
+          "clip": "Vigil/BrokenSealEdge",
+          "gain0": 0,
+          "gain1": 0.64
+        }
+      ]
+    },
+    {
+      "id": "ChoirBeneath",
+      "scene": "boss",
+      "clip": "Vigil/ChoirBeneath",
+      "seconds": 96,
+      "barSec": 2.4,
+      "phraseBars": 4,
+      "resume": false,
+      "fadeInSec": 0.45,
+      "fadeOutSec": 1.05,
+      "surgeBar": 24,
+      "layers": [
+        {
+          "id": "full",
+          "clip": "Vigil/ChoirBeneath",
+          "gain0": 0.95,
+          "gain1": 0.93
+        },
+        {
+          "id": "wrath",
+          "clip": "Vigil/ChoirBeneathWrath",
+          "gain0": 0,
+          "gain1": 0.7
+        }
+      ]
+    }
+  ],
+  "stingers": [
+    {
+      "id": "victory",
+      "clip": "Vigil/Homeward",
+      "seconds": 5,
+      "gain": 0.88,
+      "cutSec": 0.32,
+      "handoffSec": 2.5,
+      "nextFadeInSec": 2.4
+    },
+    {
+      "id": "defeat",
+      "clip": "Vigil/Untold",
+      "seconds": 5.6,
+      "gain": 0.88,
+      "cutSec": 0.52,
+      "handoffSec": 2.8,
+      "nextFadeInSec": 2.9
+    }
+  ]
+}
