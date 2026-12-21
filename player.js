@@ -41,22 +41,52 @@ function transfer(config, base) {
     };
 }
 
-async function readPart(config, url, index) {
+async function readBody(response, expectedBytes, onBytes) {
+    if (!Number.isSafeInteger(expectedBytes) || expectedBytes < 0) throw Error('incomplete download');
+    if (!response.body?.getReader) {
+        const part = await response.blob();
+        if (part.size !== expectedBytes) throw Error('incomplete download');
+        onBytes(part.size);
+        return new Uint8Array(await part.arrayBuffer());
+    }
+    const reader = response.body.getReader();
+    const bytes = new Uint8Array(expectedBytes);
+    let loaded = 0;
+    try {
+        while (true) {
+            const {done, value} = await reader.read();
+            if (done) break;
+            if (loaded + value.byteLength > expectedBytes) {
+                await reader.cancel().catch(() => {});
+                throw Error('incomplete download');
+            }
+            bytes.set(value, loaded);
+            loaded += value.byteLength;
+            onBytes(loaded);
+        }
+    } finally {
+        reader.releaseLock();
+    }
+    if (loaded !== expectedBytes) throw Error('incomplete download');
+    return bytes;
+}
+
+async function readPart(config, url, index, onBytes) {
     for (let attempt = 0; attempt < 3; attempt++) {
         const controller = new AbortController();
         const shared = config.sharing === true && Array.isArray(config.sharedUrls) && config.sharedUrls[index];
         const timeout = setTimeout(() => controller.abort(), shared ? 12000 : 60000);
         try {
+            onBytes(0);
             const response = await fetch(url(shared || config.parts[index]), {
                 cache:attempt ? 'reload' : 'force-cache', signal:controller.signal, redirect:'error'
             });
             if (!response.ok) throw Error('HTTP ' + response.status);
-            const part = await response.blob();
-            if (part.size !== config.partBytes[index]) throw Error('incomplete download');
-            const digest = await crypto.subtle.digest('SHA-256', await part.arrayBuffer());
+            const bytes = await readBody(response, config.partBytes[index], onBytes);
+            const digest = await crypto.subtle.digest('SHA-256', bytes);
             const hash = Array.from(new Uint8Array(digest), n => n.toString(16).padStart(2,'0')).join('');
             if (hash !== config.partSha256[index]) throw Error('checksum mismatch');
-            return part;
+            return new Blob([bytes], {type:'application/octet-stream'});
         } catch (error) {
             // Every shared part also lives on this channel. Stop trying the
             // shared site after one failure, retaining this build and save path.
@@ -75,9 +105,15 @@ async function verifiedData(config, url, onProgress) {
     // Keep browser-backed Blobs, with only one part at a time in JS for hashing.
     // No decompression or Content-Encoding. Unity handles the original bytes.
     const parts = [];
+    const total = config.dataBytes || config.partBytes.reduce((n, b) => n + b, 0) || config.parts.length;
+    let doneBytes = 0;
     for (let i = 0; i < config.parts.length; i++) {
-        parts.push(await readPart(config, url, i));
-        onProgress(parts.length / config.parts.length);
+        const expected = config.partBytes[i];
+        parts.push(await readPart(config, url, i, loaded => {
+            onProgress(Math.min(1, (doneBytes + loaded) / total));
+        }));
+        doneBytes += expected;
+        onProgress(Math.min(1, doneBytes / total));
     }
     const data = new Blob(parts, {type:'application/octet-stream'});
     if (config.dataBytes != null && data.size !== config.dataBytes) throw Error('Game data size mismatch.');
@@ -191,8 +227,14 @@ async function loadSelection() {
     const url = file => new URL(file, base).href;
     const dataTransfer = transfer(config, base);
     const downloadShare = dataTransfer.parts.length > 1 ? 0.65 : 0;
+    let bestProgress = 0;
+    const setProgress = value => {
+        if (failed || !Number.isFinite(value)) return;
+        bestProgress = Math.max(bestProgress, Math.min(1, value));
+        progress.value = bestProgress;
+    };
     if (downloadShare) {
-        const data = await verifiedData(dataTransfer, url, value => { progress.value = downloadShare * value; });
+        const data = await verifiedData(dataTransfer, url, value => setProgress(downloadShare * value));
         dataObjectUrl = URL.createObjectURL(data);
     }
     const dataUrl = dataObjectUrl || url(config.data || config.parts[0]);
@@ -209,8 +251,7 @@ async function loadSelection() {
             if (String(msg).includes('Bellworn ready')) ready();
         }
     },value=>{
-        if(failed)return;
-        progress.value = downloadShare + (1 - downloadShare) * value;
+        setProgress(downloadShare + (1 - downloadShare) * value);
     });
     ready();
 }
