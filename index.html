@@ -1,8 +1,7 @@
 <!doctype html>
-<html lang="en" style="--gate:none">
+<html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script type="module" src="./gate.js" onerror="document.documentElement.style.removeProperty('--gate')"></script>
 <title>Project Ashened Tower · Choose a build</title>
 <link rel="stylesheet" href="theme.css">
 <body class="portal">
@@ -12,18 +11,15 @@
   <section class="picker" aria-label="Choose a build">
     <label class="field"><span class="eyebrow">Branch</span>
       <select id="branch" class="branch">
-        <option value="dev">Dev · Latest work</option>
-        <option value="test">Test · Playtesting</option>
+        <option value="dev">Dev · Most current</option>
+        <option value="test">Test · Second most current</option>
         <option value="release">Release · Stable</option>
         <option value="main">Main · Milestone</option>
       </select></label>
     <div class="channel" data-channel="dev" hidden>
       <label class="field"><span class="eyebrow">Version</span>
         <span class="version-slot"><select class="version" aria-label="Dev version"><option value="./dev/">latest</option></select></span></label>
-      <div class="dev-preview" role="status" aria-atomic="true" hidden>
-        <div><strong></strong><span>Content ID <code></code></span></div>
-        <p></p>
-      </div>
+      <p class="note">Newest work, updated first. Expect rough edges.</p>
       <a class="go" href="./dev/">Play Dev ›</a>
     </div>
     <div class="channel" data-channel="test" hidden>
@@ -45,16 +41,149 @@
       <a class="go" href="./main/">Play Main ›</a>
     </div>
   </section>
-  <section class="picker downloads-card" aria-label="Download selected build">
-    <div class="eyebrow">Downloads</div>
-    <p class="note" id="download-note" role="status">Checking available files…</p>
-    <label class="field" hidden><span class="eyebrow">File</span>
-      <select class="download"></select></label>
-    <a class="go" hidden>Download</a>
+  <section class="downloads" aria-label="Download Test"><div class="eyebrow">Test playtest · 0.1.9.1 #428</div><nav aria-label="Test downloads"><a href="https://github.com/cehinds/Bellworn-Web/releases/download/test-0.1.9.1-428/Project-Ashened-Tower-Setup.exe">Windows installer</a> <a href="https://github.com/cehinds/Bellworn-Web/releases/download/test-0.1.9.1-428/Project-Ashened-Tower-Web.zip">Local Web ZIP</a></nav></section>
+  <section class="downloads" aria-label="Download the playtest">
+    <div class="eyebrow">Stable playtest · 0.1.2</div>
+    <nav aria-label="Downloads">
+      <a href="https://github.com/cehinds/Bellworn-Web/releases/download/playtest-0.1.2/Project-Ashened-Tower-Setup.exe">
+        <span aria-hidden="true">↓</span> Windows installer <small>Windows x64 · EXE</small>
+      </a>
+      <a href="https://github.com/cehinds/Bellworn-Web/releases/download/playtest-0.1.2/Project-Ashened-Tower-Web.zip">
+        <span aria-hidden="true">↓</span> Local Web <small>ZIP · Launcher included</small>
+      </a>
+    </nav>
   </section>
 </main>
 <footer>Desktop browser · Mouse and keyboard &nbsp; / &nbsp; <a href="credits.html">Credits</a></footer>
-<style>.portal,.picker,.picker .field,.picker .channel{grid-template-columns:minmax(0,1fr)}</style>
-<script type="module" src="./portal.js"></script>
+<script>
+// One card: the Branch dropdown shows that channel's panel, whose Version dropdown
+// (filled from builds.json by picker.mjs) and Play link belong to that channel.
+const branch = document.getElementById('branch');
+const branchKey = 'ashened.branch';
+try { const saved = localStorage.getItem(branchKey); if (saved && branch.querySelector('option[value="' + saved + '"]')) branch.value = saved; } catch {}
+const showBranch = () => {
+  for (const panel of document.querySelectorAll('.picker .channel[data-channel]')) panel.hidden = panel.dataset.channel !== branch.value;
+};
+branch.addEventListener('change', () => { try { localStorage.setItem(branchKey, branch.value); } catch {} showBranch(); });
+showBranch();
+for (const panel of document.querySelectorAll('.picker .channel[data-channel]')) {
+  const select = panel.querySelector('select.version'), go = panel.querySelector('a.go');
+  select.addEventListener('change', () => { go.href = select.value; });
+}
+// Downloads: every playtest section folds into one card with a Playtest dropdown,
+// a File dropdown for that playtest, and a Download button.
+const sections = [...document.querySelectorAll('section.downloads')];
+if (sections.length) {
+  const playtests = sections.map(section => ({
+    name: section.querySelector('.eyebrow')?.textContent.trim() || 'Playtest',
+    files: [...section.querySelectorAll('nav a[href]')].map(link => {
+      const detail = link.querySelector('small')?.textContent.trim();
+      const name = [...link.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join(' ').replace(/\s+/g, ' ').trim();
+      return {href: link.href, label: detail ? name + ' (' + detail + ')' : name};
+    })
+  })).filter(p => p.files.length);
+  const card = document.createElement('section');
+  card.className = 'picker downloads-card';
+  card.setAttribute('aria-label', 'Download a playtest');
+  card.innerHTML = '<label class="field"><span class="eyebrow">Playtest</span><select class="playtest"></select></label>' +
+    '<label class="field"><span class="eyebrow">File</span><select class="download"></select></label><a class="go">Download</a>';
+  const [pick, file] = card.querySelectorAll('select'), go = card.querySelector('a.go');
+  playtests.forEach((p, i) => pick.append(new Option(p.name, i)));
+  const key = 'ashened.playtest';
+  try { const saved = localStorage.getItem(key); if (saved && playtests.some(p => p.name === saved)) pick.value = playtests.findIndex(p => p.name === saved); } catch {}
+  const fill = () => { file.replaceChildren(...playtests[pick.value].files.map(f => new Option(f.label, f.href))); go.href = file.value; };
+  pick.addEventListener('change', () => { try { localStorage.setItem(key, playtests[pick.value].name); } catch {} fill(); });
+  file.addEventListener('change', () => { go.href = file.value; });
+  fill();
+  sections[0].replaceWith(card);
+  sections.slice(1).forEach(section => section.remove());
+}
+</script>
+<style>.version-pick{font:14px ui-monospace,Consolas,monospace;color:#faedcf;background:#120c08;border:1px solid #8d724f;border-radius:4px;padding:3px 6px;max-width:100%}.version-pick:disabled{opacity:1;appearance:none}</style>
+<script type="module">
+// Inlined in the channel page by stage.mjs. Lists the builds a channel has served
+// (from builds.json, newest first) and remembers this browser's pick per channel.
+const buildId=/^[0-9a-f]{20}$/;
+export function channelBuilds(manifest,channel,latest){
+    // Older version.json files carry a three-part version; builds.json may know the full one.
+    const known=(manifest?.builds||[]).find(entry=>entry?.channel===channel&&entry.id===latest.id);
+    const full=/^\d+\.\d+\.\d+\.\d+$/.test(String(latest.version))||!known?.version?latest.version:String(known.version);
+    const seen=new Set([latest.id]), list=[{version:full,lifetimeBuild:latest.lifetimeBuild??known?.lifetimeBuild,id:latest.id,latest:true}];
+    for(const entry of manifest?.builds||[]){
+        if(entry?.channel!==channel||!buildId.test(entry.id)||seen.has(entry.id))continue;
+        seen.add(entry.id);
+        list.push({version:String(entry.version),lifetimeBuild:entry.lifetimeBuild,id:entry.id,staged:entry.staged,milestone:entry.milestone});
+    }
+    return list;
+}
+export function buildLabel(build){
+    return 'v'+build.version+(build.lifetimeBuild?' · #'+build.lifetimeBuild:'')+(build.milestone?' · '+build.milestone:'')+(build.latest?' · latest':
+        build.staged?' · '+String(build.staged).slice(0,10):'');
+}
+// The saved pick wins only while that build is still listed; otherwise serve the newest.
+export function chosenBuild(builds,saved){
+    return builds.find(build=>build.id===saved)||builds[0];
+}
+export function pickerStore(channel,storage){
+    const key='ashened.build.'+channel;
+    return {
+        // A pick is kept with the newest build it was made against. Once the channel
+        // gets a newer build, the old pick lapses and the newest plays again.
+        get(latestId){try{const [id,newest]=String(storage?.getItem(key)||'').split('@');return id&&newest===latestId?id:null;}catch{return null;}},
+        set(id,latestId){try{!id||id===latestId?storage?.removeItem(key):storage?.setItem(key,id+'@'+latestId);}catch{}}
+    };
+}
+// Portal cards: fills each card's version dropdown (select.version in .version-slot) with that
+// channel's builds. Option values are play URLs; ?build=<id> asks the player page for that build.
+export function playUrl(channel,build){
+    return './'+channel+'/'+(build.latest?'':'?build='+build.id);
+}
+export async function mountPortalPickers(root,storage,load=fetch){
+    const cards=[...root.querySelectorAll('.channel[data-channel]')];
+    let manifest=null;
+    try{const response=await load('./builds.json',{cache:'no-store'});if(response.ok)manifest=await response.json();}catch{}
+    await Promise.all(cards.map(async card=>{
+        const channel=card.dataset.channel;
+        let latest=null;
+        try{const response=await load('./'+channel+'/version.json',{cache:'no-store'});if(response.ok)latest=await response.json();}catch{}
+        if(!latest?.id||!buildId.test(latest.id))return;
+        const builds=channelBuilds(manifest,channel,{version:latest.version,lifetimeBuild:latest.lifetimeBuild,id:latest.id,milestone:latest.milestone});
+        const store=pickerStore(channel,storage), chosen=chosenBuild(builds,store.get(latest.id));
+        const doc=card.ownerDocument;
+        let select=card.querySelector('select.version');
+        if(!select){
+            select=doc.createElement('select');
+            select.className='version version-pick';
+            const slot=card.querySelector('.version-slot');
+            if(slot)slot.replaceChildren(select);
+            else{
+                for(const old of card.querySelectorAll('.stamp,.build'))old.hidden=true;
+                const anchor=card.querySelector('.stamp');
+                anchor?anchor.after(select):card.querySelector('.go')?.before(select)??card.append(select);
+            }
+        }
+        select.setAttribute('aria-label',channel+' version');
+        select.replaceChildren(...builds.map(build=>{
+            const option=doc.createElement('option');
+            option.value=playUrl(channel,build);option.dataset.build=build.id;
+            option.textContent=buildLabel(build);option.selected=build.id===chosen.id;
+            return option;
+        }));
+        select.disabled=builds.length<2;
+        const sync=()=>{
+            const go=card.querySelector('a.go')||(card.matches('a')?card:null);
+            if(go)go.setAttribute('href',select.value);
+        };
+        select.addEventListener('change',()=>{store.set(select.selectedOptions[0]?.dataset.build,latest.id);sync();});
+        // Older layouts make the whole card a link: using the dropdown must not follow it.
+        card.addEventListener('click',event=>{if(card.matches('a')&&event.target.closest?.('select'))event.preventDefault();});
+        sync();
+        select.dispatchEvent(new Event('change'));
+    }));
+}
+
+let storage=null;try{storage=window.localStorage;}catch{}
+mountPortalPickers(document,storage);
+</script>
 </body>
 </html>
