@@ -2083,7 +2083,10 @@
             "subject:sheltering"
           ],
           "group": "setup",
-          "block": 5,
+          "block": 2,
+          "grammar": [
+            "Per Counter · Gain Block 1"
+          ],
           "bonusSp": 1
         },
         {
@@ -2404,8 +2407,11 @@
             "accent:stout"
           ],
           "group": "setup",
-          "block": 7,
-          "bonusBlock": 4
+          "block": 5,
+          "bonusBlock": 4,
+          "grammar": [
+            "Carry Block"
+          ]
         },
         {
           "id": "shieldBash",

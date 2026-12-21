@@ -1,0 +1,45 @@
+{
+  "source": "ac3e1ff86e3c17cb2381dd3e4b98efa9da973b73",
+  "branch": "dev",
+  "loader": "final2.loader.js",
+  "framework": "final2.framework.js.unityweb",
+  "wasm": "final2.wasm.unityweb",
+  "version": "0.1.9.133",
+  "lifetimeBuild": 560,
+  "data": "final2.data.unityweb",
+  "dataBytes": 206141388,
+  "parts": [
+    "final2.data.unityweb.000.bin",
+    "final2.data.unityweb.001.bin",
+    "final2.data.unityweb.002.bin",
+    "final2.data.unityweb.003.bin",
+    "final2.data.unityweb.004.bin",
+    "final2.data.unityweb.005.bin",
+    "final2.data.unityweb.006.bin",
+    "final2.data.unityweb.007.bin",
+    "final2.data.unityweb.008.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    4814796
+  ],
+  "partSha256": [
+    "f3c68e37e15d925160f6ceafee8749f4546f193179bf4a123afe638fa5f206ce",
+    "e3b587ba8ebd09e06bfa848e9024d84ec48c149d00f62d1c0652ea0cebcc2410",
+    "a805e9ec2349ffe6b399321dd5927eff790f717a9c7766085dc6d0702119c7b0",
+    "be6599c89b5e9cd33ab5de2dee7d3e296f0884f95acf3308a5c98c511b2b0fca",
+    "0a2343f6eca2349561b8d6726719bd1cf4f75dfb7950e30396d7d3b9922cedfb",
+    "7f7838707dd03025f350bef97535d9ed173df9f74c43cf4be14317d2cbb0ab6d",
+    "9eba7aef875db80616c860ec1c085785a59856d4ed251dc7facdae649c3110f5",
+    "0dd13e1ace9e05e8fa1d52f2b5296fb5e7e56f4fd84c1c5072aea13474d36039",
+    "4d2d6193ff9668a6005363e5e23c4e293ca7f08e95f650531562432551d52431"
+  ],
+  "id": "082265f136db6d7a2f96"
+}

@@ -2165,8 +2165,8 @@
         "atlas.town"
       ],
       "partiesPerHub": [
-        4,
-        6
+        10,
+        14
       ],
       "minMembers": 2,
       "maxMembers": 5,
@@ -2322,7 +2322,7 @@
       "hireBase": 30,
       "hirePerLevel": 6,
       "hireStep": 4,
-      "hireMight": -3,
+      "hireMight": -4,
       "hireRounds": 2,
       "scoutBase": 20,
       "scoutPerRank": 15,
