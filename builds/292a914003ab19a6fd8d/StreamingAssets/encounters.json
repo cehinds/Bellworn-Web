@@ -109,9 +109,9 @@
         "alderMaskHarvester"
       ],
       "hpPercent": 70,
-      "damagePercent": 78,
+      "damagePercent": 155,
       "soloHpPercent": 100,
-      "soloDamagePercent": 100,
+      "soloDamagePercent": 188,
       "eliteChance": 8,
       "modifiers": [
         "Ironbound",
@@ -144,9 +144,9 @@
         "mirrorFanAbbess"
       ],
       "hpPercent": 72,
-      "damagePercent": 92,
+      "damagePercent": 139,
       "soloHpPercent": 110,
-      "soloDamagePercent": 105,
+      "soloDamagePercent": 164,
       "eliteChance": 15,
       "modifiers": [
         "Ironbound",
@@ -181,9 +181,9 @@
         "ashSilkWeaver"
       ],
       "hpPercent": 66,
-      "damagePercent": 86,
+      "damagePercent": 158,
       "soloHpPercent": 120,
-      "soloDamagePercent": 112,
+      "soloDamagePercent": 202,
       "eliteChance": 22,
       "modifiers": [
         "Ironbound",
@@ -215,10 +215,10 @@
         "hollowAstronomer",
         "crucibleNewt"
       ],
-      "hpPercent": 40,
-      "damagePercent": 44,
+      "hpPercent": 55,
+      "damagePercent": 120,
       "soloHpPercent": 130,
-      "soloDamagePercent": 124,
+      "soloDamagePercent": 219,
       "eliteChance": 100,
       "modifiers": [
         "Ironbound",
@@ -236,16 +236,16 @@
         "gildedKnight"
       ],
       "hpPercent": 76,
-      "damagePercent": 125,
+      "damagePercent": 155,
       "soloHpPercent": 100,
-      "soloDamagePercent": 90,
+      "soloDamagePercent": 77,
       "boss": "bellKeeper",
       "bossLevel": 2,
       "reach": 7,
       "attributeReward": 1,
       "oathName": "Bell Oath",
       "bossName": "The Hollow Sexton",
-      "bossHealth": 115,
+      "bossHealth": 280,
       "tollEvery": 3,
       "fractureEvery": 2,
       "marchDamage": 12,
@@ -300,9 +300,9 @@
         "ashSilkWeaver"
       ],
       "hpPercent": 100,
-      "damagePercent": 105,
+      "damagePercent": 215,
       "soloHpPercent": 115,
-      "soloDamagePercent": 105,
+      "soloDamagePercent": 215,
       "eliteChance": 8,
       "modifiers": [
         "Omen",
@@ -319,16 +319,16 @@
         "eclipseCantor"
       ],
       "hpPercent": 85,
-      "damagePercent": 136,
+      "damagePercent": 166,
       "boss": "glassRegent",
       "bossLevel": 3,
       "reach": 4,
       "attributeReward": 1,
       "oathName": "Mirror Oath",
       "bossName": "The Silver Witness",
-      "bossHealth": 52,
+      "bossHealth": 84,
       "tollEvery": 3,
-      "tollDamage": 18,
+      "tollDamage": 19,
       "tollName": "Mirror Break",
       "tollType": "piercing",
       "phases": [
@@ -361,16 +361,16 @@
         "gildedKnight"
       ],
       "hpPercent": 85,
-      "damagePercent": 142,
+      "damagePercent": 169,
       "boss": "ashheartDragon",
       "bossLevel": 4,
       "reach": 5,
       "attributeReward": 1,
       "oathName": "Ember Oath",
       "bossName": "The Exiled Drake",
-      "bossHealth": 96,
+      "bossHealth": 200,
       "tollEvery": 4,
-      "tollDamage": 23,
+      "tollDamage": 20,
       "tollName": "Kiln Storm",
       "tollType": "magic",
       "phases": [
@@ -413,9 +413,9 @@
         "pearlbackSnail"
       ],
       "hpPercent": 68,
-      "damagePercent": 82,
+      "damagePercent": 136,
       "soloHpPercent": 110,
-      "soloDamagePercent": 105,
+      "soloDamagePercent": 84,
       "boss": "",
       "formation": 3
     },
@@ -438,9 +438,9 @@
         "rimewheelPenitent"
       ],
       "hpPercent": 52,
-      "damagePercent": 66,
+      "damagePercent": 92,
       "soloHpPercent": 118,
-      "soloDamagePercent": 110,
+      "soloDamagePercent": 75,
       "boss": "",
       "formation": 4
     },
@@ -463,9 +463,9 @@
         "cinderMantis"
       ],
       "hpPercent": 40,
-      "damagePercent": 57,
+      "damagePercent": 73,
       "soloHpPercent": 125,
-      "soloDamagePercent": 115,
+      "soloDamagePercent": 64,
       "eliteChance": 40,
       "modifiers": [
         "Ironbound",
@@ -490,10 +490,10 @@
         "furnaceSaint",
         "hollowAstronomer"
       ],
-      "hpPercent": 34,
-      "damagePercent": 48,
+      "hpPercent": 33,
+      "damagePercent": 56,
       "soloHpPercent": 132,
-      "soloDamagePercent": 120,
+      "soloDamagePercent": 70,
       "eliteChance": 100,
       "modifiers": [
         "Ironbound",

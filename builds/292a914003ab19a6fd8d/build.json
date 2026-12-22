@@ -1,0 +1,45 @@
+{
+  "source": "1697b46a8b61703e83ef7ae8ff9a578a93f84d9c",
+  "branch": "dev",
+  "loader": "next.loader.js",
+  "framework": "next.framework.js.unityweb",
+  "wasm": "next.wasm.unityweb",
+  "version": "0.1.9.137",
+  "lifetimeBuild": 564,
+  "data": "next.data.unityweb",
+  "dataBytes": 206148434,
+  "parts": [
+    "next.data.unityweb.000.bin",
+    "next.data.unityweb.001.bin",
+    "next.data.unityweb.002.bin",
+    "next.data.unityweb.003.bin",
+    "next.data.unityweb.004.bin",
+    "next.data.unityweb.005.bin",
+    "next.data.unityweb.006.bin",
+    "next.data.unityweb.007.bin",
+    "next.data.unityweb.008.bin"
+  ],
+  "partBytes": [
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    25165824,
+    4821842
+  ],
+  "partSha256": [
+    "e84fd7bde6fcd09cf6844362e135793e1d22def54d08f0b80ebc8e4b7c8c931f",
+    "95bdabe5a4166ec72ee6b0c8b58f596a466e79d6562897abf20ef8d31caad935",
+    "948b579c2a064b03f0618096c1198273c4c432e737ba553afa237fcd41e2c5a8",
+    "c5348943447daeaccca165cd687524170afe979d428f2322a52260f8e4934130",
+    "147a1174fd02e3417128a8a7a783799cb3863479cf6df1573e4399286ba57197",
+    "de8669207b8dd26eba330e246c778f8950f73b4dfb3a416c8ccc561d331e99c5",
+    "2df0d02956c27f5adedb94f78f793c286f65e1cfc62c166d7a0e74e2f43382cf",
+    "f2e5df401e41c0bac8ce06a84bfe8a9957dffba6a105e60f50720967f5ea8bae",
+    "0218abe1773a439e53008bf57894d59fb6dc384d5151745f886e0407529992d8"
+  ],
+  "id": "292a914003ab19a6fd8d"
+}

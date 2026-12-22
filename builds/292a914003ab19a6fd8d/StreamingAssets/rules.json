@@ -864,14 +864,14 @@
         {
           "id": "open",
           "move": "Bark Flare",
-          "next": "charge",
+          "next": "finisher",
           "when": "heroGuard",
           "branch": "finisher"
         },
         {
           "id": "charge",
           "move": "Bramble Crown",
-          "next": "finisher",
+          "next": "open",
           "when": "heroHurt",
           "branch": "finisher"
         },
@@ -885,7 +885,7 @@
         {
           "id": "follow",
           "move": "Snaring Vine",
-          "next": "open",
+          "next": "charge",
           "when": "heroAttack",
           "branch": "charge"
         }

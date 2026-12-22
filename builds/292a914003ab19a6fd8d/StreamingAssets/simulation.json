@@ -137,7 +137,7 @@
     "lakeWaterMinDepth": 0.03,
     "marshElevationMax": 0.315,
     "cragElevationMin": 0.695,
-    "woodNoiseScale": 23,
+    "woodNoiseScale": 34,
     "woodElevationInfluence": 0.5,
     "biomeLift": [
       0,
@@ -651,7 +651,7 @@
   },
   "societySim": {
     "adultAge": 18,
-    "initialResidentCount": 16,
+    "initialResidentCount": 40,
     "initialLevelMin": 1,
     "initialLevelSpan": 3,
     "stewardInitialInfluence": 8,

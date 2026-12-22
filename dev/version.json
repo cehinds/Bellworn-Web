@@ -1,24 +1,24 @@
 {
   "channel": "dev",
   "branch": "dev",
-  "source": "ac3e1ff86e3c17cb2381dd3e4b98efa9da973b73",
-  "loader": "final2.loader.js",
-  "framework": "final2.framework.js.unityweb",
-  "wasm": "final2.wasm.unityweb",
-  "version": "0.1.9.133",
-  "lifetimeBuild": 560,
-  "data": "final2.data.unityweb",
-  "dataBytes": 206141388,
+  "source": "1697b46a8b61703e83ef7ae8ff9a578a93f84d9c",
+  "loader": "next.loader.js",
+  "framework": "next.framework.js.unityweb",
+  "wasm": "next.wasm.unityweb",
+  "version": "0.1.9.137",
+  "lifetimeBuild": 564,
+  "data": "next.data.unityweb",
+  "dataBytes": 206148434,
   "parts": [
-    "final2.data.unityweb.000.bin",
-    "final2.data.unityweb.001.bin",
-    "final2.data.unityweb.002.bin",
-    "final2.data.unityweb.003.bin",
-    "final2.data.unityweb.004.bin",
-    "final2.data.unityweb.005.bin",
-    "final2.data.unityweb.006.bin",
-    "final2.data.unityweb.007.bin",
-    "final2.data.unityweb.008.bin"
+    "next.data.unityweb.000.bin",
+    "next.data.unityweb.001.bin",
+    "next.data.unityweb.002.bin",
+    "next.data.unityweb.003.bin",
+    "next.data.unityweb.004.bin",
+    "next.data.unityweb.005.bin",
+    "next.data.unityweb.006.bin",
+    "next.data.unityweb.007.bin",
+    "next.data.unityweb.008.bin"
   ],
   "partBytes": [
     25165824,
@@ -29,18 +29,18 @@
     25165824,
     25165824,
     25165824,
-    4814796
+    4821842
   ],
   "partSha256": [
-    "f3c68e37e15d925160f6ceafee8749f4546f193179bf4a123afe638fa5f206ce",
-    "e3b587ba8ebd09e06bfa848e9024d84ec48c149d00f62d1c0652ea0cebcc2410",
-    "a805e9ec2349ffe6b399321dd5927eff790f717a9c7766085dc6d0702119c7b0",
-    "be6599c89b5e9cd33ab5de2dee7d3e296f0884f95acf3308a5c98c511b2b0fca",
-    "0a2343f6eca2349561b8d6726719bd1cf4f75dfb7950e30396d7d3b9922cedfb",
-    "7f7838707dd03025f350bef97535d9ed173df9f74c43cf4be14317d2cbb0ab6d",
-    "9eba7aef875db80616c860ec1c085785a59856d4ed251dc7facdae649c3110f5",
-    "0dd13e1ace9e05e8fa1d52f2b5296fb5e7e56f4fd84c1c5072aea13474d36039",
-    "4d2d6193ff9668a6005363e5e23c4e293ca7f08e95f650531562432551d52431"
+    "e84fd7bde6fcd09cf6844362e135793e1d22def54d08f0b80ebc8e4b7c8c931f",
+    "95bdabe5a4166ec72ee6b0c8b58f596a466e79d6562897abf20ef8d31caad935",
+    "948b579c2a064b03f0618096c1198273c4c432e737ba553afa237fcd41e2c5a8",
+    "c5348943447daeaccca165cd687524170afe979d428f2322a52260f8e4934130",
+    "147a1174fd02e3417128a8a7a783799cb3863479cf6df1573e4399286ba57197",
+    "de8669207b8dd26eba330e246c778f8950f73b4dfb3a416c8ccc561d331e99c5",
+    "2df0d02956c27f5adedb94f78f793c286f65e1cfc62c166d7a0e74e2f43382cf",
+    "f2e5df401e41c0bac8ce06a84bfe8a9957dffba6a105e60f50720967f5ea8bae",
+    "0218abe1773a439e53008bf57894d59fb6dc384d5151745f886e0407529992d8"
   ],
-  "id": "082265f136db6d7a2f96"
+  "id": "292a914003ab19a6fd8d"
 }

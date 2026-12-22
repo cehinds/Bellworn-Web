@@ -827,8 +827,8 @@
     "extraXP": 100,
     "rampXP": 50,
     "rampCap": 5,
-    "victoryXP": 55,
-    "bossXP": 165,
+    "victoryXP": 62,
+    "bossXP": 185,
     "studyXP": 5,
     "levelPercent": 10,
     "placePercent": 5,
@@ -918,6 +918,7 @@
     "meditationMind": 25,
     "catchupGap": 2,
     "catchupPercent": 50,
+    "firstSkillPercent": 300,
     "mutations": [
       {
         "id": "keenEdge",
@@ -1322,7 +1323,7 @@
         "art": "guardCounter",
         "stance": "Counter",
         "hit": 3,
-        "block": 3,
+        "block": 5,
         "sp": 1,
         "clip": "attack",
         "grammar": [
@@ -1350,7 +1351,7 @@
         "sp": 1,
         "clip": "cast",
         "grammar": [
-          "Against weakness → Deal 2"
+          "Against weakness → Deal 5"
         ],
         "tags": [
           "learned",
@@ -1396,8 +1397,8 @@
         "name": "Quench the Kiln",
         "art": "frostNova",
         "stance": "Attack",
-        "hit": 4,
-        "block": 3,
+        "hit": 7,
+        "block": 6,
         "sp": 1,
         "clip": "cast",
         "tags": [
@@ -1407,7 +1408,7 @@
           "counter:ashheartDragon"
         ],
         "element": "Frost",
-        "chill": 3
+        "chill": 4
       }
     },
     {
@@ -1422,9 +1423,12 @@
         "name": "Bronze Mantle",
         "art": "iron",
         "stance": "Guard",
-        "block": 9,
+        "block": 4,
         "sp": 1,
         "clip": "block",
+        "grammar": [
+          "Gain Unfading Block 3"
+        ],
         "tags": [
           "learned",
           "steel"
@@ -1467,10 +1471,13 @@
         "name": "Silver Echo",
         "art": "riposte",
         "stance": "Counter",
-        "hit": 5,
+        "hit": 3,
         "block": 3,
         "sp": 1,
         "clip": "attack",
+        "grammar": [
+          "Per Counter · Deal 2"
+        ],
         "tags": [
           "learned",
           "steel"
@@ -1489,9 +1496,12 @@
         "name": "Cinder Wake",
         "art": "gorefireSlash",
         "stance": "Attack",
-        "hit": 5,
+        "hit": 2,
         "sp": 1,
         "clip": "cast",
+        "grammar": [
+          "Per Burn · Deal 1"
+        ],
         "tags": [
           "learned",
           "arcane"
@@ -1512,14 +1522,17 @@
         "name": "Oathsplitter",
         "art": "astralCleave",
         "stance": "Attack",
-        "hit": 7,
+        "hit": 3,
         "sp": 1,
         "clip": "attack",
+        "grammar": [
+          "Per Posture · Deal 1"
+        ],
         "tags": [
           "learned",
           "steel"
         ],
-        "posture": 3
+        "posture": 2
       }
     },
     {
@@ -1563,6 +1576,9 @@
         "stance": "Attack",
         "hit": 2,
         "clip": "cast",
+        "grammar": [
+          "If target has Chill → Draw 1"
+        ],
         "tags": [
           "learned",
           "arcane",
@@ -1585,9 +1601,12 @@
         "name": "Ash Pounce",
         "art": "starSlicer",
         "stance": "Attack",
-        "hit": 6,
+        "hit": 4,
         "sp": 1,
         "clip": "attack",
+        "grammar": [
+          "First card each turn → Gain SP 1"
+        ],
         "tags": [
           "learned",
           "steel",
@@ -1611,9 +1630,12 @@
         "name": "Ashen Omen",
         "art": "starSlicer",
         "stance": "Attack",
-        "hit": 4,
+        "hit": 2,
         "sp": 1,
         "clip": "cast",
+        "grammar": [
+          "Per Weak · Deal 1"
+        ],
         "tags": [
           "learned",
           "arcane",
@@ -1637,9 +1659,12 @@
         "name": "Fracture Veil",
         "art": "frostNova",
         "stance": "Attack",
-        "hit": 3,
+        "hit": 2,
         "sp": 1,
         "clip": "cast",
+        "grammar": [
+          "Draw 1"
+        ],
         "tags": [
           "learned",
           "arcane",
@@ -1691,7 +1716,8 @@
         "sp": 1,
         "clip": "cast",
         "grammar": [
-          "Copy Attack 1"
+          "Copy Attack 1",
+          "Gain Block 3"
         ],
         "tags": [
           "learned",
@@ -1748,7 +1774,6 @@
           "arcane",
           "rare"
         ],
-        "mp": 1,
         "kind": "Skill",
         "exhaust": true
       }
@@ -1850,7 +1875,8 @@
         "sp": 1,
         "clip": "cast",
         "grammar": [
-          "Wield Fire"
+          "Wield Fire",
+          "Gain Edge 3"
         ],
         "tags": [
           "learned",
@@ -1874,7 +1900,7 @@
         "name": "Nacre Coat",
         "art": "iron",
         "stance": "Guard",
-        "block": 3,
+        "block": 5,
         "sp": 1,
         "clip": "block",
         "grammar": [
@@ -1927,10 +1953,11 @@
         "name": "Slip Away",
         "art": "riposte",
         "stance": "Ready",
-        "sp": 2,
+        "sp": 1,
         "clip": "cast",
         "grammar": [
-          "Escape"
+          "Escape",
+          "Gain Block 3"
         ],
         "tags": [
           "learned",
@@ -1957,7 +1984,8 @@
         "sp": 1,
         "clip": "cast",
         "grammar": [
-          "Search Card 1 from Exhaust"
+          "Search Card 1 from Exhaust",
+          "Draw 1"
         ],
         "tags": [
           "learned",
