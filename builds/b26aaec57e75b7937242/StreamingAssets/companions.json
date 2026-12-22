@@ -1,0 +1,1211 @@
+{
+  "stories": [
+    {
+      "id": "bell",
+      "manner": "Fierce",
+      "beats": [
+        {
+          "fire": [
+            "See this dent? That’s from a bell. I was nine. I hit it with my head because somebody said I wouldn’t."
+          ],
+          "say": [
+            "Did it ring?",
+            "Why would you do that?"
+          ],
+          "reply": [
+            "It did! Best sound I ever made. My mother heard it from the mill.",
+            "They said I wouldn’t. I just told you that. Pay attention."
+          ]
+        },
+        {
+          "fire": [
+            "The one who dared me was my brother. He joined a company the year before I did. He was better at it than me."
+          ],
+          "say": [
+            "Was?",
+            "Better than you? I doubt it."
+          ],
+          "reply": [
+            "Yes. Was. You catch on quicker than you look.",
+            "Don’t be kind to me, I don’t know what to do with my face."
+          ]
+        },
+        {
+          "fire": [
+            "I went back once. They’ve hung a new bell. I stood under it a good while.",
+            "You said you doubted he was better than me. I went back to see. They’ve hung a new bell. I stood under it a good while."
+          ],
+          "say": [
+            "Did you hit it?",
+            "I’d have liked to meet him."
+          ],
+          "reply": [
+            "With my hand. Just the once. It’s a worse bell.",
+            "He’d have dared you to do something stupid, and you’d have done it. You’re the type."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "manner": "Fierce",
+      "beats": [
+        {
+          "fire": [
+            "I can’t read. If you laugh I’ll put you in the fire. Somebody gave me a letter and I’ve carried it since spring."
+          ],
+          "say": [
+            "I could read it to you.",
+            "Who’s it from?"
+          ],
+          "reply": [
+            "No. Not yet. But it’s good to know you’d offer and not grin about it.",
+            "If I knew that I wouldn’t need to read it, would I?"
+          ]
+        },
+        {
+          "fire": [
+            "I’ve learned nine letters. The one like a snake. The one like a gate. It’s slow. It’s worse than fighting."
+          ],
+          "say": [
+            "Nine is a lot of letters.",
+            "Show me the one like a gate."
+          ],
+          "reply": [
+            "It’s not. I’ve counted them. But thanks.",
+            "There. In the ash. See? It even stands up straight."
+          ]
+        },
+        {
+          "fire": [
+            "I read it. All of it, by myself. It’s from the old man who taught me the axe. It says: come and eat with us when you’re passing."
+          ],
+          "say": [
+            "Then we’ll pass.",
+            "That’s all it says?"
+          ],
+          "reply": [
+            "You’d come? He’ll make you eat turnips. All right. All right, then.",
+            "That’s all. I walked about with that in my coat for half a year thinking it was a death."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whistle",
+      "manner": "Quiet",
+      "beats": [
+        {
+          "fire": [
+            "This? A whistle. It’s for a dog."
+          ],
+          "say": [
+            "What was the dog called?",
+            "You have a dog?"
+          ],
+          "reply": [
+            "Button.",
+            "Had."
+          ]
+        },
+        {
+          "fire": [
+            "Button found me under the snow once. I blew this, and there was Button. All night, on top of me."
+          ],
+          "say": [
+            "That’s a good dog.",
+            "You must miss that."
+          ],
+          "reply": [
+            "Yes.",
+            "I don’t talk about it. I’m talking about it."
+          ]
+        },
+        {
+          "fire": [
+            "I blew it this morning, up on the bank. I don’t know why. You looked round.",
+            "You said I must miss Button. I do. I blew the whistle this morning, up on the bank. You looked round."
+          ],
+          "say": [
+            "I thought somebody needed me.",
+            "Sorry. Was that private?"
+          ],
+          "reply": [
+            "That’s what it’s for.",
+            "It was. I don’t mind."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stones",
+      "manner": "Quiet",
+      "beats": [
+        {
+          "fire": [
+            "I put a stone in my pocket each time we all come back. It’s getting heavy."
+          ],
+          "say": [
+            "Every time?",
+            "What do you do with them?"
+          ],
+          "reply": [
+            "Every time.",
+            "Carry them."
+          ]
+        },
+        {
+          "fire": [
+            "I had another bag, with another company. I left it on a wall. There’s nobody to add to it."
+          ],
+          "say": [
+            "What happened to them?",
+            "You don’t have to tell me."
+          ],
+          "reply": [
+            "A river. I was on the other bank.",
+            "No. But I did."
+          ]
+        },
+        {
+          "fire": [
+            "Hold out your hand. That’s today’s. You keep it."
+          ],
+          "say": [
+            "I’ll look after it.",
+            "What if I lose it?"
+          ],
+          "reply": [
+            "It’s a stone. It looks after itself.",
+            "Then there’ll be another tomorrow. That’s the idea."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "names",
+      "manner": "Open",
+      "beats": [
+        {
+          "fire": [
+            "I know the name of every person who ever sold me bread. Go on, ask me one! Ask me about the bun lady."
+          ],
+          "say": [
+            "Who’s the bun lady?",
+            "Why do you remember all that?"
+          ],
+          "reply": [
+            "Orsa! Two sons, one tooth, and she puts honey in when she thinks you look sad. I always look sad at Orsa.",
+            "Somebody ought to! They remember what I like."
+          ]
+        },
+        {
+          "fire": [
+            "When I was small we moved every season. Nobody ever knew my name twice. So now I get in first."
+          ],
+          "say": [
+            "That sounds lonely.",
+            "I remember your name."
+          ],
+          "reply": [
+            "It was. Look at me now, though! You can’t shut me up.",
+            "I know you do. I noticed the first time. I nearly fell in the ditch."
+          ]
+        },
+        {
+          "fire": [
+            "I went home to the last town we lived in. I knocked on nine doors. One of them knew me. One!"
+          ],
+          "say": [
+            "Only one?",
+            "Who was it?"
+          ],
+          "reply": [
+            "One is so many more than none! She cried. I cried. The cat left.",
+            "The lady who sold candles. I’d never told her my name. She’d asked my mother."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "song",
+      "manner": "Open",
+      "beats": [
+        {
+          "fire": [
+            "I only know half a song. My father sang it and always fell asleep at the same place. Do you know how it ends? It goes up, and then there’s a boat."
+          ],
+          "say": [
+            "Hum it for me.",
+            "Make up the ending."
+          ],
+          "reply": [
+            "Hmm, hm-hm, and up, and the boat, and… there. He’d be snoring. Every time.",
+            "I’ve tried! It always ends with everybody having supper."
+          ]
+        },
+        {
+          "fire": [
+            "I asked a sailor about my song. He knew a boat song, but it was a very different sort of boat song."
+          ],
+          "say": [
+            "How different?",
+            "Ask an old one next time."
+          ],
+          "reply": [
+            "I went red. I’m going red now! Let’s not.",
+            "That’s clever. It’s an old song. It needs somebody old."
+          ]
+        },
+        {
+          "fire": [
+            "I found it! There was a woman at the well humming the other half. The boat comes in. That’s all. He was asleep before it came in."
+          ],
+          "say": [
+            "So it ends well.",
+            "Sing it now."
+          ],
+          "reply": [
+            "It ends so well. I sang him the whole thing at the graveside. Nobody fell asleep.",
+            "Now? All of it? …All right. Don’t look at me while I do it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "manner": "Stubborn",
+      "beats": [
+        {
+          "fire": [
+            "I’m building a house. I’ve got a door so far. It’s a good door."
+          ],
+          "say": [
+            "Just the door?",
+            "Where is it?"
+          ],
+          "reply": [
+            "You start with what you can get. I got a door.",
+            "Standing in a field. People walk round it. Nobody’s once walked through."
+          ]
+        },
+        {
+          "fire": [
+            "My lot said I’d never finish anything. So I’ll finish this. I’ve bought hinges."
+          ],
+          "say": [
+            "I could help you carry stone.",
+            "Do you need the house?"
+          ],
+          "reply": [
+            "You’d carry it wrong. Come anyway.",
+            "No. I need to have built it."
+          ]
+        },
+        {
+          "fire": [
+            "Somebody knocked on my door. In the field. An old fellow in the rain, and there’s no house behind it."
+          ],
+          "say": [
+            "Did you let him in?",
+            "What did you say?"
+          ],
+          "reply": [
+            "I opened it. He said thank you and stepped through. Best guest I’ll ever have.",
+            "I said wipe your feet."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "debt",
+      "manner": "Stubborn",
+      "beats": [
+        {
+          "fire": [
+            "I owe a man eleven silver. He’s dead. I still owe it."
+          ],
+          "say": [
+            "Then who do you pay?",
+            "Let it go."
+          ],
+          "reply": [
+            "That’s what I’m working out. It isn’t nothing just because he’s dead.",
+            "No."
+          ]
+        },
+        {
+          "fire": [
+            "I found his daughter. She says he never mentioned it. I say it doesn’t matter what he mentioned."
+          ],
+          "say": [
+            "She doesn’t want it?",
+            "Maybe she needs something else."
+          ],
+          "reply": [
+            "She wants me to stop coming round. I’ve been four times.",
+            "…Her roof leaks. I did see that. I’m good with roofs."
+          ]
+        },
+        {
+          "fire": [
+            "It’s done. I mended the roof. She said that’s worth twelve. So now she owes me one."
+          ],
+          "say": [
+            "You’re never going to be free of them.",
+            "Did you take the silver?"
+          ],
+          "reply": [
+            "No. She’s making soup on it. I’ve been told to bring people.",
+            "I did. I’m going to spend it on nails for her fence."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "manner": "Nervy",
+      "beats": [
+        {
+          "fire": [
+            "I count us. All the time. When we go through a gate, when we cross water. Does it bother you? It bothers most people."
+          ],
+          "say": [
+            "Count me twice if you like.",
+            "Why do you do it?"
+          ],
+          "reply": [
+            "Don’t say that, I’ll think there are two of you, and then I’ll have to find the other one.",
+            "Because once I didn’t. Just once. I was tired."
+          ]
+        },
+        {
+          "fire": [
+            "We were five and I counted four, and I thought, well, somebody’s behind a tree. I said nothing. You can’t think how long I said nothing."
+          ],
+          "say": [
+            "Were they all right?",
+            "You were tired. You said so."
+          ],
+          "reply": [
+            "No. I mean, in the end. Two fingers and a winter in bed. In the end.",
+            "I know. I know that. My head knows it. It’s my feet that don’t."
+          ]
+        },
+        {
+          "fire": [
+            "I forgot to count today. At the second gate. We were laughing about something and I just walked through.",
+            "You said I was only tired, that time. I think I believed you, because I forgot to count today. At the second gate. I just walked through."
+          ],
+          "say": [
+            "And everyone was there.",
+            "Good. Forget again tomorrow."
+          ],
+          "reply": [
+            "Everyone was there. I counted after. But it was after!",
+            "I might. I might just. Don’t tell me if I do."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "herbs",
+      "manner": "Nervy",
+      "beats": [
+        {
+          "fire": [
+            "I’ve got something for bites, something for burns and something for if somebody eats a berry. Nobody ever eats a berry. I keep it anyway."
+          ],
+          "say": [
+            "I’ll try not to eat a berry.",
+            "What if you run out?"
+          ],
+          "reply": [
+            "Thank you. You’d be amazed how few people say that.",
+            "Don’t. Don’t say that by a fire at night."
+          ]
+        },
+        {
+          "fire": [
+            "My aunt could look at you and know. Fever, broken heart, bad oyster. She said I’d never be a healer because I shake."
+          ],
+          "say": [
+            "Your hands were steady today.",
+            "Do you want to be one?"
+          ],
+          "reply": [
+            "Were they? I didn’t look. Maybe that’s it. Maybe I shouldn’t look.",
+            "I want to stop being the one who stands there holding the lamp."
+          ]
+        },
+        {
+          "fire": [
+            "I wrote to my aunt. I told her about the bandaging. She’s written back. One line. She says: so shake, and do it anyway."
+          ],
+          "say": [
+            "She’s right.",
+            "You already do."
+          ],
+          "reply": [
+            "She’s always right, it’s unbearable. I’ve pinned it inside my hat.",
+            "I do, don’t I? I do. Oh, that’s going to keep me up all night."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cards",
+      "manner": "Sharp",
+      "beats": [
+        {
+          "fire": [
+            "You always look left before you lie. I won’t tell anybody. I used to take money off people like you."
+          ],
+          "say": [
+            "You were a card player?",
+            "I don’t lie."
+          ],
+          "reply": [
+            "I was a very good one. Good enough to have to leave three towns.",
+            "There. Left."
+          ]
+        },
+        {
+          "fire": [
+            "I stopped because of one hand. A boy bet his father’s mule. I knew what he held. I took the mule."
+          ],
+          "say": [
+            "Did you give it back?",
+            "You were playing fair."
+          ],
+          "reply": [
+            "I sold it. That’s the bit I’m telling you. I’m not telling you a nice story.",
+            "I was. That’s what made it so easy to do."
+          ]
+        },
+        {
+          "fire": [
+            "I found the mule. It took a while. It’s old, it bites, and it’s back in the right field."
+          ],
+          "say": [
+            "What did the boy say?",
+            "That can’t have been cheap."
+          ],
+          "reply": [
+            "He’s got a beard. He didn’t know me. The mule did.",
+            "More than I’ve ever won in a night. I checked. I always check."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "map",
+      "manner": "Sharp",
+      "beats": [
+        {
+          "fire": [
+            "This map’s wrong. I’ve known for a year. There’s a road on it that isn’t there."
+          ],
+          "say": [
+            "Why keep it?",
+            "Have you looked?"
+          ],
+          "reply": [
+            "The rest of it’s right. And I want to know why somebody drew a road.",
+            "Twice. Nettles, a ditch and a very rude goose."
+          ]
+        },
+        {
+          "fire": [
+            "I asked the mapmaker. She got quite cross. Then she shut the shop and told me she’d drawn it when she was in love."
+          ],
+          "say": [
+            "Where did it go?",
+            "That’s a bad map."
+          ],
+          "reply": [
+            "From her door to somebody else’s. There was never a road. She thought there ought to be one.",
+            "It’s an accurate map of something. I haven’t decided what."
+          ]
+        },
+        {
+          "fire": [
+            "I went along the road that isn’t there. End to end. I trod it down a bit. If enough of us do that, the map’s right.",
+            "You called it a bad map. So I went along the road that isn’t there. End to end. I trod it down a bit. It’s a better map now."
+          ],
+          "say": [
+            "Then let’s go that way.",
+            "You soft thing."
+          ],
+          "reply": [
+            "It’s twice as far and there’s the goose. …Yes. Let’s.",
+            "Say that to anyone and I’ll tell them which way you look."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jump",
+      "manner": "Brave",
+      "beats": [
+        {
+          "fire": [
+            "I jumped the mill race when I was twelve! Nobody’s done it since. Nobody did it before, either. I’ll show you the place."
+          ],
+          "say": [
+            "How far is it?",
+            "Did you make it?"
+          ],
+          "reply": [
+            "Further than it looks when you’re in the air, I can tell you that!",
+            "Mostly! The bit of me that counted."
+          ]
+        },
+        {
+          "fire": [
+            "Truth is, I wasn’t being brave. There was a dog after me. I’ve told the jump a hundred times and never said about the dog."
+          ],
+          "say": [
+            "Your secret’s safe.",
+            "I like it better with the dog."
+          ],
+          "reply": [
+            "It was a small dog. If you’re keeping it, you may as well keep all of it.",
+            "Do you? Huh. Nobody ever gets to like it with the dog."
+          ]
+        },
+        {
+          "fire": [
+            "I went back and told them. At the mill. About the dog. You know what they said? They said, whose dog? They’d all been chased by it!",
+            "You said you liked it better with the dog. So I went back and told them. At the mill. You know what they said? They said, whose dog? They’d all been chased by it!"
+          ],
+          "say": [
+            "All of them?",
+            "Are you going to jump it again?"
+          ],
+          "reply": [
+            "Every one! We’re all frightened of the same dog! I’ve never felt so well.",
+            "I had a look. I’m not twelve. I had another look. …Hold my coat next time we’re there."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sky",
+      "manner": "Brave",
+      "beats": [
+        {
+          "fire": [
+            "I want to see the sea. I’ve run at everything there is round here. I want something I can’t get to the other side of."
+          ],
+          "say": [
+            "I’ll go with you.",
+            "It’s only water."
+          ],
+          "reply": [
+            "Will you? We’ll race to it! Last one gets their boots wet. No, first one does!",
+            "That’s what people say who haven’t got the money to go."
+          ]
+        },
+        {
+          "fire": [
+            "I’ve been asking travellers. They all go quiet for a bit when I say the sea. Then they talk about something else."
+          ],
+          "say": [
+            "Maybe it’s hard to explain.",
+            "Maybe it’s dull."
+          ],
+          "reply": [
+            "That’s what I want! I’ve never seen anything that was hard to explain.",
+            "Take that back. You take that back!"
+          ]
+        },
+        {
+          "fire": [
+            "A pedlar gave me this. It’s a shell. You put it to your ear and it’s in there. The whole thing. I listened till my arm went dead."
+          ],
+          "say": [
+            "Let me hear.",
+            "That’s your own blood you’re hearing."
+          ],
+          "reply": [
+            "There. Hear it? That’s where we’re going. You’re the only one I’ve let.",
+            "Then I’ve had the sea in me the whole time, haven’t I? Ha!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spoon",
+      "manner": "Careful",
+      "beats": [
+        {
+          "fire": [
+            "I have a spoon for soup and a spoon for medicine and I’ve never once mixed them up. People find that funny."
+          ],
+          "say": [
+            "I find it reassuring.",
+            "It is a bit funny."
+          ],
+          "reply": [
+            "Thank you. So do I. That’s rather the point of the spoons.",
+            "You’ll be glad of it one day. You’ll be lying down at the time."
+          ]
+        },
+        {
+          "fire": [
+            "I was a quartermaster once. Three hundred people. I was one barrel out, and it was the water."
+          ],
+          "say": [
+            "Did they get home?",
+            "One barrel doesn’t sound much."
+          ],
+          "reply": [
+            "They did. Thirsty, and by a long way round. Nobody blamed me. That’s when I began counting spoons.",
+            "It’s a great deal on the fourth day."
+          ]
+        },
+        {
+          "fire": [
+            "I gave the medicine spoon away this morning. There was a woman on the road with a child and no spoon."
+          ],
+          "say": [
+            "What will you do now?",
+            "You? Without a spare?"
+          ],
+          "reply": [
+            "I’ve been thinking about that since breakfast. I believe I’ll wash the other one.",
+            "I know. I feel quite light-headed."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "will",
+      "manner": "Careful",
+      "beats": [
+        {
+          "fire": [
+            "I’ve written my will. It’s a good plain one. I bring it up to date every new moon. Would you like to be in it?"
+          ],
+          "say": [
+            "What would I get?",
+            "I’d rather you stayed alive."
+          ],
+          "reply": [
+            "The good rope. Don’t look like that, it’s very good rope.",
+            "So would I. I find the two go together. People who’ve written it down look where they put their feet."
+          ]
+        },
+        {
+          "fire": [
+            "I had to cross a name out last night. An old friend. I’d left them my gloves. Now I’ve gloves and nobody to put them down for."
+          ],
+          "say": [
+            "I’m sorry.",
+            "Leave them to somebody cold."
+          ],
+          "reply": [
+            "They had very small hands. I don’t know what I was thinking. I just wanted them to have something of mine.",
+            "That’s sensible. That’s what I’d have said. It’s strange to hear it from outside."
+          ]
+        },
+        {
+          "fire": [
+            "I read the whole will through tonight. Do you know, it used to be a list of things. Now it’s mostly people."
+          ],
+          "say": [
+            "Is that bad?",
+            "Am I still down for the rope?"
+          ],
+          "reply": [
+            "It’s very hard to divide. I’ll need more rope.",
+            "You’ve been moved. You’re further up. I shan’t say what for."
+          ]
+        }
+      ]
+    }
+  ],
+  "roads": [
+    {
+      "id": "any0",
+      "when": "any",
+      "lines": [
+        "If you could be anywhere now, where?",
+        "Here’s all right. Ask me again when it rains."
+      ]
+    },
+    {
+      "id": "any1",
+      "when": "any",
+      "lines": [
+        "What’s that smell?",
+        "That’s you. That’s been you since yesterday."
+      ]
+    },
+    {
+      "id": "any2",
+      "when": "any",
+      "lines": [
+        "My left boot’s talking again.",
+        "Then answer it, and we’ll all get some peace."
+      ]
+    },
+    {
+      "id": "any3",
+      "when": "any",
+      "lines": [
+        "Do you think anybody’s ever counted these trees?",
+        "Somebody’s owned them, so yes."
+      ]
+    },
+    {
+      "id": "any4",
+      "when": "any",
+      "lines": [
+        "I dreamt we were all geese.",
+        "Was I a good goose?"
+      ]
+    },
+    {
+      "id": "any5",
+      "when": "any",
+      "lines": [
+        "When this is over I’m going to sleep for a week.",
+        "You say that every time, and every time you’re up before me."
+      ]
+    },
+    {
+      "id": "morning6",
+      "when": "morning",
+      "lines": [
+        "Look at that light.",
+        "I’m looking at my feet. Tell me about it."
+      ]
+    },
+    {
+      "id": "morning7",
+      "when": "morning",
+      "lines": [
+        "Who had the last of the bread?",
+        "…It was very good bread."
+      ]
+    },
+    {
+      "id": "morning8",
+      "when": "morning",
+      "lines": [
+        "There’s dew on everything. It’s down my neck.",
+        "That’s how you know you’re awake."
+      ]
+    },
+    {
+      "id": "night9",
+      "when": "night",
+      "lines": [
+        "I can’t see the road.",
+        "It’s the bit you’re not falling over."
+      ]
+    },
+    {
+      "id": "night10",
+      "when": "night",
+      "lines": [
+        "Did you hear that?",
+        "I’ve heard nine things. Which one?"
+      ]
+    },
+    {
+      "id": "night11",
+      "when": "night",
+      "lines": [
+        "Town’ll be shutting its doors about now.",
+        "Don’t. I can smell the bread from here if I think about it."
+      ]
+    },
+    {
+      "id": "after12",
+      "when": "after",
+      "lines": [
+        "We did all right back there.",
+        "We did. Walk a bit slower and enjoy it."
+      ]
+    },
+    {
+      "id": "after13",
+      "when": "after",
+      "lines": [
+        "My hands are still shaking.",
+        "Mine too. Put them in your pockets. That’s what I do."
+      ]
+    },
+    {
+      "id": "after14",
+      "when": "after",
+      "lines": [
+        "I thought {hero} was going the wrong way round in that one.",
+        "{hero} came out the right end of it. That’s the way round I like."
+      ]
+    },
+    {
+      "id": "hurt15",
+      "when": "hurt",
+      "lines": [
+        "You’re limping, {friend}.",
+        "I’m not. I’m walking interestingly."
+      ]
+    },
+    {
+      "id": "hurt16",
+      "when": "hurt",
+      "lines": [
+        "Give me your pack, {friend}.",
+        "Only as far as the next gate. Then I want it back."
+      ]
+    },
+    {
+      "id": "hurt17",
+      "when": "hurt",
+      "lines": [
+        "Lean on me, {friend}. Nobody’s looking.",
+        "Everybody’s looking. …All right."
+      ]
+    },
+    {
+      "id": "hero18",
+      "when": "hero",
+      "lines": [
+        "{hero}’s gone a bad colour.",
+        "I saw. Say something funny, and keep walking close."
+      ]
+    },
+    {
+      "id": "hero19",
+      "when": "hero",
+      "lines": [
+        "We should stop. {hero}’s bleeding.",
+        "{hero} knows. I’ve been watching for a good place."
+      ]
+    },
+    {
+      "id": "home20",
+      "when": "home",
+      "lines": [
+        "That’s it, then. That’s the job.",
+        "I don’t believe it until I’m sitting down with something hot."
+      ]
+    },
+    {
+      "id": "home21",
+      "when": "home",
+      "lines": [
+        "First thing I’m doing is taking these boots off.",
+        "I’ll sit upwind."
+      ]
+    },
+    {
+      "id": "home22",
+      "when": "home",
+      "lines": [
+        "What are you spending yours on?",
+        "A door that shuts and nobody behind it. Until supper."
+      ]
+    },
+    {
+      "id": "home23",
+      "when": "home",
+      "lines": [
+        "We’re all here. I looked twice.",
+        "Then don’t look again. It’s bad luck. Walk."
+      ]
+    },
+    {
+      "id": "rival24",
+      "when": "rival",
+      "lines": [
+        "{rival} would have done this in half the time, they’ll say.",
+        "They’ll say it from a chair. We’ll be the ones with mud on."
+      ]
+    },
+    {
+      "id": "rival25",
+      "when": "rival",
+      "lines": [
+        "If we see {rival} at the hall, nobody mention the ditch.",
+        "What ditch? …Oh. That ditch."
+      ]
+    },
+    {
+      "id": "friends26",
+      "when": "friends",
+      "lines": [
+        "{rival} asked after you.",
+        "Did they? Kindly? I don’t know if I like that better."
+      ]
+    },
+    {
+      "id": "supper1",
+      "when": "supper",
+      "lines": [
+        "That’s my cup, {friend}.",
+        "It was yours. Then you put it down."
+      ]
+    },
+    {
+      "id": "supper2",
+      "when": "supper",
+      "lines": [
+        "What’s in the stew?",
+        "Don’t ask what. Ask how much."
+      ]
+    },
+    {
+      "id": "supper3",
+      "when": "supper",
+      "lines": [
+        "{hero}, sit. You’re making the bench look empty.",
+        "It is a good bench. Four companies have broken it."
+      ]
+    },
+    {
+      "id": "supper4",
+      "when": "supper",
+      "lines": [
+        "If you could stop tomorrow, {friend}, would you?",
+        "Tomorrow? No. Ask me when it rains."
+      ]
+    },
+    {
+      "id": "supper5",
+      "when": "supper",
+      "lines": [
+        "You’re humming again.",
+        "I’m eating again. They go together."
+      ]
+    },
+    {
+      "id": "supper6",
+      "when": "supper",
+      "lines": [
+        "Who’s on first watch, next time out?",
+        "Not me. I did it last time, and the time before you say I didn’t."
+      ]
+    },
+    {
+      "id": "supper7",
+      "when": "supper",
+      "lines": [
+        "I had a letter from home. They want to know if I’m eating.",
+        "Tell them yes. Tell them about the second bowl."
+      ]
+    },
+    {
+      "id": "supper8",
+      "when": "supper",
+      "lines": [
+        "See those two by the stair? They’ve been arguing over one map since noon.",
+        "It’s upside down. I haven’t said anything. I want to see."
+      ]
+    },
+    {
+      "id": "supper9",
+      "when": "supper",
+      "lines": [
+        "When I have enough put by, I’m buying a door. A good thick one.",
+        "Just the door?"
+      ]
+    },
+    {
+      "id": "supper10",
+      "when": "supper",
+      "lines": [
+        "Has anyone got a needle? My strap’s going.",
+        "Pass it here. You sew like you’re stabbing it."
+      ]
+    },
+    {
+      "id": "supper11",
+      "when": "supper",
+      "lines": [
+        "We should have a song. Every proper company has a song.",
+        "We have one. You’re not allowed to sing it."
+      ]
+    },
+    {
+      "id": "supper12",
+      "when": "supper",
+      "lines": [
+        "What did you want to be, {friend}, before this?",
+        "Taller."
+      ]
+    },
+    {
+      "id": "supper13",
+      "when": "supper",
+      "lines": [
+        "Leave some bread for {hero}.",
+        "I did. That bit, there. It’s small, but it’s sincere."
+      ]
+    },
+    {
+      "id": "supper14",
+      "when": "supper",
+      "lines": [
+        "The cook smiled at me.",
+        "The cook smiles at anyone who wipes their bowl."
+      ]
+    },
+    {
+      "id": "breakfast1",
+      "when": "breakfast",
+      "lines": [
+        "You look terrible, {friend}.",
+        "I look like somebody who hasn’t eaten yet. Pass the bread."
+      ]
+    },
+    {
+      "id": "breakfast2",
+      "when": "breakfast",
+      "lines": [
+        "Did anyone else hear that snoring?",
+        "Hear it? I was it. Sorry."
+      ]
+    },
+    {
+      "id": "breakfast3",
+      "when": "breakfast",
+      "lines": [
+        "Eat now, {hero}. The road doesn’t do porridge.",
+        "It does, sometimes. You wouldn’t want it."
+      ]
+    },
+    {
+      "id": "breakfast4",
+      "when": "breakfast",
+      "lines": [
+        "I dreamed we were rich.",
+        "Were we nice about it?"
+      ]
+    },
+    {
+      "id": "breakfast5",
+      "when": "breakfast",
+      "lines": [
+        "Boots are dry. First time this week.",
+        "Say that quietly. It’ll hear you and rain."
+      ]
+    },
+    {
+      "id": "breakfast6",
+      "when": "breakfast",
+      "lines": [
+        "How are you awake?",
+        "I’m not. I’m sitting up. It’s a different thing."
+      ]
+    },
+    {
+      "id": "breakfast7",
+      "when": "breakfast",
+      "lines": [
+        "Somebody took the last egg.",
+        "Somebody was hungry, and got here first, and isn’t sorry."
+      ]
+    },
+    {
+      "id": "breakfast8",
+      "when": "breakfast",
+      "lines": [
+        "Good morning, {friend}.",
+        "It’s a morning. We’ll see about the rest."
+      ]
+    },
+    {
+      "id": "tableHurt1",
+      "when": "tableHurt",
+      "lines": [
+        "Sit on the good side, {friend}. Put your leg up.",
+        "I’m fine. Is there a cushion?"
+      ]
+    },
+    {
+      "id": "tableHurt2",
+      "when": "tableHurt",
+      "lines": [
+        "You’re not eating, {friend}.",
+        "It hurts to laugh and you keep talking."
+      ]
+    },
+    {
+      "id": "tableHurt3",
+      "when": "tableHurt",
+      "lines": [
+        "Let me see that bandage, {friend}.",
+        "After the stew. If it falls off, it falls off fed."
+      ]
+    },
+    {
+      "id": "tableHurt4",
+      "when": "tableHurt",
+      "lines": [
+        "You go up to bed first tonight, {friend}. No arguing.",
+        "I wasn’t going to argue. I was going to ask for help with the stairs."
+      ]
+    },
+    {
+      "id": "tableWon1",
+      "when": "tableWon",
+      "lines": [
+        "To us. All of us, still in one piece.",
+        "More or less in one piece. I’ll drink to more or less."
+      ]
+    },
+    {
+      "id": "tableWon2",
+      "when": "tableWon",
+      "lines": [
+        "People are looking over here.",
+        "Let them. We earned a bit of looking."
+      ]
+    },
+    {
+      "id": "tableWon3",
+      "when": "tableWon",
+      "lines": [
+        "I’d do today again.",
+        "You’d do today again tomorrow, if we let you."
+      ]
+    },
+    {
+      "id": "tableWon4",
+      "when": "tableWon",
+      "lines": [
+        "Did you see how {hero} stood there? Didn’t give a step.",
+        "I saw. I was behind, being grateful."
+      ]
+    },
+    {
+      "id": "tableLost1",
+      "when": "tableLost",
+      "lines": [
+        "Nobody has to talk about it.",
+        "Good. Pass the bread."
+      ]
+    },
+    {
+      "id": "tableLost2",
+      "when": "tableLost",
+      "lines": [
+        "We got it wrong today.",
+        "We got it wrong and we’re sat here saying so. That’s not the worst day."
+      ]
+    },
+    {
+      "id": "tableLost3",
+      "when": "tableLost",
+      "lines": [
+        "{hero}, eat something. It’ll look smaller in the morning.",
+        "It does. It always does. Not small. Smaller."
+      ]
+    }
+  ]
+}
