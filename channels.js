@@ -77,8 +77,8 @@ export async function catalog(channel, embedded) {
     // serve the exact same build, even if the other channel pointer has moved.
     const byId = new Map();
     const sources = remote ? [remote, local] : [local];
-    // The dev page can carry a build the Bellworn-Dev site does not have yet: the higher build number leads.
-    const ahead = channel === 'dev' && local.current?.lifetimeBuild > (remote?.current?.lifetimeBuild ?? 0);
+    // This site can carry a dev or test build the channel's own site does not have yet: the higher build number leads.
+    const ahead = (channel === 'dev' || channel === 'test') && local.current?.lifetimeBuild > (remote?.current?.lifetimeBuild ?? 0);
     const newest = (ahead && local.current) || remote?.current || local.current || remote?.rows[0] || local.rows[0];
     for (const {root, repo, rows} of sources) {
         for (const row of rows) {
