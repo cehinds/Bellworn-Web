@@ -1,0 +1,1921 @@
+{
+  "$noteChallenge": "crMin to crMax is the CR budget a random fight here rolls; Combat Power lifts the top toward crCap. Omit all three for fixed or boss fights.",
+  "$notePlace": "Danger comes from the place, never the hero's level: tier (raised by the region's level outdoors) admits foes up to that minLevel, and bossLevel fixes a boss's escorts, so a boss left behind is the same boss on return.",
+  "$noteSeasons": "A season shifts a wild table within bounds (at most 3 kinds in or out, ±10% HP and damage, natures leaned ±10, mean CR ±1). Highpeal has no entry: summer is the default table the curve measures.",
+  "$noteBands": "Who may stand side by side (Docs/Bands.md). A band is one species, or names its cause: the member who brought the others and is always there when they mix. most is how many of a kind stand together. Every fight is filled from one band around its leader.",
+  "seasons": [
+    {
+      "season": "Thawtoll",
+      "encounters": [
+        "wilds"
+      ],
+      "drop": [
+        "graveWisp"
+      ],
+      "add": [],
+      "hpPercent": 0,
+      "damagePercent": 0,
+      "lean": [
+        5,
+        0,
+        5,
+        0
+      ],
+      "text": "Spring broods are in the brakes. Beasts guarding their young are quick to fight."
+    },
+    {
+      "season": "Ashfall",
+      "encounters": [
+        "wilds"
+      ],
+      "drop": [
+        "veilMoth",
+        "lanternMoth"
+      ],
+      "add": [
+        "quarryRam"
+      ],
+      "hpPercent": 0,
+      "damagePercent": 3,
+      "lean": [
+        6,
+        0,
+        0,
+        0
+      ],
+      "text": "It is the rut. The moths are gone and the rams come down to fight."
+    },
+    {
+      "season": "Rimehush",
+      "encounters": [
+        "wilds"
+      ],
+      "drop": [
+        "fenwickToad",
+        "siltCrownNewt",
+        "lanternMoth"
+      ],
+      "add": [
+        "coalLynx"
+      ],
+      "hpPercent": 0,
+      "damagePercent": 5,
+      "lean": [
+        8,
+        0,
+        -4,
+        6
+      ],
+      "text": "Toads and newts sleep under the ice. Hunger has made the hounds bold and brought the lynx down."
+    },
+    {
+      "season": "Rimehush",
+      "encounters": [
+        "patrol"
+      ],
+      "drop": [
+        "reedpipePoacher"
+      ],
+      "add": [],
+      "hpPercent": 0,
+      "damagePercent": 0,
+      "lean": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "text": "Snow keeps the poachers at home. Whoever is still on the road is desperate."
+    }
+  ],
+  "$noteHaunts": "Where and when a foe is met (Docs/Bands.md): lands and notes by name, an empty list means anywhere, night means after dark only. In the open country a fight takes the foes who belong on its ground. Foes without a line go everywhere.",
+  "haunts": [
+    {
+      "foe": "reedpipePoacher",
+      "lands": [
+        "Wilds",
+        "OldForest",
+        "Fen",
+        "Farmland",
+        "Heath"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "briarHermit",
+      "lands": [
+        "Wilds",
+        "OldForest",
+        "Fen",
+        "Heath"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "huskBrute",
+      "lands": [
+        "Farmland",
+        "Steppe",
+        "Wilds",
+        "Heath"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "wickerTitheman",
+      "lands": [
+        "Farmland",
+        "Steppe",
+        "Wilds",
+        "Heath"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "wickerHind",
+      "lands": [
+        "OldForest",
+        "Farmland",
+        "Steppe",
+        "Wilds",
+        "Heath"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "alderMaskHarvester",
+      "lands": [
+        "Farmland",
+        "Steppe",
+        "Wilds",
+        "Heath"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "emberStarvedPilgrim",
+      "lands": [],
+      "notes": [
+        "Hearth",
+        "Ember",
+        "Frost"
+      ],
+      "night": false
+    },
+    {
+      "foe": "knellcapSentinel",
+      "lands": [
+        "OldForest",
+        "Fen",
+        "Heath",
+        "Highland",
+        "Wilds"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "mirrorScribe",
+      "lands": [],
+      "notes": [
+        "Hearth",
+        "Tide",
+        "Frost",
+        "Silence"
+      ],
+      "night": false
+    },
+    {
+      "foe": "mirrorFanAbbess",
+      "lands": [],
+      "notes": [
+        "Hearth",
+        "Tide",
+        "Frost",
+        "Silence"
+      ],
+      "night": false
+    },
+    {
+      "foe": "glassRegent",
+      "lands": [],
+      "notes": [
+        "Hearth",
+        "Tide",
+        "Frost",
+        "Silence"
+      ],
+      "night": false
+    },
+    {
+      "foe": "coalLynx",
+      "lands": [],
+      "notes": [
+        "Ember"
+      ],
+      "night": false
+    },
+    {
+      "foe": "rimewheelPenitent",
+      "lands": [],
+      "notes": [
+        "Frost",
+        "Silence"
+      ],
+      "night": false
+    },
+    {
+      "foe": "ashRevenant",
+      "lands": [],
+      "notes": [
+        "Ember",
+        "Frost",
+        "Silence"
+      ],
+      "night": true
+    },
+    {
+      "foe": "valkyrieShade",
+      "lands": [],
+      "notes": [
+        "Ember",
+        "Frost",
+        "Silence"
+      ],
+      "night": true
+    },
+    {
+      "foe": "blightedValkyrie",
+      "lands": [],
+      "notes": [
+        "Ember",
+        "Frost",
+        "Silence"
+      ],
+      "night": true
+    },
+    {
+      "foe": "sixleggedHearse",
+      "lands": [],
+      "notes": [],
+      "night": true
+    },
+    {
+      "foe": "marrowOrganist",
+      "lands": [],
+      "notes": [],
+      "night": true
+    },
+    {
+      "foe": "eclipseCantor",
+      "lands": [],
+      "notes": [],
+      "night": true
+    },
+    {
+      "foe": "mireProcessional",
+      "lands": [
+        "Fen",
+        "Shore"
+      ],
+      "notes": [],
+      "night": true
+    },
+    {
+      "foe": "graveWisp",
+      "lands": [
+        "Fen",
+        "OldForest",
+        "Heath"
+      ],
+      "notes": [],
+      "night": true
+    },
+    {
+      "foe": "hollowAstronomer",
+      "lands": [
+        "Highland",
+        "Heath",
+        "Steppe",
+        "Snow",
+        "Barrens"
+      ],
+      "notes": [],
+      "night": true
+    },
+    {
+      "foe": "veilMoth",
+      "lands": [],
+      "notes": [],
+      "night": true
+    },
+    {
+      "foe": "lanternMoth",
+      "lands": [],
+      "notes": [],
+      "night": true
+    },
+    {
+      "foe": "sootwingBat",
+      "lands": [],
+      "notes": [],
+      "night": true
+    },
+    {
+      "foe": "ashheartDragon",
+      "lands": [
+        "Highland",
+        "Barrens",
+        "Snow"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "wyrmAspirant",
+      "lands": [
+        "Highland",
+        "Barrens",
+        "Snow"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "wyrmLord",
+      "lands": [
+        "Highland",
+        "Barrens",
+        "Snow"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "fellWarden",
+      "lands": [
+        "OldForest",
+        "Wilds",
+        "Heath"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "thornMatriarch",
+      "lands": [
+        "OldForest",
+        "Wilds"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "thornHart",
+      "lands": [
+        "OldForest",
+        "Wilds",
+        "Heath",
+        "Highland"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "brackenTusker",
+      "lands": [
+        "OldForest",
+        "Wilds",
+        "Farmland",
+        "Fen"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "woundwoodTusker",
+      "lands": [
+        "OldForest",
+        "Wilds",
+        "Farmland",
+        "Fen"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "fenwickToad",
+      "lands": [
+        "Fen",
+        "Shore"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "siltCrownNewt",
+      "lands": [
+        "Fen",
+        "Shore"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "pearlbackSnail",
+      "lands": [
+        "Fen",
+        "Shore"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "blackrushStork",
+      "lands": [
+        "Fen",
+        "Shore",
+        "Farmland"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "inkveilNautilus",
+      "lands": [
+        "Shore"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "saltChoirWalrus",
+      "lands": [
+        "Shore",
+        "Snow"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "quarryRam",
+      "lands": [
+        "Highland",
+        "Heath"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "brassThroatIbex",
+      "lands": [
+        "Highland",
+        "Barrens"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "pallidOathCamel",
+      "lands": [
+        "Barrens",
+        "Steppe"
+      ],
+      "notes": [],
+      "night": false
+    },
+    {
+      "foe": "ashSilkWeaver",
+      "lands": [],
+      "notes": [
+        "Ember"
+      ],
+      "night": false
+    },
+    {
+      "foe": "cinderMantis",
+      "lands": [],
+      "notes": [
+        "Ember"
+      ],
+      "night": false
+    },
+    {
+      "foe": "furnaceSaint",
+      "lands": [],
+      "notes": [
+        "Ember"
+      ],
+      "night": false
+    },
+    {
+      "foe": "kilnshellTortoise",
+      "lands": [],
+      "notes": [
+        "Ember"
+      ],
+      "night": false
+    },
+    {
+      "foe": "slagtongImp",
+      "lands": [],
+      "notes": [
+        "Ember"
+      ],
+      "night": false
+    },
+    {
+      "foe": "kilnbackTerrapin",
+      "lands": [],
+      "notes": [
+        "Ember"
+      ],
+      "night": false
+    },
+    {
+      "foe": "slagwingHeron",
+      "lands": [],
+      "notes": [
+        "Ember"
+      ],
+      "night": false
+    },
+    {
+      "foe": "ferrumVotary",
+      "lands": [],
+      "notes": [
+        "Ember"
+      ],
+      "night": false
+    },
+    {
+      "foe": "crucibleNewt",
+      "lands": [],
+      "notes": [
+        "Ember"
+      ],
+      "night": false
+    },
+    {
+      "foe": "charredColossus",
+      "lands": [],
+      "notes": [
+        "Ember"
+      ],
+      "night": false
+    }
+  ],
+  "bands": [
+    {
+      "id": "robbers",
+      "why": "Robbers who share one hideout and one stretch of road.",
+      "cause": "",
+      "seen": "Robbers. They have been waiting for somebody like you.",
+      "members": [
+        {
+          "foe": "wanderingSoldier",
+          "most": 2
+        },
+        {
+          "foe": "chainScavenger",
+          "most": 2
+        },
+        {
+          "foe": "reedpipePoacher",
+          "most": 2
+        },
+        {
+          "foe": "tollgateHookman",
+          "most": 2
+        }
+      ]
+    },
+    {
+      "id": "chainGang",
+      "why": "A scavenger leads a husk on a chain.",
+      "cause": "chainScavenger",
+      "seen": "The scavenger lets the chain go slack.",
+      "members": [
+        {
+          "foe": "chainScavenger",
+          "most": 1
+        },
+        {
+          "foe": "huskBrute",
+          "most": 1
+        }
+      ]
+    },
+    {
+      "id": "poacherDogs",
+      "why": "A poacher with hunting dogs.",
+      "cause": "reedpipePoacher",
+      "seen": "The poacher whistles, and the dogs come.",
+      "members": [
+        {
+          "foe": "reedpipePoacher",
+          "most": 1
+        },
+        {
+          "foe": "blightHound",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "bailiffMen",
+      "why": "A bailiff with hired men at arms.",
+      "cause": "",
+      "seen": "A bailiff’s men. Somebody owes, and you will do.",
+      "members": [
+        {
+          "foe": "waxsealBailiff",
+          "most": 1
+        },
+        {
+          "foe": "wanderingSoldier",
+          "most": 2
+        },
+        {
+          "foe": "tollgateHookman",
+          "most": 1
+        }
+      ]
+    },
+    {
+      "id": "starved",
+      "why": "Pilgrims who starved together and still walk together.",
+      "cause": "",
+      "seen": "They starved together, and they still walk together.",
+      "members": [
+        {
+          "foe": "emberStarvedPilgrim",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "penitents",
+      "why": "A penitent whips the starving onward.",
+      "cause": "",
+      "seen": "The whip drives the starving on, straight at you.",
+      "members": [
+        {
+          "foe": "rimewheelPenitent",
+          "most": 1
+        },
+        {
+          "foe": "emberStarvedPilgrim",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "hermitWork",
+      "why": "What a hermit bound out of husk and straw.",
+      "cause": "briarHermit",
+      "seen": "What the hermit bound together gets to its feet.",
+      "members": [
+        {
+          "foe": "briarHermit",
+          "most": 1
+        },
+        {
+          "foe": "huskBrute",
+          "most": 1
+        },
+        {
+          "foe": "wickerTitheman",
+          "most": 1
+        }
+      ]
+    },
+    {
+      "id": "hermitBeasts",
+      "why": "A hermit and the beasts that come when called.",
+      "cause": "briarHermit",
+      "seen": "The hermit speaks low, and the beasts listen.",
+      "members": [
+        {
+          "foe": "briarHermit",
+          "most": 1
+        },
+        {
+          "foe": "thornHart",
+          "most": 1
+        },
+        {
+          "foe": "brackenTusker",
+          "most": 2
+        }
+      ]
+    },
+    {
+      "id": "harvest",
+      "why": "The masked reaper and the straw folk woven for the harvest.",
+      "cause": "alderMaskHarvester",
+      "seen": "The reaper lifts the mask. The straw folk turn with it.",
+      "members": [
+        {
+          "foe": "alderMaskHarvester",
+          "most": 1
+        },
+        {
+          "foe": "wickerTitheman",
+          "most": 2
+        },
+        {
+          "foe": "wickerHind",
+          "most": 2
+        }
+      ]
+    },
+    {
+      "id": "wicker",
+      "why": "Straw folk that outlived the harvest.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "wickerTitheman",
+          "most": 2
+        },
+        {
+          "foe": "wickerHind",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "why": "A judge, the headsman, the condemned and those who collect.",
+      "cause": "veiledJusticiar",
+      "seen": "The judge has already ruled. The rest are here to carry it out.",
+      "members": [
+        {
+          "foe": "veiledJusticiar",
+          "most": 1
+        },
+        {
+          "foe": "carrionHeadsman",
+          "most": 1
+        },
+        {
+          "foe": "rimewheelPenitent",
+          "most": 2
+        },
+        {
+          "foe": "waxsealBailiff",
+          "most": 2
+        }
+      ]
+    },
+    {
+      "id": "gallows",
+      "why": "A headsman on the way to work, with bailiffs and the condemned.",
+      "cause": "",
+      "seen": "A hanging party on its way to work.",
+      "members": [
+        {
+          "foe": "carrionHeadsman",
+          "most": 1
+        },
+        {
+          "foe": "rimewheelPenitent",
+          "most": 2
+        },
+        {
+          "foe": "waxsealBailiff",
+          "most": 2
+        }
+      ]
+    },
+    {
+      "id": "bellWatch",
+      "why": "The watch of a fallen bell tower and its cantor.",
+      "cause": "eclipseCantor",
+      "seen": "The cantor sings one note, and the watch wakes.",
+      "members": [
+        {
+          "foe": "eclipseCantor",
+          "most": 1
+        },
+        {
+          "foe": "knellcapSentinel",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "bellTower",
+      "why": "A bell keeper with the tower’s watch and cantor.",
+      "cause": "bellKeeper",
+      "seen": "The keeper of the bell calls the tower to arms.",
+      "members": [
+        {
+          "foe": "bellKeeper",
+          "most": 1
+        },
+        {
+          "foe": "eclipseCantor",
+          "most": 1
+        },
+        {
+          "foe": "knellcapSentinel",
+          "most": 2
+        },
+        {
+          "foe": "gildedKnight",
+          "most": 1
+        }
+      ]
+    },
+    {
+      "id": "sentinels",
+      "why": "Sentinels who never heard that their watch was over.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "knellcapSentinel",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "surgeonWork",
+      "why": "A court surgeon with the creatures stitched on the table.",
+      "cause": "courtSurgeon",
+      "seen": "The surgeon’s work gets up from the table.",
+      "members": [
+        {
+          "foe": "courtSurgeon",
+          "most": 1
+        },
+        {
+          "foe": "stitchedHound",
+          "most": 3
+        },
+        {
+          "foe": "stitchCrab",
+          "most": 2
+        }
+      ]
+    },
+    {
+      "id": "puppets",
+      "why": "Armour and puppets that move with nobody inside.",
+      "cause": "",
+      "seen": "Nobody is inside. They move all the same.",
+      "members": [
+        {
+          "foe": "courtMarionette",
+          "most": 2
+        },
+        {
+          "foe": "livingArmor",
+          "most": 2
+        }
+      ]
+    },
+    {
+      "id": "mirrorHall",
+      "why": "The abbess of the mirror hall with her duelists and her scribe.",
+      "cause": "mirrorFanAbbess",
+      "seen": "A fan snaps shut, and the whole mirror hall answers.",
+      "members": [
+        {
+          "foe": "mirrorFanAbbess",
+          "most": 1
+        },
+        {
+          "foe": "courtDuelist",
+          "most": 2
+        },
+        {
+          "foe": "mirrorScribe",
+          "most": 1
+        }
+      ]
+    },
+    {
+      "id": "duelists",
+      "why": "Duelists of one school.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "courtDuelist",
+          "most": 2
+        }
+      ]
+    },
+    {
+      "id": "scribeGuard",
+      "why": "A mirror scribe and the duelist who guards the script.",
+      "cause": "mirrorScribe",
+      "seen": "The duelist steps between you and the scribe.",
+      "members": [
+        {
+          "foe": "mirrorScribe",
+          "most": 1
+        },
+        {
+          "foe": "courtDuelist",
+          "most": 1
+        }
+      ]
+    },
+    {
+      "id": "regentCourt",
+      "why": "A regent of glass with sworn duelists and a scribe.",
+      "cause": "glassRegent",
+      "seen": "The regent does not rise. The court does it for them.",
+      "members": [
+        {
+          "foe": "glassRegent",
+          "most": 1
+        },
+        {
+          "foe": "courtDuelist",
+          "most": 2
+        },
+        {
+          "foe": "mirrorScribe",
+          "most": 1
+        }
+      ]
+    },
+    {
+      "id": "stitchedCourt",
+      "why": "The Stitched King and the court he sewed for himself.",
+      "cause": "stitchedKing",
+      "seen": "This court was sewn by its king, and it loves its maker.",
+      "members": [
+        {
+          "foe": "stitchedKing",
+          "most": 1
+        },
+        {
+          "foe": "marrowOrganist",
+          "most": 1
+        },
+        {
+          "foe": "courtSurgeon",
+          "most": 1
+        },
+        {
+          "foe": "livingArmor",
+          "most": 2
+        },
+        {
+          "foe": "courtMarionette",
+          "most": 1
+        },
+        {
+          "foe": "stitchedHound",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "stitchedHounds",
+      "why": "Hounds that got away from the surgeon.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "stitchedHound",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "crabs",
+      "why": "Crabs sewn from the same hide.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "stitchCrab",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "funeral",
+      "why": "A funeral that never reached its grave.",
+      "cause": "sixleggedHearse",
+      "seen": "This funeral never reached its grave.",
+      "members": [
+        {
+          "foe": "sixleggedHearse",
+          "most": 1
+        },
+        {
+          "foe": "marrowOrganist",
+          "most": 1
+        },
+        {
+          "foe": "mireProcessional",
+          "most": 1
+        },
+        {
+          "foe": "ashRevenant",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "wake",
+      "why": "Pallbearers lost in the bog, and the lights that follow them.",
+      "cause": "mireProcessional",
+      "seen": "The bearers lost their way in the bog. Something followed them.",
+      "members": [
+        {
+          "foe": "mireProcessional",
+          "most": 1
+        },
+        {
+          "foe": "graveWisp",
+          "most": 2
+        },
+        {
+          "foe": "ashRevenant",
+          "most": 2
+        }
+      ]
+    },
+    {
+      "id": "fallenHost",
+      "why": "The fallen of one battle, risen behind the one who came to fetch them.",
+      "cause": "blightedValkyrie",
+      "seen": "The fallen were meant to be fetched home. They stand up and fight instead.",
+      "members": [
+        {
+          "foe": "blightedValkyrie",
+          "most": 1
+        },
+        {
+          "foe": "valkyrieShade",
+          "most": 3
+        },
+        {
+          "foe": "ashRevenant",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "battleShades",
+      "why": "The dead of one battle.",
+      "cause": "",
+      "seen": "They died in one battle, and they still march as one.",
+      "members": [
+        {
+          "foe": "valkyrieShade",
+          "most": 2
+        },
+        {
+          "foe": "ashRevenant",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "starCall",
+      "why": "An astronomer and what was called down.",
+      "cause": "hollowAstronomer",
+      "seen": "The astronomer points up. What fell from there stands close by.",
+      "members": [
+        {
+          "foe": "hollowAstronomer",
+          "most": 1
+        },
+        {
+          "foe": "valkyrieShade",
+          "most": 3
+        },
+        {
+          "foe": "ashRevenant",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "graveLights",
+      "why": "Lights that rose from the same graves.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "graveWisp",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "furnace",
+      "why": "The Furnace Saint with votaries, the starving who follow the warmth and what came out of the fire.",
+      "cause": "furnaceSaint",
+      "seen": "The saint opens the furnace door. The faithful crowd to the warmth.",
+      "members": [
+        {
+          "foe": "furnaceSaint",
+          "most": 1
+        },
+        {
+          "foe": "ferrumVotary",
+          "most": 2
+        },
+        {
+          "foe": "emberStarvedPilgrim",
+          "most": 2
+        },
+        {
+          "foe": "slagtongImp",
+          "most": 2
+        },
+        {
+          "foe": "charredColossus",
+          "most": 1
+        }
+      ]
+    },
+    {
+      "id": "kilnKeeper",
+      "why": "An iron priest and the beasts kept to feed the kiln.",
+      "cause": "ferrumVotary",
+      "seen": "The iron priest has brought what feeds the kiln.",
+      "members": [
+        {
+          "foe": "ferrumVotary",
+          "most": 1
+        },
+        {
+          "foe": "kilnshellTortoise",
+          "most": 2
+        },
+        {
+          "foe": "kilnbackTerrapin",
+          "most": 2
+        },
+        {
+          "foe": "crucibleNewt",
+          "most": 1
+        }
+      ]
+    },
+    {
+      "id": "kilnRite",
+      "why": "An iron priest and what the rite pulled out of the coals.",
+      "cause": "ferrumVotary",
+      "seen": "Something climbs out of the coals at the priest’s word.",
+      "members": [
+        {
+          "foe": "ferrumVotary",
+          "most": 1
+        },
+        {
+          "foe": "charredColossus",
+          "most": 1
+        },
+        {
+          "foe": "slagtongImp",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "kilnShells",
+      "why": "Shellbacks that bask at the same kiln.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "kilnshellTortoise",
+          "most": 3
+        },
+        {
+          "foe": "kilnbackTerrapin",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "imps",
+      "why": "Imps out of one furnace.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "slagtongImp",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "drakeSworn",
+      "why": "A drake, an aspirant sworn to it and the lynx that eats what it leaves.",
+      "cause": "ashheartDragon",
+      "seen": "Where the drake lands, its followers are never far.",
+      "members": [
+        {
+          "foe": "ashheartDragon",
+          "most": 1
+        },
+        {
+          "foe": "wyrmAspirant",
+          "most": 1
+        },
+        {
+          "foe": "coalLynx",
+          "most": 1
+        }
+      ]
+    },
+    {
+      "id": "hounds",
+      "why": "A pack of hounds.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "blightHound",
+          "most": 4
+        }
+      ]
+    },
+    {
+      "id": "lynxes",
+      "why": "A pair of lynx.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "coalLynx",
+          "most": 2
+        }
+      ]
+    },
+    {
+      "id": "harts",
+      "why": "A herd of harts.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "thornHart",
+          "most": 2
+        }
+      ]
+    },
+    {
+      "id": "tuskers",
+      "why": "A sounder of tuskers.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "brackenTusker",
+          "most": 3
+        },
+        {
+          "foe": "woundwoodTusker",
+          "most": 2
+        }
+      ]
+    },
+    {
+      "id": "matriarchWood",
+      "why": "The Thorn Matriarch and the beasts of her wood.",
+      "cause": "thornMatriarch",
+      "seen": "The wood is hers, and so are its beasts.",
+      "members": [
+        {
+          "foe": "thornMatriarch",
+          "most": 1
+        },
+        {
+          "foe": "thornHart",
+          "most": 2
+        },
+        {
+          "foe": "brackenTusker",
+          "most": 2
+        },
+        {
+          "foe": "woundwoodTusker",
+          "most": 2
+        }
+      ]
+    },
+    {
+      "id": "horned",
+      "why": "Horned beasts of the high quarries.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "quarryRam",
+          "most": 3
+        },
+        {
+          "foe": "brassThroatIbex",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "camels",
+      "why": "Camels that lost their caravan.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "pallidOathCamel",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "moths",
+      "why": "Moths around one light.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "veilMoth",
+          "most": 3
+        },
+        {
+          "foe": "lanternMoth",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "bats",
+      "why": "A roost of bats.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "sootwingBat",
+          "most": 4
+        }
+      ]
+    },
+    {
+      "id": "marshBrood",
+      "why": "Toads and newts of one pool.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "fenwickToad",
+          "most": 3
+        },
+        {
+          "foe": "siltCrownNewt",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "marshShells",
+      "why": "Shellbacks of one tide.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "pearlbackSnail",
+          "most": 3
+        },
+        {
+          "foe": "inkveilNautilus",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "storks",
+      "why": "Storks at one feeding ground.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "blackrushStork",
+          "most": 3
+        }
+      ]
+    },
+    {
+      "id": "herons",
+      "why": "Herons that hunt over the slag together.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "slagwingHeron",
+          "most": 4
+        }
+      ]
+    },
+    {
+      "id": "walrusChoir",
+      "why": "A choir of walrus.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "saltChoirWalrus",
+          "most": 4
+        }
+      ]
+    },
+    {
+      "id": "mantises",
+      "why": "Mantises hatched from one case.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "cinderMantis",
+          "most": 5
+        }
+      ]
+    },
+    {
+      "id": "silkNest",
+      "why": "Weavers of one nest.",
+      "cause": "",
+      "members": [
+        {
+          "foe": "ashSilkWeaver",
+          "most": 3
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "patrol",
+      "crMin": 3,
+      "crMax": 7,
+      "crCap": 12,
+      "arena": "BS-ENV-01",
+      "tier": 1,
+      "pool": [
+        "wanderingSoldier",
+        "huskBrute",
+        "briarHermit",
+        "chainScavenger",
+        "reedpipePoacher",
+        "wickerTitheman",
+        "tollgateHookman",
+        "emberStarvedPilgrim",
+        "waxsealBailiff",
+        "knellcapSentinel",
+        "alderMaskHarvester"
+      ],
+      "hpPercent": 95,
+      "damagePercent": 130,
+      "soloHpPercent": 125,
+      "soloDamagePercent": 155,
+      "eliteChance": 8,
+      "modifiers": [
+        "Ironbound",
+        "Fervent"
+      ],
+      "boss": ""
+    },
+    {
+      "id": "ambush",
+      "crMin": 4,
+      "crMax": 10,
+      "crCap": 15,
+      "arena": "HM-ENV-04",
+      "tier": 2,
+      "pool": [
+        "eclipseCantor",
+        "courtSurgeon",
+        "courtMarionette",
+        "stitchedHound",
+        "coalLynx",
+        "livingArmor",
+        "mirrorScribe",
+        "carrionHeadsman",
+        "ashRevenant",
+        "valkyrieShade",
+        "alderMaskHarvester",
+        "waxsealBailiff",
+        "knellcapSentinel",
+        "courtDuelist",
+        "mirrorFanAbbess",
+        "wickerTitheman"
+      ],
+      "hpPercent": 72,
+      "damagePercent": 139,
+      "soloHpPercent": 110,
+      "soloDamagePercent": 164,
+      "eliteChance": 15,
+      "modifiers": [
+        "Ironbound",
+        "Omen",
+        "Fervent"
+      ],
+      "boss": ""
+    },
+    {
+      "id": "warden",
+      "crMin": 5,
+      "crMax": 12,
+      "crCap": 17,
+      "arena": "HM-ENV-04",
+      "tier": 3,
+      "pool": [
+        "bellKeeper",
+        "gildedKnight",
+        "glassRegent",
+        "livingArmor",
+        "carrionHeadsman",
+        "fellWarden",
+        "thornMatriarch",
+        "mireProcessional",
+        "courtDuelist",
+        "mirrorFanAbbess",
+        "rimewheelPenitent",
+        "wyrmAspirant",
+        "charredColossus",
+        "ferrumVotary",
+        "woundwoodTusker",
+        "ashSilkWeaver",
+        "eclipseCantor",
+        "ashRevenant"
+      ],
+      "hpPercent": 66,
+      "damagePercent": 153,
+      "soloHpPercent": 120,
+      "soloDamagePercent": 202,
+      "eliteChance": 22,
+      "modifiers": [
+        "Ironbound",
+        "Omen",
+        "Fervent"
+      ],
+      "boss": ""
+    },
+    {
+      "id": "elite",
+      "crMin": 6,
+      "crMax": 14,
+      "crCap": 19,
+      "arena": "FC-ENV-04",
+      "tier": 4,
+      "pool": [
+        "ashheartDragon",
+        "glassRegent",
+        "gildedKnight",
+        "wyrmAspirant",
+        "fellWarden",
+        "stitchedKing",
+        "marrowOrganist",
+        "veiledJusticiar",
+        "sixleggedHearse",
+        "wyrmLord",
+        "blightedValkyrie",
+        "furnaceSaint",
+        "hollowAstronomer",
+        "crucibleNewt",
+        "livingArmor",
+        "carrionHeadsman",
+        "charredColossus",
+        "valkyrieShade"
+      ],
+      "hpPercent": 64,
+      "damagePercent": 141,
+      "soloHpPercent": 138,
+      "soloDamagePercent": 228,
+      "eliteChance": 100,
+      "modifiers": [
+        "Ironbound",
+        "Omen",
+        "Fervent"
+      ],
+      "boss": ""
+    },
+    {
+      "id": "boss",
+      "arena": "FC-ENV-04",
+      "pool": [
+        "bellKeeper",
+        "eclipseCantor",
+        "gildedKnight"
+      ],
+      "hpPercent": 76,
+      "damagePercent": 155,
+      "soloHpPercent": 100,
+      "soloDamagePercent": 77,
+      "boss": "bellKeeper",
+      "bossLevel": 2,
+      "reach": 7,
+      "attributeReward": 1,
+      "oathName": "Bell Oath",
+      "bossName": "The Hollow Sexton",
+      "bossHealth": 280,
+      "tollEvery": 3,
+      "fractureEvery": 2,
+      "marchDamage": 12,
+      "shardDamage": 16,
+      "windPower": 6,
+      "tollDamage": 18,
+      "tollName": "Final Toll",
+      "tollType": "blunt",
+      "windDamage": 15,
+      "phases": [
+        {
+          "atHpPercent": 100,
+          "name": "Vigil"
+        },
+        {
+          "atHpPercent": 55,
+          "name": "Fracture",
+          "rule": "resonance",
+          "amount": 2,
+          "text": "The cracked bell resonates: each card you play adds {n} to the next Final Toll."
+        },
+        {
+          "atHpPercent": 25,
+          "name": "Last Peal",
+          "rule": "resonance",
+          "amount": 3,
+          "text": "The bell sings louder: each card you play adds {n} to the next Final Toll."
+        }
+      ]
+    },
+    {
+      "id": "wilds",
+      "crMin": 2,
+      "crMax": 5,
+      "crCap": 9,
+      "arena": "BS-ENV-01",
+      "tier": 1,
+      "pool": [
+        "thornHart",
+        "veilMoth",
+        "blightHound",
+        "graveWisp",
+        "lanternMoth",
+        "brackenTusker",
+        "fenwickToad",
+        "sootwingBat",
+        "siltCrownNewt",
+        "wickerHind",
+        "blackrushStork",
+        "pearlbackSnail",
+        "woundwoodTusker",
+        "ashSilkWeaver"
+      ],
+      "hpPercent": 155,
+      "damagePercent": 165,
+      "soloHpPercent": 155,
+      "soloDamagePercent": 175,
+      "eliteChance": 8,
+      "modifiers": [
+        "Omen",
+        "Ironbound"
+      ],
+      "boss": ""
+    },
+    {
+      "id": "breadCart",
+      "arena": "BS-ENV-01",
+      "tier": 1,
+      "pool": [
+        "thornHart",
+        "veilMoth",
+        "blightHound",
+        "graveWisp",
+        "lanternMoth",
+        "brackenTusker",
+        "fenwickToad",
+        "sootwingBat",
+        "siltCrownNewt",
+        "wickerHind",
+        "blackrushStork",
+        "pearlbackSnail",
+        "woundwoodTusker",
+        "ashSilkWeaver"
+      ],
+      "hpPercent": 100,
+      "damagePercent": 215,
+      "soloHpPercent": 200,
+      "soloDamagePercent": 300,
+      "modifiers": [
+        "Omen",
+        "Ironbound"
+      ],
+      "boss": "",
+      "formation": 1
+    },
+    {
+      "id": "prism",
+      "arena": "HM-ENV-04",
+      "pool": [
+        "glassRegent",
+        "courtDuelist",
+        "mirrorScribe"
+      ],
+      "hpPercent": 85,
+      "damagePercent": 166,
+      "boss": "glassRegent",
+      "bossLevel": 3,
+      "reach": 4,
+      "attributeReward": 1,
+      "oathName": "Mirror Oath",
+      "bossName": "The Silver Witness",
+      "bossHealth": 80,
+      "tollEvery": 3,
+      "tollDamage": 19,
+      "tollName": "Mirror Break",
+      "tollType": "piercing",
+      "phases": [
+        {
+          "atHpPercent": 100,
+          "name": "Duel"
+        },
+        {
+          "atHpPercent": 50,
+          "name": "Mirror Court",
+          "rule": "mirror",
+          "amount": 50,
+          "text": "Your first attack each turn strikes a mirror: no damage, and {n}% of it rebounds on you."
+        },
+        {
+          "atHpPercent": 25,
+          "name": "Shattered Court",
+          "rule": "mirror",
+          "amount": 100,
+          "text": "The first attack each turn strikes a mirror, and all of it rebounds on you."
+        }
+      ]
+    },
+    {
+      "id": "cinder",
+      "arena": "FC-ENV-04",
+      "pool": [
+        "ashheartDragon",
+        "coalLynx",
+        "wyrmAspirant"
+      ],
+      "hpPercent": 85,
+      "damagePercent": 186,
+      "boss": "ashheartDragon",
+      "bossLevel": 4,
+      "reach": 5,
+      "attributeReward": 1,
+      "oathName": "Ember Oath",
+      "bossName": "The Exiled Drake",
+      "bossHealth": 205,
+      "tollEvery": 4,
+      "tollDamage": 20,
+      "tollName": "Kiln Storm",
+      "tollType": "magic",
+      "phases": [
+        {
+          "atHpPercent": 100,
+          "name": "Exile"
+        },
+        {
+          "atHpPercent": 60,
+          "name": "Kiln Heat",
+          "rule": "kiln",
+          "amount": 2,
+          "text": "After each of its moves the arena scorches you for {n}, ignoring Block, unless the Drake is Chilled."
+        },
+        {
+          "atHpPercent": 30,
+          "name": "Firestorm",
+          "rule": "kiln",
+          "amount": 4,
+          "text": "The kiln roars: the scorch rises to {n} unless the Drake is Chilled."
+        }
+      ]
+    },
+    {
+      "id": "guildSkirmish",
+      "arena": "BS-ENV-01",
+      "tier": 2,
+      "pool": [
+        "wanderingSoldier",
+        "chainScavenger",
+        "reedpipePoacher",
+        "quarryRam",
+        "stitchCrab",
+        "slagtongImp",
+        "pallidOathCamel",
+        "cinderMantis",
+        "siltCrownNewt",
+        "wickerHind",
+        "blackrushStork",
+        "pearlbackSnail",
+        "blightHound",
+        "fenwickToad",
+        "wickerTitheman"
+      ],
+      "hpPercent": 74,
+      "damagePercent": 95,
+      "soloHpPercent": 115,
+      "soloDamagePercent": 75,
+      "boss": "",
+      "formation": 3
+    },
+    {
+      "id": "guildRaid",
+      "arena": "HM-ENV-04",
+      "tier": 3,
+      "pool": [
+        "inkveilNautilus",
+        "kilnshellTortoise",
+        "livingArmor",
+        "mirrorScribe",
+        "carrionHeadsman",
+        "saltChoirWalrus",
+        "brassThroatIbex",
+        "kilnbackTerrapin",
+        "slagwingHeron",
+        "courtDuelist",
+        "mirrorFanAbbess",
+        "rimewheelPenitent",
+        "pearlbackSnail",
+        "quarryRam",
+        "waxsealBailiff",
+        "courtMarionette"
+      ],
+      "hpPercent": 52,
+      "damagePercent": 92,
+      "soloHpPercent": 118,
+      "soloDamagePercent": 75,
+      "boss": "",
+      "formation": 4
+    },
+    {
+      "id": "guildVanguard",
+      "arena": "FC-ENV-04",
+      "tier": 4,
+      "pool": [
+        "ashRevenant",
+        "valkyrieShade",
+        "blightedValkyrie",
+        "ferrumVotary",
+        "kilnbackTerrapin",
+        "kilnshellTortoise",
+        "crucibleNewt",
+        "charredColossus",
+        "slagtongImp",
+        "brassThroatIbex",
+        "quarryRam",
+        "veiledJusticiar",
+        "rimewheelPenitent",
+        "carrionHeadsman",
+        "waxsealBailiff",
+        "cinderMantis"
+      ],
+      "hpPercent": 40,
+      "damagePercent": 70,
+      "soloHpPercent": 125,
+      "soloDamagePercent": 64,
+      "eliteChance": 40,
+      "modifiers": [
+        "Ironbound",
+        "Fervent"
+      ],
+      "boss": "",
+      "formation": 5
+    },
+    {
+      "id": "guildSiege",
+      "arena": "FC-ENV-04",
+      "tier": 4,
+      "pool": [
+        "stitchedKing",
+        "marrowOrganist",
+        "livingArmor",
+        "courtSurgeon",
+        "stitchedHound",
+        "veiledJusticiar",
+        "carrionHeadsman",
+        "rimewheelPenitent",
+        "waxsealBailiff",
+        "sixleggedHearse",
+        "ashRevenant",
+        "mireProcessional",
+        "blightedValkyrie",
+        "valkyrieShade",
+        "furnaceSaint",
+        "ferrumVotary",
+        "slagtongImp",
+        "charredColossus",
+        "hollowAstronomer"
+      ],
+      "hpPercent": 38,
+      "damagePercent": 64,
+      "soloHpPercent": 132,
+      "soloDamagePercent": 70,
+      "eliteChance": 100,
+      "modifiers": [
+        "Ironbound",
+        "Omen",
+        "Fervent"
+      ],
+      "boss": "",
+      "formation": 6,
+      "marching": true
+    }
+  ]
+}

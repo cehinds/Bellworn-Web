@@ -1,0 +1,162 @@
+{
+  "openings": [
+    {
+      "id": "bread",
+      "encounter": "breadCart",
+      "danger": "Bread cart",
+      "dangerText": "The supper cart lies on its side. A wolf is at the bread, and it has seen you.",
+      "noticed": "It looks up from the bread.",
+      "clue": "Bread in the road, and prints beside it.",
+      "pack": [
+        { "foe": "blightHound", "name": "Pack leader", "size": 1, "health": 130, "leads": true },
+        { "foe": "blightHound", "name": "Grey wolf", "size": 1, "health": 92, "pounces": true },
+        { "foe": "blightHound", "name": "Lean wolf", "size": 0.92, "health": 85 }
+      ],
+      "packHealth": 70,
+      "packDamage": 62,
+      "loneHealth": 200,
+      "loneDamage": 260,
+      "steward": "Here’s a room key and a map. And good timing: something’s at the late watch’s supper cart, just outside the gate. {leader}’s company is going, and they’re a hand short. That’s them at the map table, arguing.",
+      "slip": "One slip is gone from under its tack. {leader}’s company has it, over at the map table.",
+      "luck": "You’re going for the supper cart? Bless you. Good luck. Open up!",
+      "gather": "Get the bread. It’s going to {inn}.",
+      "argue": [
+        "It’s bread. I signed up to fight something.",
+        "Somebody’s going hungry tonight. That’s enough for me.",
+        "I’ll go! I like the late watch. They sing.",
+        "We said the mill road. We should do what we said.",
+        "What if there’s more than one? There’s always more than one.",
+        "The carter’s boy lost both shoes running here. One animal doesn’t do that.",
+        "Let me run ahead. I’ll be back before you’ve laced your boots.",
+        "Can we at least count them before we walk up to them?"
+      ],
+      "decided": [
+        "Enough! We’re taking the cart.",
+        "The cart. We’re going.",
+        "All right, all right. The cart first, then the mill.",
+        "The cart’s ours. I’m not discussing it.",
+        "The cart. Quickly, before I think about it.",
+        "The cart’s closer, and those animals won’t stay by the wall. Go.",
+        "The cart. I’ll go in first.",
+        "The cart, and we do it properly. Nobody runs."
+      ],
+      "job": [
+        "Beasts have the supper cart, just outside the gate. We’re taking it back. Are you in?",
+        "There are beasts at the supper cart, outside the gate. We could use one more.",
+        "Something’s eating the watch’s supper, just outside the gate! We’re going to stop it. Come with us?",
+        "The supper cart’s down outside the gate, and there are beasts at it. We’re one short.",
+        "There are beasts at the supper cart, outside the gate. Three, I think. I’d feel better if you came.",
+        "The watch’s supper is lying in the road outside the gate, and something’s eating it. We’re one short, and here you are.",
+        "Something’s got the supper cart, right outside the gate, and we’re going to go and hit it! Are you coming?",
+        "The supper cart’s down outside the gate, and there are beasts at it. It’ll be safer with one more."
+      ],
+      "orders": [
+        "{first} goes left, {second} goes right. You stay by me and hit what I hit.",
+        "{first} takes one, {second} takes one. You and I take the last.",
+        "{first} and {second} know what to do. You stick with me, and we’ll share one!",
+        "{first} on the left, {second} on the right, me in the middle. You’re with me. Don’t wander.",
+        "{first} left, {second} right, and you next to me. Please actually stay next to me.",
+        "{first} will pull one away, {second} another. Watch which one I go for, and help me with it.",
+        "I go straight in. {first} and {second} take the sides. You come in behind me and finish what I start!",
+        "{first} and {second} draw them apart, so nobody faces two. You take one with me, and you step back when I say."
+      ],
+      "why": [
+        "Because they’re close and they’re busy eating. Best time to hit anything.",
+        "The watch stands on that wall all night. They ought to get supper.",
+        "Because it’s right there, and those people would do it for us.",
+        "Because I said so an hour ago, and I haven’t heard a better idea since.",
+        "Because if we leave them they’ll still be there tonight, when it’s dark, and I’d hate that more.",
+        "The mill can wait a day. Hungry animals by an open gate can’t.",
+        "Because everyone else in this room is still sitting down.",
+        "Because it’s near the gate. If it goes badly, we’ve only a short way to run."
+      ],
+      "alone": [
+        "Your neck. Take the cart, then. We’ll have the mill.",
+        "All right. The cart’s yours. Be careful out there.",
+        "Really? Well, the cart’s all yours. Come and tell us how it went!",
+        "Suit yourself. We were going to the mill anyway.",
+        "Alone? Are you sure? The cart’s yours, then. Come back, please.",
+        "Then take the cart. I only heard one of them come close to the wall.",
+        "I’d have done the same. The cart’s yours. Good luck.",
+        "Then keep the gate behind you, and go back through it if you must."
+      ],
+      "road": [
+        "If they’ve eaten the sausages, I’m taking it personally.",
+        "Listen. The birds have stopped.",
+        "So where are you from? No, tell me after. I want the long version.",
+        "Third time that cart’s gone over. It’s the left wheel. I’ve told them.",
+        "You’re very calm. Are you always this calm? How?",
+        "Wheel marks. They went off the road fast. Something spooked the mule.",
+        "I bet I get mine down before you get yours.",
+        "Stay on the hard ground. You don’t want to slip in the first minute."
+      ],
+      "loaves": [
+        "That’s supper, that is. In the dirt.",
+        "Good bread. Somebody was up all night baking that.",
+        "A loaf! And another! It’s like a very sad story for children.",
+        "Leave it lie. We pick it up on the way back.",
+        "Those are bite marks. Those are big bite marks.",
+        "Dropped one at a time. The mule was running.",
+        "Follow the bread. Easiest tracking I’ve ever done.",
+        "Look at the ground, not the bread. Those are paws."
+      ],
+      "hush": [
+        "Quiet now. They’re just ahead.",
+        "Slowly. Let them eat.",
+        "Shh! Oh, this is the good part. Shh!",
+        "Hold. Same places as I said. Walk, don’t run.",
+        "Wait. Did you hear that? Walk softly. Please.",
+        "Paw prints, and the edges are still sharp. They’re close.",
+        "Hands ready. We walk up, and we don’t stop.",
+        "Slow down. Stay where I can see you."
+      ],
+      "spotted": [
+        "There! They’ve seen us!",
+        "Ahead. Three.",
+        "Oh, there they are! Look out!",
+        "There. Hold your places.",
+        "Three! I said there’d be three!",
+        "By the wheel. One of them’s looking right at us.",
+        "They’re coming. Good!",
+        "Stop. There they are. Don’t run."
+      ],
+      "share": [
+        "Here. Eat. Nobody counts one loaf.",
+        "This one’s still warm inside. Share it with me.",
+        "Nobody saw this one fall, did they? Here, half each!",
+        "One loaf for the road. That’s the rule. I just made it.",
+        "Is it wrong if we eat one? I’m going to eat one. Here.",
+        "This one’s been stepped on. So it’s ours. Here.",
+        "First bite goes to the new one. That’s you. Here.",
+        "You’re shaking. That’s only hunger. Here, eat slowly."
+      ],
+      "carried": [
+        "You’re heavier than you look. Again, when you can stand.",
+        "Easy. We’ve got you.",
+        "You’re awake! Don’t move yet. We carried you!",
+        "We don’t leave people. Get your breath. Then we finish it.",
+        "Oh, thank goodness. Don’t do that again. Please.",
+        "They’re still at the cart. We know how they move now.",
+        "Everybody falls once. Up you get.",
+        "Rest a little. The cart isn’t going anywhere."
+      ]
+    }
+  ],
+  "heroes": [
+    {
+      "id": "reaver",
+      "who": "A soldier whose war is over, with a sword too big for any other work. When something comes through the door, everyone looks at you.",
+      "fights": "Take the blow, then give it back twice as hard."
+    },
+    {
+      "id": "rogue",
+      "who": "Quick hands, soft boots, and a coin you never spend. You are usually gone before anyone thinks to count the silver.",
+      "fights": "Many small cuts, and never where they are looking."
+    },
+    {
+      "id": "starseer",
+      "who": "You watched the sky until it looked back. Now frost, fire and storm come when you call, though not always quietly.",
+      "fights": "Keep changing the spell, and keep them at a distance."
+    }
+  ]
+}

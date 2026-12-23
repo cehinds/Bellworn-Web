@@ -3,6 +3,15 @@
     {
       "channel": "test",
       "branch": "test",
+      "source": "95d7f9798ae70552446edbba0a8aea9f6bce1421",
+      "lifetimeBuild": 732,
+      "version": "0.1.10.1",
+      "id": "cbc95e8c4c5852141508",
+      "staged": "2026-12-23T00:21:45.305Z"
+    },
+    {
+      "channel": "test",
+      "branch": "test",
       "source": "86e5eaca8f2d1b7b0fa287c98770126c7df788c7",
       "lifetimeBuild": 731,
       "version": "0.1.10.0",
@@ -80,15 +89,6 @@
       "version": "0.1.8.5",
       "id": "cbc2195f9f511231027f",
       "staged": "2026-12-19T07:56:23.445Z"
-    },
-    {
-      "channel": "test",
-      "branch": "test",
-      "source": "f92cdf75393de3610bac95346d1105ce4bbe1af6",
-      "lifetimeBuild": 414,
-      "version": "0.1.8.4",
-      "id": "a2b7f244b4f51f172539",
-      "staged": "2026-12-19T06:20:34.873Z"
     },
     {
       "channel": "main",
