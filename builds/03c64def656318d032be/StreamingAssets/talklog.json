@@ -1,0 +1,17 @@
+{
+  "rows": 360,
+  "characters": 60000,
+  "repeatWithin": 24,
+  "plain": "talk",
+  "passing": "street",
+  "kinds": [
+    {"id": "story", "name": "Story", "color": "#F2C96B", "keep": 120, "speakers": ["vesper", "osric", "linn", "sage"], "points": ["oath", "lore", "council"], "asked": []},
+    {"id": "quest", "name": "Quest", "color": "#7FE0A6", "keep": 90, "speakers": [], "points": ["quest", "notice", "bounty", "patron", "plea", "dispatch"], "asked": ["Our contract", "Current contract", "Quest board", "Ask about work", "The missing cart", "March now", "Tell them what you found", "Offer to help"]},
+    {"id": "trade", "name": "Trade", "color": "#F0A35E", "keep": 40, "speakers": [], "points": ["merchant", "smith", "market", "shop", "forge", "inn", "broker", "trainer"], "asked": ["Trade", "Buy", "Sell", "Hire", "Lodging", "Ask for training", "Tools and materials", "Stand them a round"]},
+    {"id": "rumor", "name": "Rumor", "color": "#C7A2F5", "keep": 60, "speakers": [], "points": ["rumor"], "asked": ["Local news", "Ask for news", "Ask about what you heard", "Neighborhood news", "Hear what", "Swap road stories", "Share the road", "Town notices", "Listen"]},
+    {"id": "party", "name": "Party", "color": "#8EC9FF", "keep": 60, "speakers": [], "points": ["spouse", "companion"], "asked": []},
+    {"id": "fight", "name": "Fight", "color": "#FF8F73", "keep": 40, "speakers": [], "points": ["fight", "hazard"], "asked": []},
+    {"id": "talk", "name": "Everyday", "color": "#EFE4CB", "keep": 80, "speakers": [], "points": [], "asked": []},
+    {"id": "street", "name": "In passing", "color": "#A9B0AE", "keep": 40, "speakers": [], "points": [], "asked": []}
+  ]
+}

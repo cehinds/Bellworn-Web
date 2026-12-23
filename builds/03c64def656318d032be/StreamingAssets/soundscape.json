@@ -1,0 +1,103 @@
+{
+  "note": "Which sound belongs to what happens in the world. See Docs/Audio.md, World sounds. Rows are read from the top; the first that fits decides.",
+  "bodyLevel": 0.85,
+  "thudLevel": 0.4,
+  "swingLevel": 0.95,
+  "strikeLevel": 1.2,
+  "stepLevel": 0.26,
+  "bedFadeSec": 3,
+  "weapons": [
+    { "id": "Great", "crestMs": 210 },
+    { "id": "Blade", "crestMs": 143 },
+    { "id": "Axe", "crestMs": 160 },
+    { "id": "Maul", "crestMs": 238 },
+    { "id": "Knife", "crestMs": 84 },
+    { "id": "Spear", "crestMs": 126 },
+    { "id": "Staff", "crestMs": 171 },
+    { "id": "Fist", "crestMs": 90 },
+    { "id": "Bow", "crestMs": 150 },
+    { "id": "Lash", "crestMs": 153 },
+    { "id": "Claw", "crestMs": 175 }
+  ],
+  "weaponWords": [
+    { "sound": "Lash", "words": ["Blade_Lash"] },
+    { "sound": "Claw", "words": ["Fist_Claws"] },
+    { "sound": "Fist", "words": ["Fist_", "unarmed"] },
+    { "sound": "Bow", "words": ["Bow_"] },
+    { "sound": "Maul", "words": ["Head_Maul", "Head_Hammer", "Head_Mace", "Head_Bell", "Bell_"] },
+    { "sound": "Axe", "words": ["Head_DoubleAxe", "Head_Bearded", "Head_Pick", "Head_Halberd", "axe"] },
+    { "sound": "Spear", "words": ["pole", "Blade_Spear", "Blade_Glaive", "Blade_Scythe", "Blade_Leaf@at_head", "spear"] },
+    { "sound": "Knife", "words": ["Blade_Dagger", "Blade_Stiletto", "Blade_Kris", "Blade_Fang", "Blade_Moon", "twinDaggers"] },
+    { "sound": "Great", "words": ["Grip_Long", "greatsword"] },
+    { "sound": "Blade", "words": ["Blade_", "swordShield", "sword"] },
+    { "sound": "Staff", "words": ["Stave_", "Haft_", "Lens_", "Book_", "Seal_", "Head_", "stave", "spellBook"] }
+  ],
+  "bodyWords": [
+    { "sound": "Ghost", "words": ["Spirit_"] },
+    { "sound": "Stone", "words": ["Colossus_"] },
+    { "sound": "Plate", "words": ["Biped_Knellcap", "Biped_Warden", "Torso_Armor", "Torso_Vanguard", "aLionsMarch"] },
+    { "sound": "Wood", "words": ["Biped_Titheman", "Biped_Husk"] },
+    { "sound": "Shell", "words": ["Insect_", "Amorph_"] },
+    { "sound": "Hide", "words": ["Quadruped_", "Avian_", "Biped_"] },
+    { "sound": "Mail", "words": ["Torso_Mail", "aReaverMail", "aIronMail", "reaver"] },
+    { "sound": "Leather", "words": ["Torso_Strider", "Torso_Raider", "Torso_Gambeson", "Torso_Coat", "aRogueLeathers", "aWaycoat", "rogue"] },
+    { "sound": "Cloth", "words": ["Torso_", "aSeerRobes", "aStormMantle"] }
+  ],
+  "grounds": [
+    { "step": "Water", "of": "water", "above": 0.45, "gain": 0.9 },
+    { "step": "Snow", "of": "snow", "above": 0.45, "gain": 1 },
+    { "step": "Mud", "of": "mud", "above": 0.45, "gain": 0.9 },
+    { "step": "Stone", "of": "cobble", "above": 0.45, "gain": 1 },
+    { "step": "Stone", "of": "rock", "above": 0.55, "gain": 1 },
+    { "step": "Sand", "of": "sand", "above": 0.45, "gain": 0.8 },
+    { "step": "Gravel", "of": "path", "above": 0.45, "gain": 0.85 },
+    { "step": "Earth", "of": "field", "above": 0.45, "gain": 0.9 },
+    { "step": "Leaves", "of": "forest", "above": 0.4, "gain": 0.85 },
+    { "step": "Earth", "of": "worn", "above": 0.55, "gain": 0.85 },
+    { "step": "Grass", "of": "", "above": 0, "gain": 0.8 }
+  ],
+  "floors": [
+    { "sound": "Stone", "words": ["Guild_Flags", "Stone"] },
+    { "sound": "Earth", "words": ["Guild_Yard"] },
+    { "sound": "Boards", "words": ["Guild_Floor"] }
+  ],
+  "beds": [
+    { "clip": "AirCountry", "gain": 0.29, "places": ["country", "yard"], "night": 0.6 },
+    { "clip": "AirWood", "gain": 0.42, "places": ["wood"], "night": 0.7 },
+    { "clip": "AirHigh", "gain": 0.3, "places": ["high"] },
+    { "clip": "AirNight", "gain": 0.19, "places": ["country", "wood", "yard", "street"], "day": 0, "shy": true },
+    { "clip": "AirStreet", "gain": 0.3, "places": ["street"], "night": 0.12, "shy": false },
+    { "clip": "AirCountry", "gain": 0.13, "places": ["street"], "night": 1 },
+    { "clip": "AirHall", "gain": 0.49, "places": ["hall"], "by": "crowd" },
+    { "clip": "AirFire", "gain": 1, "places": [], "by": "fire" },
+    { "clip": "AirStream", "gain": 0.19, "places": ["country", "wood", "high", "street", "yard"], "by": "water" },
+    { "clip": "AirRain", "gain": 0.47, "places": ["country", "wood", "high", "yard", "street", "hall", "house"], "by": "rain", "shut": ["hall", "house"], "muffled": 0.3 }
+  ],
+  "calls": [
+    { "sound": "Finch", "gain": 0.2, "leastSec": 9, "mostSec": 26, "places": ["country", "wood", "yard"], "night": 0, "shy": true },
+    { "sound": "Thrush", "gain": 0.18, "leastSec": 14, "mostSec": 38, "places": ["wood", "country"], "night": 0, "shy": true },
+    { "sound": "Tit", "gain": 0.16, "leastSec": 12, "mostSec": 34, "places": ["wood", "country", "street", "yard"], "night": 0, "shy": true },
+    { "sound": "Dove", "gain": 0.17, "leastSec": 22, "mostSec": 60, "places": ["street", "country", "yard"], "night": 0, "shy": true },
+    { "sound": "Rook", "gain": 0.18, "leastSec": 25, "mostSec": 70, "places": ["high", "country"], "night": 0 },
+    { "sound": "Owl", "gain": 0.22, "leastSec": 24, "mostSec": 70, "places": ["wood", "country", "yard"], "day": 0 },
+    { "sound": "Fox", "gain": 0.14, "leastSec": 60, "mostSec": 170, "places": ["wood", "country"], "day": 0 },
+    { "sound": "Frog", "gain": 0.2, "leastSec": 7, "mostSec": 20, "places": ["country", "wood"], "day": 0.15, "by": "water" },
+    { "sound": "Bough", "gain": 0.2, "leastSec": 18, "mostSec": 50, "places": ["wood"] },
+    { "sound": "Drop", "gain": 0.2, "leastSec": 4, "mostSec": 14, "places": ["deep"] },
+    { "sound": "Hammer", "gain": 0.13, "leastSec": 16, "mostSec": 44, "places": ["street"], "night": 0 },
+    { "sound": "Mug", "gain": 0.26, "leastSec": 3, "mostSec": 10, "places": ["hall"], "by": "crowd" },
+    { "sound": "Chair", "gain": 0.2, "leastSec": 9, "mostSec": 28, "places": ["hall", "house"], "by": "crowd" },
+    { "sound": "Kettle", "gain": 0.18, "leastSec": 14, "mostSec": 40, "places": ["hall"], "by": "crowd" }
+  ],
+  "hands": [
+    { "key": "world.exit", "sound": "Door", "gain": 0.5 },
+    { "key": "world.lockdoor", "sound": "Door", "gain": 0.5 },
+    { "key": "world.gate", "sound": "Gate", "gain": 0.55 },
+    { "key": "world.chest", "sound": "Chest", "gain": 0.55 },
+    { "key": "world.cache", "sound": "Chest", "gain": 0.45 },
+    { "key": "gold.gain", "sound": "Coins", "gain": 0.4 },
+    { "key": "shop.trade", "sound": "Coins", "gain": 0.4 },
+    { "key": "smith.pay", "sound": "Purse", "gain": 0.42 }
+  ],
+  "music": { "playSec": 200, "leastSec": 50, "mostSec": 100, "fadeSec": 9, "nightLevel": 0.75, "landLift": 1.35, "roadFadeSec": 4.5 }
+}

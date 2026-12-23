@@ -1,0 +1,378 @@
+{
+  "version": 1,
+  "quietDays": 2,
+  "quietSpread": 2,
+  "firstChance": 30,
+  "chanceGrowth": 20,
+  "patience": 3,
+  "earlyTrust": 3,
+  "setback": 2,
+  "perFight": 2,
+  "cards": [
+    {"id": "class_standBetween", "name": "Stand Between", "art": "iron", "stance": "Guard", "block": 7, "sp": 1, "clip": "block", "grammar": ["When fully blocked → Draw 1"], "tags": ["learned", "steel", "school:martial"]},
+    {"id": "class_answeringLight", "name": "Answering Light", "art": "starSlicer", "stance": "Attack", "hit": 2, "sp": 1, "clip": "attack", "grammar": ["Per Block · Deal 1"], "tags": ["learned", "steel", "school:martial"]},
+    {"id": "class_mendingHand", "name": "Mending Hand", "art": "guardCounter", "stance": "Guard", "block": 3, "tempHp": 3, "sp": 1, "clip": "block", "tags": ["learned", "steel", "school:martial"]},
+    {"id": "class_leapIn", "name": "Leap In", "art": "strike", "stance": "Attack", "hit": 10, "sp": 1, "clip": "attack", "grammar": ["Leap"], "tags": ["learned", "steel", "school:martial"]},
+    {"id": "class_redLaughter", "name": "Red Laughter", "art": "flameToBlade", "stance": "Ready", "fear": 2, "tempHp": 2, "sp": 1, "clip": "cast", "reach": 1, "grammar": ["While exposed → Gain Lingering 2 Edge 3"], "tags": ["learned", "steel", "school:martial"]},
+    {"id": "class_noWayBack", "name": "No Way Back", "art": "kilnCleave", "stance": "Smash", "hit": 12, "sp": 2, "clip": "smash", "grammar": ["While exposed → Deal 6"], "tags": ["learned", "steel", "school:martial"]},
+    {"id": "class_litEdge", "name": "Lit Edge", "art": "astralCleave", "stance": "Attack", "hit": 4, "restoreMp": 1, "sp": 1, "clip": "attack", "trigger": "After:Spell", "bonusHit": 3, "tags": ["learned", "steel", "school:martial"]},
+    {"id": "class_cutTheVerse", "name": "Cut the Verse", "art": "starSlicer", "stance": "Attack", "hit": 4, "mp": 1, "clip": "cast", "trigger": "After:Attack", "bonusHit": 3, "tags": ["learned", "arcane", "school:arcane", "source:spell"]},
+    {"id": "class_stepThrough", "name": "Step Through", "art": "riposte", "stance": "Attack", "hit": 5, "block": 3, "sp": 1, "clip": "attack", "grammar": ["Step"], "tags": ["learned", "steel", "school:martial"]}
+  ],
+  "arts": [
+    {
+      "id": "class.keepersOath",
+      "name": "Keeper’s Oath",
+      "text": "a blow you stop in full sharpens your next strike, and your Block covers whoever is in your care",
+      "sentences": ["When fully blocked → Gain Lingering 2 Edge 3"],
+      "covers": true
+    },
+    {
+      "id": "class.redHaze",
+      "name": "Red Haze",
+      "text": "every wound you take out in the open sharpens your next strike, and blows struck at you in passing hardly bite",
+      "sentences": [
+        "When wounded while exposed → Gain Lingering 2 Edge 3"
+      ],
+      "brushOff": 60
+    },
+    {
+      "id": "class.twoTongues",
+      "name": "Two Tongues",
+      "text": "a blade that follows a spell bites deeper, and so does a spell that follows a blade",
+      "turnabout": 2
+    }
+  ],
+  "classes": [
+    {
+      "id": "paladin",
+      "name": "Paladin",
+      "idea": "What you hold back for others turns to strength.",
+      "quest": "The old oath",
+      "ask": "Ask about the old oath",
+      "early": "“You have the hands for it, and the heart. Give it time. These things come when they come.”",
+      "letter": "{A} of {T} has been asking for you by name. Something about an oath, and a shield that wants carrying.",
+      "signs": [
+        {
+          "from": ["shielding"],
+          "against": [],
+          "need": 6,
+          "missing": "“You fight well. But who were you standing in front of? Put yourself between a blow and a friend, and stop it cold. Then we can talk.”"
+        },
+        {
+          "from": ["escortSaved", "escortHeeded", "escortGoods", "favorKept", "rescued", "contract"],
+          "against": ["robbed", "crime", "crimeSeen", "favorRefused", "escortLost"],
+          "need": 3,
+          "missing": "“Strong arms, yes. But an oath is a word kept, and I want to hear of yours. See people home. Do what you said you would.”"
+        }
+      ],
+      "calling": {"from": ["Warden", "Fighter"], "level": 5, "chance": 14},
+      "teacher": {"roles": ["Warden", "Healer", "Steward"], "youngest": 45, "leaning": [-1, 0, 0, 1]},
+      "ways": [
+        {
+          "id": "teacher",
+          "weight": 4,
+          "text": "{A} looks at your shield arm before looking at you.\n“I heard how you fight. You stop what was meant for somebody else. There used to be a word for that, and an oath to go with it. I still know it, if you want to hear.”",
+          "accept": "Hear the oath",
+          "decline": "Another time"
+        },
+        {
+          "id": "book",
+          "weight": 3,
+          "text": "Underneath lies a chapel book, its corners worn round by hands. One line is marked in the margin: “What you hold back for others is not lost. It waits in the arm.”\nInside the cover is a name: {A}, {T}.",
+          "accept": "Keep the book",
+          "decline": ""
+        },
+        {
+          "id": "plea",
+          "weight": 3,
+          "text": "{W}, the {w}, takes hold of your sleeve.\n“They’re waiting for me at the corner, and nobody will stand with me. {A} said you would. Please. Just stay in front of me.”",
+          "accept": "Stand in front of them",
+          "decline": "I can’t"
+        }
+      ],
+      "trial": {
+        "fight": "patrol",
+        "exposure": 45,
+        "wardHp": 12,
+        "wardHpPerLevel": 3,
+        "retryDays": 2,
+        "offer": "“Words are cheap, so we’ll do it properly. {W} stands behind you, unarmed. Someone comes at you both, and means it. Win while {W} is still standing.”",
+        "accept": "Stand the trial",
+        "won": "{W} is still standing. {A} nods slowly, and says the oath one line at a time, so you can say it back.",
+        "failed": "{W} is helped up, shaken but well. “It’s heavy, isn’t it,” says {A}. “Somebody else’s life. Come back when your arm has rested.”",
+        "again": "“Let the arm rest first. Come back in a day or two, and {W} will stand behind you again.”"
+      },
+      "steps": [
+        {
+          "name": "Oathsworn",
+          "text": "“Now it’s yours to keep.” You are a Paladin.",
+          "card": "class_standBetween",
+          "art": "class.keepersOath",
+          "gear": "wPilgrim",
+          "sign": 0,
+          "more": 0,
+          "next": "Keep standing in front of people."
+        },
+        {
+          "name": "Shieldbearer",
+          "text": "You wake with your shield arm warm, as if something held back all this time wants out.",
+          "card": "class_answeringLight",
+          "art": "",
+          "gear": "",
+          "sign": 0,
+          "more": 8,
+          "next": "Keep your word, and see people home."
+        },
+        {
+          "name": "Keeper",
+          "text": "Somebody you brought home slept well last night. So did you, and your hands feel different for it.",
+          "card": "class_mendingHand",
+          "art": "",
+          "gear": "",
+          "sign": 1,
+          "more": 4,
+          "next": ""
+        }
+      ]
+    },
+    {
+      "id": "barbarian",
+      "name": "Barbarian",
+      "idea": "Out in the open, every wound feeds the next blow.",
+      "quest": "The red laugh",
+      "ask": "Ask about the red laugh",
+      "early": "“It’s in you. I can hear it when you breathe. Give it time, it comes when it comes.”",
+      "letter": "{A} of {T} is telling everyone about you, and laughing while they do it. They want to see for themselves whether it’s true.",
+      "signs": [
+        {
+          "from": [
+            "bloodied"
+          ],
+          "against": [],
+          "need": 3,
+          "missing": "“You’ve never been in real trouble, have you? Come back when you’ve won one you should have lost, with your own blood in your boots. More than once.”"
+        },
+        {
+          "from": [
+            "heavyBlows"
+          ],
+          "against": [],
+          "need": 10,
+          "missing": "“You peck. Peck, peck, peck. Swing something heavy, and mean it. Then come and talk to me.”"
+        }
+      ],
+      "calling": {
+        "from": [
+          "Reaver",
+          "Fighter"
+        ],
+        "level": 5,
+        "chance": 12
+      },
+      "teacher": {
+        "roles": [
+          "Pathfinder",
+          "Artisan",
+          "Visitor"
+        ],
+        "youngest": 35,
+        "leaning": [
+          1,
+          0,
+          -1,
+          1
+        ]
+      },
+      "ways": [
+        {
+          "id": "teacher",
+          "weight": 4,
+          "text": "{A} pulls down a collar to show you a scar as wide as a thumb.\n“That one should have killed me. I laughed, and then I got up. They say you get up too. Want to know what the laughing is for?”",
+          "accept": "Sit down and listen",
+          "decline": "Another time"
+        },
+        {
+          "id": "book",
+          "weight": 3,
+          "text": "Underneath lies a tusk as long as your arm, cracked down the middle. Somebody has scratched a row of small laughing faces into it, one for each wound it gave them.\nThe last line reads: {A}, {T}.",
+          "accept": "Keep the tusk",
+          "decline": ""
+        },
+        {
+          "id": "plea",
+          "weight": 3,
+          "text": "{W}, the {w}, has a split lip and is furious about it.\n“The one who did this is still out there, bragging. {A} says you fight best when it already hurts. Well? You look as if it hurts.”",
+          "accept": "Go as you are",
+          "decline": "Not like this"
+        }
+      ],
+      "trial": {
+        "kind": "hurt",
+        "fight": "patrol",
+        "startHealth": 45,
+        "retryDays": 2,
+        "offer": "“Anybody can win fresh. Up the hill and down again with the anvil on your back, twice, and then you fight. No rest and no bandages. Win before you drop.”",
+        "accept": "Go in as you are",
+        "won": "You are still on your feet, and somebody is laughing. It takes you a moment to notice that it’s you. {A} is laughing too.",
+        "failed": "“Down you go,” says {A}, and hauls you up by the belt. “Nearly. I heard it starting. Sleep, eat, and come back.”",
+        "again": "“You’re still limping from the last one. Eat something. Come back in a day or two and we’ll do it again.”"
+      },
+      "steps": [
+        {
+          "name": "Bloodied",
+          "text": "“There it is. Don’t ever hold it in.” You are a Barbarian.",
+          "card": "class_leapIn",
+          "art": "class.redHaze",
+          "gear": "wIronroot",
+          "sign": 0,
+          "more": 0,
+          "next": "Win the ones you should have lost."
+        },
+        {
+          "name": "Red Laugher",
+          "text": "You wake up aching everywhere, and in a very good mood.",
+          "card": "class_redLaughter",
+          "art": "",
+          "gear": "",
+          "sign": 0,
+          "more": 3,
+          "next": "Swing hard, and mean it."
+        },
+        {
+          "name": "Unturned",
+          "text": "You catch yourself walking faster towards the noise. You can’t remember the last time you looked back.",
+          "card": "class_noWayBack",
+          "art": "",
+          "gear": "",
+          "sign": 1,
+          "more": 16,
+          "next": ""
+        }
+      ]
+    },
+    {
+      "id": "spellsword",
+      "name": "Spellsword",
+      "idea": "The blade wakes the spell, and the spell wakes the blade.",
+      "quest": "The burnt manual",
+      "ask": "Ask about the burnt manual",
+      "early": "“You have both halves. Now they need to get used to each other. It can’t be hurried.”",
+      "letter": "{A} of {T} has sent you a page with a burnt edge. There is one line on it: “I hear you never answer the same way twice. Come and show me.”",
+      "signs": [
+        {
+          "from": [
+            "mixedTurns"
+          ],
+          "against": [],
+          "need": 10,
+          "missing": "“You put the sword away to cast, and you stop casting to cut. Don’t. Do both in one breath, until you no longer notice which was which.”"
+        },
+        {
+          "from": [
+            "school.arcane"
+          ],
+          "against": [],
+          "need": 1,
+          "missing": "“A good arm. But the other hand is empty. Learn a spell properly, from a page, and then we’ll see.”"
+        },
+        {
+          "from": [
+            "school.martial"
+          ],
+          "against": [],
+          "need": 1,
+          "missing": "“Pretty lights. And when they get close? Learn a strike properly, from somebody who uses it.”"
+        }
+      ],
+      "calling": {
+        "from": [
+          "Rogue",
+          "Starseer"
+        ],
+        "level": 5,
+        "chance": 12
+      },
+      "teacher": {
+        "roles": [
+          "Arcanist",
+          "Archivist",
+          "Steward"
+        ],
+        "youngest": 30,
+        "leaning": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "ways": [
+        {
+          "id": "teacher",
+          "weight": 4,
+          "text": "{A} is reading while walking, and stops exactly one sword’s length away without looking up.\n“You cut, you cast, you cut. Most people have to choose. I know somebody who wrote down how not to. It was me. Interested?”",
+          "accept": "Ask how",
+          "decline": "Another time"
+        },
+        {
+          "id": "book",
+          "weight": 3,
+          "text": "Underneath lies a fencing manual with half its pages burnt away. In the margins somebody has drawn flames along the blade, very neatly, with arrows for the footwork.\nInside the cover is a name: {A}, {T}.",
+          "accept": "Keep the manual",
+          "decline": ""
+        },
+        {
+          "id": "plea",
+          "weight": 3,
+          "text": "{W}, the {w}, is out of breath.\n“Somebody took {A}’s sword, and they’re waving it about at the corner. {A} only said: send the one who never does the same thing twice. That’s you, isn’t it?”",
+          "accept": "Fetch the sword",
+          "decline": "Ask somebody else"
+        }
+      ],
+      "trial": {
+        "kind": "turns",
+        "fight": "patrol",
+        "repeatPercent": 35,
+        "retryDays": 2,
+        "offer": "“This one learns quickly. Whatever you did last, they’ll be ready for it. So after the blade the spell, and after the spell the blade. Never the same way twice.”",
+        "accept": "Begin",
+        "won": "{A} closes the book. “I couldn’t have said what came next, and I was writing it down.”",
+        "failed": "“Twice the same,” says {A}, not unkindly, and turns back a page. “They saw it coming. So did I. Rest, and we’ll start again.”",
+        "again": "“Not today. Your hands are still arguing with each other. Come back in a day or two.”"
+      },
+      "steps": [
+        {
+          "name": "Two-handed",
+          "text": "“Neither hand waits for the other now.” You are a Spellsword.",
+          "card": "class_litEdge",
+          "art": "class.twoTongues",
+          "gear": "wCourtly",
+          "sign": 0,
+          "more": 0,
+          "next": "Keep blade and spell in one breath."
+        },
+        {
+          "name": "Versecutter",
+          "text": "You wake with half a line of a spell in your head. The other half is in your wrist.",
+          "card": "class_cutTheVerse",
+          "art": "",
+          "gear": "",
+          "sign": 0,
+          "more": 12,
+          "next": "Keep blade and spell in one breath."
+        },
+        {
+          "name": "Dancer",
+          "text": "You cross the room before breakfast and nobody hears you do it, not even you.",
+          "card": "class_stepThrough",
+          "art": "",
+          "gear": "",
+          "sign": 0,
+          "more": 16,
+          "next": ""
+        }
+      ]
+    }
+  ]
+}

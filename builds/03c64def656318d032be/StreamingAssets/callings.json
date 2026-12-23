@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "breakPercent": 18,
+  "slows": 30,
+  "stays": 3,
+  "level": 3,
+  "learned": "You learned Calling Star: what lives in this land may answer you",
+  "card": {
+    "id": "call_star",
+    "name": "Calling Star",
+    "art": "starSlicer",
+    "stance": "Guard",
+    "sp": 1,
+    "mp": 2,
+    "clip": "cast",
+    "exhaust": true,
+    "grammar": [
+      "Call"
+    ],
+    "tags": [
+      "learned",
+      "arcane",
+      "school:arcane",
+      "source:spell"
+    ]
+  },
+  "kinds": [
+    {
+      "id": "calledHound",
+      "name": "Gate Hound",
+      "note": "Hearth",
+      "look": "blightHound",
+      "health": 14,
+      "healthPerLevel": 3,
+      "moves": [
+        {
+          "id": "hound_stand",
+          "name": "Stand Over",
+          "art": "guardCounter",
+          "kind": "Defend",
+          "clip": "block",
+          "element": "",
+          "spCost": 2,
+          "description": "It plants itself between you and them.",
+          "heroBlock": 5,
+          "selfBlock": 3
+        },
+        {
+          "id": "hound_bite",
+          "name": "Hold Fast",
+          "art": "strike",
+          "kind": "Attack",
+          "clip": "attack",
+          "element": "Steel",
+          "spCost": 2,
+          "description": "It bites and does not let go.",
+          "damage": 6
+        }
+      ]
+    },
+    {
+      "id": "calledNewt",
+      "name": "Reed Newt",
+      "note": "Tide",
+      "look": "siltCrownNewt",
+      "health": 11,
+      "healthPerLevel": 2,
+      "back": true,
+      "moves": [
+        {
+          "id": "newt_wash",
+          "name": "Cool Water",
+          "art": "frostVeil",
+          "kind": "Skill",
+          "clip": "cast",
+          "element": "Frost",
+          "spCost": 2,
+          "description": "Cold clean water over a wound.",
+          "healHero": 4
+        },
+        {
+          "id": "newt_spit",
+          "name": "Silt Spray",
+          "art": "frostNova",
+          "kind": "Attack",
+          "clip": "cast",
+          "element": "Frost",
+          "spCost": 2,
+          "description": "Mud in the eyes.",
+          "damage": 4,
+          "weak": 1,
+          "ignoreCover": true
+        }
+      ]
+    },
+    {
+      "id": "calledLynx",
+      "name": "Coal Lynx",
+      "note": "Ember",
+      "look": "coalLynx",
+      "health": 10,
+      "healthPerLevel": 2,
+      "moves": [
+        {
+          "id": "lynx_rake",
+          "name": "Ember Rake",
+          "art": "flameToBlade",
+          "kind": "Attack",
+          "clip": "attack",
+          "element": "Fire",
+          "spCost": 2,
+          "description": "Claws that leave the wound glowing.",
+          "damage": 6,
+          "burn": 2
+        }
+      ]
+    },
+    {
+      "id": "calledHart",
+      "name": "Thorn Hart",
+      "note": "Root",
+      "look": "thornHart",
+      "health": 16,
+      "healthPerLevel": 3,
+      "moves": [
+        {
+          "id": "hart_lower",
+          "name": "Lowered Crown",
+          "art": "riposte",
+          "kind": "Attack",
+          "clip": "attack",
+          "element": "Steel",
+          "spCost": 2,
+          "description": "It lowers its head and pushes.",
+          "damage": 5,
+          "selfBlock": 5
+        },
+        {
+          "id": "hart_gore",
+          "name": "Gore",
+          "art": "strike",
+          "kind": "Attack",
+          "clip": "attack",
+          "element": "Steel",
+          "spCost": 2,
+          "description": "The tines go deep.",
+          "damage": 5,
+          "bleed": 2
+        }
+      ]
+    },
+    {
+      "id": "calledStork",
+      "name": "Rime Stork",
+      "note": "Frost",
+      "look": "blackrushStork",
+      "health": 10,
+      "healthPerLevel": 2,
+      "back": true,
+      "moves": [
+        {
+          "id": "stork_spear",
+          "name": "Rime Spear",
+          "art": "starSlicer",
+          "kind": "Attack",
+          "clip": "attack",
+          "element": "Frost",
+          "spCost": 2,
+          "description": "A long cold beak over every shield.",
+          "damage": 6,
+          "weak": 1,
+          "ignoreCover": true
+        }
+      ]
+    },
+    {
+      "id": "calledMoth",
+      "name": "Hush Moth",
+      "note": "Silence",
+      "look": "veilMoth",
+      "health": 9,
+      "healthPerLevel": 2,
+      "back": true,
+      "moves": [
+        {
+          "id": "moth_dust",
+          "name": "Still Dust",
+          "art": "astralCleave",
+          "kind": "Skill",
+          "clip": "cast",
+          "element": "Void",
+          "spCost": 2,
+          "description": "Where the dust falls, nobody hears their own guard.",
+          "damage": 4,
+          "vulnerable": 1,
+          "ignoreCover": true
+        }
+      ]
+    }
+  ],
+  "foes": [
+    {
+      "caller": "briarHermit",
+      "foe": "thornHart",
+      "move": "Call from the Briar",
+      "answer": "A hart answers",
+      "windup": 1,
+      "healthPercent": 45,
+      "damagePercent": 55
+    },
+    {
+      "caller": "hollowAstronomer",
+      "foe": "valkyrieShade",
+      "move": "Call It Down",
+      "answer": "Something comes down",
+      "windup": 1,
+      "healthPercent": 45,
+      "damagePercent": 55
+    }
+  ]
+}

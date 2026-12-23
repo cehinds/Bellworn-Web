@@ -1,0 +1,1192 @@
+{
+  "starts": [
+    {
+      "id": "register",
+      "where": "guild",
+      "who": "A new face at the guild desk",
+      "why": "You came to sign the register.",
+      "job": "Carry the late watch’s supper to the inn."
+    },
+    {
+      "id": "breadcart",
+      "where": "road",
+      "who": "A traveller on the last mile",
+      "why": "The walls are in sight at last. Ahead, a supper cart lies on its side.",
+      "job": "Save the bread and carry it to the inn."
+    },
+    {
+      "id": "letter",
+      "where": "afar",
+      "who": "A courier for a day",
+      "why": "Somebody pressed a sealed letter into your hand and named a town down the road.",
+      "job": "Carry the letter to the guild desk."
+    }
+  ],
+  "songs": {
+    "deeds": [
+      {
+        "kind": "bell",
+        "title": "The Ringer of {town}",
+        "verse": [
+          "{given} rang till the door gave way,",
+          "And {town}’s children lay hid in the hay.",
+          "They cut the rope and they climbed to the bell,",
+          "But its mouth was as dumb as a stone in a well."
+        ],
+        "end": [
+          "Stand in its place when the light is gone,",
+          "And you’ll hear {given} still ringing on."
+        ],
+        "treasure": "The Tongue of {town}",
+        "look": "A bell’s tongue as long as your forearm, cast in {metal}, wrapped in a child’s coat. “{house}” is stitched inside the collar.",
+        "past": "{given} {house} rang the bell of {town} until the soldiers broke down the tower door. The last child down the stairs carried the tongue out under a coat, so that nobody could ring it for the other side.",
+        "rumour": "In {town} they say the {house} family sold the tongue for bread in the winter after.",
+        "item": "Tongue of {town}",
+        "find": {
+          "ask": "Dig where the ninth stone stood",
+          "say": "The ringing stops when your fingers touch it."
+        },
+        "quiet": "The stones are only stones tonight.",
+        "answered": "Nothing stirs under the stones. Far off, toward {town}, a bell is counting the hour.",
+        "family": {
+          "hint": "“{given}’s people left {town} long ago. One of them is a {trade} in {home}. {heir}, I think. I would not sing it at the door.”",
+          "stranger": "“If it’s about {town}, I’ve never been.” {heir} is turning a piece of old rope over and over. One end is cut clean.",
+          "told": [
+            {
+              "ask": "Say the first line of the song",
+              "say": "“Keep your voice down.” {heir} looks up the street, then back at you. “That’s my family you’re singing about.”"
+            },
+            {
+              "ask": "Ask about the rope",
+              "say": "“It’s from the bell. The soldiers cut it, and somebody left it on our step. My father kept it. I don’t know why I do.”"
+            },
+            {
+              "ask": "Ask why they left {town}",
+              "say": "“That winter we had bread and next door had none. So it was us who sold the tongue. Nobody asked where the bread came from.” A pause. “I did, once. He wouldn’t say.”"
+            }
+          ],
+          "wait": "“Not today. Come back when I’ve slept on it.”",
+          "show": {
+            "ask": "Unwrap what you found",
+            "say": "{heir} does not look at the {metal}. They unfold the coat and put a thumb through the hole in its cuff. “This is my father’s. He told me he lost it.”"
+          },
+          "give": {
+            "ask": "Give it back",
+            "note": "It leaves your hands for good.",
+            "say": "“He never sold it. He hid it, and then he was too frightened to tell.” {heir} winds the old rope round the tongue. “I’m taking it home.”"
+          },
+          "keep": {
+            "ask": "Keep the tongue",
+            "note": "They will not ask twice.",
+            "say": "{heir} folds the coat and keeps that. “Then say you found it in a field. Say anything. They’ll go on thinking it was us.”"
+          },
+          "leaving": "“I’m going. I’m going. I only need my other boot.”",
+          "kept": "{heir} sees what you carry, and looks at the ground until you have gone.",
+          "home": "“It rang this morning. I pulled it myself, with the old rope.” {heir} breaks a loaf and gives you the larger half. “Somebody left us bread.”",
+          "gaveNews": "{heir} brought the tongue home to {town}, and the bell rings again.",
+          "keptNews": "Somebody found the tongue of the bell of {town}, and kept it.",
+          "unsure": "“It’s only a song.” {heir} winds the rope round two fingers. “Isn’t it?”"
+        },
+        "foundNews": "The tongue of the bell of {town} was found under a ring of stones.",
+        "at": {
+          "landmark": "StoneRing",
+          "verse": [
+            "Nine stones danced, and now there are eight;",
+            "One has gone out and left open the gate."
+          ],
+          "place": "A ring of eight standing stones with room for a ninth. The gap is on the south side.",
+          "wonder": "By day it is grass and grey stone. After dark, a bell answers from under the feet of whoever stands in the gap.",
+          "wake": "The stones hum. Where the ninth should be, a bell is ringing under the grass, very low.",
+          "sign": "Listen",
+          "prop": "StandingStone",
+          "count": 8,
+          "south": 4
+        },
+        "pieces": [
+          "Head:{metal}",
+          "Grip:oak"
+        ],
+        "tolls": true,
+        "glow": "#9eccff",
+        "opens": 21,
+        "shuts": 5,
+        "years": 26,
+        "rare": true
+      },
+      {
+        "kind": "well",
+        "title": "{given}’s Well",
+        "verse": [
+          "Hush, little thirsty one, wait for the light.",
+          "{given} sits up by the water tonight.",
+          "One cup at daybreak, and then we shall see;",
+          "One cup for {given}, and then one for me."
+        ],
+        "end": [
+          "Hold out your hands, though there’s been no rain,",
+          "And {given} will fill up the cup once again."
+        ],
+        "at": {
+          "landmark": "GreatOak",
+          "verse": [
+            "An oak all alone has the grass for its own;",
+            "Come under its arms when the night birds have flown."
+          ],
+          "place": "One huge oak with open grass all round it.",
+          "wonder": "At first light the oak drips, though there has been no rain.",
+          "wake": "There has been no rain, and the oak is dripping. The drops all fall in one place.",
+          "sign": "Look up",
+          "prop": "GreatOak",
+          "count": 1,
+          "south": 2
+        },
+        "glow": "#ffe2b0",
+        "pieces": [
+          "Vessel:{metal}",
+          "Rune:quartz"
+        ],
+        "treasure": "{given}’s cup",
+        "item": "{given}’s Cup",
+        "look": "A small {metal} cup, worn thin on one side of the rim. “{house}” is scratched underneath, and round it a mark for every morning of a year.",
+        "past": "{given} {house} fenced the well so that nobody could drink before the sun was up. Every morning {given} drank first, alone, and waited to see what would happen.",
+        "rumour": "“They say {given} fenced the well of {town} to sell the water.”",
+        "find": {
+          "ask": "Hold out your hands",
+          "say": "Cold water runs into them from a dry branch, and then something heavier. It is a cup, hung up there so long that the bark had closed round it."
+        },
+        "quiet": "The oak stands still. It is as dry as everything else.",
+        "answered": "The oak has given up what it had. A blackbird is making a great noise about the morning.",
+        "foundNews": "A cup with a year of mornings scratched on it came out of an old oak.",
+        "family": {
+          "hint": "“{given}’s people left {town} when the jokes about the fence got old. One of them is a {trade} in {home}. {heir}, I think.”",
+          "stranger": "{heir} holds out a flask before you can speak. “Nothing to pay. I know what they say about us.”",
+          "told": [
+            {
+              "ask": "Hum the lullaby",
+              "say": "{heir} hums the next line without meaning to, and stops. “I had that every night when I was small. I thought we’d made it up.”"
+            },
+            {
+              "ask": "Ask about the fence",
+              "say": "“High as your chest, with a lock on the gate. For the money, they’ll tell you.” {heir} shrugs. “We never had any. I used to wonder where it went.”"
+            },
+            {
+              "ask": "Ask what became of {given}",
+              "say": "“Lived to be old, and never once finished a meal. Not after that first year.” {heir} looks into the flask. “Nobody could say why.”"
+            }
+          ],
+          "wait": "“That’s enough about my relations for one day.”",
+          "unsure": "“Why would you lock a well,” says {heir}, “and then sit up beside it all night?”",
+          "show": {
+            "ask": "Hand over the cup",
+            "say": "{heir} runs a thumb along the marks. It takes a long time. “One for every morning,” they say. “{given} was drinking it first. In case.”"
+          },
+          "give": {
+            "ask": "Give back the cup",
+            "note": "It leaves your hands for good.",
+            "say": "“I’m going to hang it on that fence,” says {heir}. “On the outside.”"
+          },
+          "keep": {
+            "ask": "Keep the cup",
+            "note": "They will not ask twice.",
+            "say": "{heir} gives you a long look, and then the flask as well. “You’d better have this too. You must be thirstier than you look.”"
+          },
+          "leaving": "“I’m not taking much,” says {heir}. “It’s a cup. It goes in a pocket.”",
+          "kept": "“Nothing to pay,” says {heir}, and does not hold out the flask.",
+          "home": "“They’ve taken the gate off the fence.” {heir} is laughing. “So now the goats get in. Have a drink. It’s free. It always was.”",
+          "gaveNews": "{heir} hung {given}’s cup by the well of {town}, and the gate has come off the fence.",
+          "keptNews": "Somebody has the cup that {given} drank from before anyone else in {town}, and means to keep it."
+        },
+        "opens": 4,
+        "shuts": 7,
+        "years": 45,
+        "rare": false,
+        "tolls": false
+      },
+      {
+        "kind": "road",
+        "title": "As Far as {town}",
+        "verse": [
+          "“How far now, {given}?” “Just over the hill.”",
+          "“You said that on Monday.” “I’m saying it still.”",
+          "“Do you know where we’re going?” “I know it by heart.”",
+          "“Then why do we finish each night at the start?”"
+        ],
+        "end": [
+          "Stand in the middle when daylight is low,",
+          "And see which way everyone wanted to go."
+        ],
+        "at": {
+          "landmark": "FlowerMeadow",
+          "verse": [
+            "We came to a meadow in flower to the knee,",
+            "And {given} said, “Here, or as near as can be.”"
+          ],
+          "place": "A wide meadow in bloom.",
+          "wonder": "At dusk the flowers lie down in a line, as if under many feet.",
+          "wake": "There is no wind, and the flowers are lying down, one after another, as if a great many people were walking past you. They all stop at the same place.",
+          "sign": "Wait here",
+          "prop": "Wildflowers",
+          "count": 40,
+          "south": 0
+        },
+        "glow": "#ffb27a",
+        "pieces": [
+          "Haft:ash",
+          "Rune:quartz"
+        ],
+        "treasure": "{given}’s staff",
+        "item": "{given}’s Staff",
+        "look": "A walking staff, worn smooth where a hand would hold it. A map is rolled inside the hollow end. It is blank, but for one corner, where somebody has written “{house}”, and then “Sorry”.",
+        "past": "{given} {house} had never seen the country before, and led all those families through it for a month by sounding certain.",
+        "rumour": "“They say {given} read the whole way to {town} off the stars.”",
+        "find": {
+          "ask": "Feel among the stems",
+          "say": "A staff is standing upright in the flowers, as if somebody had only let go of it for a moment."
+        },
+        "quiet": "Only flowers, and a bee going home late.",
+        "answered": "The flowers stand up straight. Everybody has arrived.",
+        "foundNews": "A staff was found in a meadow, standing where a great many people had stopped.",
+        "family": {
+          "hint": "“{given}’s family? There’s one in {home}, a {trade}. {heir}. If they’re not at home, they’re looking for it.”",
+          "stranger": "“Are you lost?” asks {heir}, hopefully.",
+          "told": [
+            {
+              "ask": "Sing the first line",
+              "say": "“Just over the hill,” says {heir} at once, and goes red. “They sang it at me every time I was late. I was late a good deal.”"
+            },
+            {
+              "ask": "Ask why they left {town}",
+              "say": "“{given} brought all of them there by the stars. I got lost taking bread to my aunt.” {heir} sighs. “It’s a lot to live up to.”"
+            },
+            {
+              "ask": "Ask about the stars",
+              "say": "“I’ve looked and looked at them. They’re very pretty. I can’t read a word.”"
+            }
+          ],
+          "wait": "“Come back tomorrow. I’ll be here. I try not to go far.”",
+          "unsure": "“If you ever find that meadow,” says {heir}, “I wish you’d tell me how you did it.”",
+          "show": {
+            "ask": "Unroll the map",
+            "say": "{heir} turns it over, and over again. “There’s nothing on it.” Then they find the corner, and sit down in the road, and laugh until they have to wipe their eyes."
+          },
+          "give": {
+            "ask": "Give back the staff",
+            "note": "It leaves your hands for good.",
+            "say": "“All of them,” says {heir}. “I’m going to walk back and tell their grandchildren, every one. Which way is it?”"
+          },
+          "keep": {
+            "ask": "Keep the staff",
+            "note": "They will not ask twice.",
+            "say": "“No, you have it. You look as if you know where you’re going.” {heir} has stopped laughing. “Only don’t tell them about the map. They’re so proud of the stars.”"
+          },
+          "leaving": "“Left at the gate,” says {heir}. “Or was it right? No, don’t tell me.”",
+          "kept": "“Are you lost?” asks {heir}. It does not sound hopeful any more.",
+          "home": "“It took me nine days. It ought to take two.” {heir} is beaming. “They’ve hung the map up where everyone can see the corner.”",
+          "gaveNews": "{heir} came home to {town}, by way of everywhere else, with {given}’s blank map.",
+          "keptNews": "Somebody found the staff that led the way to {town}, and walked off with it."
+        },
+        "opens": 18,
+        "shuts": 21,
+        "years": 26,
+        "rare": false,
+        "tolls": false
+      },
+      {
+        "kind": "watch",
+        "title": "Who’s on the Wall?",
+        "verse": [
+          "Who’s on the wall tonight? “Not I,” says the cook.",
+          "“Not I,” says the captain, “I’m writing the book.”",
+          "“Not I,” says the piper, “I’m piping for beer.”",
+          "Then who’s got the lamp? For there’s nobody here!"
+        ],
+        "end": [
+          "So fill up your cup when the night’s coming on,",
+          "And drink to the lamp, for it still hasn’t gone."
+        ],
+        "at": {
+          "landmark": "RuinedTower",
+          "verse": [
+            "There’s a tower up yonder with sky for a lid.",
+            "Now nobody goes there, and nobody did."
+          ],
+          "place": "Four broken walls round a yard, open to the south.",
+          "wonder": "After dark a lamp burns in the empty yard.",
+          "wake": "A lamp is burning in the middle of the yard. It is full of oil, and somebody has only just trimmed the wick.",
+          "sign": "Go up to the light",
+          "prop": "Pillar",
+          "count": 4,
+          "south": 0
+        },
+        "glow": "#ffae4a",
+        "pieces": [
+          "Grip:oak",
+          "Vessel:{metal}",
+          "Lens:quartz"
+        ],
+        "treasure": "The last lamp of the watch",
+        "item": "Lamp of {town}",
+        "look": "A watchman’s lamp of {metal}, bright where a hand goes. Inside the lid, very small and neat: “All quiet. {house}.” It is written again and again, until there is no more lid.",
+        "past": "The watch of {town} went down to the tavern one winter and did not come back up. {given} {house} kept the lamp alone for thirty years, and never told them, so as not to spoil their evening.",
+        "rumour": "“They say {given} was the first to leave the wall, and opened the first tavern in {town}.”",
+        "find": {
+          "ask": "Take up the lamp",
+          "say": "The flame leans toward the road, as if it were looking for somebody. Then it goes out."
+        },
+        "quiet": "The yard is dark.",
+        "answered": "The yard is dark. There is a light on the wall of {town} tonight, if you could see so far.",
+        "foundNews": "The lamp in the old tower has been found, still full of oil.",
+        "family": {
+          "hint": "“Don’t sing that one in {home}. There’s a {trade} there called {heir}, and {given} was family. No sense of humour at all.”",
+          "stranger": "“If you’ve come to buy me a drink, don’t,” says {heir}.",
+          "told": [
+            {
+              "ask": "Ask who had the lamp",
+              "say": "“Not us, according to that song. The whole room sings it, every feast day, and then they all turn round and look at you.”"
+            },
+            {
+              "ask": "Ask about {given}",
+              "say": "“Out every night until morning. Came home smelling of lamp oil.” {heir} snorts. “We were told that was what drink smelled like.”"
+            },
+            {
+              "ask": "Ask why they left {town}",
+              "say": "“I got tired of being the end of a joke.”"
+            }
+          ],
+          "wait": "“I’ve work to do. So had {given}, or so we were always told.”",
+          "unsure": "“Lamp oil,” says {heir}, to nobody. “It does, though. It smells of lamp oil.”",
+          "show": {
+            "ask": "Open the lid of the lamp",
+            "say": "{heir} reads one line, and the next, and the next. “All quiet,” they say at last. “Thirty years. And it was, wasn’t it?”"
+          },
+          "give": {
+            "ask": "Give back the lamp",
+            "note": "It leaves your hands for good.",
+            "say": "“Somebody ought to be up there.” {heir} is already doing up their coat. “I’ll want oil.”"
+          },
+          "keep": {
+            "ask": "Keep the lamp",
+            "note": "They will not ask twice.",
+            "say": "“Then keep it lit,” says {heir}. “That’s all it’s for.”"
+          },
+          "leaving": "“Oil, bread, a blanket,” says {heir}. “What else does a person need on a wall?”",
+          "kept": "“Is it lit?” asks {heir}, and looks away before you can answer.",
+          "home": "“All quiet,” says {heir}, and grins. “The captain came up last night with two cups. Nobody sang.”",
+          "gaveNews": "There is a lamp on the wall of {town} again, and {heir} is behind it.",
+          "keptNews": "Somebody put out the last watch lamp of {town}, and took it away."
+        },
+        "opens": 21,
+        "shuts": 5,
+        "years": 45,
+        "rare": false,
+        "tolls": false
+      },
+      {
+        "kind": "stones",
+        "title": "Whose Were the Stones?",
+        "verse": [
+          "{given} had none, and so {given} took ten.",
+          "Something came counting, and counted again.",
+          "{given} took twenty and built up a wall.",
+          "Something came counting, and said nothing at all."
+        ],
+        "end": [
+          "Go there by night, if you owe it, and stay,",
+          "And count it back down till it lets you away."
+        ],
+        "at": {
+          "landmark": "DeadGrove",
+          "verse": [
+            "Where dead trees stand round one stone that was left,",
+            "The ground keeps a tally of every theft."
+          ],
+          "place": "A ring of dead trees round one grey stone.",
+          "wonder": "After dark somebody counts under their breath beside whoever stands there.",
+          "wake": "Somebody beside you is counting under their breath. The numbers go down, not up. Seven. Six. Five.",
+          "sign": "Listen",
+          "prop": "StandingStone",
+          "count": 1,
+          "south": 1
+        },
+        "glow": "#a9c7a0",
+        "pieces": [
+          "Blade:{metal}",
+          "Blade:{metal}",
+          "Grip:ash",
+          "Grip:ash"
+        ],
+        "treasure": "{given}’s chisels",
+        "item": "{given}’s Chisels",
+        "look": "Two mason’s chisels of {metal}, rolled in a strip of lead. Stamped along the lead: “For the stones. Paid in full. {house}.”",
+        "past": "{given} {house} came back to the old wall every spring with something for the stones, until there was nothing owing. The chisels were the last of it, so that {given} could never cut another.",
+        "rumour": "“They say nobody ever paid for the stones of {town}, and that something still comes to count them.”",
+        "find": {
+          "ask": "Count the last of it aloud",
+          "say": "“One,” you say, and nobody says anything after it. At the foot of the stone the earth has sunk, and something is lying there."
+        },
+        "quiet": "Nobody is counting.",
+        "answered": "Nobody is counting. It is only a stone, and some trees.",
+        "foundNews": "Whatever used to count among the dead trees has stopped.",
+        "family": {
+          "hint": "“One of {given}’s lives in {home}, a {trade}. {heir}. Go in daylight, and say how many of you there are before you go up to them.”",
+          "stranger": "{heir} counts you under their breath. “One. Good. What is it?”",
+          "told": [
+            {
+              "ask": "Say the first line of the song",
+              "say": "“Don’t. Not the counting one.” {heir} looks behind you. “We were never let sing that.”"
+            },
+            {
+              "ask": "Ask who does the counting",
+              "say": "“It wants its stones back. For each one it doesn’t get, it takes one of us. Every child in our house is told so.” {heir} swallows. “I had two brothers.”"
+            },
+            {
+              "ask": "Ask what became of them",
+              "say": "“A fever, and a horse. I know. I know what they were.” They are quiet for a while. “I still count the doors at night.”"
+            }
+          ],
+          "wait": "“No more. I’ll be awake all night as it is.”",
+          "unsure": "“You could ask it how many are left,” says {heir}. “If you go. I won’t.”",
+          "show": {
+            "ask": "Read out what is on the lead",
+            "say": "{heir} makes you read it again. “In full,” they say. “It doesn’t want us.” Then, very quietly: “It was a fever and a horse.”"
+          },
+          "give": {
+            "ask": "Give back the chisels",
+            "note": "It leaves your hands for good.",
+            "say": "{heir} holds the lead flat against their chest with both hands. “I’m going to nail this to the first wall I come to in {town}.”"
+          },
+          "keep": {
+            "ask": "Keep the chisels",
+            "note": "Nobody in {town} will hear of it.",
+            "say": "“Take them. But leave me the lead.” It is already inside their shirt. “I’ll not go back with only half of it. They’d say I made it up.”"
+          },
+          "leaving": "“I counted the doors last night,” says {heir}. “Then I stopped.”",
+          "kept": "“I sleep now,” says {heir}. “I’d have liked them to know why, over there.”",
+          "home": "“They stop and read it on the way to market.” {heir} looks almost shy. “Somebody has asked me to build them a house.”",
+          "gaveNews": "The stones of {town} were paid for long ago. {heir} has nailed the proof to a wall.",
+          "keptNews": "Somebody took the last thing that paid for the stones of {town}, and told nobody there."
+        },
+        "opens": 21,
+        "shuts": 5,
+        "years": 30,
+        "rare": false,
+        "tolls": false
+      },
+      {
+        "kind": "stayed",
+        "title": "When the Carts Had Gone",
+        "verse": [
+          "The carts went away with the leaves coming down.",
+          "{given} sat still, and there wasn’t a town.",
+          "“I said I’d be here, so it’s here I shall be,”",
+          "And the lake froze as hard as the road used to be."
+        ],
+        "end": [
+          "Stand on the south shore, just before day,",
+          "And {given} will ask if you’re coming to stay."
+        ],
+        "at": {
+          "landmark": "IslandLake",
+          "verse": [
+            "There’s a lake with an island, as round as a cup,",
+            "And no one to see it when morning comes up."
+          ],
+          "place": "A round lake with an island in the middle.",
+          "wonder": "Before sunrise somebody speaks to whoever stands on the south shore.",
+          "wake": "You can smell bread, and a fire, and wet wool drying. There is no house here. A voice beside you says, “You took your time.”",
+          "sign": "Listen",
+          "prop": "Reeds",
+          "count": 3,
+          "south": 8
+        },
+        "glow": "#ffd0d8",
+        "pieces": [
+          "Ring:{metal}",
+          "Wire:{metal}"
+        ],
+        "treasure": "{given}’s ring",
+        "item": "{given}’s Ring",
+        "look": "A plain {metal} ring, on a cord long enough to go round a neck. Inside it: “Spring. {house}.”",
+        "past": "{given} {house} had promised to wait until spring for somebody who went ahead with the carts. Nobody came. By then nine families had seen one chimney smoking, and stopped.",
+        "rumour": "“They say {given} was too stubborn to get on the cart, and that’s all {town} is. Somebody being stubborn.”",
+        "find": {
+          "ask": "Say that you are sorry",
+          "say": "“Well, you’re here now,” says the voice, and the smell of bread goes slowly out of the air. The water has left something small at your feet."
+        },
+        "quiet": "Cold water, and nobody.",
+        "answered": "Nobody asks. It is only a lake, with the sun coming up behind it.",
+        "foundNews": "A ring came ashore at a lake with an island in it.",
+        "family": {
+          "hint": "“There’s still one of {given}’s about. {heir}, a {trade} in {home}. You won’t have to look far. They never do go anywhere.”",
+          "stranger": "{heir} steps aside, as if there were somebody with you. “Sorry,” they say. “Habit.”",
+          "told": [
+            {
+              "ask": "Say the line about the carts",
+              "say": "“Stubborn as {given}, they’d say, when I was small.” {heir} smiles. “I was proud of it, until somebody told me it wasn’t praise.”"
+            },
+            {
+              "ask": "Ask who {given} was waiting for",
+              "say": "“Waiting? No. {given} liked the place.” But {heir} has stopped smiling."
+            },
+            {
+              "ask": "Ask about {given}’s house",
+              "say": "“There was always one cup too many on the table. {given} married, and was happy, I think. And nobody was to touch that cup.”"
+            }
+          ],
+          "wait": "“Come by tomorrow. I’ll be here. We always are.”",
+          "unsure": "“One cup too many,” says {heir}. “I do it too. I never asked who it was for.”",
+          "show": {
+            "ask": "Put the ring in their hand",
+            "say": "{heir} tries it on three fingers, and it is too big for all of them. “Spring,” they read. “Which one?”"
+          },
+          "give": {
+            "ask": "Give back the ring",
+            "note": "It leaves your hands for good.",
+            "say": "“I’ll put it by the cup,” says {heir}. “Then whoever it was can stop looking.”"
+          },
+          "keep": {
+            "ask": "Keep the ring",
+            "note": "They will not ask twice.",
+            "say": "“It wasn’t meant for me either.” {heir} closes your fingers over it. “I’ll go on laying the cup, then.”"
+          },
+          "leaving": "“I’ve one thing to carry,” says {heir}, “and it weighs nothing.”",
+          "kept": "{heir} steps aside for somebody who is not there, and says good day to you both.",
+          "home": "“I washed up this morning,” says {heir}. “One cup. Only the one. It felt rude.”",
+          "gaveNews": "{heir} has taken {given}’s ring home to {town}, and lays the table for one fewer.",
+          "keptNews": "Somebody is wearing the ring that {given} waited with, and it was not meant for them."
+        },
+        "opens": 4,
+        "shuts": 7,
+        "years": 30,
+        "rare": false,
+        "tolls": false
+      }
+    ],
+    "ways": [
+      {
+        "towards": "North",
+        "verse": [
+          "Go from this town with noon at your back,",
+          "Where your own long shadow lies on the track."
+        ]
+      },
+      {
+        "towards": "North-east",
+        "verse": [
+          "Go where the sun in midsummer wakes,",
+          "By the longest road that the daylight takes."
+        ]
+      },
+      {
+        "towards": "East",
+        "verse": [
+          "Go from this town toward break of day,",
+          "With the sun to meet you along the way."
+        ]
+      },
+      {
+        "towards": "South-east",
+        "verse": [
+          "Go where the sun in midwinter wakes,",
+          "By the shortest road that the daylight takes."
+        ]
+      },
+      {
+        "towards": "South",
+        "verse": [
+          "Go from this town with noon in your eyes,",
+          "And leave your shadow behind where it lies."
+        ]
+      },
+      {
+        "towards": "South-west",
+        "verse": [
+          "Go where the sun in midwinter dies,",
+          "When the day is short and the wild goose flies."
+        ]
+      },
+      {
+        "towards": "West",
+        "verse": [
+          "Go from this town where the day goes down,",
+          "And do not look back at the lights of the town."
+        ]
+      },
+      {
+        "towards": "North-west",
+        "verse": [
+          "Go where the sun in midsummer dies,",
+          "When the evening is long and the swallow flies."
+        ]
+      }
+    ],
+    "passed": [
+      {
+        "landmark": "IslandLake",
+        "verse": [
+          "Pass by the lake with an island alone,",
+          "Where never a boat nor an oar is known."
+        ]
+      },
+      {
+        "landmark": "Gorge",
+        "verse": [
+          "Pass by the cleft where the road is a bridge,",
+          "And the water runs under from ridge to ridge."
+        ]
+      },
+      {
+        "landmark": "RuinedTower",
+        "verse": [
+          "Pass by the tower with nobody in,",
+          "Where the wind goes out and the wind comes in."
+        ]
+      },
+      {
+        "landmark": "FlowerMeadow",
+        "verse": [
+          "Pass through the field where the flowers run wild,",
+          "As deep as the knees of a walking child."
+        ]
+      },
+      {
+        "landmark": "GreatOak",
+        "verse": [
+          "Pass by the oak that is older than kings,",
+          "Where one tree stands and a whole wood sings."
+        ]
+      },
+      {
+        "landmark": "Orchard",
+        "verse": [
+          "Pass by the orchard, row upon row,",
+          "With a hedge to keep it from wind and snow."
+        ]
+      },
+      {
+        "landmark": "DeadGrove",
+        "verse": [
+          "Pass by the trees that will never turn green,",
+          "With one grey stone standing up between."
+        ]
+      }
+    ],
+    "trades": [
+      "carter",
+      "weaver",
+      "ferryman",
+      "baker",
+      "roofer",
+      "midwife",
+      "shepherd",
+      "cooper"
+    ],
+    "singer": "Somebody by the fire puts down their cup and sings. The talk dies away."
+  },
+  "companies": {
+    "towns": [{"hub":"town","fewest":8,"most":12},{"hub":"atlas.town","fewest":12,"most":16}],
+    "forms": ["The {0} Company","{0} Band","The {0} Fellowship","The {0} Lot"],
+    "words": ["Grey Lantern","Thornwick","Ashen Oar","Hollow Bell","Red Ferry","Iron Heron","Saltmarsh","Kestrel","Long Barrow","Quiet Blade","Weir","Copper Stag","Last Candle","Wet Boot","Black Kettle","Rookery","Seventh Mile","Tin Crown","Low Door","Burnt Bridge","Winter Goose","Open Hand","Crooked Gate","Three Coats","Blue Thistle","Milestone"],
+    "origins": [
+      {"id":"ashes","needs":"razed","told":"There was a town called {from}. We’re what’s left of it that can hold a sword.","names":["The Last of {from}","The {from} Lanterns","The Remaining"],"leans":["+courage","-openness"],"wants":["home","orphans","beast"]},
+      {"id":"harvest","needs":"razed","told":"We were out getting the hay in when {from} burned. That’s the whole story. We were out getting the hay in.","names":["The Haymakers","The {from} Reapers","The Late Field"],"leans":["-aggression","+nerves"],"wants":["garden","bell","home"]},
+      {"id":"guard","needs":"fallen","told":"We guarded the walls of {from}. Then there was no {from}. Nobody ever told us to stand down.","names":["The Old Watch","The {from} Watch","The Unrelieved"],"leans":["+courage","-nerves"],"wants":["captain","beacon","sword"]},
+      {"id":"heirs","needs":"fallen","told":"Half of us were somebody in {from}. The other half cooked for them. You can’t tell which any more, and don’t ask.","names":["The Lost Silver","The Kitchen Court","The {from} Table"],"leans":["+openness"],"wants":["pardon","song","sword"]},
+      {"id":"ditch","needs":"war","told":"{from} and {foe} are still at it. We left on the same night, from both sides, and met in the ditch in the middle.","names":["The Ditch Company","Both Banners","The Middle Ground"],"leans":["-aggression","+openness"],"wants":["pardon","orphans","map"]},
+      {"id":"unpaid","needs":"war","told":"We fought for {from} against {foe}. The pay stopped a good while before the war did.","names":["The Unpaid","The Empty Purse","The {from} Blades"],"leans":["+aggression"],"wants":["debt","champion","captain"]},
+      {"id":"treaty","needs":"pact","told":"{from} and {foe} made friends on paper, and sent us out together to prove it. It took, as it happens.","names":["The Treaty Band","The Good Example","Two Flags"],"leans":["+openness","-nerves"],"wants":["ferry","champion","song"]},
+      {"id":"pilgrims","needs":"faith","told":"We were pilgrims of {from}. We stopped here for one night because of the rain.","names":["The Rained-On","The Slow Pilgrims","One Night Only"],"leans":["-aggression","+openness"],"wants":["song","garden","beacon"]},
+      {"id":"doubters","needs":"faith","told":"{from} asked us to leave. We’d asked one question too many. We still think it was a good question.","names":["The Good Question","The Doubters","The Back Pew"],"leans":["+courage","-openness"],"wants":["pardon","map","bell"]},
+      {"id":"nearest","needs":"breach","told":"Something opened in the ground near {from}, and we were nearest. It’s been like that ever since.","names":["The Nearest","The {from} Shovels","The Closed Door"],"leans":["+courage","+nerves"],"wants":["beast","bell","beacon"]},
+      {"id":"wagons","needs":"abroad","told":"We came from {from} with three wagons to sell cloth. The wagons are gone. We found we liked the road better than the cloth.","names":["The Three Wagons","The {from} Road","The Cloth Merchants"],"leans":["+openness"],"wants":["ferry","map","debt"]},
+      {"id":"magistrate","needs":"abroad","told":"There’s a magistrate in {from} who would like a word with us. We like it here.","names":["The Long Way Round","No Fixed Address","The Early Start"],"leans":["+nerves","+aggression"],"wants":["pardon","debt","champion"]},
+      {"id":"levy","needs":"free","told":"{from} answers to nobody, so nobody pays its guards. We send money home. Don’t tell them how we get it.","names":["The {from} Levy","The Home Money","The Spare Watch"],"leans":["-openness","+courage"],"wants":["home","debt","orphans"]},
+      {"id":"street","needs":"","told":"Five doors on one street, and not one mother who approves.","names":["The Same Street","The Doorstep","The Mothers’ Despair"],"leans":["+openness","+courage"],"wants":["champion","ferry","captain"]},
+      {"id":"funeral","needs":"","told":"We met at a funeral. Each of us thought the others were family. Nobody was. So we stayed for the food.","names":["The Mourners","Nobody’s Family","The Funeral Party"],"leans":["-openness"],"wants":["orphans","song","captain"]},
+      {"id":"entry","needs":"","told":"We all failed the guild’s entry test on the same morning. The second time we sat it together.","names":["The Second Try","The Resits","The Barely Passed"],"leans":["+nerves","-aggression"],"wants":["champion","map","sword"]},
+      {"id":"table","needs":"","told":"There was a storm, one free table, and none of us would give it up. That was the longest night I’ve ever enjoyed.","names":["The Corner Table","The Storm Table","The Last Bench"],"leans":["+openness","-nerves"],"wants":["song","garden","ferry"]},
+      {"id":"well","needs":"","told":"A child went down a well. We were the ones who climbed in after. The child’s fine. The child is taller than me now.","names":["The Well Company","The Long Rope","The Wet Rope"],"leans":["+courage","-aggression"],"wants":["orphans","garden","beacon"]}
+    ]
+  },
+  "peoples": {
+    "powers": [
+      {"id": "body", "name": "the trained body", "kits": ["ironmarch", "hallowmere", "thornwold"], "holders": ["earned", "shared", "born", "taken"], "prices": ["years", "blood", "sleep", "kin", "toil", "care"], "bias": [6, 1, 3, 2, 3, 2, 0, 10, 1, 3], "rule": 4, "colour": "#A8322A", "loves": ["fighting", "company"]},
+      {"id": "machine", "name": "the engine", "kits": ["emberlane", "saltreach", "ironmarch"], "holders": ["bought", "earned", "shared"], "prices": ["sleep", "debt", "blood", "freedom", "toil", "care"], "bias": [2, 5, 3, 1, 2, 11, 1, 2, 5, 1], "rule": 3, "colour": "#C98A2E", "loves": ["making", "learning"]},
+      {"id": "spell", "name": "the spoken spell", "kits": ["vael", "hallowmere", "emberlane"], "holders": ["chosen", "earned", "born"], "prices": ["memory", "sleep", "years", "silence", "care"], "bias": [1, 2, 3, 3, 3, 2, 11, 1, 6, 3], "rule": 5, "colour": "#7A4FB0", "loves": ["learning", "quiet"]},
+      {"id": "god", "name": "a living god", "kits": ["hallowmere", "vael", "ironmarch", "saltreach"], "holders": ["chosen", "shared", "born"], "prices": ["silence", "freedom", "kin", "blood", "care"], "bias": [3, 1, 7, 2, 4, 1, 3, 2, 3, 9], "rule": 2, "colour": "#E0B84A", "loves": ["prayer", "company"]},
+      {"id": "dead", "name": "the dead", "kits": ["hallowmere", "thornwold", "ironmarch", "vael"], "holders": ["born", "shared", "chosen"], "prices": ["memory", "silence", "kin", "sleep", "care"], "bias": [1, 1, 5, 5, 5, 1, 4, 1, 8, 6], "rule": 1, "colour": "#5C6B73", "loves": ["quiet", "prayer"]},
+      {"id": "sea", "name": "the sea", "kits": ["saltreach", "thornwold"], "holders": ["shared", "earned", "chosen"], "prices": ["kin", "memory", "debt", "years", "toil", "care"], "bias": [3, 9, 1, 1, 5, 3, 2, 2, 4, 3], "rule": 1, "colour": "#2F6F9F", "loves": ["wandering", "drink"]},
+      {"id": "beast", "name": "the beasts", "kits": ["thornwold", "ironmarch", "vael"], "holders": ["chosen", "earned", "shared"], "prices": ["blood", "freedom", "silence", "sleep", "toil", "care"], "bias": [4, 1, 1, 8, 4, 1, 2, 6, 2, 5], "rule": 4, "colour": "#8A5A2B", "loves": ["beasts", "wandering"]},
+      {"id": "oath", "name": "the kept oath", "kits": ["ironmarch", "hallowmere", "saltreach", "emberlane"], "holders": ["shared", "earned", "born"], "prices": ["freedom", "blood", "debt", "kin", "toil", "care"], "bias": [4, 3, 11, 2, 2, 1, 1, 5, 3, 3], "rule": 1, "colour": "#2E4F8A", "loves": ["company", "ruling"]},
+      {"id": "coin", "name": "coin and credit", "kits": ["saltreach", "emberlane", "vael"], "holders": ["bought", "taken", "shared"], "prices": ["debt", "kin", "freedom", "sleep", "toil"], "bias": [2, 13, 4, 1, 4, 4, 1, 1, 4, 1], "rule": 3, "colour": "#2F8A5B", "loves": ["trading", "drink"]},
+      {"id": "line", "name": "the bloodline", "kits": ["ironmarch", "hallowmere", "thornwold", "vael"], "holders": ["born", "taken", "chosen"], "prices": ["kin", "blood", "freedom", "years", "care"], "bias": [8, 2, 6, 4, 4, 1, 2, 4, 3, 1], "rule": 0, "colour": "#8E1F4B", "loves": ["ruling", "fighting"]},
+      {"id": "star", "name": "the stars", "kits": ["vael", "saltreach", "hallowmere"], "holders": ["chosen", "earned", "bought"], "prices": ["sleep", "years", "memory", "silence", "toil"], "bias": [1, 3, 2, 3, 4, 2, 7, 1, 10, 2], "rule": 5, "colour": "#5B7FC7", "loves": ["learning", "quiet"]},
+      {"id": "stone", "name": "the deep stone", "kits": ["emberlane", "ironmarch", "hallowmere"], "holders": ["earned", "shared", "born"], "prices": ["years", "silence", "debt", "blood", "toil"], "bias": [2, 3, 3, 5, 1, 10, 2, 2, 2, 5], "rule": 3, "colour": "#7C7F86", "loves": ["making", "quiet"]},
+      {"id": "root", "name": "what grows", "kits": ["thornwold", "hallowmere"], "holders": ["shared", "chosen", "born"], "prices": ["blood", "years", "kin", "memory", "toil", "care"], "bias": [1, 2, 2, 7, 8, 2, 3, 1, 3, 6], "rule": 1, "colour": "#4F7A3A", "loves": ["growing", "beasts"]}
+    ],
+    "holders": [
+      {"id": "born", "name": "those born to it", "rules": [0, 1], "bias": [1, 0, 2, 0, 0, 0, 0, 0, 0, 0], "office": "the eldest of a great house"},
+      {"id": "earned", "name": "those who earn it", "rules": [1, 4, 5], "bias": [0, 0, 0, 0, 0, 1, 0, 2, 0, 0], "office": "a master with forty years behind them"},
+      {"id": "chosen", "name": "those it chooses", "rules": [2, 5], "bias": [0, 0, 0, 0, 0, 0, 1, 0, 0, 2], "office": "a seer, however young"},
+      {"id": "bought", "name": "those who can pay", "rules": [3], "bias": [0, 3, 0, 0, 0, 0, 0, 0, 0, 0], "office": "a broker, paid by both sides"},
+      {"id": "shared", "name": "everyone, in small parts", "rules": [1, 3], "bias": [0, 0, 0, 0, 3, 0, 0, 0, 0, 0], "office": "a ring of seven neighbours, changed each month"},
+      {"id": "taken", "name": "whoever takes it", "rules": [4, 0], "bias": [4, 0, 0, 0, 0, 0, 0, 0, 0, 0], "office": "whoever last beat the holder"}
+    ],
+    "prices": [
+      {"id": "years", "name": "years of life", "plain": false, "frowns": ["drink"]},
+      {"id": "memory", "name": "memory", "plain": false, "frowns": ["wandering"]},
+      {"id": "blood", "name": "blood", "plain": false, "frowns": ["quiet"]},
+      {"id": "silence", "name": "the voice", "plain": false, "frowns": ["company"]},
+      {"id": "debt", "name": "lifelong debt", "plain": false, "frowns": ["trading"]},
+      {"id": "kin", "name": "family", "plain": false, "frowns": ["growing"]},
+      {"id": "sleep", "name": "sleep", "plain": false, "frowns": ["drink"]},
+      {"id": "freedom", "name": "freedom", "plain": false, "frowns": ["wandering"]},
+      {"id": "toil", "name": "honest work", "plain": true, "frowns": ["ruling"]},
+      {"id": "care", "name": "looking after one another", "plain": true, "frowns": ["fighting"]}
+    ],
+    "wounds": [
+      {"id": "conquered", "name": "they were conquered", "bias": [0, 0, 1, 0, 0, 0, 0, 2, 0, 0]},
+      {"id": "exiled", "name": "they were driven from home", "bias": [0, 1, 0, 0, 2, 0, 0, 0, 0, 0]},
+      {"id": "plague", "name": "a sickness emptied them", "bias": [0, 0, 0, 0, 0, 0, 0, 0, 0, 3]},
+      {"id": "betrayed", "name": "an ally sold them", "bias": [0, 0, 0, 3, 0, 0, 0, 0, 0, 0]},
+      {"id": "brokengod", "name": "their god died", "bias": [0, 0, 0, 0, 0, 0, 1, 0, 2, 0]},
+      {"id": "lostwar", "name": "they lost a war they began", "bias": [2, 0, 0, 0, 1, 0, 0, 0, 0, 0]},
+      {"id": "windfall", "name": "they grew rich in one summer", "bias": [0, 2, 0, 0, 0, 1, 0, 0, 0, 0]},
+      {"id": "alone", "name": "no one came for two hundred years", "bias": [0, 0, 0, 2, 0, 0, 0, 0, 1, 0]},
+      {"id": "peace", "name": "nothing much, for a long time", "plain": true, "bias": [0, 0, 0, 0, 2, 0, 0, 0, 0, 0]},
+      {"id": "settled", "name": "they came here because they liked it", "plain": true, "bias": [0, 0, 0, 0, 1, 1, 0, 0, 0, 0]}
+    ],
+    "lands": [
+      {"id": "coast", "kit": "saltreach", "walls": ["#D9C9A3", "#E4DCCB"], "roof": "#9D5D46"},
+      {"id": "hills", "kit": "ironmarch", "walls": ["#7A5246", "#6F655C"], "roof": "#3B2B26"},
+      {"id": "ash", "kit": "emberlane", "walls": ["#8C6A4F", "#5E5450"], "roof": "#2E2A28"},
+      {"id": "fen", "kit": "thornwold", "walls": ["#5D6B3F", "#77704F"], "roof": "#3A3326"},
+      {"id": "heights", "kit": "vael", "walls": ["#6B6E8F", "#8F8A9A"], "roof": "#3C3A55"},
+      {"id": "vale", "kit": "hallowmere", "walls": ["#E8E2D0", "#D8CDB0"], "roof": "#6D6A63"}
+    ],
+    "tongues": [
+      {"id": "deep", "onsets": ["Gr", "Br", "D", "Dr", "K", "Kr", "Th", "V", "H", "St"], "vowels": ["a", "o", "u", "i"], "codas": ["n", "rn", "l", "ld", "rk", "g", "m", "nd"], "ends": ["gate", "holt", "mark", "stead", "garth", "dun", "wick", "heim"], "persons": ["a", "un", "gar", "ild", "rik", "ulf", "eda", "in"], "folk": ["er", "ing"]},
+      {"id": "tidal", "onsets": ["S", "M", "L", "P", "K", "T", "N", "Mar", "Sel", "Cal"], "vowels": ["a", "e", "i", "o"], "codas": ["l", "r", "n", "s", "ss", "v"], "ends": ["haven", "ora", "quay", "itte", "mar", "esk", "une", "by"], "persons": ["ia", "ow", "in", "en", "ette", "ane", "ela", "us"], "folk": ["ow", "enn"]},
+      {"id": "glass", "onsets": ["Ae", "Vy", "S", "Il", "Th", "Is", "El", "Ny", "F", "Cae"], "vowels": ["i", "e", "a", "y"], "codas": ["l", "r", "th", "n", "s"], "ends": ["anor", "eth", "iriel", "ova", "indra", "ith", "ael", "une"], "persons": ["is", "ael", "en", "ora", "ise", "iel", "wen", "a"], "folk": ["iel", "aer"]},
+      {"id": "green", "onsets": ["Br", "F", "H", "W", "Th", "Ow", "L", "Mer", "Wil", "R"], "vowels": ["e", "i", "a", "o"], "codas": ["n", "r", "ll", "th", "rn", "sh"], "ends": ["wold", "combe", "ley", "hollow", "mere", "thorpe", "den", "wood"], "persons": ["en", "a", "ow", "ick", "ley", "is", "am", "win"], "folk": ["er", "ish"]},
+      {"id": "kiln", "onsets": ["K", "B", "P", "T", "G", "J", "Z", "D", "Ch", "R"], "vowels": ["a", "e", "o", "u"], "codas": ["zz", "rk", "ll", "t", "b", "x", "m"], "ends": ["works", "ovar", "hearth", "ano", "adi", "stack", "ezi", "forge"], "persons": ["o", "a", "ek", "ita", "ur", "emi", "on", "is"], "folk": ["ine", "ock"]},
+      {"id": "wind", "onsets": ["T", "Ts", "Wh", "Hu", "Y", "N", "B", "Al", "Or", "D"], "vowels": ["a", "u", "e", "o", "i"], "codas": ["r", "n", "l", "m", "sh"], "ends": ["arrow", "ahl", "ehn", "oor", "ast", "uin", "ether", "ow"], "persons": ["ow", "ur", "en", "ahl", "esh", "oa", "is", "ora"], "folk": ["ahn", "oor"]},
+      {"id": "bell", "onsets": ["San", "Ves", "Al", "Ch", "L", "Cl", "B", "P", "Is", "Am"], "vowels": ["e", "a", "o", "i"], "codas": ["l", "r", "n", "c", "m", "st"], "ends": ["bury", "mond", "chapel", "bel", "ance", "dale", "ville", "court"], "persons": ["ine", "ard", "ence", "elle", "ot", "is", "ric", "ane"], "folk": ["ard", "enk"]},
+      {"id": "reed", "onsets": ["Ha", "Mu", "L", "Lo", "N", "W", "Fe", "Du", "Sh", "Bo"], "vowels": ["u", "o", "e", "a"], "codas": ["n", "l", "lm", "th", "w"], "ends": ["mere", "oon", "olse", "ooth", "loe", "ull", "ewe", "oum"], "persons": ["oe", "i", "oon", "el", "uma", "o", "ewe", "ull"], "folk": ["oon", "ull"]},
+      {"id": "hard", "onsets": ["R", "T", "Vr", "Sk", "Kl", "Sv", "J", "O", "Tr", "Bj"], "vowels": ["a", "i", "e", "o"], "codas": ["k", "sk", "n", "rn", "l", "d"], "ends": ["vik", "fell", "borg", "nes", "lund", "foss", "gard", "dal"], "persons": ["a", "ar", "un", "e", "ulf", "ny", "in", "id"], "folk": ["ar", "er"]},
+      {"id": "ledger", "onsets": ["C", "V", "M", "D", "F", "P", "R", "L", "G", "Tr"], "vowels": ["a", "e", "i", "o"], "codas": ["r", "n", "l", "s", "nt", "lt"], "ends": ["ence", "astor", "ova", "atter", "ello", "erra", "aude", "imar"], "persons": ["or", "a", "enna", "in", "ella", "andor", "ic", "une"], "folk": ["ant", "ell"]}
+    ],
+    "realmWords": [{"of": ["Crown", "Throne", "Reign"]}, {"of": ["Moot", "Council", "Commons"]}, {"of": ["See", "Vigil", "Communion"]}, {"of": ["League", "Exchange", "Compact"]}, {"of": ["Hold", "Host", "Banner"]}, {"of": ["Conclave", "Circle", "College"]}],
+    "unsaid": ["fuck", "shit", "cunt", "cum", "fag", "nig", "kkk", "rape", "nazi", "tit", "dick", "cock", "puss", "bitch", "slut", "whore", "kike", "spic", "chink", "gook", "coon", "anus", "penis", "semen", "porn", "jap", "paki", "tard"],
+    "realPeoples": ["angl", "arab", "armen", "assyr", "azer", "basq", "beng", "berb", "boer", "boii", "bosn", "breton", "brit", "burgund", "burm", "cana", "canar", "catal", "celt", "cham", "chile", "chin", "corsi", "croat", "cuban", "czech", "dalit", "danis", "dinka", "dutch", "egyp", "engl", "eston", "ethio", "finn", "flem", "franc", "frank", "fren", "fula", "gael", "gaul", "germ", "greek", "guar", "gypsy", "haiti", "haus", "hindu", "hmong", "hun", "hutu", "iban", "igbo", "inca", "indi", "inuit", "iran", "iraq", "irish", "israel", "ital", "japa", "jew", "jute", "karen", "kazak", "khmer", "korea", "kosov", "kurd", "kyrg", "lao", "lapp", "latin", "latv", "libya", "lith", "lombard", "maas", "magyar", "malay", "manil", "maor", "maya", "medes", "mexi", "moldo", "mong", "moor", "moros", "navaj", "nepal", "norm", "norman", "norse", "norw", "nub", "oman", "oromo", "osset", "pasht", "pers", "peru", "picard", "pole", "polish", "punj", "roma", "russ", "sami", "sard", "saudi", "saxon", "scot", "serb", "shon", "siam", "sicil", "sikh", "sind", "sinhal", "sioux", "slav", "slov", "soma", "sorb", "span", "spani", "sudan", "suevi", "swah", "swed", "swiss", "syri", "taiw", "tajik", "tamil", "tatar", "teuton", "thai", "tibet", "tonga", "tsim", "tsw", "tuar", "turk", "tutsi", "uigh", "ukrai", "urdu", "uzbek", "vandal", "vend", "viet", "welsh", "wend", "xhosa", "yemen", "yid", "yorub", "zulu"],
+    "lines": [
+      {"slot": "creed", "when": "power.body", "text": "A thing you cannot do with your own hands was never yours."},
+      {"slot": "creed", "when": "power.machine", "text": "Anything done twice should be done by an engine the third time."},
+      {"slot": "creed", "when": "power.spell", "text": "The world was talked into being, and it still listens."},
+      {"slot": "creed", "when": "power.god", "text": "He is not far off. He is at home, and he can hear you."},
+      {"slot": "creed", "when": "power.dead", "text": "The living are few. Ask the rest of us."},
+      {"slot": "creed", "when": "power.sea", "text": "The land is only where we wait."},
+      {"slot": "creed", "when": "power.beast", "text": "They were here first, and they remember the terms."},
+      {"slot": "creed", "when": "power.oath", "text": "A promise is the only thing a poor man owns that a king cannot make."},
+      {"slot": "creed", "when": "power.coin", "text": "Everything has a price, and it is rude to pretend otherwise."},
+      {"slot": "creed", "when": "power.line", "text": "You are the last word of a very long sentence."},
+      {"slot": "creed", "when": "power.star", "text": "It is all written up there. We are only slow readers."},
+      {"slot": "creed", "when": "power.stone", "text": "Go down far enough and nobody can lie to you."},
+      {"slot": "creed", "when": "power.root", "text": "What is planted will outlive whoever is shouting."},
+      {"slot": "sight", "when": "power.body", "text": "Children haul stones up the main street before breakfast, and the street cheers the slowest one."},
+      {"slot": "sight", "when": "power.body", "text": "Every house has a worn iron ring beside the door. Visitors are expected to pull it."},
+      {"slot": "sight", "when": "power.machine", "text": "Belts and shafts run from roof to roof, and the whole street ticks."},
+      {"slot": "sight", "when": "power.machine", "text": "A brass walker sweeps the square, and people nod to it as they pass."},
+      {"slot": "sight", "when": "power.spell", "text": "Words hang in the air over the shop doors, and fade a little when nobody reads them."},
+      {"slot": "sight", "when": "power.spell", "text": "Lamps light when they are asked politely, and one on the corner is sulking."},
+      {"slot": "sight", "when": "power.god", "text": "A chair stands empty at the head of the square, and its cushion is still warm."},
+      {"slot": "sight", "when": "power.god", "text": "At noon everyone stops, turns to the hill and waves. Something waves back."},
+      {"slot": "sight", "when": "power.dead", "text": "The street is laid with gravestones, face up, so nobody is forgotten underfoot."},
+      {"slot": "sight", "when": "power.dead", "text": "Every second chair outside the inn is taken by someone's grandmother, in a neat clay jar."},
+      {"slot": "sight", "when": "power.sea", "text": "Houses are hulls turned over, and their keels point to the water."},
+      {"slot": "sight", "when": "power.sea", "text": "The tide comes up the main street twice a day, and the market floats."},
+      {"slot": "sight", "when": "power.beast", "text": "A bear is asleep across the road, and carts go round it."},
+      {"slot": "sight", "when": "power.beast", "text": "There are no fences and no leashes, and the wolves know who bakes on which day."},
+      {"slot": "sight", "when": "power.oath", "text": "Red cords hang from every lintel, one for each promise still open."},
+      {"slot": "sight", "when": "power.oath", "text": "Two strangers shake hands on a corner, and the whole street stops to witness it."},
+      {"slot": "sight", "when": "power.coin", "text": "The price of bread is chalked on a wall and changed while you watch."},
+      {"slot": "sight", "when": "power.coin", "text": "A small bell rings whenever anyone in the street makes a profit."},
+      {"slot": "sight", "when": "power.line", "text": "Painted faces look down from every gable, and the living faces below match them."},
+      {"slot": "sight", "when": "power.line", "text": "People step aside for a child of four, who does not find it strange."},
+      {"slot": "sight", "when": "power.star", "text": "The roofs are flat and crowded with brass tubes, and the streets are lit in dim blue."},
+      {"slot": "sight", "when": "power.star", "text": "The paving shows the summer sky, and nobody treads on the red star."},
+      {"slot": "sight", "when": "power.stone", "text": "Most of the town is stairs, and most of the stairs go down."},
+      {"slot": "sight", "when": "power.stone", "text": "Doors are cut into the cliff, and warm air breathes out of them."},
+      {"slot": "sight", "when": "power.root", "text": "The bridge is alive, and somebody is watering it."},
+      {"slot": "sight", "when": "power.root", "text": "Houses are grown and not built, and the newest still has leaves."},
+      {"slot": "sight", "when": "power.dead holder.shared", "text": "Clay jars of ancestors ride on belts, and people argue with them in the queue."},
+      {"slot": "sight", "when": "power.sea price.memory", "text": "Singers stand on the harbour wall and sing sailors their own names as they land."},
+      {"slot": "sight", "when": "power.machine price.blood", "text": "Half the street has brass fingers, and wears them polished."},
+      {"slot": "sight", "when": "power.beast price.silence", "text": "The street makes no sound but paws. People and wolves talk with their hands and ears."},
+      {"slot": "sight", "when": "power.oath price.freedom", "text": "A smith works in the open with a fine silver chain at the ankle, and the longest chains get the deepest bows."},
+      {"slot": "sight", "when": "power.god price.silence", "text": "A choir stands on the steps with open mouths and no sound, and the windows shake."},
+      {"slot": "sight", "when": "power.coin price.kin", "text": "Portraits of children hang in the bank's window, with dates beneath them."},
+      {"slot": "sight", "when": "power.star price.sleep", "text": "It is past midnight and every shop is open. The town goes quiet at dawn."},
+      {"slot": "sight", "when": "power.root price.years", "text": "Old men of thirty tend an orchard that fruits in the snow."},
+      {"slot": "sight", "when": "power.spell price.memory", "text": "A woman reads her own diary on her doorstep each morning, to find out who she is."},
+      {"slot": "sight", "when": "power.stone price.silence", "text": "Miners come up in a line without a word, and tap the news on the rail."},
+      {"slot": "sight", "when": "power.line price.kin", "text": "A woman in fine clothes walks past her brother and does not look. He bows."},
+      {"slot": "sight", "when": "power.body price.sleep", "text": "Lamps burn in the training yard at four in the morning, and it is full."},
+      {"slot": "mark", "when": "price.years", "text": "Hands are older than faces here. A girl of twenty threads a needle with a grandmother's fingers."},
+      {"slot": "mark", "when": "price.years", "text": "Birthdays are counted backwards, on knots in a cord, and people wear the cord."},
+      {"slot": "mark", "when": "price.memory", "text": "People carry small books on a string and check them before they greet anyone."},
+      {"slot": "mark", "when": "price.memory", "text": "Names are stitched inside collars, for the days they are needed."},
+      {"slot": "mark", "when": "price.blood", "text": "Everyone wears a strip of white linen at the wrist, and it is seldom quite white."},
+      {"slot": "mark", "when": "price.blood", "text": "Scars are inlaid with thin gold wire, and shown at the door like papers."},
+      {"slot": "mark", "when": "price.silence", "text": "A dyed thumb means its owner has given up their voice. There are many dyed thumbs."},
+      {"slot": "mark", "when": "price.silence", "text": "Slates hang from belts, and an argument sounds like rain on a roof."},
+      {"slot": "mark", "when": "price.debt", "text": "Collars are stitched with small knots, one for every ten years still owed."},
+      {"slot": "mark", "when": "price.debt", "text": "People are introduced by who they owe, never by who they are."},
+      {"slot": "mark", "when": "price.kin", "text": "There are more empty cradles in the windows than children in the street."},
+      {"slot": "mark", "when": "price.kin", "text": "Grown people wear a grey thread on the left hand for a brother or sister they may not name."},
+      {"slot": "mark", "when": "price.sleep", "text": "Eyes are ringed with blue paint, so that nobody can tell who is tired."},
+      {"slot": "mark", "when": "price.sleep", "text": "Benches stand every few steps, and nobody is ever seen lying on one."},
+      {"slot": "mark", "when": "price.freedom", "text": "A silver ring closes round one ankle, and there is no lock on it."},
+      {"slot": "mark", "when": "price.freedom", "text": "Everyone knows to the hour when they are next allowed to leave town."},
+      {"slot": "food", "when": "land.coast", "text": "smoked eel on black bread, with a pickle that makes your eyes water"},
+      {"slot": "food", "when": "land.coast", "text": "mussels steamed in seaweed, eaten standing with a shell for a spoon"},
+      {"slot": "food", "when": "land.coast", "text": "salt cod beaten soft and fried in goose fat"},
+      {"slot": "food", "when": "land.hills", "text": "mutton and barley cooked all day in its own skin"},
+      {"slot": "food", "when": "land.hills", "text": "hard goat's cheese, toasted on the point of a knife"},
+      {"slot": "food", "when": "land.hills", "text": "oatcakes with bitter heather honey"},
+      {"slot": "food", "when": "land.ash", "text": "eggs baked in hot ash, black outside and gold inside"},
+      {"slot": "food", "when": "land.ash", "text": "flat bread slapped on the side of a kiln, with red pepper oil"},
+      {"slot": "food", "when": "land.ash", "text": "lentils so hot that strangers are given milk first"},
+      {"slot": "food", "when": "land.fen", "text": "duck stewed with sour berries and bog mint"},
+      {"slot": "food", "when": "land.fen", "text": "frogs' legs in green sauce, which you will be told is chicken"},
+      {"slot": "food", "when": "land.fen", "text": "cakes of reed flour wrapped in dock leaves"},
+      {"slot": "food", "when": "land.heights", "text": "dumplings of dried yak and onion, floating in butter tea"},
+      {"slot": "food", "when": "land.heights", "text": "thin noodles pulled by hand, in a broth older than the cook"},
+      {"slot": "food", "when": "land.heights", "text": "curds dried on the roof until they click"},
+      {"slot": "food", "when": "land.vale", "text": "pears and white cheese in a crust as big as a cartwheel"},
+      {"slot": "food", "when": "land.vale", "text": "roast goose with a spoon of plum jam"},
+      {"slot": "food", "when": "land.vale", "text": "new bread, torn and never cut, with salted butter"},
+      {"slot": "table", "when": "wound.conquered", "text": "The last piece is left on the plate, for the lord who once took it."},
+      {"slot": "table", "when": "wound.exiled", "text": "A place is laid facing the door, for whoever is still on the road."},
+      {"slot": "table", "when": "wound.plague", "text": "Everyone brings their own cup, and nobody drinks from yours."},
+      {"slot": "table", "when": "wound.betrayed", "text": "The host eats first from every dish, and lets you see it."},
+      {"slot": "table", "when": "wound.brokengod", "text": "A portion is burned before the meal, and nobody can tell you who it is for."},
+      {"slot": "table", "when": "wound.lostwar", "text": "Nobody pours for himself. The last man who did it poured for a general."},
+      {"slot": "table", "when": "wound.windfall", "text": "The dish is served on silver, and there is not enough of it."},
+      {"slot": "table", "when": "wound.alone", "text": "They watch you eat, and somebody writes it down."},
+      {"slot": "greeting", "when": "holder.born", "text": "They ask whose child you are, and wait for the answer."},
+      {"slot": "greeting", "when": "holder.born", "text": "They look for your mother in your face before they speak."},
+      {"slot": "greeting", "when": "holder.earned", "text": "\"What did you finish today?\" is how they say good morning."},
+      {"slot": "greeting", "when": "holder.earned", "text": "They show you their palms, and look at yours."},
+      {"slot": "greeting", "when": "holder.chosen", "text": "They touch your forehead with two fingers and wait to see if anything happens."},
+      {"slot": "greeting", "when": "holder.chosen", "text": "\"Not yet?\" they ask kindly. The answer is \"Not yet.\""},
+      {"slot": "greeting", "when": "holder.bought", "text": "They name a small sum, and you name a smaller one. Then you are friends."},
+      {"slot": "greeting", "when": "holder.bought", "text": "They press a worn coin into your hand, and you must give it back on leaving."},
+      {"slot": "greeting", "when": "holder.shared", "text": "They hand you half of whatever they are holding."},
+      {"slot": "greeting", "when": "holder.shared", "text": "A stranger puts a tool in your hand and makes room beside them."},
+      {"slot": "greeting", "when": "holder.taken", "text": "They stand a little too close, and smile when you do not step back."},
+      {"slot": "greeting", "when": "holder.taken", "text": "They compliment one thing you own, and watch how you hold it."},
+      {"slot": "rude", "when": "price.years", "text": "Asking anyone's age. It is asking what they spent it on.",
+       "slip": "How old are you, {N}?", "stung": "{N} looks at both hands, front and back. “Older than I should be,” {N} says, and turns the palms down.",
+       "seen": "A peddler asks a woman how old she is. Everybody at the stall finds something else to look at.",
+       "right": "Ask what they are proud of", "warmed": "{N} did not expect that one. It takes a while to answer, and the answer is long."},
+      {"slot": "rude", "when": "price.years", "text": "Saying \"take your time.\" They have heard it from people who took it.",
+       "slip": "Take your time.", "stung": "{N} stops moving. “Somebody did,” says {N}, and finishes the job quickly and badly.",
+       "seen": "A guest tells the boy with the plates to take his time. The boy puts the plates down and goes outside.",
+       "right": "Say you can come back later", "warmed": "“Come tomorrow,” says {N}, and seems pleased that you think there will be one."},
+      {"slot": "rude", "when": "price.memory", "text": "Asking \"do you remember me?\" Say your name first, every time.",
+       "slip": "Do you remember me?", "stung": "{N} searches your face for much too long. “I am so sorry,” says {N}, and will not look at you after that.",
+       "seen": "Two old friends meet. Each says a name first, their own, and only then do they embrace.",
+       "right": "Say your name again before anything else", "warmed": "{N} breathes out. “Yes,” says {N}. “Yes, that was it. Come in.”"},
+      {"slot": "rude", "when": "price.memory", "text": "Correcting a story. Some of them have only one left.",
+       "slip": "I don't think it happened like that.", "stung": "{N} stops in the middle of a word. The rest of the story does not come, that day or any other.",
+       "seen": "An old man tells a story with the wrong ending. His whole family nods along, and one of them wipes her eyes.",
+       "right": "Ask to hear it once more", "warmed": "{N} tells it again. It is a little different, and you do not mention it."},
+      {"slot": "rude", "when": "price.blood", "text": "Refusing the cut on the palm at a handshake, or making a fuss of it.",
+       "slip": "No thank you, I'd rather not bleed.", "stung": "{N} folds the small knife away. “Then we have only met,” says {N}.",
+       "seen": "A trader holds out her palm for the knife and goes on talking about onions.",
+       "right": "Hold out your palm", "warmed": "It stings less than you thought. {N} presses the two hands together and is already talking of something else."},
+      {"slot": "rude", "when": "price.blood", "text": "Wiping up someone else's blood without asking whose it was.",
+       "slip": "Wipe the blood off the table", "stung": "{N} catches your wrist. “Whose was it?” You do not know. “Then you should have asked.”",
+       "seen": "A cup of water is spilled on a red stain. The whole room stands up until a name is said.",
+       "right": "Ask whose it was", "warmed": "{N} tells you a name, and what was promised over that table. You leave the stain where it is."},
+      {"slot": "rude", "when": "price.silence", "text": "Finishing somebody's sentence while they write it.",
+       "slip": "Finish the word they are writing", "stung": "{N} rubs the whole line off the slate with a sleeve, and does not start again.",
+       "seen": "A clerk writes slowly. A queue of people waits, and not one of them guesses out loud.",
+       "right": "Wait for the last letter", "warmed": "{N} underlines the end of it, to thank you."},
+      {"slot": "rude", "when": "price.silence", "text": "Whistling. It is what you do in front of someone who no longer can.",
+       "slip": "Whistle while you wait", "stung": "A shutter closes across the street, then another. {N} touches a finger to the throat, and shakes a head at you.",
+       "seen": "A boy with a cart whistles two notes. A woman takes him by the ear, not unkindly, and points at a house.",
+       "right": "Tap the tune on the rail instead", "warmed": "{N} listens with one hand on the wood, and taps the next line back."},
+      {"slot": "rude", "when": "price.debt", "text": "Giving a gift. They will have to carry it.",
+       "slip": "I brought you something. Keep it.", "stung": "{N} holds it away from the body, like something hot. “And what do I owe you?” There is no good answer.",
+       "seen": "A man leaves a basket at a door and runs. The woman inside runs after him with the basket.",
+       "right": "Ask for something of theirs in return", "warmed": "{N} brightens at once. You come away with a spoon, and nobody owes anybody."},
+      {"slot": "rude", "when": "price.debt", "text": "Saying \"it was nothing.\" Tell them exactly what it was.",
+       "slip": "It was nothing.", "stung": "“Nothing,” {N} says slowly. “I have been carrying nothing, then. For days.”",
+       "seen": "Someone is thanked for a mended wheel. He says how long it took, and what it cost his back, and they shake on it.",
+       "right": "Tell them exactly what it was", "warmed": "{N} counts it off with you, nods at the end, and looks lighter."},
+      {"slot": "rude", "when": "price.kin", "text": "Asking after someone's family.",
+       "slip": "And how is your family?", "stung": "{N} puts down whatever there was to put down. “You are not from here,” says {N}, and that is the end of the talk.",
+       "seen": "A carter asks a woman about her brothers. She picks up her basket and walks away, and the carter goes red.",
+       "right": "Ask how they are, and only them", "warmed": "“Well,” says {N}, and then, more quietly, “thank you for stopping there.”"},
+      {"slot": "rude", "when": "price.kin", "text": "Remarking that two people look alike. They know.",
+       "slip": "You two could be family.", "stung": "Neither of them laughs. {N} says, “We could have been,” and they go off by different streets.",
+       "seen": "Two people with the same nose pass each other. Both of them look at the ground.",
+       "right": "Say nothing about the likeness", "warmed": "{N} saw you notice, and saw you leave it alone. You are given the better chair."},
+      {"slot": "rude", "when": "price.sleep", "text": "Yawning. It is begging.",
+       "slip": "Yawn", "stung": "The talk stops. {N} looks at you with such hunger that you close your mouth halfway through.",
+       "seen": "A guest yawns at the inn. Three people ask him, all at once, what he wants for it.",
+       "right": "Hide it behind your sleeve", "warmed": "{N} pretends not to have seen, which here is a great kindness."},
+      {"slot": "rude", "when": "price.sleep", "text": "Waking anyone, for anything, including fire.",
+       "slip": "Shake the sleeper by the door", "stung": "{N} is on you before you have touched the shoulder. “What that cost him,” {N} whispers. “You have no idea what that cost him.”",
+       "seen": "Smoke comes from a kitchen. They carry the sleeper out into the road, bed and all, on their toes.",
+       "right": "Step around the sleeper", "warmed": "{N} steps the same way behind you, and lets go of a held breath."},
+      {"slot": "rude", "when": "price.freedom", "text": "Asking someone to come for a walk past the last house.",
+       "slip": "Walk with me to the end of the road?", "stung": "{N} looks at the last house, and then at you, as if you had asked for a tooth.",
+       "seen": "A child runs after a ball, past the last house. The whole street screams.",
+       "right": "Walk as far as the last house", "warmed": "At the last house {N} stops, touches the wall, and turns back with you. “That was a good long way,” says {N}."},
+      {"slot": "rude", "when": "price.freedom", "text": "Boasting of where you have travelled.",
+       "slip": "I've come a long way, you know.", "stung": "“Yes,” says {N}. “You people do.” Nobody asks you where from.",
+       "seen": "A sailor starts a tale about far islands. The bench empties around him, one by one.",
+       "right": "Ask what they like best about this street", "warmed": "{N} takes you to see it. It is a drainpipe. When it rains it sings."},
+      {"slot": "rude", "when": "wound.conquered", "text": "Sitting before you are told to. Only governors did that.",
+       "slip": "Sit down", "stung": "{N} stays standing, and so does everybody else, until you notice.",
+       "seen": "Three neighbours stand round a table saying “after you” until the soup is cold.",
+       "right": "Wait to be offered the chair", "warmed": "“Sit, sit,” says {N}, delighted, and does not sit until you have."},
+      {"slot": "rude", "when": "wound.exiled", "text": "Saying \"home\" and meaning somewhere you can go back to.",
+       "slip": "I'll be glad to get back home.", "stung": "“That must be nice,” says {N}. It is said without any malice, which makes it worse.",
+       "seen": "A traveller says he is going home. Somebody asks, very politely, whether it is still there.",
+       "right": "Say where you will sleep tonight", "warmed": "“That is the right way to put it,” says {N}, and tells you which wall is warmest."},
+      {"slot": "rude", "when": "wound.betrayed", "text": "Offering help before anyone has asked for it.",
+       "slip": "Here, let me help you with that.", "stung": "{N} moves the load to the other side, away from you. “And what would you want for it, later?”",
+       "seen": "A sack splits in the street. Everybody stops, and stands with their hands in plain sight, until they are asked.",
+       "right": "Stand near, with your hands empty", "warmed": "After a while {N} says, “Well, take the other end, then.” It sounds like something {N} does not say often."},
+      {"slot": "rude", "when": "wound.windfall", "text": "Haggling. It suggests that one of you is poor.",
+       "slip": "Would you take a little less?", "stung": "{N} looks quickly round the room. “Are you in trouble?” {N} whispers. “Or do you think I am?”",
+       "seen": "A man asks for a better price. The shopkeeper gives him the goods for nothing and asks him not to come back.",
+       "right": "Pay what is asked", "warmed": "{N} adds one more to the bag without a word, so that neither of you need speak of money."},
+      {"slot": "rude", "when": "power.dead", "text": "Stepping over a grave without telling it your business.",
+       "slip": "Step across", "stung": "{N} waits. The path waits. “They heard you go over,” says {N}. “They like to know where.”",
+       "seen": "A girl late for lessons stops at each stone. “Bread. School. Late,” she tells them, and runs on.",
+       "right": "Tell the stone where you are going", "warmed": "{N} nods at the stone, and then at you, as if introductions had been made."},
+      {"slot": "rude", "when": "power.beast", "text": "Meeting an animal's eye and looking away first.",
+       "slip": "Glance at the dog, and away", "stung": "The dog lies down on your foot and stays there. “You belong to her now,” says {N}, and does not seem to be joking.",
+       "seen": "A man and a goose stare at each other in the lane. A cart waits behind them, and nobody complains.",
+       "right": "Hold the dog's eye until it looks away", "warmed": "It takes a long time. “Good,” says {N}. “Now she knows you, and so do I.”"},
+      {"slot": "rude", "when": "power.machine", "text": "Doing by hand what an engine was built for, while its maker watches.",
+       "slip": "I'll just carry it up myself.", "stung": "The hoist is already turning. {N} watches you climb the stairs with the sack, and slowly switches it off.",
+       "seen": "A woman walks past a door that opens by itself. She goes back, and lets it open for her.",
+       "right": "Ask to see the hoist work", "warmed": "{N} runs it four times, twice with nothing on it."},
+      {"slot": "rude", "when": "power.star", "text": "Pointing at the sky.",
+       "slip": "Look, up there!", "stung": "{N} pulls your arm down with both hands. “It can see you as well,” says {N}.",
+       "seen": "A child points up. Her father folds the finger away gently, and points at the well, where the sky is too.",
+       "right": "Point at the reflection in the well", "warmed": "{N} leans over beside you. You both look up by looking down."},
+      {"slot": "crime", "when": "price.years", "text": "A thief gives his victim a year of work, and the year is taken from his cord."},
+      {"slot": "crime", "when": "price.memory", "text": "The worst are made to forget their crime, and everyone else is made to remember it."},
+      {"slot": "crime", "when": "price.blood", "text": "The guilty bleed into the river at the spot where they did it, and then it is over."},
+      {"slot": "crime", "when": "price.silence", "text": "A liar loses the right to speak for a year, and nobody may answer his slate."},
+      {"slot": "crime", "when": "price.debt", "text": "Nobody is jailed. The debt is sold, and you may meet its new owner."},
+      {"slot": "crime", "when": "price.kin", "text": "The family is struck from the record along with the thief, so families are strict."},
+      {"slot": "crime", "when": "price.sleep", "text": "The guilty stand the night watch, every night, until somebody takes pity."},
+      {"slot": "crime", "when": "price.freedom", "text": "A chain is added at the ankle. It weighs nothing, and it is never taken off."},
+      {"slot": "court", "when": "power.body", "text": "Couples wrestle in the square, and the crowd knows at once if one of them is being kind."},
+      {"slot": "court", "when": "power.machine", "text": "You mend something of theirs without being asked, and leave a part of your own inside it."},
+      {"slot": "court", "when": "power.spell", "text": "You give them the word that opens your door. They must never use it first."},
+      {"slot": "court", "when": "power.god", "text": "You bring them before the empty chair, and all three of you sit in silence."},
+      {"slot": "court", "when": "power.dead", "text": "You are introduced to their dead, one by one, and the dead vote."},
+      {"slot": "court", "when": "power.sea", "text": "You row out together past the last light and take out the oars."},
+      {"slot": "court", "when": "power.beast", "text": "You sit in their yard until one of their animals lies down on your feet."},
+      {"slot": "court", "when": "power.oath", "text": "You make them a small promise and keep it for a year. Then you make a larger one."},
+      {"slot": "court", "when": "power.coin", "text": "You open your account books to each other. Weddings have been called off over a footnote."},
+      {"slot": "court", "when": "power.line", "text": "You eat with both families for a month, and never once alone."},
+      {"slot": "court", "when": "power.star", "text": "You each draw the same night sky from memory, and compare what the other left out."},
+      {"slot": "court", "when": "power.stone", "text": "You go down together without a lamp, and come up by the sound of each other."},
+      {"slot": "court", "when": "power.root", "text": "You plant a tree between your doors. If both of you water it, it will show."},
+      {"slot": "court", "when": "power.sea price.memory", "text": "You tell them something you have never told anyone, and then you pay to forget you said it. Now only they know."},
+      {"slot": "court", "when": "power.oath price.freedom", "text": "You give them the other end of your chain, and they put it straight back in your hand."},
+      {"slot": "court", "when": "power.dead price.kin", "text": "You ask to be buried beside them. It is the only proposal they accept."},
+      {"slot": "court", "when": "power.spell price.memory", "text": "You write down the day you met, and give away the only copy."},
+      {"slot": "court", "when": "power.coin price.debt", "text": "You buy up each other's debts, quietly, over years."},
+      {"slot": "skill", "when": "power.body", "text": "The Standing Hour: hold your ground under a blow that should have moved you."},
+      {"slot": "skill", "when": "power.body", "text": "Empty Hands: fight on as well unarmed as you did with the weapon you dropped."},
+      {"slot": "skill", "when": "power.machine", "text": "Clockwork Second: leave a small engine on the field that strikes a moment after you do."},
+      {"slot": "skill", "when": "power.machine", "text": "Field Repair: mend a broken weapon or shield in the middle of a fight."},
+      {"slot": "skill", "when": "power.spell", "text": "True Address: call a foe by its proper name, and it must turn to you."},
+      {"slot": "skill", "when": "power.spell", "text": "Unsaying: take back the last thing a foe did, once."},
+      {"slot": "skill", "when": "power.god", "text": "Borrowed Hand: ask, and one blow lands with someone else's strength."},
+      {"slot": "skill", "when": "power.god", "text": "Sanctuary: draw a line that nobody may cross in anger while you keep still."},
+      {"slot": "skill", "when": "power.dead", "text": "Good Advice: an old soldier whispers where the next blow will fall."},
+      {"slot": "skill", "when": "power.dead", "text": "Second Rank: the fallen stand up behind you for a single charge."},
+      {"slot": "skill", "when": "power.sea", "text": "Undertow: give way before a rush, and drag it past you onto your friends' blades."},
+      {"slot": "skill", "when": "power.sea", "text": "Weather Eye: know what the sky will do before it does it, and fight accordingly."},
+      {"slot": "skill", "when": "power.beast", "text": "Common Scent: animals of the open country let you pass, and some come along."},
+      {"slot": "skill", "when": "power.beast", "text": "Pack Sense: when a friend strikes, you strike the same throat."},
+      {"slot": "skill", "when": "power.oath", "text": "Sworn Guard: name one companion. What is meant for them comes to you, and hurts less."},
+      {"slot": "skill", "when": "power.oath", "text": "Last Word: say what you will do next, aloud. If you do it, it cannot be stopped."},
+      {"slot": "skill", "when": "power.coin", "text": "Fair Exchange: take a wound to give one, always at a profit."},
+      {"slot": "skill", "when": "power.coin", "text": "Everyone's Price: see at a glance what would make a foe walk away."},
+      {"slot": "skill", "when": "power.line", "text": "Old Face: put on a forebear for a moment, and fight as they did."},
+      {"slot": "skill", "when": "power.line", "text": "Blood Call: your kin and sworn followers feel where you are, and come."},
+      {"slot": "skill", "when": "power.star", "text": "Read Ahead: see your next three choices, and trade one away."},
+      {"slot": "skill", "when": "power.star", "text": "Falling Hour: choose the moment now, and the sky keeps the appointment."},
+      {"slot": "skill", "when": "power.stone", "text": "Bedrock: stand on bare rock and nothing can throw you."},
+      {"slot": "skill", "when": "power.stone", "text": "Fault Line: find the one place where armour, wall or jaw will crack."},
+      {"slot": "skill", "when": "power.root", "text": "Slow Thorn: a cut that does nothing today and everything tomorrow."},
+      {"slot": "skill", "when": "power.root", "text": "Take Root: stop moving, and the ground begins to mend you."},
+      {"slot": "skill", "when": "power.sea price.memory", "text": "Drowned Chart: find your way back to any place you have given up remembering."},
+      {"slot": "skill", "when": "power.dead price.silence", "text": "Dead Quiet: move among the dead and the sleeping, and neither will stir."},
+      {"slot": "skill", "when": "power.machine price.sleep", "text": "Night Shift: keep fighting at full strength when you should have dropped."},
+      {"slot": "way", "when": "holder.born", "text": "Nobody may teach it to an outsider, so a family must first take you as their own."},
+      {"slot": "way", "when": "holder.born", "text": "An old woman without heirs would have to call you her grandchild, in front of everyone."},
+      {"slot": "way", "when": "holder.earned", "text": "You start by sweeping the floor, and nobody tells you when you may stop."},
+      {"slot": "way", "when": "holder.earned", "text": "You must beat a student, then lose well to a master."},
+      {"slot": "way", "when": "holder.chosen", "text": "You live there and wait for it to notice you. Some wait forty years. You could help it along."},
+      {"slot": "way", "when": "holder.chosen", "text": "You spend a night alone where it happens, and in the morning they look at you and know."},
+      {"slot": "way", "when": "holder.bought", "text": "It is for sale to anyone. The price is asked in public and never written down."},
+      {"slot": "way", "when": "holder.bought", "text": "You buy a share in a teacher, and the other owners must agree."},
+      {"slot": "way", "when": "holder.shared", "text": "Everyone knows a small piece, so you must be welcome in seven different kitchens."},
+      {"slot": "way", "when": "holder.shared", "text": "You teach them something of yours first, and they decide whether it was worth it."},
+      {"slot": "way", "when": "holder.taken", "text": "You challenge the one who has it. If you win, it is yours and so are their enemies."},
+      {"slot": "way", "when": "holder.taken", "text": "They keep it in a locked room, and think less of anyone who asks for the key."},
+      {"slot": "cost", "when": "price.years", "text": "A streak of white in your hair, and one less rest in you each day for a season."},
+      {"slot": "cost", "when": "price.memory", "text": "One friend from your first days. They will know you, and you will not know them."},
+      {"slot": "cost", "when": "price.blood", "text": "A wound that will not close until the season turns."},
+      {"slot": "cost", "when": "price.silence", "text": "Your voice, for a season. You will settle nothing with words until it comes back."},
+      {"slot": "cost", "when": "price.debt", "text": "A favour, unnamed. Somebody will come and ask for it at the worst moment."},
+      {"slot": "cost", "when": "price.kin", "text": "One companion must go home without you, and never be asked back."},
+      {"slot": "cost", "when": "price.sleep", "text": "A season without a full night's rest, wherever you lie down."},
+      {"slot": "cost", "when": "price.freedom", "text": "You must come back every year on the same day, or lose it."},
+      {"slot": "feast", "when": "wound.conquered", "text": "The Governor's Dinner: they lay a fine table for the conqueror, wait an hour, and eat it all themselves."},
+      {"slot": "feast", "when": "wound.conquered", "text": "Night of Wrong Directions: for one evening nobody tells a stranger the truth about any road."},
+      {"slot": "feast", "when": "wound.exiled", "text": "The Packing: every house carries its goods to the gate, sits on them till dusk, and goes home again."},
+      {"slot": "feast", "when": "wound.exiled", "text": "Lantern Road: lamps are set along the way they came, one mile further each year."},
+      {"slot": "feast", "when": "wound.plague", "text": "The Open Windows: every sealed room in town is aired, and people dance in the streets a careful arm apart."},
+      {"slot": "feast", "when": "wound.plague", "text": "Counting Day: they stand in line and call out numbers, and cheer when it is more than last year."},
+      {"slot": "feast", "when": "wound.betrayed", "text": "The Empty Chair: a feast for the friend who sold them, with the chair nailed to the floor."},
+      {"slot": "feast", "when": "wound.betrayed", "text": "Truth Night: until dawn anyone may ask one question, and it must be answered."},
+      {"slot": "feast", "when": "wound.brokengod", "text": "The Long Quiet: they pray as before for one night, and listen in case."},
+      {"slot": "feast", "when": "wound.brokengod", "text": "The Mending: everyone brings a broken thing and repairs another person's."},
+      {"slot": "feast", "when": "wound.lostwar", "text": "The Apology: they send a cart of gifts to the old enemy. Some years it is sent back."},
+      {"slot": "feast", "when": "wound.lostwar", "text": "Burning of the Maps: old campaign charts are lit at dusk, and children draw new ones with no borders."},
+      {"slot": "feast", "when": "wound.windfall", "text": "The Pouring: a barrel of the best is tipped into the gutter, and those who remember being poor stay indoors."},
+      {"slot": "feast", "when": "wound.windfall", "text": "Old Clothes Day: they dress as their grandparents did, and find it less funny each year."},
+      {"slot": "feast", "when": "wound.alone", "text": "Visitors' Day: they have practised for two hundred years. If you come on that day, you will not be allowed to leave early."},
+      {"slot": "feast", "when": "wound.alone", "text": "The Answering: they shout into the valley and wait. One year something other than an echo came back."},
+      {"slot": "fear", "when": "wound.conquered", "text": "Drums, from any direction."},
+      {"slot": "fear", "when": "wound.exiled", "text": "A bill of sale for their own street."},
+      {"slot": "fear", "when": "wound.plague", "text": "A cough in the next room."},
+      {"slot": "fear", "when": "wound.betrayed", "text": "A treaty with good terms."},
+      {"slot": "fear", "when": "wound.brokengod", "text": "Hearing him answer."},
+      {"slot": "fear", "when": "wound.lostwar", "text": "Their own songs, sung by the young."},
+      {"slot": "fear", "when": "wound.windfall", "text": "A good harvest somewhere else."},
+      {"slot": "fear", "when": "wound.alone", "text": "That you are the last of the others, and are too polite to say so."},
+      {"slot": "fight", "when": "power.body", "text": "They fight close, breathe together, and wear you down."},
+      {"slot": "fight", "when": "power.machine", "text": "They let you come, over ground they have already wired."},
+      {"slot": "fight", "when": "power.spell", "text": "One of them talks and the rest keep you from interrupting."},
+      {"slot": "fight", "when": "power.god", "text": "They do not guard themselves, and they are often right not to."},
+      {"slot": "fight", "when": "power.dead", "text": "They hold the line with fewer men than you counted, and then you count again."},
+      {"slot": "fight", "when": "power.sea", "text": "They hit, give way, and hit again somewhere wet."},
+      {"slot": "fight", "when": "power.beast", "text": "You will see the men. It is the grass you should watch."},
+      {"slot": "fight", "when": "power.oath", "text": "None of them will leave before the others, so you must beat them all."},
+      {"slot": "fight", "when": "power.coin", "text": "They have hired your scouts already."},
+      {"slot": "fight", "when": "power.line", "text": "One champion walks out alone, wearing a face from the gable."},
+      {"slot": "fight", "when": "power.star", "text": "They wait two days for an hour that suits them, and then it is over quickly."},
+      {"slot": "fight", "when": "power.stone", "text": "They take away the ground."},
+      {"slot": "fight", "when": "power.root", "text": "They let the season do it."},
+      {"slot": "dissent", "when": "power.body", "text": "The Soft Hand, who say strength was only ever an excuse, and hide the weak from the yard."},
+      {"slot": "dissent", "when": "power.machine", "text": "The Unwound, who break one engine a year and leave flowers on it."},
+      {"slot": "dissent", "when": "power.spell", "text": "The Plainspoken, who have sworn never to say anything that is not simply true."},
+      {"slot": "dissent", "when": "power.god", "text": "The Grown Children, who believe he is real and think it is time he was left alone."},
+      {"slot": "dissent", "when": "power.dead", "text": "The Unlistening, who burn their dead at night so that they may finally rest."},
+      {"slot": "dissent", "when": "power.sea", "text": "The Dry Feet, who are building a wall and will not say how high."},
+      {"slot": "dissent", "when": "power.beast", "text": "The Fence Builders, who lost a child and stopped pretending it was an honour."},
+      {"slot": "dissent", "when": "power.oath", "text": "The Crossed Fingers, who hold that a promise made in fear was never made."},
+      {"slot": "dissent", "when": "power.coin", "text": "The Even Hands, who give things away in the dark and are hunted for it."},
+      {"slot": "dissent", "when": "power.line", "text": "The Foundlings, who swap babies between houses and tell nobody."},
+      {"slot": "dissent", "when": "power.star", "text": "The Blinkers, who put out lamps, foul lenses and live as if tomorrow were not settled."},
+      {"slot": "dissent", "when": "power.stone", "text": "The Sky Party, who say something down there has begun to answer."},
+      {"slot": "dissent", "when": "power.root", "text": "The Clean Axe, who whisper that the oldest tree is not a tree."},
+      {"slot": "dissent", "when": "holder.born", "text": "The Unsigned, who teach servants' children what only heirs may know."},
+      {"slot": "dissent", "when": "holder.earned", "text": "The Tired, who ask what becomes of those who never pass."},
+      {"slot": "dissent", "when": "holder.chosen", "text": "The Overlooked, who were never chosen and have found another way in."},
+      {"slot": "dissent", "when": "holder.bought", "text": "The Copyists, who sell for a penny what the great houses sell for a farm."},
+      {"slot": "dissent", "when": "holder.shared", "text": "The Whole Loaf, who think the pieces belong together, in one pair of hands."},
+      {"slot": "dissent", "when": "holder.taken", "text": "The Returners, who steal power only to give it back to whoever lost it."},
+      {"slot": "dissent", "when": "price.memory", "text": "The Archivists, who secretly write down what others have paid to forget."},
+      {"slot": "dissent", "when": "price.years", "text": "The Lenders, who take their years from other people."},
+      {"slot": "dissent", "when": "price.kin", "text": "The Reunited, who meet in cellars once a year and call each other sister."},
+      {"slot": "dissent", "when": "price.freedom", "text": "The Far Walkers, who cut off the ring and are spoken of as dead."},
+      {"slot": "dissent", "when": "price.silence", "text": "The Loud House, where people who gave up their voices are learning to sing."},
+      {"slot": "prize", "when": "land.coast", "text": "black pearl, which goes dull near a lie"},
+      {"slot": "prize", "when": "land.coast", "text": "drowned amber, warm on the side that faces home"},
+      {"slot": "prize", "when": "land.hills", "text": "cold iron, which will not take a rune and will not break one"},
+      {"slot": "prize", "when": "land.hills", "text": "thunder garnet, which hums before a storm"},
+      {"slot": "prize", "when": "land.ash", "text": "ember glass, still hot after a hundred years"},
+      {"slot": "prize", "when": "land.ash", "text": "red brass, which never forgets a shape"},
+      {"slot": "prize", "when": "land.fen", "text": "bog silver, which tarnishes when it is stolen"},
+      {"slot": "prize", "when": "land.fen", "text": "wight jade, cool enough to keep milk"},
+      {"slot": "prize", "when": "land.heights", "text": "sky opal, cloudy when it will rain"},
+      {"slot": "prize", "when": "land.heights", "text": "blue salt, worth more than gold a mile below"},
+      {"slot": "prize", "when": "land.vale", "text": "bell gold, which rings true for a mile"},
+      {"slot": "prize", "when": "land.vale", "text": "milk quartz, laid in cradles for good dreams"},
+      {"slot": "dress", "when": "land.coast", "text": "Oiled wool, bare feet and a knife on a cord"},
+      {"slot": "dress", "when": "land.hills", "text": "Heavy plaid and a fur collar, worn in all weathers"},
+      {"slot": "dress", "when": "land.ash", "text": "Leather aprons over bright silk, singed at the hem"},
+      {"slot": "dress", "when": "land.fen", "text": "Tall waxed boots and a hood woven from rushes"},
+      {"slot": "dress", "when": "land.heights", "text": "Quilted coats to the ankle, with felt masks against the wind"},
+      {"slot": "dress", "when": "land.vale", "text": "Pressed linen with a sash that takes an hour to tie"},
+      {"slot": "sight", "when": "power.body price.toil", "text": "Two neighbours are putting up a third neighbour's barn, and it has become a race."},
+      {"slot": "sight", "when": "power.body price.care", "text": "A big man walks slowly down the street, because a small child is holding one of his fingers."},
+      {"slot": "sight", "when": "power.machine price.toil", "text": "A mill thumps away by the bridge, and the miller waves flour at you."},
+      {"slot": "sight", "when": "power.machine price.care", "text": "Every pump in the street has a low handle as well, for the children."},
+      {"slot": "sight", "when": "power.spell price.care", "text": "A girl is teaching the street lamps a new song, and they have nearly got it."},
+      {"slot": "sight", "when": "power.god price.care", "text": "The temple door is propped open with a bucket, and it smells of soup."},
+      {"slot": "sight", "when": "power.dead price.care", "text": "An old man is sweeping his wife's grave and telling her about the neighbours."},
+      {"slot": "sight", "when": "power.sea price.toil", "text": "Nets dry on every fence, and three generations are arguing about one knot."},
+      {"slot": "sight", "when": "power.sea price.care", "text": "A lamp burns in every window that faces the harbour, until the last boat is in."},
+      {"slot": "sight", "when": "power.beast price.toil", "text": "Sheepdogs run the market gate, and are paid in cheese rinds."},
+      {"slot": "sight", "when": "power.beast price.care", "text": "A horse has been let into somebody's kitchen, because it is raining."},
+      {"slot": "sight", "when": "power.oath price.toil", "text": "A half-built house stands with its owner's thanks chalked on the beam, and six people working."},
+      {"slot": "sight", "when": "power.oath price.care", "text": "A notice on the well says who is ill this week and what they like to eat."},
+      {"slot": "sight", "when": "power.coin price.toil", "text": "Stalls run the length of the street, and everybody is shouting about plums."},
+      {"slot": "sight", "when": "power.line price.care", "text": "Four generations are eating at one table in the road, and carts go round them."},
+      {"slot": "sight", "when": "power.star price.toil", "text": "A sailor and a farmer lean on a wall, disagreeing about tomorrow's weather."},
+      {"slot": "sight", "when": "power.stone price.toil", "text": "Masons sit along a wall with their boots off, sharing one loaf."},
+      {"slot": "sight", "when": "power.root price.toil", "text": "Beans climb every wall, and somebody hands you a basket as you pass."},
+      {"slot": "sight", "when": "power.root price.care", "text": "There is a fruit tree at every gate, and anyone may pick."},
+      {"slot": "mark", "when": "price.toil", "text": "Sleeves are rolled up, and there is flour, sawdust or fish scale on most of them."},
+      {"slot": "mark", "when": "price.care", "text": "Coats have been mended by several different hands, and nobody hides the patches."},
+      {"slot": "rude", "when": "price.toil", "text": "Standing about while somebody carries something heavy.",
+       "slip": "Stand and watch the unloading", "stung": "A crate goes past you, then another. {N} is under the third. Nobody says anything to you at all.",
+       "seen": "A man in good clothes stops to watch a wagon. Someone puts a barrel into his arms, and he carries it.",
+       "right": "Take the other end", "warmed": "“Mind the step,” says {N}. By the last crate you know the names of everybody there."},
+      {"slot": "rude", "when": "price.toil", "text": "Leaving a borrowed tool dirty.",
+       "slip": "Here's your spade back.", "stung": "{N} takes the spade, looks at the mud, and cleans it in front of you, slowly, all of it.",
+       "seen": "Two men finish a ditch. It takes them as long again to wash the spades.",
+       "right": "Clean the spade first", "warmed": "{N} turns it over in the light. “You can borrow the good one, next time.”"},
+      {"slot": "rude", "when": "price.care", "text": "Eating alone when there is a full table next door.",
+       "slip": "I'll just eat here by myself.", "stung": "{N} goes away and comes back with a stool, a neighbour and somebody's grandmother. All of them look hurt.",
+       "seen": "A stranger opens his bread on a step. A door opens behind him, and he is taken in by the elbow, still chewing.",
+       "right": "Carry your bowl to their table", "warmed": "They were already moving along. {N} says there was a place, there is always a place."},
+      {"slot": "rude", "when": "price.care", "text": "Saying you are fine when you plainly are not.",
+       "slip": "I'm fine.", "stung": "{N} waits. The whole table waits. “We can see your boots,” says {N} at last. “They have a hole, and so do you.”",
+       "seen": "A girl says she is fine. Four people put down what they are doing and sit with her until she is not.",
+       "right": "Admit that you are tired", "warmed": "“There,” says {N}, and puts something warm in front of you, and asks for nothing else."},
+      {"slot": "crime", "when": "price.toil", "text": "A thief works for whoever he stole from until they are both tired of it."},
+      {"slot": "crime", "when": "price.care", "text": "The guilty must sit down with those they hurt and hear it all, over supper."},
+      {"slot": "cost", "when": "price.toil", "text": "A season of early mornings, and hands to show for it."},
+      {"slot": "cost", "when": "price.care", "text": "Somebody there will need you one day, and you will have to come."},
+      {"slot": "table", "when": "wound.peace", "text": "Everyone talks at once, and your plate is filled when you look away."},
+      {"slot": "table", "when": "wound.settled", "text": "The soup is their grandmother's, and each house will tell you theirs is the right one."},
+      {"slot": "feast", "when": "wound.peace", "text": "The Long Supper: tables are carried into the road, and it goes on until the last child is asleep."},
+      {"slot": "feast", "when": "wound.peace", "text": "Pie Day: everyone brings one and nobody admits to judging them."},
+      {"slot": "feast", "when": "wound.settled", "text": "First Stone: each year they add one stone to the wall the founders began, and then forget the wall and dance."},
+      {"slot": "feast", "when": "wound.settled", "text": "Boat and Barrow Day: silly races, wet clothes, and a prize that is always the same ham."},
+      {"slot": "fear", "when": "wound.peace", "text": "That the young ones will leave."},
+      {"slot": "fear", "when": "wound.settled", "text": "A dry well."},
+      {"slot": "dissent", "when": "price.toil", "text": "The Hammocks, who hold that work was a mistake, and are very good company."},
+      {"slot": "dissent", "when": "price.care", "text": "The Shut Doors, who would like, for once, to be left alone."}
+    ]
+  }
+}
