@@ -256,8 +256,25 @@ async function loadSelection() {
     ready();
 }
 
+// While the site changes to a newer build, a page opened just before asks for game
+// data that has moved. Opening the page again finds it, so do that for the player.
+const reopenKey = 'bellworn-reopened', reopenWaits = [1000, 8000, 20000], reopenForgotten = 5 * 60000;
+function reopen(error) {
+    if (channel !== 'dev' || !/^Game data .* failed \(/.test(error.message)) return false;
+    try {
+        const last = JSON.parse(sessionStorage.getItem(reopenKey) || '{}');
+        const tries = Date.now() - last.at < reopenForgotten ? last.tries : 0;
+        if (tries >= reopenWaits.length) return false;
+        sessionStorage.setItem(reopenKey, JSON.stringify({at:Date.now(), tries:tries + 1}));
+        console.warn(error);
+        shown.textContent = 'A newer build is arriving…';
+        setTimeout(() => location.reload(), reopenWaits[tries]);
+        return true;
+    } catch { return false; }
+}
+
 try { await loadSelection(); }
-catch(e) {fail(e);}
+catch(e) { if (!reopen(e)) fail(e); }
 finally {
     if (dataObjectUrl) URL.revokeObjectURL(dataObjectUrl);
 }
