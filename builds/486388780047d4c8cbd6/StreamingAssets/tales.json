@@ -1,0 +1,1723 @@
+{
+ "about": "The tale by the fire (Combat/FireTales.cs, Docs/FireTales.md). Whole tellings, never built from parts. They end on a thing or a deed. A line can belong to somebody else who was there (who: other, fallen), and a line with a need is left out when it isn't true.",
+ "rules": {
+  "forgets": 2,
+  "lowHealth": 35,
+  "hardFights": 3,
+  "travels": 2,
+  "stale": 30,
+  "warm": 3,
+  "cold": 1,
+  "rareOneIn": 4,
+  "griefDays": 6,
+  "laughWarms": 1,
+  "standWarms": 1,
+  "prideCools": 1,
+  "linesAPage": 2
+ },
+ "weights": [
+  {
+   "moment": "grief",
+   "weight": 20
+  },
+  {
+   "moment": "giant",
+   "weight": 9
+  },
+  {
+   "moment": "defeat",
+   "weight": 8
+  },
+  {
+   "moment": "bridge",
+   "weight": 7
+  },
+  {
+   "moment": "ice",
+   "weight": 6
+  },
+  {
+   "moment": "close",
+   "weight": 6
+  },
+  {
+   "moment": "helped",
+   "weight": 5
+  },
+  {
+   "moment": "passed",
+   "weight": 5
+  },
+  {
+   "moment": "hard",
+   "weight": 2
+  }
+ ],
+ "proud": [
+  "Fierce",
+  "Brave",
+  "Stubborn"
+ ],
+ "words": {
+  "go": "Go on",
+  "laugh": "Laugh",
+  "stand": "Let it stand",
+  "own": "Tell it yourself",
+  "which": "What do you tell them?",
+  "sit": "Sit there with them",
+  "woodOn": "Put wood on the fire",
+  "sat": "Nobody says anything for a long time. {teller} moves over a little, so that your shoulders touch.",
+  "wooded": "You put a branch on, and then another one. When the fire is high enough to look at, everybody looks at it.",
+  "corrected": "I heard it differently. Somebody told me what you said about it. ",
+  "hearsLeave": "Say nothing",
+  "hearsLeft": "They wait a little longer, in case you were going to.",
+  "ownYes": "That’s right",
+  "ownYesReply": "“Huh,” they say. “It’s usually less true than that.”",
+  "ownNo": "People talk",
+  "ownNoReply": "“They do,” they say, and lean in to hear more."
+ },
+ "plain": "They say you don’t let people make you bigger than you are.",
+ "moments": [
+  {
+   "moment": "close",
+   "own": [
+    {
+     "label": "We were lucky",
+     "said": "“We were lucky. If it had been a bit quicker, we wouldn’t be sitting here.” Nobody argues. Somebody moves up to make room for you.",
+     "heard": "They say you were lucky, and that you said so yourself."
+    },
+    {
+     "label": "I was afraid",
+     "said": "“I was afraid the whole time.” It’s quiet, and then {teller} says, “Oh, good. I thought that was me.”",
+     "heard": "They say you were frightened, and stood there all the same."
+    },
+    {
+     "label": "You held it",
+     "said": "“I only finished it. You had it held.” {teller} looks into the fire, and has gone red.",
+     "heard": "They say your company held it, and you’ll tell that to anybody who asks."
+    }
+   ],
+   "hears": {
+    "say": "You’re the one who wouldn’t fall over. I heard it bounced off you.",
+    "yes": "It did, more or less.",
+    "yesReply": "They put a finger out and press your arm, once, quickly. “Yes,” they say. “I see.”",
+    "no": "I nearly did fall over.",
+    "noReply": "“Oh. Well, don’t tell them that,” they say, and look over at a table of children."
+   }
+  },
+  {
+   "moment": "defeat",
+   "own": [
+    {
+     "label": "I went in too early",
+     "said": "“I went in too early.” {teller} nods. “Yes,” and hands you the bread.",
+     "heard": "They say you lost one, and took the blame for it."
+    },
+    {
+     "label": "Who carried me?",
+     "said": "“Who carried me?” Everybody points at somebody else.",
+     "heard": "They say you had to be carried, and your people quarrel about who did it."
+    },
+    {
+     "label": "It was better than me",
+     "said": "“It was better than me.” “Today,” says {teller}.",
+     "heard": "They say you met something better than you, and went on."
+    }
+   ],
+   "hears": {
+    "say": "You’re the one with the dog. How is he?",
+    "yes": "He’s fine.",
+    "yesReply": "“Good. They said you were worried.”",
+    "no": "There is no dog.",
+    "noReply": "They put a hand on your arm. “I’m so sorry,” they say."
+   }
+  },
+  {
+   "moment": "helped",
+   "own": [
+    {
+     "label": "Anybody would have stopped",
+     "said": "“Anybody would have stopped.” {teller} counts something on their fingers. “Eleven people hadn’t.”",
+     "heard": "They say you stop for people."
+    },
+    {
+     "label": "I wasn’t sure I could",
+     "said": "“I wasn’t sure I could do it.” “You didn’t say so.” “No. They were looking at me.”",
+     "heard": "They say your hands were shaking, and it held anyway."
+    },
+    {
+     "label": "{patient} was the brave one",
+     "said": "“{patient} was the brave one. I only pulled.” Everybody thinks about that, and flexes a hand.",
+     "heard": "They say {patient} never made a sound."
+    }
+   ],
+   "hears": {
+    "say": "You’re the one who stops. For people in ditches.” They look you up and down. “I’ve a cousin who’s always in ditches.",
+    "yes": "Tell them to shout.",
+    "yesReply": "“Oh, they shout. That’s never been the trouble.”",
+    "no": "I don’t always stop.",
+    "noReply": "“No. But that’s not what they say, and I’d leave it.”"
+   }
+  },
+  {
+   "moment": "passed",
+   "own": [
+    {
+     "label": "I should have stopped",
+     "said": "“I should have stopped.” Nobody says no. {teller} gives you the warm side of the fire.",
+     "heard": "They say you walked past somebody, and it bothered you."
+    },
+    {
+     "label": "We were needed elsewhere",
+     "said": "“We were needed somewhere else.” “We were,” says {teller}, and looks at the road.",
+     "heard": "They say you’ve no time for people in ditches."
+    },
+    {
+     "label": "I’ll go back in the morning",
+     "said": "“If they’re still there in the morning, I’ll go back.” {teller} has already put a blanket with your things.",
+     "heard": "They say you meant to go back."
+    }
+   ],
+   "hears": {
+    "say": "I know who you are. They say you were in a hurry the other day.",
+    "yes": "I was.",
+    "yesReply": "They nod, and step out of your way. It’s a long step.",
+    "no": "I should have stopped.",
+    "noReply": "They look at you for a while. “You could tell them so. It’s not a big country.”"
+   }
+  },
+  {
+   "moment": "bridge",
+   "own": [
+    {
+     "label": "The bridge was rotten",
+     "said": "“That bridge was rotten.” “It isn’t now,” says {teller}. “It’s gone.”",
+     "heard": "They say the bridge was rotten, and you were only the last to cross it."
+    },
+    {
+     "label": "It was my fight",
+     "said": "“It was my fight. I’ll pay for the bridge if they ask.” Several people are suddenly very busy with their soup.",
+     "heard": "They say you offered to pay for that bridge."
+    },
+    {
+     "label": "I can’t swim",
+     "said": "“I can’t swim, you know.” {teller} puts down the bowl. “You might have mentioned that at the bridge.”",
+     "heard": "They say you can’t swim. They say it very kindly."
+    }
+   ],
+   "hears": {
+    "say": "Are you going over our bridge at all?” They’ve put themselves a little in front of the road. “It’s a good bridge. It’s only got the one middle.",
+    "yes": "I’ll walk softly.",
+    "yesReply": "“One at a time,” they say. “And no jumping.”",
+    "no": "It fell in a fight. I didn’t jump.",
+    "noReply": "“That’s what I said to them. Nobody would jump.” They still watch you go."
+   }
+  },
+  {
+   "moment": "giant",
+   "own": [
+    {
+     "label": "It was the bell that did it",
+     "said": "“I didn’t beat it. The bell did.” “And who did the bell?” says {teller}.",
+     "heard": "They say it fell to its own bell, and you were standing nearby."
+    },
+    {
+     "label": "I was afraid of it",
+     "said": "“When it lifted the bell I wanted to go home.” {teller} is quiet for a moment. “I’d started.”",
+     "heard": "They say you wanted to run, and didn’t."
+    },
+    {
+     "label": "{teller} kept it busy",
+     "said": "“{teller} kept it busy. I had time to look.” {teller} sits up very straight, and spills the soup.",
+     "heard": "They say it was {teller} it was looking at when it fell."
+    }
+   ],
+   "hears": {
+    "say": "You’re the one with the bell? I heard twice the belfry.” They look up at nothing, about that high. “I said to my sister, somebody measured that wrong.",
+    "yes": "It’s true. Twice.",
+    "yesReply": "“Well. I owe my sister an apology.”",
+    "no": "It was as tall as a house.",
+    "noReply": "“No? I liked it better before. But I’ll like you better now.”"
+   }
+  },
+  {
+   "moment": "ice",
+   "own": [
+    {
+     "label": "It’s only frost",
+     "said": "“It’s only frost. I put it where I wanted it.” “In a river,” says {teller}.",
+     "heard": "They say you put frost where you want it."
+    },
+    {
+     "label": "I was afraid it would break",
+     "said": "“I was afraid it would break.” Everybody at the fire stops eating. “We were ON it,” says {teller}.",
+     "heard": "They say you weren’t sure of it either."
+    },
+    {
+     "label": "I could teach you",
+     "said": "“I could teach you.” {teller} looks at both hands, and then puts them in their pockets.",
+     "heard": "They say you’d teach anybody who asked."
+    }
+   ],
+   "hears": {
+    "say": "They say the river lies down for you.” They have moved their cup to the other side of the table. “I’ve a well at home. I’d rather you didn’t look at it.",
+    "yes": "I won’t look at it.",
+    "yesReply": "“Thank you.” The cup stays where it is.",
+    "no": "It’s only frost.",
+    "noReply": "They think about it. “In that case,” they say, “could you do butter?”"
+   }
+  },
+  {
+   "moment": "hard",
+   "own": [
+    {
+     "label": "We did well today",
+     "said": "“We did well today.” {teller} lifts the cup without getting up.",
+     "heard": "They say your company had a day of it, and came home singing. You didn’t sing."
+    },
+    {
+     "label": "Tomorrow will be shorter",
+     "said": "“Tomorrow will be shorter.” “You said that yesterday,” says {teller}, asleep, or nearly.",
+     "heard": "They say you promise short days."
+    },
+    {
+     "label": "Thank you",
+     "said": "“Thank you. All of you.” Nobody knows where to look. {teller} passes you the last of the cheese.",
+     "heard": "They say you thank your people."
+    }
+   ],
+   "hears": {
+    "say": "You’ve got a tired look. Are you the ones who came in with nothing left but the people?",
+    "yes": "That’s us.",
+    "yesReply": "“Then you came in with everything,” they say, and shout for soup.",
+    "no": "We had half a loaf.",
+    "noReply": "“Half a loaf! They never said.” They sound a little let down."
+   }
+  }
+ ],
+ "tellings": [
+  {
+   "id": "boot",
+   "moment": "close",
+   "shape": "selfless",
+   "manners": [
+    "Nervy",
+    "Careful",
+    "Open"
+   ],
+   "regard": "warm",
+   "needs": [
+    "selfDown"
+   ],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "The {foe} had me on my back. I said I could hold it."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I couldn’t hold it."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "Then there was a boot, and no {foe}. That was {hero}’s boot."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I’ve been looking at that boot all evening."
+    },
+    {
+     "who": "",
+     "need": "worn",
+     "say": "It needs a new sole."
+    }
+   ],
+   "laugh": "You can laugh. I was underneath.",
+   "correct": "You’d have thrown it off yourself.",
+   "corrected": "No, I wouldn’t. But I’ll have it, thank you.",
+   "stands": "I had some of its hair in my mouth. I left that out."
+  },
+  {
+   "id": "plan",
+   "moment": "close",
+   "shape": "first",
+   "manners": [
+    "Fierce",
+    "Brave",
+    "Stubborn"
+   ],
+   "regard": "",
+   "needs": [
+    "other",
+    "notSelfDown"
+   ],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "There was the {foe}, and I had a plan."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I’d go first. I went first."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "What the rest of you did is your own affair."
+    },
+    {
+     "who": "other",
+     "need": "",
+     "say": "You were behind {hero}."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "The plan began behind {hero}."
+    }
+   ],
+   "laugh": "Good plans start slowly.",
+   "correct": "I don’t remember you in front.",
+   "corrected": "Then you should have looked round. No. Don’t ask {other}.",
+   "stands": "{hero} was there. {hero} knows. Pass the bread."
+  },
+  {
+   "id": "button",
+   "moment": "close",
+   "shape": "thing",
+   "manners": [
+    "Quiet",
+    "Careful"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I lost a button."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I looked down, in the middle of all that, and there it was next to my foot."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "So I picked it up."
+    }
+   ],
+   "laugh": "It’s a good button.",
+   "correct": "You were fighting. I saw you.",
+   "corrected": "I was. And then I saw the button.",
+   "stands": "I’ve sewn it back on. Look."
+  },
+  {
+   "id": "turned",
+   "moment": "close",
+   "shape": "gap",
+   "manners": [],
+   "regard": "cold",
+   "needs": [
+    "otherDown"
+   ],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "{fallen} went down next to me. I got to them, and I had my back to the rest of it."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "When I turned round it was finished. Somebody had finished it."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I didn’t ask who."
+    }
+   ],
+   "laugh": "I’m glad one of us is enjoying it.",
+   "correct": "It was me.",
+   "corrected": "I know it was you. I said I didn’t ask.",
+   "stands": "{fallen} is asleep, if anybody was wondering."
+  },
+  {
+   "id": "sleeve",
+   "moment": "close",
+   "shape": "thing",
+   "manners": [
+    "Sharp",
+    "Fierce",
+    "Careful"
+   ],
+   "regard": "",
+   "needs": [
+    "heroLow"
+   ],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "{hero} was bleeding on my sleeve and telling me it wasn’t bad."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I’ve got it here. Look. That’s the sleeve."
+    }
+   ],
+   "laugh": "It’s my good shirt. It was.",
+   "correct": "It wasn’t bad.",
+   "corrected": "You said that at the time, too. In the same voice.",
+   "stands": "I’ll cut the other one to match."
+  },
+  {
+   "id": "breaths",
+   "moment": "close",
+   "shape": "first",
+   "manners": [
+    "Careful",
+    "Nervy"
+   ],
+   "regard": "",
+   "needs": [
+    "other"
+   ],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I went round and listened to everybody breathe, afterwards. I went round twice."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "{other} was holding theirs."
+    },
+    {
+     "who": "other",
+     "need": "",
+     "say": "You were standing on my hand."
+    }
+   ],
+   "laugh": "Well, nobody said so.",
+   "correct": "You stood on mine as well.",
+   "corrected": "It was dark. It was a little bit dark.",
+   "stands": "I’ll go round again before I sleep. You won’t notice."
+  },
+  {
+   "id": "shrug",
+   "moment": "close",
+   "shape": "bigger",
+   "manners": [
+    "Open",
+    "Brave",
+    "Nervy"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "Did you see its face? When {hero} just stood there and wouldn’t fall over?"
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "It looked at me. As if I could explain it!"
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "So I shrugged. I shrugged at a {foe}!"
+    }
+   ],
+   "laugh": "I did! Both shoulders!",
+   "correct": "I nearly did fall over.",
+   "corrected": "You leaned. From where I was it looked like leaning.",
+   "stands": "It shrugged back. I’ll swear to that anywhere."
+  },
+  {
+   "id": "door",
+   "moment": "close",
+   "shape": "bigger",
+   "manners": [
+    "Brave",
+    "Fierce",
+    "Open"
+   ],
+   "regard": "warm",
+   "needs": [
+    "otherDown"
+   ],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "{fallen} went down, and I thought, well, that’s all of us, then."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "And {hero} stepped over them. Over, not round."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "It wanted to get past. It went back the way it came, in pieces."
+    }
+   ],
+   "laugh": "Large pieces! Small pieces!",
+   "correct": "It wasn’t in pieces.",
+   "corrected": "It was in one piece, and the piece was very flat.",
+   "stands": "I’m going to tell that one everywhere."
+  },
+  {
+   "id": "water",
+   "moment": "close",
+   "shape": "thing",
+   "manners": [],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I dropped my water."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "It came at us, and I dropped my water, and I thought, that was full."
+    }
+   ],
+   "laugh": "It’s not funny. It was from the good well.",
+   "correct": "I’ll fill it for you in the morning.",
+   "corrected": "Would you? From somewhere that runs.",
+   "stands": "I went back for it. It’s here. It’s got a dent."
+  },
+  {
+   "id": "dog",
+   "moment": "defeat",
+   "shape": "owed",
+   "manners": [],
+   "regard": "warm",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "You’re heavier than you look."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "It’s a long way to a bed from there. You talked the whole time."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "Mostly you asked if somebody had fed the dog."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "We haven’t got a dog. I said yes. I said the dog was fine."
+    }
+   ],
+   "laugh": "He eats well. I told you that, too.",
+   "correct": "I don’t remember any of it.",
+   "corrected": "No. You were very polite, if that helps.",
+   "stands": "You wanted to know his name. I said we’d talk about it in the morning."
+  },
+  {
+   "id": "bread",
+   "moment": "defeat",
+   "shape": "selfless",
+   "manners": [
+    "Fierce",
+    "Brave"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "We lost. Somebody ought to say it. We lost."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I hit it so hard my hand went dead. It’s still dead."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "Somebody cut my bread."
+    }
+   ],
+   "laugh": "Laugh and cut. Thicker than that.",
+   "correct": "We’re all alive. That’s not losing.",
+   "corrected": "It’s the good way of losing. Butter, too.",
+   "stands": "Thank you. That’s all I wanted. The bread, I mean."
+  },
+  {
+   "id": "hat",
+   "moment": "defeat",
+   "shape": "thing",
+   "manners": [
+    "Nervy",
+    "Open",
+    "Sharp"
+   ],
+   "regard": "",
+   "needs": [
+    "other"
+   ],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I went back for the hat."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "We had {hero} by the arms and the legs, and I saw a hat, and I went back for it."
+    },
+    {
+     "who": "other",
+     "need": "",
+     "say": "It was nobody’s hat."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "It’s mine now."
+    }
+   ],
+   "laugh": "It suits me. Tell them it suits me.",
+   "correct": "You left me lying there for a hat?",
+   "corrected": "I put you down very gently.",
+   "stands": "It’s a bit big. It’s warm, though."
+  },
+  {
+   "id": "letgo",
+   "moment": "defeat",
+   "shape": "gap",
+   "manners": [
+    "Quiet",
+    "Careful",
+    "Stubborn"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "It let us go."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "It stood there and watched us pick {hero} up. Then it turned round and lay down."
+    }
+   ],
+   "laugh": "All right. I didn’t find it funny, but all right.",
+   "correct": "It was tired as well.",
+   "corrected": "Maybe. It didn’t look tired.",
+   "stands": "I’ve moved my blanket to this side. So I can see the road."
+  },
+  {
+   "id": "behind",
+   "moment": "defeat",
+   "shape": "owed",
+   "manners": [
+    "Sharp",
+    "Stubborn"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "{hero} said, get behind me."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I want that remembered. Those were the words. Get behind me, and then flat on the ground."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "So I got in front. It seemed polite."
+    }
+   ],
+   "laugh": "Yes. It was funny then as well, for about a breath.",
+   "correct": "I meant it, though.",
+   "corrected": "I know you did. That’s why I got in front.",
+   "stands": "Next time you say it, I’ll sit down first."
+  },
+  {
+   "id": "strap",
+   "moment": "defeat",
+   "shape": "thing",
+   "manners": [
+    "Careful",
+    "Quiet",
+    "Nervy"
+   ],
+   "regard": "warm",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I mended the strap. The one that went when we carried you."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "It took me until dark. Then I undid it and did it again."
+    }
+   ],
+   "laugh": "It’s a very good strap. Pull it.",
+   "correct": "You could have done it tomorrow.",
+   "corrected": "I could have. I couldn’t sleep, so there was the strap.",
+   "stands": "I’ve put it by your things."
+  },
+  {
+   "id": "stove",
+   "moment": "helped",
+   "shape": "first",
+   "manners": [
+    "Open",
+    "Brave",
+    "Nervy"
+   ],
+   "regard": "",
+   "needs": [
+    "other",
+    "stove"
+   ],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "There’s a stove in the ditch. And next to the stove there’s a person."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "Everybody had told them not to carry it alone. They said so themselves."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "So {hero} sees to the arm, and that takes an hour, and I hold the stove."
+    },
+    {
+     "who": "other",
+     "need": "",
+     "say": "It was on the ground."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I held it on the ground."
+    }
+   ],
+   "laugh": "Somebody had to! It could have rolled!",
+   "correct": "You did hold it. It was a great help.",
+   "corrected": "There. Did everybody hear that? A great help.",
+   "stands": "It’s a heavy stove. You can hold a thing down."
+  },
+  {
+   "id": "thumb",
+   "moment": "helped",
+   "shape": "thing",
+   "manners": [
+    "Quiet",
+    "Careful",
+    "Nervy"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "{patient} held my thumb the whole time {hero} was working."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I’ve still got the marks. Here."
+    }
+   ],
+   "laugh": "It’s the good hand, too.",
+   "correct": "I didn’t see that.",
+   "corrected": "You were busy. We both looked somewhere else.",
+   "stands": "I didn’t say anything. You don’t, do you."
+  },
+  {
+   "id": "late",
+   "moment": "helped",
+   "shape": "selfless",
+   "manners": [
+    "Stubborn",
+    "Careful",
+    "Sharp"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I said we’d be late. I want it known that I said it."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "Then {patient} asked if one of us would put a hand over their eyes. They didn’t want to look."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "So I did that. And we were late."
+    }
+   ],
+   "laugh": "We were! By hours!",
+   "correct": "You said it four times.",
+   "corrected": "Three. The fourth was about the rain.",
+   "stands": "They’ve got very long eyelashes. I could feel them."
+  },
+  {
+   "id": "thanks",
+   "moment": "helped",
+   "shape": "owed",
+   "manners": [
+    "Sharp",
+    "Open"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "{patient} thanked the wrong person."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "Shook my hand, thanked me with tears in their eyes. {hero} was standing right there, washing."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I said it was no trouble."
+    }
+   ],
+   "laugh": "I was very gracious. You’d have been proud.",
+   "correct": "I heard you. You said, any time.",
+   "corrected": "I may have said any time.",
+   "stands": "I’ll pass it on. Thank you, {hero}. There. That was theirs."
+  },
+  {
+   "id": "tree",
+   "moment": "helped",
+   "shape": "selfless",
+   "manners": [
+    "Fierce",
+    "Brave",
+    "Stubborn"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I’ll fight anything. You’ve seen me. But I don’t like it when they’re holding still and trying not to make a noise."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "So I went and looked at a tree."
+    }
+   ],
+   "laugh": "It was a fine tree.",
+   "correct": "I could have used you.",
+   "corrected": "I know. Next time call me louder.",
+   "stands": "It was an ash. It had a nest in it."
+  },
+  {
+   "id": "bandage",
+   "moment": "helped",
+   "shape": "selfless",
+   "manners": [
+    "Nervy",
+    "Quiet",
+    "Open"
+   ],
+   "regard": "warm",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I told {hero} I’d faint. I said so at once, so nobody would be surprised."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "{hero} gave me the end of the bandage and said, don’t drop that."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I didn’t drop it."
+    }
+   ],
+   "laugh": "I sat down on it afterwards. But I didn’t drop it.",
+   "correct": "I’d have managed without.",
+   "corrected": "You would not. It’d have been in the mud.",
+   "stands": "My hand went on holding it after there wasn’t any bandage."
+  },
+  {
+   "id": "careful",
+   "moment": "passed",
+   "shape": "thing",
+   "manners": [],
+   "regard": "",
+   "needs": [
+    "stove"
+   ],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "Somebody called to us from the ditch."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "We had a reason not to stop. It was a good one, I agreed with it."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "They said, careful, there’s a stove. They were warning us."
+    }
+   ],
+   "laugh": "I don’t see it.",
+   "correct": "We couldn’t have carried it.",
+   "corrected": "No. We couldn’t have carried it.",
+   "stands": "I’m going to have a look at the fire."
+  },
+  {
+   "id": "mindhow",
+   "moment": "passed",
+   "shape": "thing",
+   "manners": [
+    "Quiet",
+    "Open",
+    "Careful",
+    "Nervy"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "Somebody called to us from the ditch."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "We had a reason not to stop. It was a good one, I agreed with it."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "They said, mind how you go. They said that to us."
+    }
+   ],
+   "laugh": "I don’t see it.",
+   "correct": "Somebody else will have come by.",
+   "corrected": "It’s a busy road. In the mornings.",
+   "stands": "I’m going to have a look at the fire."
+  },
+  {
+   "id": "lookback",
+   "moment": "passed",
+   "shape": "gap",
+   "manners": [
+    "Sharp",
+    "Stubborn",
+    "Quiet"
+   ],
+   "regard": "cold",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I looked back. That’s all. I only did it the once."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "They’d stopped waving."
+    }
+   ],
+   "laugh": "Yes. Very good.",
+   "correct": "I looked back, too.",
+   "corrected": "Did you? I didn’t see that.",
+   "stands": "It’ll be cold there now."
+  },
+  {
+   "id": "stone",
+   "moment": "passed",
+   "shape": "selfless",
+   "manners": [
+    "Careful",
+    "Nervy",
+    "Open"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I dropped my bread. Back there, where that person was."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I dropped it on a flat stone, and I dropped the cheese next to it."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "So I haven’t got any supper, and I’d like some of somebody’s."
+    }
+   ],
+   "laugh": "I’m clumsy. Everybody knows it.",
+   "correct": "You could have said something.",
+   "corrected": "I could have. I dropped the bread.",
+   "stands": "Thank you. Yours is better than mine was, anyway."
+  },
+  {
+   "id": "wood",
+   "moment": "passed",
+   "shape": "broken",
+   "manners": [
+    "Fierce",
+    "Brave",
+    "Stubborn"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "We’ve all got places to be. I’m not saying anything."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I’m putting wood on the fire. That’s all I’m doing."
+    }
+   ],
+   "laugh": "Mind your feet.",
+   "correct": "Say it, then.",
+   "corrected": "No. I’d say it wrong. Hand me that branch.",
+   "stands": "It’s burning well."
+  },
+  {
+   "id": "groaned",
+   "moment": "bridge",
+   "shape": "owed",
+   "manners": [
+    "Careful",
+    "Nervy",
+    "Stubborn",
+    "Sharp"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "The bridge groaned. I said, that bridge is groaning."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I was told that bridges do that."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I want to say I took no pleasure in it. But I was in the river, and I was right."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "The water was very cold."
+    }
+   ],
+   "laugh": "Go on. My socks are still laughing.",
+   "correct": "You did say so. I should have listened.",
+   "corrected": "Say it once more. Slower.",
+   "stands": "I’ll say it earlier next time. I’ll say it on the bank."
+  },
+  {
+   "id": "plank",
+   "moment": "bridge",
+   "shape": "bigger",
+   "manners": [
+    "Open",
+    "Brave"
+   ],
+   "regard": "",
+   "needs": [
+    "other"
+   ],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "There was one plank left. One! Right in the middle, with nothing on either side of it!"
+    },
+    {
+     "who": "other",
+     "need": "",
+     "say": "And you were on it."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I was on it! I waved!"
+    }
+   ],
+   "laugh": "I didn’t know what else to do!",
+   "correct": "There were three planks.",
+   "corrected": "There was one, and two that were leaving.",
+   "stands": "I’d still be there if it hadn’t broken."
+  },
+  {
+   "id": "jumped",
+   "moment": "bridge",
+   "shape": "selfless",
+   "manners": [
+    "Fierce",
+    "Brave"
+   ],
+   "regard": "",
+   "needs": [
+    "other"
+   ],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I jumped. I’ll say it before somebody else does. I was angry, and I jumped, on the bridge."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "And then I was in the water, and {other} was in the water, looking at me."
+    }
+   ],
+   "laugh": "It was a good jump, though.",
+   "correct": "It would have gone without you.",
+   "corrected": "You think so? No. It was a very hard jump.",
+   "stands": "I’ve said I’m sorry. I said it under water, mostly."
+  },
+  {
+   "id": "oneboot",
+   "moment": "bridge",
+   "shape": "thing",
+   "manners": [
+    "Quiet",
+    "Sharp",
+    "Careful"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I had two boots this morning."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "It was going quite fast when I last saw it. It was upright."
+    }
+   ],
+   "laugh": "It looked very sure of itself.",
+   "correct": "I’ll buy you a pair.",
+   "corrected": "I only need the left.",
+   "stands": "It’ll be at the sea before I am."
+  },
+  {
+   "id": "belfry",
+   "moment": "giant",
+   "shape": "bigger",
+   "manners": [
+    "Open",
+    "Brave",
+    "Fierce"
+   ],
+   "regard": "",
+   "needs": [
+    "other"
+   ],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "It was as tall as a belfry."
+    },
+    {
+     "who": "other",
+     "need": "",
+     "say": "It had the bell with it."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "As tall as a belfry, and carrying the bell. So, twice."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "And {hero} looks up at it, and looks at the bell, and brings the bell down."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I felt that in my teeth. I can still feel it. Here, this one."
+    }
+   ],
+   "laugh": "You see? {hero} was there, and {hero}’s laughing.",
+   "correct": "It was as tall as a house.",
+   "corrected": "A big house.",
+   "stands": "I left some of it out, to be fair."
+  },
+  {
+   "id": "ears",
+   "moment": "giant",
+   "shape": "selfless",
+   "manners": [
+    "Nervy",
+    "Quiet",
+    "Careful"
+   ],
+   "regard": "",
+   "needs": [
+    "other"
+   ],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I had my fingers in my ears. The whole time. I fought it with my elbows."
+    },
+    {
+     "who": "other",
+     "need": "",
+     "say": "That’s true. I saw it."
+    }
+   ],
+   "laugh": "What?",
+   "correct": "You did very well.",
+   "corrected": "What? Say it on this side.",
+   "stands": "I found some wax for next time. I’ve got enough for everybody."
+  },
+  {
+   "id": "cracked",
+   "moment": "giant",
+   "shape": "gap",
+   "manners": [
+    "Stubborn",
+    "Sharp",
+    "Careful"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "It’s cracked, you know. The bell."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "Somebody’s going to come round and ask who cracked it."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "We were here. We were here all evening, eating soup."
+    }
+   ],
+   "laugh": "I mean it. Soup.",
+   "correct": "I cracked it. I’ll tell them so.",
+   "corrected": "Then you had soup by yourself.",
+   "stands": "Onion. If anybody asks which."
+  },
+  {
+   "id": "river",
+   "moment": "ice",
+   "shape": "thing",
+   "manners": [
+    "Nervy",
+    "Stubborn",
+    "Careful"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I’ll say what I saw, and then I’d like to talk about something else."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "{hero} put a foot on the river, and the river went hard under it. Then the other foot."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I walked over behind. I said sorry to it, all the way across."
+    }
+   ],
+   "laugh": "I’d laugh too, if I could do that.",
+   "correct": "It’s only cold. It’s nothing more than that.",
+   "corrected": "I’ve been cold before. Nothing ever held me up.",
+   "stands": "It cracked once, behind me. I think that was it answering."
+  },
+  {
+   "id": "licked",
+   "moment": "ice",
+   "shape": "thing",
+   "manners": [
+    "Open",
+    "Brave",
+    "Sharp"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I licked it."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "Somebody was going to ask how it tasted. So, halfway over, I licked it."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "River. It tastes of river."
+    }
+   ],
+   "laugh": "And a bit of duck!",
+   "correct": "You could have been stuck there.",
+   "corrected": "I was. For a moment. I didn’t want to mention that.",
+   "stands": "You’re all very quiet, for people who wanted to know."
+  },
+  {
+   "id": "danced",
+   "moment": "ice",
+   "shape": "first",
+   "manners": [
+    "Brave",
+    "Open",
+    "Fierce"
+   ],
+   "regard": "",
+   "needs": [
+    "other"
+   ],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I danced on a river today."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "Nobody noticed. You were all looking at your feet."
+    },
+    {
+     "who": "other",
+     "need": "",
+     "say": "We noticed."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "You could have clapped."
+    }
+   ],
+   "laugh": "Now you laugh! Clap, I said!",
+   "correct": "You slipped. Twice.",
+   "corrected": "That was the dance.",
+   "stands": "I’ll do it again. {hero} only has to freeze me a lake."
+  },
+  {
+   "id": "lost",
+   "moment": "hard",
+   "shape": "count",
+   "manners": [
+    "Careful",
+    "Sharp",
+    "Quiet"
+   ],
+   "regard": "",
+   "needs": [
+    "rare"
+   ],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "Out in the morning with everybody, two loaves and a full quiver."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "Back at dusk with everybody."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "The rest I’ve put down as lost."
+    }
+   ],
+   "laugh": "I’ve put that down, too.",
+   "correct": "We’ve still got half a loaf.",
+   "corrected": "Then I’ll have to rub something out.",
+   "stands": "That’s the page finished."
+  },
+  {
+   "id": "hair",
+   "moment": "hard",
+   "shape": "bigger",
+   "manners": [
+    "Open",
+    "Nervy"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "Does anybody else’s hair hurt?"
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I didn’t know it could do that. I’ve taken my hat off, and it’s still there."
+    }
+   ],
+   "laugh": "Don’t make me laugh. That hurts as well.",
+   "correct": "It’s your head that hurts.",
+   "corrected": "No. I’ve asked my head.",
+   "stands": "I’m going to lie down, and I’m not going to put my head anywhere."
+  },
+  {
+   "id": "gotout",
+   "moment": "hard",
+   "shape": "thing",
+   "manners": [
+    "Fierce",
+    "Sharp",
+    "Stubborn",
+    "Brave"
+   ],
+   "regard": "",
+   "needs": [
+    "dirty"
+   ],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I took my boots off, and something got out."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "It looked tired, too."
+    }
+   ],
+   "laugh": "It’s over by your blanket.",
+   "correct": "That was a leaf.",
+   "corrected": "It had legs, that leaf.",
+   "stands": "I’ve left the boots open. In case it wants to come back."
+  },
+  {
+   "id": "lace",
+   "moment": "hard",
+   "shape": "thing",
+   "manners": [
+    "Quiet",
+    "Careful"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I sat down to undo one lace. That was before supper."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I’ve still got hold of it."
+    }
+   ],
+   "laugh": "I’ll get there.",
+   "correct": "Give me your foot.",
+   "corrected": "No, no. All right. This one.",
+   "stands": "The other one can stay as it is."
+  },
+  {
+   "id": "yes",
+   "moment": "hard",
+   "shape": "selfless",
+   "manners": [
+    "Nervy",
+    "Open",
+    "Quiet"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I fell asleep standing up. While {hero} was talking to me."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I said yes. I know I said yes. I don’t know what to."
+    }
+   ],
+   "laugh": "It’s not a cow, is it? Tell me it’s not a cow.",
+   "correct": "I only asked if you were tired.",
+   "corrected": "Oh. Then it was the right answer.",
+   "stands": "I’ll do it. Whatever it was. In the morning."
+  },
+  {
+   "id": "step",
+   "moment": "grief",
+   "shape": "broken",
+   "manners": [],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "{dead} always went over a stile first."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "Mind the third step, it’s loose. Every time. Any stile."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "So we all minded the third step."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "And then we came round the"
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "No. Somebody put wood on."
+    }
+   ],
+   "laugh": "",
+   "correct": "",
+   "corrected": "",
+   "stands": ""
+  },
+  {
+   "id": "bowl",
+   "moment": "grief",
+   "shape": "broken",
+   "manners": [
+    "Quiet",
+    "Careful",
+    "Nervy",
+    "Open"
+   ],
+   "regard": "",
+   "needs": [],
+   "lines": [
+    {
+     "who": "",
+     "need": "",
+     "say": "I put a bowl out for {dead}."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "I’d filled it before I noticed."
+    },
+    {
+     "who": "",
+     "need": "",
+     "say": "Somebody eat that. Please. I don’t mind who."
+    }
+   ],
+   "laugh": "",
+   "correct": "",
+   "corrected": "",
+   "stands": ""
+  }
+ ]
+}

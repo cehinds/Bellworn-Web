@@ -1,0 +1,242 @@
+{
+  "place": "The hill above the city",
+  "arena": "HM-ENV-04",
+  "level": 8,
+  "rising": [ 22, 40, 80 ],
+  "heroes": [
+    {
+      "hero": "reaver",
+      "kit": "greatsword",
+      "weapon": "wLastEmber",
+      "health": 58,
+      "stamina": 3,
+      "mana": 3,
+      "manaPerTurn": 1,
+      "hand": 5,
+      "ownArmor": true, "dress": { "wears": "Torso_Vanguard Shoulders_Plate Legs_Greaves Boots_Plate Gloves_Plate Hat_Helm Cloak_Ragged", "cloth": "#5a1612", "accent": "#5a1612", "leather": "#4a2f22", "trim": "#a8874c", "metal": "#8f9196", "boots": "#5d5f63" },
+      "deck": [
+        { "id": "opening_ember1", "name": "Ember Cleave", "art": "gorefireSlash", "clip": "attack", "stance": "Attack", "sp": 1, "hit": 9, "burn": 2, "tags": [ "steel", "recipe:strike", "school:martial", "damage:slashing" ] },
+        { "id": "opening_ember2", "name": "Ember Cleave", "art": "gorefireSlash", "clip": "attack", "stance": "Attack", "sp": 1, "hit": 9, "burn": 2, "tags": [ "steel", "recipe:strike", "school:martial", "damage:slashing" ] },
+        { "id": "opening_strike", "name": "Long Cut", "art": "strike", "clip": "attack", "stance": "Attack", "sp": 1, "hit": 11, "tags": [ "steel", "recipe:strike", "school:martial", "damage:slashing" ] },
+        { "id": "opening_wall1", "name": "Hold the Hill", "art": "guardCounter", "clip": "block", "stance": "Guard", "sp": 1, "block": 12, "tags": [ "steel", "recipe:guard", "school:martial" ] },
+        { "id": "opening_wall2", "name": "Hold the Hill", "art": "guardCounter", "clip": "block", "stance": "Guard", "sp": 1, "block": 12, "tags": [ "steel", "recipe:guard", "school:martial" ] },
+        { "id": "opening_arc", "name": "Wide Arc", "art": "kilnCleave", "clip": "attack", "stance": "Attack", "sp": 2, "hit": 16, "all": true, "tags": [ "steel", "recipe:strike", "school:martial", "damage:slashing" ] },
+        { "id": "opening_fall", "name": "Mountain Fall", "art": "kilnCleave", "clip": "smash", "stance": "Smash", "sp": 2, "hit": 24, "tags": [ "steel", "recipe:smash", "school:martial", "damage:blunt" ] },
+        { "id": "opening_storm", "name": "Stormcall", "art": "starSlicer", "clip": "attack", "stance": "Attack", "mp": 1, "hit": 12, "all": true, "element": "Storm", "tags": [ "storm", "attack" ] },
+        { "id": "opening_frost", "name": "Pale Winter", "art": "frostNova", "clip": "cast", "stance": "Guard", "mp": 1, "block": 10, "chill": 3, "element": "Frost", "tags": [ "frost", "ward" ] }
+      ],
+      "loses": [ { "id": "wLastEmber", "name": "Last Ember" }, { "id": "hill.cloak", "name": "red cloak" } ],
+      "opens": "Your guard is already up.",
+      "guard": 10
+    },
+    {
+      "hero": "rogue",
+      "kit": "twinDaggers",
+      "weapon": "wTwinMoons",
+      "health": 42,
+      "stamina": 3,
+      "mana": 3,
+      "manaPerTurn": 1,
+      "hand": 5,
+      "dress": { "wears": "Torso_OwnRogue", "cloth": "#2f3b34", "accent": "#2a2f33", "leather": "#3d2a20", "trim": "#b08a4a", "metal": "#8a8780", "boots": "#241b16" },
+      "deck": [
+        { "id": "opening_night1", "name": "Night Cut", "art": "strike", "clip": "attack", "stance": "Attack", "sp": 1, "hit": 8, "bleed": 2, "tags": [ "steel", "recipe:strike", "school:martial", "damage:slashing" ] },
+        { "id": "opening_night2", "name": "Night Cut", "art": "strike", "clip": "attack", "stance": "Attack", "sp": 1, "hit": 8, "bleed": 2, "tags": [ "steel", "recipe:strike", "school:martial", "damage:slashing" ] },
+        { "id": "opening_twins", "name": "Two Moons", "art": "starSlicer", "clip": "attack", "stance": "Attack", "sp": 1, "hit": 5, "hits": 2, "tags": [ "steel", "recipe:strike", "school:martial", "damage:piercing" ] },
+        { "id": "opening_aside1", "name": "Not Where You Look", "art": "riposte", "clip": "block", "stance": "Counter", "sp": 1, "block": 10, "tags": [ "steel", "recipe:guard", "school:martial" ] },
+        { "id": "opening_aside2", "name": "Not Where You Look", "art": "riposte", "clip": "block", "stance": "Counter", "sp": 1, "block": 10, "tags": [ "steel", "recipe:guard", "school:martial" ] },
+        { "id": "opening_fan", "name": "Knives Everywhere", "art": "starSlicer", "clip": "attack", "stance": "Attack", "sp": 1, "hit": 7, "all": true, "reach": 3, "tags": [ "steel", "recipe:strike", "school:martial", "damage:piercing" ] },
+        { "id": "opening_nightfall", "name": "Nightfall", "art": "kilnCleave", "clip": "smash", "stance": "Smash", "sp": 2, "hit": 22, "tags": [ "steel", "recipe:smash", "school:martial", "damage:piercing" ] },
+        { "id": "opening_blackfrost", "name": "Black Frost", "art": "frostNova", "clip": "cast", "stance": "Attack", "mp": 1, "hit": 8, "chill": 3, "element": "Frost", "tags": [ "frost", "attack" ] },
+        { "id": "opening_spark", "name": "Spark up the Sleeve", "art": "starSlicer", "clip": "attack", "stance": "Attack", "mp": 1, "hit": 13, "element": "Storm", "tags": [ "storm", "attack" ] }
+      ],
+      "loses": [ { "id": "wTwinMoons", "name": "Twin Moons" }, { "id": "hill.cloak", "name": "grey half cloak" } ],
+      "opens": "It hasn’t seen you yet. Choose your first blow well.",
+      "unseen": true
+    },
+    {
+      "hero": "starseer",
+      "kit": "stave",
+      "weapon": "wCloudPiercer",
+      "mind": 2,
+      "health": 28,
+      "stamina": 2,
+      "mana": 3,
+      "manaPerTurn": 1,
+      "hand": 5,
+      "ownArmor": true, "dress": { "wears": "Torso_Robe Boots_Shoes Collar_Band Cloak_Mantle Hat_Circlet", "cloth": "#2f3f66", "accent": "#2b3a63", "leather": "#3f3029", "trim": "#d0ae62", "metal": "#b9b2a0", "boots": "#33281f" },
+      "deck": [
+        { "id": "opening_fire1", "name": "Bonfire", "art": "flameToBlade", "clip": "cast", "stance": "Attack", "mp": 1, "hit": 9, "burn": 1, "element": "Fire", "tags": [ "fire", "attack" ] },
+        { "id": "opening_fire2", "name": "Bonfire", "art": "flameToBlade", "clip": "cast", "stance": "Attack", "mp": 1, "hit": 9, "burn": 1, "element": "Fire", "tags": [ "fire", "attack" ] },
+        { "id": "opening_winter", "name": "Long Winter", "art": "frostNova", "clip": "cast", "stance": "Attack", "mp": 1, "hit": 7, "chill": 2, "all": true, "element": "Frost", "tags": [ "frost", "attack" ] },
+        { "id": "opening_thunder", "name": "Thunderhead", "art": "starSlicer", "clip": "cast", "stance": "Attack", "mp": 1, "hit": 11, "element": "Storm", "tags": [ "storm", "attack" ] },
+        { "id": "opening_star", "name": "Falling Star", "art": "starSlicer", "clip": "cast", "stance": "Smash", "mp": 2, "hit": 17, "element": "Storm", "tags": [ "storm", "attack" ] },
+        { "id": "opening_ward1", "name": "Quiet Air", "art": "aegisOfEmbers", "clip": "block", "stance": "Guard", "sp": 1, "block": 5, "element": "Storm", "tags": [ "storm", "ward" ] },
+        { "id": "opening_ward2", "name": "Quiet Air", "art": "aegisOfEmbers", "clip": "block", "stance": "Guard", "sp": 1, "block": 5, "element": "Storm", "tags": [ "storm", "ward" ] },
+        { "id": "opening_rod", "name": "Staff Blow", "art": "strike", "clip": "attack", "stance": "Attack", "sp": 1, "hit": 9, "tags": [ "steel", "recipe:strike", "school:martial", "damage:blunt" ] },
+        { "id": "opening_breath", "name": "Deep Breath", "art": "frostVeil", "clip": "cast", "stance": "Guard", "sp": 1, "block": 3, "restoreMp": 2, "element": "Frost", "tags": [ "frost", "ward" ] }
+      ],
+      "loses": [ { "id": "wCloudPiercer", "name": "Cloudpiercer" }, { "id": "hill.cloak", "name": "blue mantle" } ],
+      "opens": "Your first spell is already away.",
+      "first": { "id": "opening_first", "name": "Thrown Star", "art": "starSlicer", "clip": "cast", "stance": "Attack", "hit": 6, "exhaust": true, "element": "Storm", "tags": [ "storm", "attack" ] }
+    }
+  ],
+  "meetings": [
+    {
+      "id": "giant",
+      "comes": "Now something huge is climbing toward you, and it is on fire.",
+      "weight": 45,
+      "name": "the burnt giant",
+      "hpPercent": 200,
+      "damagePercent": 300,
+      "cast": [ { "foe": "charredColossus", "name": "The Burnt Giant", "size": 1.7, "leads": true, "health": 236 } ],
+      "says": "It bends down to you and says one word. “{clan}.”",
+      "it": "it",
+      "waits": "It bends down, as if waiting for you to say your name."
+    },
+    {
+      "id": "knight",
+      "comes": "Now a knight in grey is walking up the path, and he has drawn his sword.",
+      "weight": 33,
+      "name": "the grey knight",
+      "hpPercent": 200,
+      "damagePercent": 160,
+      "cast": [ { "foe": "fellWarden", "name": "The Grey Knight", "size": 1.15, "leads": true, "health": 168 } ],
+      "says": "He points his sword at you and says one word. “{clan}.”",
+      "it": "he",
+      "waits": "He lowers his sword a little, as if waiting for you to say your name."
+    },
+    {
+      "id": "two",
+      "comes": "Now a knight in grey is walking up the path, and he didn’t come alone.",
+      "weight": 14,
+      "name": "the grey knight",
+      "hpPercent": 150,
+      "damagePercent": 180,
+      "cast": [ { "foe": "fellWarden", "name": "The Grey Knight", "leads": true, "health": 171 }, { "foe": "emberStarvedPilgrim", "name": "Burnt Pilgrim", "health": 90 } ],
+      "says": "He points his sword at you and says one word. “{clan}.”",
+      "it": "he",
+      "waits": "He lowers his sword a little, as if waiting for you to say your name."
+    },
+    {
+      "id": "three",
+      "comes": "Now a knight in grey is walking up the path, and he has brought others.",
+      "weight": 8,
+      "name": "the grey knight",
+      "hpPercent": 120,
+      "damagePercent": 200,
+      "cast": [ { "foe": "emberStarvedPilgrim", "name": "Burnt Pilgrim", "health": 99 }, { "foe": "fellWarden", "name": "The Grey Knight", "leads": true, "health": 176 }, { "foe": "emberStarvedPilgrim", "name": "Burnt Pilgrim", "health": 99 } ],
+      "says": "He points his sword at you and says one word. “{clan}.”",
+      "it": "he",
+      "waits": "He lowers his sword a little, as if waiting for you to say your name."
+    }
+  ],
+  "again": "You have stood on this hill before.",
+  "lessons": {
+    "cards": "Pull a card onto your foe.",
+    "cardsPad": "{key} picks a card up. {key} again plays it.",
+    "turn": "The red number is the blow that comes next. {key} ends your turn.",
+    "potion": "You are hurt. {key} opens your belt. Drink a red flask.",
+    "stance": "It lifts for a heavy blow, and that breaks a guard. Attack cards hurt it most now."
+  },
+  "wakes": {
+    "room": "infirmary",
+    "somebody": "Somebody from the guild",
+    "healer": "The healer"
+  },
+  "tales": [
+    {
+      "id": "fled",
+      "weight": 1,
+      "tells": [
+        "You ran from {place} with everybody who could still run.",
+        "On the hill you turned round, and {person} and the others got away."
+      ],
+      "won": [
+        "Morning comes, and you are still standing.",
+        "{person} is calling your name, further and further off."
+      ],
+      "lost": [
+        "You fall before morning.",
+        "{person} is calling your name, further and further off."
+      ],
+      "straight": "You ran from {place} with everybody who could still run. Nobody here has heard of it.",
+      "asks": "“Where are the others?”",
+      "answers": [
+        { "said": "family", "bond": "family", "say": "“My family.”" },
+        { "said": "neighbors", "bond": "neighbor", "say": "“Neighbors.”" },
+        { "said": "strangers", "bond": "stranger", "say": "“Nobody I knew.”" },
+        { "said": "forget", "bond": "", "say": "“I don’t remember.”" }
+      ],
+      "names": "“We ran from {place}.”",
+      "goalTitle": "Nobody knows {place}",
+      "goalWhy": "You ran from there with {person} and the others. Nobody has seen them, and nobody knows the name.",
+      "goal": "Find somebody who remembers {place}.",
+      "goalPaid": "Ask people about {place}. Somebody must know it.",
+      "goalFound": "The name {place} is still about. Keep asking.",
+      "goalStranger": "Somebody lost sits by the road in Bellhaven.",
+      "goalMet": "{person} is alive. Find out what they remember.",
+      "bed": {
+        "fell": "Easy now. {who} found you on the hill and carried you down.",
+        "held": "You’re awake! {who} went up at dawn and found you still standing. Then you fell over.",
+        "alone": "What others, love? You were alone up there. Who were you with?",
+        "reply": "I’m sorry. Nobody’s come asking for you. Where did you all come from?",
+        "forgets": "It’ll come back. Where did you come from?",
+        "unknown": "{place}? Never heard of it. Must be a long way off.",
+        "goes": "Your armor had to be cut off you, but there’s plainer gear here. {who} is at the map table, just outside."
+      },
+      "fire": {
+        "fell": "Careful. We heard the fight on the hill and came running. You’re by our fire now.",
+        "held": "Good, you’re awake. You were still standing up there at dawn. Then you fell over.",
+        "alone": "What others? You were alone up there. Who were you with?",
+        "reply": "I’m sorry. We met nobody on the road. Where did you come from?",
+        "forgets": "Give it time. Where did you come from?",
+        "unknown": "{place}? Never heard of it, and I know these roads.",
+        "goes": "There’s plainer gear in your pack. We have work down this road. Come along when you can stand."
+      },
+      "ride": {
+        "fell": "You’re awake! Stay down, the road is bad here. We found you on the hill.",
+        "held": "You’re awake! You were still standing up there when we came. Then you fell over.",
+        "alone": "What others? You were alone up there. Who were you with?",
+        "reply": "I’m sorry. We met nobody on the road. Where did you come from?",
+        "forgets": "Give it time. Where did you come from?",
+        "unknown": "{place}? Never heard of it, and I know these roads.",
+        "goes": "There’s plainer gear in your pack. We’re going home, and you’re coming with us."
+      }
+    }
+  ],
+  "gestures": [
+    { "id": "looksForLight", "says": "Then {it} looks past you, as if for a light." },
+    { "id": "followsSteps", "says": "Then {it} waits for you to walk on." },
+    { "id": "copiesStance", "says": "Then {it} stands the way you stand." },
+    { "id": "waitsForAnswer", "says": "Then {it} waits for your answer." }
+  ],
+  "starts": {
+    "openings": ["fled"],
+    "wakes": ["infirmary", "road"],
+    "rareAtMost": 2,
+    "pasts": [
+      { "past": "miner", "opening": [{ "id": "fled", "weight": 3 }, { "id": "sent", "weight": 2 }, { "id": "carrying", "weight": 5 }], "wake": [{ "id": "infirmary", "weight": 4 }, { "id": "road", "weight": 3 }, { "id": "cell", "weight": 2 }, { "id": "beach", "weight": 1 }] },
+      { "past": "shepherd", "opening": [{ "id": "fled", "weight": 6 }, { "id": "sent", "weight": 3 }, { "id": "carrying", "weight": 1 }], "wake": [{ "id": "infirmary", "weight": 2 }, { "id": "road", "weight": 6 }, { "id": "cell", "weight": 1 }, { "id": "beach", "weight": 1 }] },
+      { "past": "bellRinger", "opening": [{ "id": "fled", "weight": 3 }, { "id": "sent", "weight": 5 }, { "id": "carrying", "weight": 2 }], "wake": [{ "id": "infirmary", "weight": 5 }, { "id": "road", "weight": 3 }, { "id": "cell", "weight": 1 }, { "id": "beach", "weight": 1 }] },
+      { "past": "novice", "opening": [{ "id": "fled", "weight": 2 }, { "id": "sent", "weight": 4 }, { "id": "carrying", "weight": 4 }], "wake": [{ "id": "infirmary", "weight": 5 }, { "id": "road", "weight": 3 }, { "id": "cell", "weight": 1 }, { "id": "beach", "weight": 1 }] },
+      { "past": "foundling", "opening": [{ "id": "fled", "weight": 3 }, { "id": "sent", "weight": 2 }, { "id": "carrying", "weight": 5 }], "wake": [{ "id": "infirmary", "weight": 2 }, { "id": "road", "weight": 2 }, { "id": "cell", "weight": 2 }, { "id": "beach", "weight": 4 }] },
+      { "past": "reaver", "opening": [{ "id": "fled", "weight": 3 }, { "id": "sent", "weight": 6 }, { "id": "carrying", "weight": 1 }], "wake": [{ "id": "infirmary", "weight": 5 }, { "id": "road", "weight": 3 }, { "id": "cell", "weight": 1 }, { "id": "beach", "weight": 1 }] },
+      { "past": "rogue", "opening": [{ "id": "fled", "weight": 1 }, { "id": "sent", "weight": 3 }, { "id": "carrying", "weight": 6 }], "wake": [{ "id": "infirmary", "weight": 1 }, { "id": "road", "weight": 2 }, { "id": "cell", "weight": 6 }, { "id": "beach", "weight": 1 }] },
+      { "past": "starseer", "opening": [{ "id": "fled", "weight": 2 }, { "id": "sent", "weight": 4 }, { "id": "carrying", "weight": 4 }], "wake": [{ "id": "infirmary", "weight": 4 }, { "id": "road", "weight": 3 }, { "id": "cell", "weight": 1 }, { "id": "beach", "weight": 2 }] }
+    ],
+    "clans": [
+      { "clan": "", "beside": "stranger", "foeDoes": "waitsForName" },
+      { "clan": "varrow", "beside": "beaconKeeper", "foeDoes": "looksForLight" },
+      { "clan": "tolm", "beside": "saltHauler", "foeDoes": "followsSteps" },
+      { "clan": "sabrel", "beside": "dancer", "foeDoes": "copiesStance" },
+      { "clan": "orrin", "beside": "arbiter", "foeDoes": "waitsForAnswer" }
+    ],
+    "foes": [
+      { "hero": "reaver", "foes": [{ "id": "giant", "weight": 12 }, { "id": "knight", "weight": 5 }, { "id": "two", "weight": 2 }, { "id": "three", "weight": 1 }] },
+      { "hero": "rogue", "foes": [{ "id": "giant", "weight": 6 }, { "id": "knight", "weight": 11 }, { "id": "two", "weight": 1 }, { "id": "three", "weight": 1 }] },
+      { "hero": "starseer", "foes": [{ "id": "giant", "weight": 5 }, { "id": "knight", "weight": 11 }, { "id": "two", "weight": 2 }, { "id": "three", "weight": 1 }] }
+    ],
+    "wounds": { "held": [{ "id": "none", "weight": 2 }, { "id": "light", "weight": 8 }], "fell": [{ "id": "light", "weight": 2 }, { "id": "bad", "weight": 8 }] }
+  }
+}

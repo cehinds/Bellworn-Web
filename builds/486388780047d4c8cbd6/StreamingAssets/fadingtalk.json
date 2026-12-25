@@ -1,0 +1,389 @@
+{
+  "rightEvery": 2,
+  "likeEvery": 2,
+  "signs": [
+    "My cousin in {village} says the dogs won’t go out at night. Dogs.",
+    "Nobody from {village} at market again. I kept their eggs back anyway.",
+    "They’ve started walking to {village} in twos. Even the grown men."
+  ],
+  "decline": [
+    "If you’re going near {village}, don’t go alone. That’s all I’ll say.",
+    "There were more chimneys smoking at {village} last month. I counted.",
+    "A girl from {village} is sleeping in our barn. She won’t say why. She doesn’t have to."
+  ],
+  "trouble": [
+    "Whatever’s at {spot}, it’s stopped waiting. You can hear it in how they talk.",
+    "{village} sent a boy with a letter. One word in it. “Please.”",
+    "My sister won’t leave {village}. Somebody has to bring her. I can’t."
+  ],
+  "signsChat": [
+    {
+      "said": "Heard from {village} lately?",
+      "answer": "Not a word. That’s not like them."
+    },
+    {
+      "said": "Something’s bothering them in {village}.",
+      "answer": "Something’s always bothering them in {village}."
+    }
+  ],
+  "declineChat": [
+    {
+      "said": "They’re leaving {village}. Whole families.",
+      "answer": "Where to?"
+    },
+    {
+      "said": "Has anybody been to look at {spot}?",
+      "answer": "Who would? Would you?"
+    }
+  ],
+  "troubleChat": [
+    {
+      "said": "Did you see the cart from {village}? Pots and all.",
+      "answer": "I saw. I didn’t ask."
+    },
+    {
+      "said": "If nobody goes to {village} soon, there won’t be a {village}.",
+      "answer": "Then somebody should go."
+    }
+  ],
+  "inn": [
+    "Before you ask: no rooms. Half of {village} is upstairs.",
+    "Eat something. If you’re going out towards {village}, eat twice."
+  ],
+  "walkHome": {
+    "free": [
+      {
+        "said": "Is it over? Are they gone? Don’t say yes if you’re only being kind.",
+        "answer": "They’re gone. Come on. You can walk with us."
+      },
+      {
+        "said": "I heard shouting, and I thought, that’s new. That’s not them.",
+        "answer": "No. That was us. Can you walk?"
+      },
+      {
+        "said": "Who sent you? No. Tell me later. Which way is home?",
+        "answer": "Behind us. All of it. Come on."
+      },
+      {
+        "said": "They took my boots. I want that known. Before anything else, my boots.",
+        "answer": "We’ll go slow."
+      }
+    ],
+    "road": [
+      "I counted the days on the wall. Then I lost count, and that was worse.",
+      "What did they eat at home, while I was gone? Did anybody water the beans?",
+      "Don’t tell them I cried. I’ll tell them myself. I’ll say it was the smoke.",
+      "I used to walk out here for the quiet. I’m done with quiet."
+    ],
+    "leave": [
+      "That’s my roof. That one. I’m not going to say anything clever. Thank you.",
+      "I can find it from here. I want to walk the last bit by myself. You understand. Thank you.",
+      "They’ll have the lamp on. I’m going to knock on my own door like a stranger. Thank you. Go and sit down."
+    ]
+  },
+  "hall": {
+    "desk": [
+      "{village} has sent a boy. He ran the whole way, and he won’t sit down.",
+      "I’ve had somebody from {village} at this desk since dawn. I gave them soup. I didn’t know what else to give them.",
+      "There’s a paper from {village} on the board. They can’t pay much. They wrote that first."
+    ],
+    "deskLate": [
+      "{village} again. Different boy. I asked after the first one, and he didn’t answer.",
+      "If anybody’s going to {village}, it’s now. I’ve stopped writing down the date.",
+      "I read them the one from {village} twice this morning. They all looked at their boots."
+    ],
+    "missing": [
+      "You know {village}? Nobody’s seen them. Their supper’s still on the table at home.",
+      "{village} never came back. They were last seen out near {spot}."
+    ],
+    "missingLate": [
+      "Still no {village}. I’ve kept their place in the book open.",
+      "They’ve stopped laying a plate for {village}. I thought you should hear it from somebody."
+    ],
+    "kept": [
+      "{village} sent a cheese. It’s got your name on it. It’s spelled wrong, and I’m not telling them.",
+      "A cart came in from {village} this morning. Eggs, and a drawing of you. You’ve got a very big head in it."
+    ],
+    "lost": [
+      "You’ll have heard about {village}. I took the paper down myself.",
+      "There’s nobody at {village} now. I’ve put them up in the bunks. Mind your step."
+    ],
+    "below": [
+      "The ground’s gone in by {village}. There are steps. I don’t like steps that nobody built.",
+      "Somebody’s found a way down by {village}. I won’t put it on the board. You’d only go."
+    ],
+    "home": [
+      "{village} was in. They stood right there, and said nothing, and shook my hand for about a minute.",
+      "I’ve crossed {village} off the page at the back. I don’t get to do that very often. Not in that ink."
+    ],
+    "aboutMissing": [
+      "{asker} came in about it. Sat right there. They want {village} back. It’s {spot} you’re looking for.",
+      "It’s {asker} who’s asking. They brought {village}’s coat, in case it’s cold out by {spot}."
+    ],
+    "about": [
+      "{asker} came in about it. Sat right there. It’s {spot}, they say. That’s where it all comes from.",
+      "It’s {asker} who’s asking. They’ve counted the coins out on my desk twice, and it’s still the same number. Start with {spot}."
+    ],
+    "party": [
+      "I had a job for us. But I’ve read the one from {village}, and now I can’t read mine.",
+      "Ours will keep. I’m not sure {village} will. You say it, I’ll do it.",
+      "Two things. Ours, and {village}. I know which one I’d sleep better after."
+    ],
+    "partyMissing": [
+      "I’ve got a job for us. But they’ve got {village} out there. You say it.",
+      "Ours will keep. {village} is out near {spot}, and it’s cold at night."
+    ],
+    "resting": [
+      "I’m supposed to be resting. I keep thinking about {village}. If you go, we go.",
+      "Sit down. Or don’t. Have you read the one about {village}?"
+    ],
+    "chatMissing": [
+      {
+        "said": "Did you know {village}?",
+        "answer": "Do. I do know them. Don’t talk like that."
+      },
+      {
+        "said": "Somebody ought to go and look for {village}.",
+        "answer": "Somebody. Yes. I said that too."
+      },
+      {
+        "said": "How long has {village} been gone?",
+        "answer": "Eat your soup."
+      }
+    ],
+    "chat": [
+      {
+        "said": "Nobody’s taken the one from {village}.",
+        "answer": "It’s been up there a while."
+      },
+      {
+        "said": "Are you going out to {village}?",
+        "answer": "I’ve got a job. Haven’t I? I’ve got a job."
+      },
+      {
+        "said": "What does it pay, the {village} one?",
+        "answer": "Not enough. That’s why it’s still there."
+      },
+      {
+        "said": "Somebody should do something about {village}.",
+        "answer": "You’re somebody."
+      }
+    ],
+    "won": [
+      {
+        "said": "Listen. Nothing. That’s what we came for.",
+        "answer": "They’ll sleep in {village} tonight."
+      },
+      {
+        "said": "That was all? That’s what had {village} packing?",
+        "answer": "You weren’t saying “all” a minute ago."
+      },
+      {
+        "said": "Somebody has to go and tell {village}.",
+        "answer": "Look at the chimneys. They know."
+      },
+      {
+        "said": "I want to walk home past {village}.",
+        "answer": "You want to be seen walking home past {village}."
+      }
+    ],
+    "chatHome": [
+      {
+        "said": "I saw {village}. Buying bread.",
+        "answer": "Just bread?"
+      },
+      {
+        "said": "{village} is back. They look thin.",
+        "answer": "You’d look thin."
+      },
+      {
+        "said": "Did you ask {village} what it was like?",
+        "answer": "I asked if they wanted soup."
+      }
+    ],
+    "after": [
+      {
+        "said": "I must have walked past that paper twenty times.",
+        "answer": "We all did."
+      },
+      {
+        "said": "We could have gone to {village}.",
+        "answer": "Eat your soup."
+      },
+      {
+        "said": "They’re sleeping in the bunks, the ones from {village}.",
+        "answer": "I know. I gave them mine."
+      }
+    ],
+    "moved": [
+      "I read it too. I was hoping somebody would ask.",
+      "I had plans. They’ll keep.",
+      "You don’t have to talk me into this one.",
+      "I’ll bring bread. They won’t have any.",
+      "Yes. Don’t make a speech."
+    ],
+    "signed": [
+      "{village}, then. We go to {spot}. I’ll sleep better for it, once I sleep.",
+      "Good. We want {spot}. Whatever sits there, we send it home.",
+      "Right. {village}. It starts at {spot}, so we do too."
+    ],
+    "first": "{village} first",
+    "ask": "What about {village}?",
+    "go": "I’ll go"
+  },
+  "refuge": {
+    "days": 12,
+    "name": "The people from {village}",
+    "roles": ["Farmer", "Weaver", "Herder"],
+    "ages": [64, 37, 22],
+    "invite": [
+      "Sit, if you like. We’re only sitting.",
+      "We’re from {village}. We were from {village}.",
+      "Is this somebody’s table? They said we could have it."
+    ],
+    "welcome": [
+      "There’s soup. It isn’t ours, but there’s soup.",
+      "Move the bundle, just put it down. It’s only pans.",
+      "You’re one of the ones who go out. Aren’t you?"
+    ],
+    "again": [
+      "You came back. Good. Nobody comes back.",
+      "Sit. We kept it free."
+    ],
+    "talk": [
+      "I locked the door. I don’t know why. I’ve got the key here, look.",
+      "We left the dog with the miller. Then the miller left.",
+      "Father keeps getting up to feed the hens.",
+      "It’s loud here. It’s nice. I can’t sleep, but it’s nice.",
+      "They came from {spot}. We’d all heard it for weeks. Everybody thought somebody else would say something."
+    ],
+    "news": [
+      "Us. We’re the news.",
+      "The man at the desk gave us his own blanket. He says it’s a spare. It’s got his name in it."
+    ],
+    "work": [
+      "I can mend a roof. Is there a roof here that needs mending?",
+      "They’ve got me peeling turnips. I’m glad of it."
+    ],
+    "aim": [
+      "Home. But somebody would have to go to {spot} first. And who’d do that for an empty village?",
+      "If it was quiet at {spot}, we’d walk back tonight. In the dark. In our socks."
+    ],
+    "goingHome": [
+      "Is it true about {spot}? It’s quiet? Say it again.",
+      "We’re packing. It’s two pans and a key, but we’re packing."
+    ],
+    "toast": [
+      "To the roof. Whichever roof.",
+      "Oh. No, you shouldn’t have. Go on, then."
+    ]
+  },
+  "prophetRight": [
+    "{village} is going dark! Doors shut, nobody home!",
+    "Something’s come up out of {spot}, and {village} is nearest!",
+    "Count the chimneys at {village} while you still can!"
+  ],
+  "prophetTown": [
+    "A whole town! They’re packing by candlelight in {village}!",
+    "I saw grass in the market at {village}! Grass, and one shoe!",
+    "Go to {village} and knock! Go on! Knock on all of it!"
+  ],
+  "prophetEmpty": [
+    "The well will run red by morning! Mark me!",
+    "The bells will ring by themselves, and then you’ll see!",
+    "The sky is coming down. Not today. But it is."
+  ],
+  "prophetAnswer": [
+    "Last time it was their own shoes.",
+    "Give them a coin. They’ll go and shout at the river instead.",
+    "They said that about the bakery. The bakery’s fine."
+  ],
+  "kept": [
+    "{village} sent a cheese. With your name on it. Spelled wrong, but still.",
+    "You can see the lamps at {village} from the wall again."
+  ],
+  "lost": [
+    "I went out to {village}, to see. The gate was shut. Somebody had shut it carefully.",
+    "My aunt was from {village}. Was. I keep saying is."
+  ],
+  "below": [
+    "There’s a way down by {village} now. Whatever came up, I hope it took nothing back down with it.",
+    "They’re going down under {village} for what’s left. Seems wrong. Seems a waste not to."
+  ],
+  "warTurned": [
+    {
+      "job": "letter",
+      "won": [
+        "My brother was at {field}. He says they knew what was coming an hour before it came.",
+        "Somebody rode all night with a letter before {field}, I heard. I’d buy them a drink if I knew who."
+      ],
+      "missed": [
+        "They say a letter for {field} was still sitting on a desk when it started.",
+        "Nobody at {field} knew. Somebody should have told them."
+      ]
+    },
+    {
+      "job": "fires",
+      "won": [
+        "They knew how many were coming at {field}. Somebody had been out there counting.",
+        "Whoever lay in the cold counting their fires before {field}, I hope they got their boots dry."
+      ],
+      "missed": [
+        "Nobody knew how many there were at {field}. Then everybody knew.",
+        "Nobody went to look before {field}. My uncle keeps saying that. Nobody went to look."
+      ]
+    },
+    {
+      "job": "bread",
+      "won": [
+        "Ours ate before {field} and theirs didn’t. My uncle says that’s all a war is.",
+        "Say what you like about {field}. The wagons got through."
+      ],
+      "missed": [
+        "They were hungry at {field}. You can’t hold a line hungry.",
+        "The wagons never got to {field}. Somebody should have cleared that road."
+      ]
+    }
+  ],
+  "warLucky": [
+    "We won at {field}. Don’t ask me how. Nobody knows how.",
+    "My father says it was luck at {field}. My mother says it was prayer. They’re both annoyed."
+  ],
+  "warQuiet": [
+    "My boy was at {field}. He’s home. He doesn’t say much.",
+    "Don’t talk about {field} in here. Her son was there.",
+    "We took the flags down. Nobody asked us to."
+  ],
+  "warChat": [
+    {
+      "said": "{side} will have this done by harvest.",
+      "answer": "My cousin fights for {foe}. Tell him that."
+    },
+    {
+      "said": "I hope {foe} gets what’s coming.",
+      "answer": "My mother’s from {foe}. Careful."
+    },
+    {
+      "said": "Whose side are you on, then?",
+      "answer": "The side that leaves my roof on."
+    },
+    {
+      "said": "{side} pays its soldiers, at least.",
+      "answer": "{foe} pays theirs in promises. So does everybody."
+    }
+  ],
+  "warAfter": [
+    {
+      "said": "Heard about {field}? {side} held.",
+      "answer": "I heard. I’m for {foe}, and I’m still glad it’s quiet for a bit."
+    },
+    {
+      "said": "Told you {side} would have {field}.",
+      "answer": "You told me that last year too."
+    },
+    {
+      "said": "{field} showed them.",
+      "answer": "It showed my neighbour’s son a ditch. Leave it."
+    }
+  ]
+}

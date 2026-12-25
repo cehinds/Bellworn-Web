@@ -1,0 +1,878 @@
+{
+  "heirs": {"leastPercent": 35, "mostPercent": 75, "closeCounts": 60, "seasonsPerSkill": 12, "mostTaught": 5, "fromAge": 4, "familyStay": 3, "pace": 300, "levelPace": 300, "friendPace": 200, "gain": 20, "friendSkills": 50},
+  "ages": [
+    {
+      "id": "young",
+      "years": 18,
+      "name": "Eighteen",
+      "words": "Your mother packed the bag. You said you wouldn’t need the socks.",
+      "gives": "The most years ahead of you.",
+      "costs": "You haven’t lifted much, or seen much. Some will call you a child.",
+      "skills": 0,
+      "practised": 0,
+      "gold": 0,
+      "worn": 0,
+      "marks": [
+        -1,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "usual",
+      "years": 20,
+      "name": "Twenty",
+      "words": "Old enough to sign for yourself. That was the whole plan.",
+      "gives": "Strong legs, and time to make mistakes.",
+      "costs": "Nothing yet.",
+      "skills": 0,
+      "practised": 0,
+      "gold": 0,
+      "worn": 0,
+      "marks": []
+    },
+    {
+      "id": "grown",
+      "years": 30,
+      "name": "Thirty",
+      "words": "You had a trade and a room with a stove. One morning you left both.",
+      "gives": "A skill you learned on the way, and some savings.",
+      "costs": "Ten years are already spent.",
+      "skills": 1,
+      "practised": 3,
+      "gold": 30,
+      "worn": 0,
+      "marks": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "ripe",
+      "years": 45,
+      "name": "Forty-five",
+      "words": "You thought you were done with roads. Your shoulder still thinks so.",
+      "gives": "Two skills your hands know by heart. People listen when you speak.",
+      "costs": "Grey hair, an old wound, and half a life behind you.",
+      "skills": 2,
+      "practised": 6,
+      "gold": 60,
+      "worn": 192,
+      "marks": [
+        0,
+        0,
+        -1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "old",
+      "years": 60,
+      "name": "Sixty",
+      "words": "Everyone told you to sit by the fire. You sat there for a week.",
+      "gives": "Three skills, a sharp eye, and nobody left to impress.",
+      "costs": "You are slower, you tire early, and there are only a few years left.",
+      "skills": 3,
+      "practised": 10,
+      "gold": 90,
+      "worn": 96,
+      "marks": [
+        -1,
+        -1,
+        -2,
+        1,
+        2,
+        1
+      ]
+    }
+  ],
+  "life": {
+
+    "ending": {"nights": [96, 60, 24], "apart": 32, "grace": 24, "newcomerUnder": 40, "signs": ["You wake before it is light and listen to your heart taking its time. You have another winter in you, and not many more.", "Your sword has grown heavy, and you have begun to give things away. Nobody says anything about it.", "You dreamed of the people who went before you, and nobody was in a hurry. If there is something you want to say to somebody, say it soon."], "tired": "The blanket is warm, and there is nothing left that has to be done tonight. If you lie down now, you won’t get up again.", "spent": "You get your boots off, and that is as far as you get. It has been a long day."},    "usual": 20,
+    "prime": 30,
+    "ripe": 45,
+    "old": 58,
+    "last": 66,
+    "lean": 2,
+    "about": 70,
+    "width": 8,
+    "written": 70,
+    "least": 45,
+    "fall": 48,
+    "grave": 3,
+    "wound": 1,
+    "weary": 1,
+    "hungry": 1,
+    "rest": 1,
+    "restEvery": 3,
+    "spare": 192,
+    "levels": 5,
+    "deedFrom": 4,
+    "deedNights": 2,
+    "deedsMost": 480,
+    "wornFrom": 144,
+    "lateFrom": 960,
+    "lastFrom": 288,
+    "feels": [
+      {"idleDays": 24, "wastes": 100, "losesMarks": 0, "health": 0, "mana": 0, "injured": 0, "sick": 0, "tired": 0, "wisdom": 0, "wit": 0, "charm": 0, "insight": 0},
+      {"idleDays": 24, "wastes": 100, "losesMarks": 0, "health": 0, "mana": 0, "injured": 0, "sick": 0, "tired": 0, "wisdom": 60, "wit": 40, "charm": 0, "insight": 10},
+      {"idleDays": 16, "wastes": 130, "losesMarks": 1, "health": 0, "mana": 0, "injured": 25, "sick": 15, "tired": 5, "wisdom": 120, "wit": 60, "charm": 40, "insight": 30},
+      {"idleDays": 9, "wastes": 160, "losesMarks": 2, "health": 12, "mana": 15, "injured": 60, "sick": 40, "tired": 12, "wisdom": 180, "wit": 60, "charm": 60, "insight": 60},
+      {"idleDays": 6, "wastes": 200, "losesMarks": 3, "health": 24, "mana": 30, "injured": 100, "sick": 70, "tired": 20, "wisdom": 180, "wit": 40, "charm": 60, "insight": 60}
+    ],
+    "stages": [
+      "The mirror shows somebody who knows what they are doing. When did that happen?",
+      "There is grey at your temples. It wasn’t there in spring.",
+      "You sit down before you take your boots off now.",
+      "The mornings are cold these days, even in summer."
+    ],
+    "words": [
+      {
+        "when": "plain",
+        "healer": [
+          "You’re fine. Eat something green.",
+          "Good lungs, good color. Go away and let me see to the sick."
+        ],
+        "friend": [
+          "You look well."
+        ]
+      },
+      {
+        "when": "well",
+        "healer": [
+          "Whatever you’re doing, keep doing it. Most people sleep half as well as you.",
+          "I’d like to show you to my other patients. Look, I’d say, this one goes to bed on time."
+        ],
+        "friend": [
+          "You look well."
+        ]
+      },
+      {
+        "when": "worn",
+        "healer": [
+          "You’ve used that shoulder for three men. Give it a season in a proper bed.",
+          "These healed badly, and you walked on them. You won’t always get away with that."
+        ],
+        "friend": [
+          "You talk in your sleep when it hurts. Did you know that?",
+          "You always say it’s nothing. You said that last time, too."
+        ]
+      },
+      {
+        "when": "ripe",
+        "healer": [
+          "Nothing wrong here that wasn’t there last year. Just don’t skip your exercises.",
+          "You heal slower than you did. So does everybody, but not everybody gets hit this often."
+        ],
+        "friend": [
+          "You’ve got grey in your eyebrows. Only the left one.",
+          "You used to run down those stairs."
+        ]
+      },
+      {
+        "when": "old",
+        "healer": [
+          "Your heart is good. Your knees and I don’t agree on much else.",
+          "Take the road slowly, and take somebody with you."
+        ],
+        "friend": [
+          "You used to take those stairs two at a time.",
+          "Give me the pack. I’m not asking."
+        ]
+      },
+      {
+        "when": "late",
+        "healer": [
+          "I’ve listened twice, to be sure. If there’s something you want to teach somebody, start now.",
+          "I can give you something for the cough. I can’t give you something for the years."
+        ],
+        "friend": [
+          "Sit a while. The road isn’t going anywhere.",
+          "Tell me that story again. I want to get it right when I tell it."
+        ]
+      },
+      {
+        "when": "last",
+        "healer": [
+          "You know what I’m going to say. Go and see the people you want to see.",
+          "Don’t pay me today."
+        ],
+        "friend": [
+          "I’ll stay up a while. You sleep.",
+          "Is there anything you want me to write down?"
+        ]
+      }
+    ]
+  },
+  "came": [
+    "Last winter the fire began to read your name, and stopped halfway.",
+    "{forgot}",
+    "The bell here still says names aloud. Somebody may know why the fire stopped."
+  ],
+  "openings": [
+    {
+      "id": "bread",
+      "encounter": "breadCart",
+      "danger": "Bread cart",
+      "dangerText": "The bread cart lies on its side. A wolf is at the bread.",
+      "noticed": "It looks up from the bread.",
+      "clue": "Bread in the road, and prints beside it.",
+      "pack": [
+        {
+          "foe": "blightHound",
+          "name": "Pack leader",
+          "size": 1,
+          "health": 130,
+          "leads": true
+        },
+        {
+          "foe": "blightHound",
+          "name": "Grey wolf",
+          "size": 1,
+          "health": 92,
+          "pounces": true
+        },
+        {
+          "foe": "blightHound",
+          "name": "Lean wolf",
+          "size": 0.92,
+          "health": 85
+        }
+      ],
+      "packHealth": 70,
+      "packDamage": 62,
+      "loneHealth": 300,
+      "loneDamage": 220,
+      "steward": "Something’s at the late watch’s bread cart. {leader}’s company is going. That’s them, arguing.",
+      "slip": "One slip is gone. {leader}’s company has it, at the map table.",
+      "luck": "Going for the cart? Good luck. Open up!",
+      "gather": "Get the bread. It’s going to {inn}.",
+      "argue": [
+        "It’s bread. I signed up to fight something.",
+        "Somebody’s going hungry tonight. That’s enough for me.",
+        "I’ll go! I like the late watch. They sing.",
+        "We said the mill road. Let’s do what we said.",
+        "What if there’s more than one? There’s always more than one.",
+        "The carter’s boy ran right out of his shoes.",
+        "Let me run ahead. I’ll be quick.",
+        "Can we count them first?"
+      ],
+      "decided": [
+        "Enough! We’re taking the cart.",
+        "The cart. We’re going.",
+        "All right, all right. The cart first.",
+        "The cart’s ours. No more talk.",
+        "The cart. Quickly, before I think about it.",
+        "The cart’s closer. Go.",
+        "The cart. I’ll go in first.",
+        "The cart, and we do it properly."
+      ],
+      "job": [
+        "Beasts have the bread cart. We’re taking it back. Are you in?",
+        "Beasts at the bread cart. We could use one more.",
+        "Something’s eating the watch’s supper! Come and help?",
+        "The bread cart’s down, with beasts at it. We’re one short.",
+        "There are beasts at the bread cart. I’d feel better if you came.",
+        "Something’s eating the watch’s supper. We’re one short, and here you are.",
+        "Something’s got the bread cart. Let’s go and hit it!",
+        "Beasts have the bread cart. It’s safer with one more."
+      ],
+      "orders": [
+        "{first} left, {second} right. You hit what I hit.",
+        "{first} takes one, {second} takes one. We take the last.",
+        "{first} and {second} know what to do. You stick with me!",
+        "{first} left, {second} right. You’re with me.",
+        "{first} left, {second} right. Please stay next to me.",
+        "{first} and {second} pull two away. Help me with mine.",
+        "I go straight in. {first} and {second} take the sides, you follow me!",
+        "{first} and {second} draw them apart. Step back when I say."
+      ],
+      "why": [
+        "They’re busy eating. Now’s our chance.",
+        "The watch stands out there all night. They ought to get supper.",
+        "They’d do it for us.",
+        "I said so an hour ago. Come on.",
+        "They’d still be there tonight, in the dark. I’d hate that more.",
+        "The mill can wait. Not with wolves by an open gate.",
+        "Because nobody else is getting up.",
+        "It’s near the gate. If it goes badly, we run."
+      ],
+      "alone": [
+        "Your neck. Take the cart, then.",
+        "All right. Be careful out there.",
+        "Really? Come and tell us how it went!",
+        "Suit yourself. We’ll take the mill.",
+        "Alone? Are you sure? Come back, please.",
+        "Then take the cart. I heard one come close to the wall.",
+        "I’d have done the same. Good luck.",
+        "Then keep the gate behind you."
+      ],
+      "road": [
+        "If they’ve eaten the sausages, I’ll be upset.",
+        "Listen. The birds have stopped.",
+        "So where are you from? No, tell me after.",
+        "Third time that cart’s gone over. It’s the left wheel.",
+        "You’re very calm. How?",
+        "Wheel marks. Something spooked the mule.",
+        "I bet I get mine down first.",
+        "Stay on the hard ground. It’s slippery."
+      ],
+      "loaves": [
+        "That’s supper, that is. In the dirt.",
+        "Good bread. Somebody was up all night.",
+        "A loaf! And another!",
+        "Leave it. We pick it up on the way back.",
+        "Those are bite marks. Big ones.",
+        "Dropped one at a time. The mule was running.",
+        "Just follow the bread.",
+        "Not the bread. Look at the paws."
+      ],
+      "hush": [
+        "Quiet now. They’re just ahead.",
+        "Slowly. Let them eat.",
+        "Shh! Oh, this is the good part.",
+        "Hold. Walk, don’t run.",
+        "Did you hear that? Walk softly. Please.",
+        "Fresh prints. They’re close.",
+        "Hands ready. We don’t stop.",
+        "Slow down. Stay where I can see you."
+      ],
+      "spotted": [
+        "There! Still eating!",
+        "Ahead. Three.",
+        "Oh, there they are!",
+        "There. Hold your places.",
+        "Three! I said there’d be three!",
+        "By the wheel. Three. None of them looking.",
+        "There they are. Good!",
+        "There they are. Don’t run."
+      ],
+      "share": [
+        "Here. Eat. Nobody will miss one loaf.",
+        "This one’s still warm. Share it with me.",
+        "Nobody saw this one fall, did they? Half each!",
+        "One loaf for the road. We always do that.",
+        "Is it wrong if we eat one? Here.",
+        "This one’s been stepped on. We can have it.",
+        "First bite goes to the new one. Here.",
+        "You’re shaking. Here, eat slowly."
+      ],
+      "carried": [
+        "You’re heavier than you look.",
+        "Easy. We’ve got you.",
+        "You’re awake! Don’t move yet.",
+        "We don’t leave anyone behind. Get your breath back.",
+        "Oh, thank goodness. Don’t do that again.",
+        "They’re still at the cart. Now we know how they move.",
+        "Everybody falls the first time. Up you get.",
+        "Rest a little. The cart isn’t going anywhere."
+      ]
+    }
+  ],
+  "heroes": [
+    {
+      "id": "reaver",
+      "past": "Soldier",
+      "who": "A soldier whose war is over. No other work has fitted these hands since.",
+      "fights": "Take the blow, then give it back twice as hard.",
+      "starts": [
+        {
+          "kit": "greatsword",
+          "words": "Guard first, and the blow after it lands harder."
+        },
+        {
+          "kit": "swordShield",
+          "ids": [
+            "wardStrike_2",
+            "wardGuard_2",
+            "wardStrike_3",
+            "wardGuard_3",
+            "holdLine"
+          ],
+          "words": "Build a strong guard, then strike from behind it."
+        },
+        {
+          "kit": "twinDaggers",
+          "weapon": "wBootKnife",
+          "ids": [
+            "twinStrike_2",
+            "twinGuard_2",
+            "twinStrike_3",
+            "twinGuard_3",
+            "holdLine"
+          ],
+          "words": "Quick cuts, several a turn. The third one counts most."
+        },
+        {
+          "kit": "twinDaggers",
+          "weapon": "wOldRapier",
+          "ids": [
+            "twinStrike_2",
+            "twinGuard_2",
+            "twinStrike_3",
+            "twinGuard_3",
+            "holdLine"
+          ],
+          "words": "Quick cuts, several a turn. The third one counts most."
+        },
+        {
+          "kit": "greatsword",
+          "weapon": "wWalkingStaff",
+          "words": "Guard first, and the blow after it lands harder."
+        }
+      ],
+      "openers": [
+        "holdLine",
+        "turningCut"
+      ],
+      "openerWords": [
+        "Stand behind your guard, and answer the next blow.",
+        "Strike as they reach for you, and leave them open."
+      ],
+      "armors": [
+        "aOldMail",
+        "aPaddedCoat",
+        "aLacedJerkin"
+      ]
+    },
+    {
+      "id": "rogue",
+      "past": "Cutpurse",
+      "who": "Quick hands and soft boots. Gone before anyone counts the silver.",
+      "fights": "Many small cuts, and never where they are looking.",
+      "starts": [
+        {
+          "kit": "twinDaggers",
+          "words": "Quick cuts, several a turn. The third one counts most."
+        },
+        {
+          "kit": "swordShield",
+          "ids": [
+            "wardStrike_2",
+            "wardGuard_2",
+            "looseArrow",
+            "wardGuard_3",
+            "wardStrike_3",
+            "slipstep"
+          ],
+          "words": "Build a strong guard, then strike from behind it."
+        },
+        {
+          "kit": "twinDaggers",
+          "weapon": "wBootKnife",
+          "words": "Quick cuts, several a turn. The third one counts most."
+        },
+        {
+          "kit": "twinDaggers",
+          "weapon": "wRoadSword",
+          "words": "Quick cuts, several a turn. The third one counts most."
+        },
+        {
+          "kit": "greatsword",
+          "weapon": "wWalkingStaff",
+          "ids": [
+            "strike_2",
+            "guard_2",
+            "looseArrow",
+            "guard_3",
+            "strike_3",
+            "slipstep"
+          ],
+          "words": "Guard first, and the blow after it lands harder."
+        }
+      ],
+      "openers": [
+        "slipstep",
+        "wisp"
+      ],
+      "openerWords": [
+        "Step aside, and leave the cold where you stood.",
+        "A small flame that keeps burning."
+      ],
+      "armors": [
+        "aLacedJerkin",
+        "aTravelersCoat",
+        "aPaddedCoat"
+      ]
+    },
+    {
+      "id": "starseer",
+      "past": "Stargazer",
+      "who": "You watched the sky until it looked back.",
+      "fights": "Keep changing the spell, and keep them at a distance.",
+      "starts": [
+        {
+          "kit": "stave",
+          "words": "Cast one element, then another. Each change makes the spell stronger."
+        },
+        {
+          "kit": "spellBook",
+          "ids": [
+            "bookStrike_2",
+            "emberWard",
+            "bookStrike_3",
+            "bookGuard_2",
+            "arcaneRecovery"
+          ],
+          "words": "Set them alight, and let them burn."
+        },
+        {
+          "kit": "twinDaggers",
+          "weapon": "wBootKnife",
+          "ids": [
+            "twinStrike_2",
+            "twinGuard_2",
+            "snowlight",
+            "twinGuard_3",
+            "arcaneRecovery"
+          ],
+          "words": "Quick cuts, several a turn. The third one counts most."
+        },
+        {
+          "kit": "twinDaggers",
+          "weapon": "wRoadSword",
+          "ids": [
+            "twinStrike_2",
+            "twinGuard_2",
+            "snowlight",
+            "twinGuard_3",
+            "arcaneRecovery"
+          ],
+          "words": "Quick cuts, several a turn. The third one counts most."
+        }
+      ],
+      "spells": [
+        { "id": "shelter", "name": "Storm and Shelter", "words": "A bit of everything: strike from afar, close a wound, raise a shield.",
+          "ids": ["frost", "mending", "ward", "storm.harm.wide~1", "star.shield.wide~1"] },
+        { "id": "blades", "name": "Burning Blades", "words": "Set your own weapon alight, or a friend's, and keep the fire going.",
+          "ids": ["ember", "blight", "ward", "fire.kindle.wide.focus~1", "star.shield.wide~1"] },
+        { "id": "cure", "name": "Curse and Cure", "words": "Wither them and mend your own. The dead take both the other way round.",
+          "ids": ["blight", "mending", "ward", "grave.harm.far~2", "life.mend.wide~1"] },
+        { "id": "watcher", "name": "Quiet Watcher", "words": "Hear what they mean to do, and hold one of them still.",
+          "ids": ["thoughts", "frost", "mending", "mind.reveal.weaken.wide.focus~1", "paralyze"] }
+      ],
+      "choices": [
+        "ember", "fire.harm.far~1", "ashcloak", "fire.harm.wide~1", "fire.kindle.wide.focus~1",
+        "frost", "frost.weaken.far~1", "frost.expose.wide~1", "frost.net.far~1", "storm.harm.far~1",
+        "lee", "storm.harm.wide~1", "undertow", "mending", "life.shield.wide.focus~1",
+        "life.mend.wide~1", "life.mend.far~2", "blight", "grave.expose.far~1", "grave.harm.far~2",
+        "grave.weaken.wide~1", "ward", "star.topple.far~1", "star.shield.wide~1", "coat",
+        "thoughts", "mind.weaken.wide.focus~1", "mind.reveal.weaken.wide.focus~1", "company", "absence",
+        "paralyze"
+      ],
+      "openers": [
+        "arcaneRecovery",
+        "astralVeil"
+      ],
+      "openerWords": [
+        "A spark that gives back more magic than it takes.",
+        "A veil of light that burns whoever reaches through."
+      ],
+      "armors": [
+        "aWoolRobe",
+        "aFadedVestment",
+        "aTravelersCoat"
+      ]
+    }
+  ],
+  "pasts": [
+    {
+      "id": "miner",
+      "name": "Miner",
+      "relic": "pMinersLantern",
+      "who": "You dug until the mountain closed. You were the only one it gave back.",
+      "knows": "lockpicking",
+      "gift": "You open locks more easily.",
+      "carries": "You have more health.",
+      "trades": [
+        "Artisan"
+      ],
+      "forgot": "The men you dug beside forgot you first.",
+      "same": "I was a miner.",
+      "sameAnswer": "“It shows. You duck under doors you’d fit through.” {name} smiles for the first time.",
+      "visit": "“A letter came from the mine. Her husband was down there with you. She wants to know if it was quick.”",
+      "answers": [
+        {
+          "say": "“It was quick.”",
+          "answer": "“I’ll write her that.” {name} folds the paper twice before writing on it.",
+          "warm": 2,
+          "gold": 0
+        },
+        {
+          "say": "“It wasn’t.”",
+          "answer": "“Then I’ll write that.” {name} gives you a small purse. “She sent it for whoever told the truth.”",
+          "warm": 0,
+          "gold": 12
+        }
+      ],
+      "friends": "Craftspeople like you sooner."
+    },
+    {
+      "id": "shepherd",
+      "name": "Shepherd",
+      "relic": "pBoneWhistle",
+      "who": "The flock is gone. The wolves that took it know your voice.",
+      "knows": "tending",
+      "gift": "You treat wounds and sickness better.",
+      "carries": "The strongest card of your weapon hits harder.",
+      "trades": [
+        "Pathfinder",
+        "Healer"
+      ],
+      "forgot": "Your dog forgot you first.",
+      "same": "I kept sheep once.",
+      "sameAnswer": "“Then you know about nights.” {name} makes room for you.",
+      "visit": "“There’s a wolf at the edge of the fields. It takes nothing. It just listens.”",
+      "answers": [
+        {
+          "say": "“It knows me. Leave it be.”",
+          "answer": "“I thought you’d say that.” {name} puts the stick down.",
+          "warm": 2,
+          "gold": 0
+        },
+        {
+          "say": "Whistle for it",
+          "answer": "The wolf looks at you for a long time, and goes. The farms have put something together for you.",
+          "warm": 0,
+          "gold": 12
+        }
+      ],
+      "friends": "Pathfinders and healers like you sooner."
+    },
+    {
+      "id": "bellRinger",
+      "name": "Bell-ringer",
+      "relic": "pHandBell",
+      "who": "You rang the hours for years. One night the bell answered.",
+      "knows": "perception",
+      "gift": "You notice traps and hidden things sooner.",
+      "carries": "Once in each fight you may trade your cards for new ones.",
+      "trades": [
+        "Warden"
+      ],
+      "forgot": "The children you rang to bed forgot you first.",
+      "same": "I rang the hours once.",
+      "sameAnswer": "“Which tower? No, don’t say. I’d only ask why you stopped.”",
+      "visit": "“Somebody rang our bell last night. The tower was locked. You used to do that work.”",
+      "answers": [
+        {
+          "say": "“It was the wind.”",
+          "answer": "“That’s what I told the children.” {name} looks up at the tower. “Thank you.”",
+          "warm": 2,
+          "gold": 0
+        },
+        {
+          "say": "“How many strokes?”",
+          "answer": "“Thirteen.” {name} had counted, and hadn’t wanted to say. “Now I’m not the only one who knows.”",
+          "warm": 2,
+          "gold": 0
+        }
+      ],
+      "friends": "Wardens like you sooner."
+    },
+    {
+      "id": "novice",
+      "name": "Novice",
+      "relic": "pPrayerBeads",
+      "who": "You left the cloister over the wall, with the beads still in your hand.",
+      "knows": "lore",
+      "gift": "You understand old books and strange traps better.",
+      "carries": "You start each fight with more magic.",
+      "trades": [
+        "Archivist",
+        "Healer"
+      ],
+      "forgot": "The brothers forgot you first. Somebody else sleeps in your bed.",
+      "same": "I was in the cloister.",
+      "sameAnswer": "“You? With the robe and everything?” {name} tries to picture it, and can’t.",
+      "visit": "“A brother from the cloister asked for you. He left no message. He left your shoes.”",
+      "answers": [
+        {
+          "say": "“Is he angry?”",
+          "answer": "“He said the gate isn’t locked. He said it three times.”",
+          "warm": 2,
+          "gold": 0
+        },
+        {
+          "say": "“Give them to somebody.”",
+          "answer": "“My niece has feet like yours.” {name} holds them as if they were worth something.",
+          "warm": 3,
+          "gold": 0
+        }
+      ],
+      "friends": "Archivists and healers like you sooner."
+    },
+    {
+      "id": "foundling",
+      "name": "Foundling",
+      "relic": "pKnottedCord",
+      "who": "Somebody left you on a doorstep with a cord around your wrist.",
+      "knows": "sneak",
+      "gift": "You are harder to notice when you sneak.",
+      "carries": "A card played at the right moment hits harder.",
+      "trades": [
+        "Apprentice"
+      ],
+      "forgot": "The woman who raised you forgot you first.",
+      "same": "Nobody knows where I’m from.",
+      "sameAnswer": "“Nor me, half the time.” {name} says it lightly. It isn’t light.",
+      "visit": "“There was a cradle at the market. The cord on it had a knot like yours.”",
+      "answers": [
+        {
+          "say": "“Who sold it?”",
+          "answer": "“An old woman, for bread. She asked who wore the other end.” She left some coins with {name}, in case you came.",
+          "warm": 0,
+          "gold": 12
+        },
+        {
+          "say": "“It’s a common knot.”",
+          "answer": "“Maybe.” {name} looks at your wrist. “I’ve never seen another.”",
+          "warm": 1,
+          "gold": 0
+        }
+      ],
+      "friends": "Apprentices like you sooner."
+    }
+  ],
+  "trades": [
+    {
+      "id": "reaver",
+      "name": "Soldier",
+      "relic": "pCompanyMedal",
+      "lends": "Your plain strikes hit harder.",
+      "knows": "tending",
+      "gift": "You treat wounds and sickness better.",
+      "carries": "Your strongest blow leaves them bleeding.",
+      "trades": [
+        "Warden",
+        "Fighter"
+      ],
+      "forgot": "Your old company forgot you first.",
+      "same": "I was a soldier.",
+      "sameAnswer": "“Which side?” {name} waves it away. “It was mud on both.”",
+      "visit": "“A man with one arm drank to you last night. He says he fought on the other side.”",
+      "answers": [
+        {
+          "say": "“What did he want?”",
+          "answer": "“To see if you’d grown old, too.” {name} gives you what he left on the table.",
+          "warm": 0,
+          "gold": 12
+        },
+        {
+          "say": "“I’d have drunk with him.”",
+          "answer": "“He said you’d say that. He’ll be back in spring.”",
+          "warm": 2,
+          "gold": 0
+        }
+      ],
+      "friends": "Wardens and fighters like you sooner."
+    },
+    {
+      "id": "rogue",
+      "name": "Cutpurse",
+      "relic": "cutpursesCoin",
+      "lends": "Your cheapest attacks hit harder.",
+      "knows": "lockpicking",
+      "gift": "You open locks more easily.",
+      "carries": "Your cheapest attacks hit harder.",
+      "trades": [
+        "Rogue",
+        "Merchant"
+      ],
+      "forgot": "Your partner forgot you first, halfway over a wall.",
+      "same": "I’ve emptied a few pockets.",
+      "sameAnswer": "“I know. I’ve been holding mine since you came.” {name} laughs first.",
+      "visit": "“Somebody says you once had his purse. He isn’t angry. He wants the picture that was in it.”",
+      "answers": [
+        {
+          "say": "“Here. I kept it.”",
+          "answer": "“He cried,” {name} tells you later. “Then he bought everybody a drink.”",
+          "warm": 3,
+          "gold": 0
+        },
+        {
+          "say": "“I don’t know him.”",
+          "answer": "“I’ll tell him that.” {name} doesn’t ask again.",
+          "warm": 0,
+          "gold": 0
+        }
+      ],
+      "friends": "Rogues and merchants like you sooner."
+    },
+    {
+      "id": "starseer",
+      "name": "Stargazer",
+      "relic": "pStarSplinter",
+      "lends": "You see blows coming, and your guard holds more.",
+      "knows": "lore",
+      "gift": "You understand old books and strange traps better.",
+      "carries": "Your strongest spells hit harder.",
+      "trades": [
+        "Archivist",
+        "Arcanist"
+      ],
+      "forgot": "Your teacher forgot you first, in the middle of a sentence.",
+      "same": "I read the sky.",
+      "sameAnswer": "“What does it say about rain?” {name} means it. People always do.",
+      "visit": "“The children want to know why that one star went out.”",
+      "answers": [
+        {
+          "say": "“It’s asleep.”",
+          "answer": "“That’ll do for them.” {name} stays a little longer, looking up.",
+          "warm": 2,
+          "gold": 0
+        },
+        {
+          "say": "“Something stands before it.”",
+          "answer": "{name} looks up, and goes in early. In the morning there is bread at your door.",
+          "warm": 1,
+          "gold": 0
+        }
+      ],
+      "friends": "Archivists and arcanists like you sooner."
+    }
+  ],
+  "armors": [
+    {
+      "id": "aOldMail",
+      "weight": "Heavy",
+      "does": "Blades hurt you less, and your guard holds more."
+    },
+    {
+      "id": "aPaddedCoat",
+      "weight": "Medium",
+      "does": "Points and arrows hurt you less, and you have more health."
+    },
+    {
+      "id": "aLacedJerkin",
+      "weight": "Light",
+      "does": "Clubs hurt you less, and your guard holds more."
+    },
+    {
+      "id": "aTravelersCoat",
+      "weight": "Light",
+      "does": "You have more health."
+    },
+    {
+      "id": "aWoolRobe",
+      "weight": "Light",
+      "does": "When you guard with magic, a ward stays and softens the next blow."
+    },
+    {
+      "id": "aFadedVestment",
+      "weight": "Light",
+      "does": "You start each fight with more magic."
+    }
+  ],
+  "men": ["Corwen", "Brannoc", "Garrow", "Rusk", "Maelgar", "Fenn", "Lorin", "Tobin", "Aldric", "Piran", "Bram", "Hollis", "Teague", "Corin", "Ambrose", "Jory"],
+  "women": ["Ilvane", "Sereth", "Orra", "Tamsin", "Ysolde", "Hild", "Odile", "Cassa", "Mirelle", "Benedeth", "Clemence", "Isaut", "Sabeth", "Elowen", "Wenna", "Rowan", "Ada", "Petra", "Lisette"]
+}

@@ -1,0 +1,68 @@
+{
+  "about": "A season with a master (Combat/Apprenticeship.cs, Docs/Talents.md). Talents by name. A choice may give or cost days, warm the master, cost gold, teach another talent a little, or hurt. {name} is the master.",
+  "rules": { "stopFrom": 4, "stopTo": 7, "goldADay": 10, "trust": 1, "steady": 95, "hard": 115, "easy": 55, "sore": 20, "strainIn": 9, "warmDays": 4, "xp": 90, "otherUnits": 900 },
+  "terms": [
+    { "say": "Until the season is out", "note": "Long enough to begin.", "days": 24 },
+    { "say": "For half a year", "note": "Long enough that people will ask where you’ve been.", "days": 48 }
+  ],
+  "ways": [
+    { "id": "steady", "say": "Do as you’re told", "note": "A day’s work, a meal, a bed." },
+    { "id": "hard", "say": "Go on after they’ve stopped", "note": "You’ll get more out of it, if nothing gives." },
+    { "id": "easy", "say": "Keep your evenings", "note": "Less work, and time for the people here." }
+  ],
+  "crafts": [
+    { "talent": "Strength", "offer": "Work on your strength", "with": "“You’ll lift what I point at,” {name} says. “Then you’ll put it back.”", "leaves": "your strength",
+      "doing": "Beams, sacks, the long blade, and beams again.",
+      "done": "“That’ll do,” says {name}. From them it’s a speech." },
+    { "talent": "Dexterity", "offer": "Work on your hands and feet", "with": "“Fast comes last,” {name} says. “First you’ll be slow, and right.”", "leaves": "your quickness",
+      "doing": "The same knot, the same step, the same small lock.",
+      "done": "{name} throws you the keys without a word. You have caught them before you think of it." },
+    { "talent": "Constitution", "offer": "Work on your wind", "with": "“We’ll go up the hill,” {name} says. “Then we’ll see who you are.”", "leaves": "your wind",
+      "doing": "Up the hill before light, and cold water after.",
+      "done": "{name} is out of breath at the top. They look at you, and laugh, and sit down." },
+    { "talent": "Intelligence", "offer": "Study with them", "with": "“Read this,” {name} says. “Then tell me where it’s lying.”", "leaves": "your books",
+      "doing": "Pages, and questions, and the same pages again.",
+      "done": "{name} asks you something, and waits, and nods. Then they write your answer down." },
+    { "talent": "Wisdom", "offer": "Learn to look", "with": "“Sit there,” {name} says. “Tell me tonight what you saw.”", "leaves": "your judgement",
+      "doing": "You sit, and watch, and are asked about it in the evening.",
+      "done": "“And what did I leave out?” asks {name}. You tell them. They look pleased, and a little caught." },
+    { "talent": "Charisma", "offer": "Learn how to talk to people", "with": "“Go and sell this,” {name} says. “It’s a terrible hat. That’s the point.”", "leaves": "the people you know",
+      "doing": "Strangers, prices, bad jokes, and better ones.",
+      "done": "{name} has nothing to say, for once. “I taught you that one,” they say at last." }
+  ],
+  "events": [
+    { "id": "hands", "talent": "Strength", "title": "Open hands", "opens": "The skin has gone from both your palms. {name} looks at them, and at the pile that’s left.", "choices": [
+      { "say": "Bind them, and go on", "reply": "It’s slow, and it’s ugly, and the pile is gone by dark. {name} says nothing, in a way you like.", "warm": 1 }, { "say": "Stop for today", "reply": "“Good,” says {name}. “I’ve buried the other kind.”", "days": 1 } ] },
+    { "id": "cart", "talent": "Strength", "title": "A cart in the ditch", "opens": "A cart lies on its side in the lane, and the carter is swearing at it. He has seen your shoulders.", "choices": [
+      { "say": "Put your back under it", "reply": "It moves. Nobody is more surprised than the carter. He leaves you a coin and half a cheese.", "gold": 4 }, { "say": "Show him where to put the pole", "reply": "He leans on the pole, and the cart gets up almost by itself. {name} has seen it. “Huh,” they say.", "teaches": "Intelligence" } ] },
+    { "id": "eyes", "talent": "Dexterity", "title": "Without looking", "opens": "{name} ties a cloth over your eyes and puts something small and cold into your hand. “Open it.”", "choices": [
+      { "say": "Take all the time you need", "reply": "It’s evening when it opens. Inside is a button. “I’d lost that,” says {name}." , "warm": 1 }, { "say": "Listen to it", "reply": "It clicks twice, and then a third time that isn’t a click. You hadn’t known that you could hear that.", "teaches": "Wisdom" } ] },
+    { "id": "roof", "talent": "Dexterity", "title": "Along the ridge", "opens": "“Over there and back,” says {name}, and points along the roof. It’s wet.", "choices": [
+      { "say": "Go", "reply": "Over there is easy. Back is a long way. In the yard somebody claps.", "warm": 1 }, { "say": "Wait until it’s dry", "reply": "“That was the test,” says {name}. You’ll never know if it’s true.", "teaches": "Wisdom" } ] },
+    { "id": "rain", "talent": "Constitution", "title": "Rain on the hill", "opens": "It has rained since midnight. {name} stands at the door in their coat. “Well?”", "choices": [
+      { "say": "Up the hill", "reply": "At the top there’s nothing to see at all. You stand there together and look at it.", "warm": 1 }, { "say": "Ask what’s for breakfast", "reply": "Eggs. You talk until noon, and it’s still raining.", "days": 1, "teaches": "Charisma" } ] },
+    { "id": "river", "talent": "Constitution", "title": "Cold water", "opens": "There’s ice along the bank this morning, thin as paper. {name} is already in.", "choices": [
+      { "say": "Go in after them", "reply": "You can’t speak, and then you can’t stop laughing.", "warm": 1 }, { "say": "Hold the towels", "reply": "“Somebody has to,” says {name}, with blue lips." } ] },
+    { "id": "error", "talent": "Intelligence", "title": "A mistake in the book", "opens": "The page is wrong. You’ve gone through it four times. {name} has taught from it for years.", "choices": [
+      { "say": "Show them", "reply": "They go very quiet. Then they fetch the other books, all of them, and it’s the best night of the month.", "warm": 1 }, { "say": "Keep it to yourself", "reply": "You write it on a slip, and leave the slip in the page. Somebody will be glad of it.", "teaches": "Wisdom" } ] },
+    { "id": "candle", "talent": "Intelligence", "title": "The last candle", "opens": "There’s an inch of candle, and a chapter and a half.", "choices": [
+      { "say": "Read faster", "reply": "You finish in the dark, from memory, and get it nearly right." }, { "say": "Go down and buy one", "reply": "The shop is shut. You talk them into opening it.", "gold": -1, "teaches": "Charisma" } ] },
+    { "id": "stranger", "talent": "Wisdom", "title": "The man by the well", "opens": "“Him,” says {name}, and doesn’t point. “What does he want?”", "choices": [
+      { "say": "He’s waiting for somebody", "reply": "By noon she has come. {name} buys the bread that day.", "warm": 1 }, { "say": "Go and ask him", "reply": "He’s waiting for somebody. He tells you all about her. “That’s another way,” {name} allows.", "teaches": "Charisma" } ] },
+    { "id": "fog", "talent": "Wisdom", "title": "Fog", "opens": "You can’t see your own boots. “Good,” says {name}, somewhere. “Now find me.”", "choices": [
+      { "say": "Stand still, and listen", "reply": "They have a cold. You find them by that. They call it cheating, and are delighted.", "warm": 1 }, { "say": "Follow the wall", "reply": "It takes the whole morning, and you know the town better than most who were born here.", "teaches": "Dexterity" } ] },
+    { "id": "quarrel", "talent": "Charisma", "title": "Two at the stall", "opens": "Two people want the same bolt of cloth, and both have a hand on it. {name} has gone to look at the sky.", "choices": [
+      { "say": "Talk to the louder one", "reply": "It turns out that she only wants to be asked. {name} comes back when it’s over. “Nice weather,” they say.", "warm": 1 }, { "say": "Cut it in half", "reply": "Now you have two angry people, and they agree about you. It’s a kind of peace.", "gold": 2 } ] },
+    { "id": "speech", "talent": "Charisma", "title": "At the long table", "opens": "It’s somebody’s birthday, and {name} has told them all that you’ll say a few words.", "choices": [
+      { "say": "Say a few words", "reply": "You forget the third one. Your face does the rest. They’ll tell it for years.", "warm": 1 }, { "say": "Give them a song", "reply": "They sing it back at you until the lamps are out.", "days": 1, "warm": 1 } ] },
+    { "id": "letter", "talent": "", "title": "A letter for {name}", "opens": "{name} has read it twice, and now they’re holding the same broom in the same place.", "choices": [
+      { "say": "Ask them about it", "reply": "It’s about a brother. They haven’t said his name aloud in a long time. You hear it often that evening.", "warm": 2 }, { "say": "Take the broom", "reply": "They let you. After a while they go upstairs. In the morning the work is as hard as ever.", "warm": 1 } ] },
+    { "id": "holiday", "talent": "", "title": "Market day", "opens": "There’s music in the square, and it comes in through every crack in the wall. {name} pretends to hear nothing.", "choices": [
+      { "say": "Go, and take them along", "reply": "{name} dances like a door. They dance every dance.", "days": 1, "warm": 2 }, { "say": "Go on with the work", "reply": "The music stops at last. You sleep like a stone, and dream of it." } ] },
+    { "id": "pupil", "talent": "", "title": "The other pupil", "opens": "There’s a boy at the door who wants to learn it too. He’s all elbows. {name} looks at you. “You show him.”", "choices": [
+      { "say": "Show him", "reply": "You say things that {name} says. You hear yourself do it. He gets it right once, and nearly cries.", "teaches": "Charisma", "warm": 1 }, { "say": "Say you’re busy", "reply": "The boy watches you all day instead. It’s worse." } ] }
+  ],
+  "strain": { "id": "strain", "talent": "", "title": "Something gives", "opens": "It isn’t loud. It’s a small, wrong feeling, and then you’re sitting on the ground. {name} is already there.\n\n“I went home,” they say. “You should have too.”", "choices": [
+      { "say": "Lie down for a few days", "reply": "You hear the others at work, through the wall. It mends.", "days": 4 }, { "say": "Go on", "reply": "You go on. It goes on as well.", "hurt": true } ] },
+  "leave": { "say": "Take your leave", "note": "They’ve taken the coin for the days you’ve had.", "early": "“You’ve only just begun,” says {name}. Then they give you your coat." }
+}

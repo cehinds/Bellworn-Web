@@ -1,0 +1,575 @@
+{
+  "rules": {
+    "hardLeft": 35,
+    "easyLeft": 70,
+    "easyFriend": 25,
+    "hardFriend": 45,
+    "bindFrom": 30,
+    "binds": 12,
+    "bindsMost": 8,
+    "keepHard": 45,
+    "keepFights": 2,
+    "talks": 30,
+    "easySeconds": 0.9,
+    "fairSeconds": 1.6,
+    "hardSeconds": 2.8,
+    "letterSeconds": 0.045,
+    "mostSeconds": 6.0
+  },
+  "street": {
+    "hides": [
+      "Inside! Get inside!",
+      "Blades! Off the street!",
+      "I saw nothing. I was never here."
+    ],
+    "afraid": [
+      "Put that away. Please. Not here.",
+      "My hands won’t stop shaking. I live here.",
+      "Is it over? Tell me it’s over."
+    ],
+    "parents": [
+      "There are children on this street. Remember that.",
+      "Mine were playing here an hour ago. Right here."
+    ],
+    "back": [
+      "Stay where you are. I’m only going home.",
+      "Somebody should call the watch. Somebody else."
+    ],
+    "watches": [
+      "I’ve seen worse done with less.",
+      "That one won’t trouble the street again."
+    ],
+    "friends": [
+      "Are you hurt? Sit down. You’re white as flour.",
+      "You frightened me. Not them. You."
+    ]
+  },
+  "voices": [
+    {
+      "manner": "Fierce",
+      "ran": [
+        "You ran, {friend}. Next time you look me in the eye first.",
+        "I looked left and there was no {friend}. Don’t do that to me again."
+      ],
+      "shame": [
+        "I ran. Hit me if you want. I would.",
+        "Don’t say it. I know what I did."
+      ],
+      "near": [
+        "You’re bleeding on my boots. Good fight.",
+        "That was too close."
+      ],
+      "lost": [
+        "{friend} is dead. Don’t talk to me yet.",
+        "I’ll carry {friend}. Nobody else."
+      ],
+      "fell": [
+        "{friend} went down. I’ll remember who did that.",
+        "On your feet, {friend}. That one paid for it."
+      ],
+      "hard": [
+        "Ha. It knew we’d been there.",
+        "My arms are shaking. I like it."
+      ],
+      "binds": "Hold still. Growl if you like.",
+      "bound": "It’s a scratch. Pull it tight.",
+      "gives": "Here. {Thing}. You earned it."
+    },
+    {
+      "manner": "Quiet",
+      "ran": [
+        "{friend} came back. That’s something.",
+        "You left, {friend}. I saw."
+      ],
+      "shame": [
+        "I left you there. I’m sorry.",
+        "I ran. I’ll carry the packs."
+      ],
+      "near": [
+        "Too close.",
+        "You nearly went down. Don’t."
+      ],
+      "lost": [
+        "{friend} is gone.",
+        "Help me with the stones."
+      ],
+      "fell": [
+        "{friend}. Look at me. Good.",
+        "{friend} fell. We saw to it."
+      ],
+      "hard": [
+        "It’s done.",
+        "Quiet now."
+      ],
+      "binds": "Give me your arm.",
+      "bound": "Thanks.",
+      "gives": "This was lying there. {Thing}."
+    },
+    {
+      "manner": "Open",
+      "ran": [
+        "{friend}, where did you go? I was so scared for you. And angry. Both.",
+        "You’re alive, {friend}. I’ll be cross with you tomorrow."
+      ],
+      "shame": [
+        "I just ran. My legs went and I went with them. I’m so sorry.",
+        "I kept hearing you behind me, and I didn’t turn around. I should have."
+      ],
+      "near": [
+        "I thought we’d lost you! Don’t ever do that!",
+        "You’re alive! Let me look at you. You’re alive!"
+      ],
+      "lost": [
+        "No. No, {friend}, please. Please.",
+        "{friend} laughed this morning. I keep hearing it."
+      ],
+      "fell": [
+        "{friend}! {friend}, say something! Oh, thank goodness.",
+        "{friend} was so still. I’ve never been so frightened."
+      ],
+      "hard": [
+        "We did it! I can’t feel my fingers, but we did it!",
+        "Is everybody all right? Everybody? Good."
+      ],
+      "binds": "Let me, let me. I’ve got a clean one somewhere.",
+      "bound": "You’re good at this. Ow. Mostly good.",
+      "gives": "Look what I found! {Thing}! It’s yours!"
+    },
+    {
+      "manner": "Stubborn",
+      "ran": [
+        "We hold together or we don’t bother, {friend}.",
+        "You owe us one, {friend}. I’ll be counting."
+      ],
+      "shame": [
+        "I don’t run. I ran. Leave me be a while.",
+        "It won’t happen twice. I’m telling you once."
+      ],
+      "near": [
+        "You’ll stand still for a moment. I’ll not argue.",
+        "That’s not how it’s done. You’re supposed to duck."
+      ],
+      "lost": [
+        "I’m not leaving {friend} lying here. Find me some stones.",
+        "{friend} shouldn’t have come. We all knew it."
+      ],
+      "fell": [
+        "{friend} should have stayed behind me. I said so.",
+        "Get up, {friend}. Slowly. I’m not carrying you."
+      ],
+      "hard": [
+        "I’ve had worse. Not this year.",
+        "That took longer than it should."
+      ],
+      "binds": "Stop pulling. It goes on straight or not at all.",
+      "bound": "I could have done it myself.",
+      "gives": "{Thing}. Don’t lose it."
+    },
+    {
+      "manner": "Nervy",
+      "ran": [
+        "I nearly went with you, {friend}. I won’t say a word.",
+        "{friend}, how far did you get? No, don’t tell me."
+      ],
+      "shame": [
+        "I couldn’t breathe. I just had to be somewhere else. I’m sorry, I’m sorry.",
+        "You must hate me. You can say it."
+      ],
+      "near": [
+        "I couldn’t look. Are you whole? Is it all there?",
+        "My hands won’t stop. You were so nearly gone."
+      ],
+      "lost": [
+        "{friend} isn’t … is {friend} …? Oh, no.",
+        "I can’t look. Is somebody holding their hand?"
+      ],
+      "fell": [
+        "I saw {friend} fall. I keep seeing it.",
+        "Is {friend} breathing? Somebody tell me {friend}’s breathing."
+      ],
+      "hard": [
+        "Is it over? Is it really over?",
+        "I’m not crying. It’s the wind."
+      ],
+      "binds": "I’ll be quick. Tell me if it’s too tight. Is it too tight?",
+      "bound": "Is it bad? Don’t tell me. Is it?",
+      "gives": "{Thing}. I don’t want to hold it. You have it."
+    },
+    {
+      "manner": "Sharp",
+      "ran": [
+        "Nice view from down the road, {friend}?",
+        "{friend}’s fine. {friend}’s boots are worn out, but {friend}’s fine."
+      ],
+      "shame": [
+        "I was fetching help. There wasn’t any. Fine, I ran.",
+        "Go on, make the joke. I’d have made it already."
+      ],
+      "near": [
+        "Next time, let somebody else be brave.",
+        "I had begun to think about what to say at your grave."
+      ],
+      "lost": [
+        "I’ve got nothing to say. For once.",
+        "{friend} still owed me a drink. I’d have let it go."
+      ],
+      "fell": [
+        "{friend}, if you wanted a rest, you could have asked.",
+        "That was nearly one fewer at supper."
+      ],
+      "hard": [
+        "Let’s not tell anybody how close that was.",
+        "Well. I’ve aged."
+      ],
+      "binds": "It’s not pretty, but neither were you.",
+      "bound": "Careful. That’s my favourite arm.",
+      "gives": "A souvenir. {Thing}."
+    },
+    {
+      "manner": "Brave",
+      "ran": [
+        "Everybody’s knees go once, {friend}. Stand by me next time.",
+        "We won it without you, {friend}, but I’d rather have won it with you."
+      ],
+      "shame": [
+        "I always said I’d never. Well. Now I have.",
+        "I was afraid. There, I’ve said it out loud."
+      ],
+      "near": [
+        "What a fight! You looked terrible! It was wonderful!",
+        "On your last legs, and still swinging!"
+      ],
+      "lost": [
+        "{friend} did more in that last moment than I have all year.",
+        "Stand up straight, everyone. {friend} did."
+      ],
+      "fell": [
+        "{friend} fell facing it! I’d want the same!",
+        "Up you get, {friend}! You’re missing the good part!"
+      ],
+      "hard": [
+        "That’s one for the long table!",
+        "Did you see that? Did everybody see that?"
+      ],
+      "binds": "A scar! You’ll love it! Hold still!",
+      "bound": "Will it leave a mark? Say it’ll leave a mark!",
+      "gives": "{Thing}! Hang it up where people can see!"
+    },
+    {
+      "manner": "Careful",
+      "ran": [
+        "You were bleeding badly, {friend}. I’d have sent you off myself, if you’d asked.",
+        "Sit down, {friend}. We’ll talk about it when you’ve eaten."
+      ],
+      "shame": [
+        "I counted, and I didn’t like the count. I should have told you before I went.",
+        "I thought one of us should live. I thought it should be me. I’m not proud of it."
+      ],
+      "near": [
+        "Sit a moment. Your legs don’t know it’s over.",
+        "Breathe first. We’ll walk when you’re steady."
+      ],
+      "lost": [
+        "I looked twice. {friend} is gone.",
+        "We bury {friend} here, and we do it properly."
+      ],
+      "fell": [
+        "Nobody move {friend} yet. Let me look first.",
+        "Easy, {friend}. Tell me what hurts."
+      ],
+      "hard": [
+        "Check your straps. Then your fingers. In that order.",
+        "Water first. Then we go on."
+      ],
+      "binds": "Press here. Harder. Now let go.",
+      "bound": "That’s neatly done. I’ll keep it dry.",
+      "gives": "{Thing}. Worth a closer look, I think."
+    }
+  ],
+  "alone": [
+    "Your hands take a while to stop shaking.",
+    "It’s very quiet now.",
+    "You listen. Nothing else is coming.",
+    "You’re still standing. You check twice.",
+    "The birds start again, one at a time.",
+    "You sit on your heels until your breath comes back."
+  ],
+  "found": "You keep {thing}.",
+  "kept": "You carry {thing}. It is from {place}.",
+  "keptPlain": "You carry {thing}.",
+  "stronger": "Stronger from use: {cards}",
+  "keepsakes": [
+    {
+      "foe": "bellKeeper",
+      "thing": "a cracked bell clapper"
+    },
+    {
+      "foe": "eclipseCantor",
+      "thing": "a page of black notes"
+    },
+    {
+      "foe": "glassRegent",
+      "thing": "a splinter of the glass crown"
+    },
+    {
+      "foe": "ashheartDragon",
+      "thing": "a scale that stays warm"
+    },
+    {
+      "foe": "gildedKnight",
+      "thing": "a gilded spur"
+    },
+    {
+      "foe": "thornHart",
+      "thing": "a tine from the antlers"
+    },
+    {
+      "foe": "veilMoth",
+      "thing": "a pinch of silver wing dust"
+    },
+    {
+      "foe": "coalLynx",
+      "thing": "a claw black as coal"
+    },
+    {
+      "foe": "wanderingSoldier",
+      "thing": "a soldier’s worn ring"
+    },
+    {
+      "foe": "blightHound",
+      "thing": "a broken fang"
+    },
+    {
+      "foe": "huskBrute",
+      "thing": "a curl of thick bark"
+    },
+    {
+      "foe": "graveWisp",
+      "thing": "a cold little lantern glass"
+    },
+    {
+      "foe": "wyrmAspirant",
+      "thing": "a painted wooden scale"
+    },
+    {
+      "foe": "fellWarden",
+      "thing": "the warden’s iron key"
+    },
+    {
+      "foe": "lanternMoth",
+      "thing": "a feeler that still glows"
+    },
+    {
+      "foe": "briarHermit",
+      "thing": "a thorn carved into a whistle"
+    },
+    {
+      "foe": "chainScavenger",
+      "thing": "a link of old chain"
+    },
+    {
+      "foe": "thornMatriarch",
+      "thing": "a black rosehip"
+    },
+    {
+      "foe": "brackenTusker",
+      "thing": "a chipped tusk"
+    },
+    {
+      "foe": "fenwickToad",
+      "thing": "a smooth stone from its belly"
+    },
+    {
+      "foe": "reedpipePoacher",
+      "thing": "a reed pipe with two notes left"
+    },
+    {
+      "foe": "wickerTitheman",
+      "thing": "a wooden tithe token"
+    },
+    {
+      "foe": "siltCrownNewt",
+      "thing": "a spine from its crest"
+    },
+    {
+      "foe": "wickerHind",
+      "thing": "a knot of woven willow"
+    },
+    {
+      "foe": "blackrushStork",
+      "thing": "a long black feather"
+    },
+    {
+      "foe": "pearlbackSnail",
+      "thing": "a chip of pearly shell"
+    },
+    {
+      "foe": "alderMaskHarvester",
+      "thing": "half of an alder mask"
+    },
+    {
+      "foe": "woundwoodTusker",
+      "thing": "a tusk with a ring of wood in it"
+    },
+    {
+      "foe": "mireProcessional",
+      "thing": "a bead from the procession"
+    },
+    {
+      "foe": "courtSurgeon",
+      "thing": "a silver needle"
+    },
+    {
+      "foe": "stitchedHound",
+      "thing": "a collar with no name on it"
+    },
+    {
+      "foe": "courtMarionette",
+      "thing": "a wooden finger"
+    },
+    {
+      "foe": "livingArmor",
+      "thing": "a rivet that hums"
+    },
+    {
+      "foe": "courtDuelist",
+      "thing": "a lace glove"
+    },
+    {
+      "foe": "stitchedKing",
+      "thing": "a thimble with a crown on it"
+    },
+    {
+      "foe": "mirrorScribe",
+      "thing": "a pen that writes backwards"
+    },
+    {
+      "foe": "stitchCrab",
+      "thing": "a pincer sewn with red thread"
+    },
+    {
+      "foe": "marrowOrganist",
+      "thing": "a very small organ pipe"
+    },
+    {
+      "foe": "quarryRam",
+      "thing": "the tip of a stone-grey horn"
+    },
+    {
+      "foe": "tollgateHookman",
+      "thing": "a toll token, bent double"
+    },
+    {
+      "foe": "waxsealBailiff",
+      "thing": "a seal nobody has broken"
+    },
+    {
+      "foe": "carrionHeadsman",
+      "thing": "a whetstone worn hollow"
+    },
+    {
+      "foe": "knellcapSentinel",
+      "thing": "a bell no bigger than a thumb"
+    },
+    {
+      "foe": "pallidOathCamel",
+      "thing": "a strap with a vow burned into it"
+    },
+    {
+      "foe": "inkveilNautilus",
+      "thing": "a little shell full of ink"
+    },
+    {
+      "foe": "mirrorFanAbbess",
+      "thing": "one blade of a mirrored fan"
+    },
+    {
+      "foe": "saltChoirWalrus",
+      "thing": "a tusk white with salt"
+    },
+    {
+      "foe": "rimewheelPenitent",
+      "thing": "a spoke that never thaws"
+    },
+    {
+      "foe": "veiledJusticiar",
+      "thing": "a scrap of the grey veil"
+    },
+    {
+      "foe": "sixleggedHearse",
+      "thing": "a brass coffin handle"
+    },
+    {
+      "foe": "ashRevenant",
+      "thing": "a button out of the ashes"
+    },
+    {
+      "foe": "emberStarvedPilgrim",
+      "thing": "an empty tinderbox"
+    },
+    {
+      "foe": "valkyrieShade",
+      "thing": "a feather that weighs nothing"
+    },
+    {
+      "foe": "charredColossus",
+      "thing": "a stone with a red heart"
+    },
+    {
+      "foe": "wyrmLord",
+      "thing": "the edge of a horn, still smoking"
+    },
+    {
+      "foe": "blightedValkyrie",
+      "thing": "a grey feather"
+    },
+    {
+      "foe": "cinderMantis",
+      "thing": "a hooked, burnt claw"
+    },
+    {
+      "foe": "furnaceSaint",
+      "thing": "a medal, half melted"
+    },
+    {
+      "foe": "hollowAstronomer",
+      "thing": "a lens with a star scratched on it"
+    },
+    {
+      "foe": "kilnshellTortoise",
+      "thing": "a plate of glazed shell"
+    },
+    {
+      "foe": "slagtongImp",
+      "thing": "a tiny pair of tongs"
+    },
+    {
+      "foe": "sootwingBat",
+      "thing": "a tuft of sooty fur"
+    },
+    {
+      "foe": "brassThroatIbex",
+      "thing": "a curl of brassy horn"
+    },
+    {
+      "foe": "kilnbackTerrapin",
+      "thing": "a shard of baked shell"
+    },
+    {
+      "foe": "slagwingHeron",
+      "thing": "a feather with a metal edge"
+    },
+    {
+      "foe": "ashSilkWeaver",
+      "thing": "a thread that will not burn"
+    },
+    {
+      "foe": "ferrumVotary",
+      "thing": "an iron prayer bead"
+    },
+    {
+      "foe": "crucibleNewt",
+      "thing": "a drop of metal, long cold"
+    }
+  ]
+}

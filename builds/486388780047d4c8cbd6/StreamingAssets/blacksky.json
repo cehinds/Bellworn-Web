@@ -1,0 +1,134 @@
+{
+  "firstChance": 25,
+  "chancePerDay": 3,
+  "mostChance": 85,
+  "kinds": [
+    {
+      "id": "town",
+      "name": "the black sky",
+      "roles": [],
+      "talk": [
+        {
+          "said": "Black sky up north again.",
+          "answer": "Buy your flour now, if I were you."
+        },
+        {
+          "said": "Smoke from some war, my brother says.",
+          "answer": "Your brother says a lot of things."
+        },
+        {
+          "said": "Nobody’s driving the north road this week.",
+          "answer": "Not under that sky they’re not."
+        },
+        {
+          "said": "My sister wrote from up north. Then she didn’t.",
+          "answer": "Letters get lost. That’s all it is."
+        }
+      ]
+    },
+    {
+      "id": "hills",
+      "name": "the long dusk",
+      "roles": [
+        "Shepherd",
+        "Herdsman",
+        "Drover",
+        "Farmer",
+        "Goatherd"
+      ],
+      "talk": [
+        {
+          "said": "Long dusk last night. I counted the flock twice.",
+          "answer": "Count the children too. My mother always did."
+        },
+        {
+          "said": "Our bell rang late. Long dusk, they said.",
+          "answer": "Ring it early, then. Ring it till they’re all in."
+        },
+        {
+          "said": "The Sun wakes the Ash. The Moon lays it down. My grandmother said it at every lambing.",
+          "answer": "Mine said it too. Never said what it meant."
+        }
+      ]
+    },
+    {
+      "id": "coast",
+      "name": "dead weather",
+      "roles": [
+        "Fisher",
+        "Sailor",
+        "Boatman",
+        "Ferryman",
+        "Netmaker"
+      ],
+      "talk": [
+        {
+          "said": "Dead weather out past the point.",
+          "answer": "Then you tie up and wait. Nothing else for it."
+        },
+        {
+          "said": "Not a breath of wind and the sea’s flat as a plate.",
+          "answer": "Dead weather. Nobody sane goes out in that."
+        }
+      ]
+    },
+    {
+      "id": "mines",
+      "name": "the damp",
+      "roles": [
+        "Miner",
+        "Quarry",
+        "Digger"
+      ],
+      "talk": [
+        {
+          "said": "The damp’s come up in the low seam.",
+          "answer": "Stop digging and keep a lamp lit. That’s what my father did."
+        }
+      ]
+    },
+    {
+      "id": "forest",
+      "name": "the hush",
+      "roles": [
+        "Hunter",
+        "Woodcutter",
+        "Forester",
+        "Trapper",
+        "Charcoal"
+      ],
+      "talk": [
+        {
+          "said": "No birds this morning. The hush is on.",
+          "answer": "Then don’t call anyone by name after dark."
+        },
+        {
+          "said": "My girl went quiet in the woods yesterday.",
+          "answer": "That’s the hush. Don’t say her name out there."
+        }
+      ]
+    }
+  ],
+  "strangers": {
+    "said": "Black sky again, up north.",
+    "answer": "Long dusk, we call it. You count your sheep and you count your children.",
+    "then": "It’s weather.",
+    "last": "Then why’d you turn your cart round?"
+  },
+  "fire": {
+    "asks": "“What happened on that hill?”",
+    "ran": "“I ran, and it caught me.”",
+    "ranSaid": "“Most people wouldn’t say that. I’m glad you did.”",
+    "stayed": "“I stayed so they could run.”",
+    "stayedSaid": "“Then they got away because of you. Don’t forget that.”",
+    "forgot": "“I don’t remember.”",
+    "forgotSaid": "“It’ll come back. I’ll ask another night.”",
+    "goes": "“Everyone’s got a name for it and nobody’s gone to look. Doesn’t that bother you?”",
+    "stays": "“It bothers me plenty. That’s why I’m sitting here.”",
+    "agree": "Agree with {who}",
+    "goerTaken": "{who} grins at the fire.",
+    "stayerTaken": "{who} nods, and pushes the pot nearer to you.",
+    "log": "Put a log on the fire",
+    "logged": "The fire takes it. For a while nobody says anything."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "about": "Asking people about their day, and the help that comes of it (Combat/Kindness.cs, Docs/Kindness.md). All of `when` must hold. {name} speaks, {friend} is somebody they know.",
+  "rules": { "remembers": 14, "ease": 3, "caredFor": 6, "devoted": 9, "fadeDays": 24, "quietDays": 8, "again": 30, "oneIn": 3, "poorBelow": 12 },
+  "ask": "How was your day?",
+  "days": [
+    { "id": "hurt", "when": ["wounded"], "told": "Slow. Everything takes twice as long when you have to think about how you stand.", "again": "Is it healing?", "after": "Better, thanks. You’re the first to ask who isn’t paid to." },
+    { "id": "ill", "when": ["sick"], "told": "Hot, cold, then hot again. I got as far as the door and called it a day’s work.", "again": "Are you over the fever?", "after": "Nearly. I ate an egg this morning. A whole one." },
+    { "id": "worn", "when": ["frayed"], "told": "It was awful, and nobody’s asked. Thank you.", "again": "Are things any easier?", "after": "A little. It helped to say it out loud." },
+    { "id": "sleepless", "when": ["tense"], "told": "Long. I lay awake counting what I owe, and then I got up and owed it.", "again": "Did you sleep?", "after": "Like a stone. I’d forgotten it could be like that." },
+    { "id": "grave", "when": ["mourning"], "told": "I set out two cups again. {friend} always took the blue one.", "again": "How are you, without {friend}?", "after": "I use the blue one myself now. It seemed a waste, and then it seemed right." },
+    { "id": "quarrel", "when": ["quarrel"], "told": "{friend} walked straight past me. So I walked past {friend}. All morning.", "again": "Have you two spoken yet?", "after": "We nodded to each other. It’s a start." },
+    { "id": "friend", "when": ["friend"], "told": "Good! {friend} came by and we got nothing done at all.", "again": "Seen {friend} lately?", "after": "Yesterday. I said you’d asked. They liked that." },
+    { "id": "letter", "when": ["friend"], "told": "I owe {friend} an answer, and I’ve been polishing the first line since breakfast.", "again": "Did you find your first line?", "after": "“You were right.” Took me three days." },
+    { "id": "tongs", "when": ["Artisan"], "told": "I broke my best tongs. They were my father’s.", "again": "What about your father’s tongs?", "after": "Riveted. They pinch a bit. So did he." },
+    { "id": "hinge", "when": ["Artisan"], "told": "Eleven hinges, and one of them good.", "again": "How are the hinges?", "after": "I hung the good one on my own door. Listen. No squeak!" },
+    { "id": "cold", "when": ["Artisan", "winter"], "told": "Only warm place in town, my forge. I’ve had half the street standing in it, giving advice.", "again": "Is the street still in your forge?", "after": "They’ve started bringing me soup. I’ve stopped complaining." },
+    { "id": "scales", "when": ["Merchant"], "told": "A man argued about my scales for an hour.", "again": "Did the man come back about the scales?", "after": "He did. He said sorry." },
+    { "id": "late", "when": ["Merchant"], "told": "My wagon’s late, and I’ve sold what’s on it twice.", "again": "Did your wagon come?", "after": "It came! Wheel off, driver singing. I could have kissed the ox." },
+    { "id": "apples", "when": ["Merchant", "autumn"], "told": "Apples. Everybody has apples. Would you like some?", "again": "Still so many apples?", "after": "It’s cider now. Much better." },
+    { "id": "margin", "when": ["Archivist"], "told": "Somebody drew a goose in the ledger a hundred years ago. A good goose.", "again": "Find any more geese?", "after": "I found two more! And a dog in a hat." },
+    { "id": "damp", "when": ["Archivist"], "told": "Damp got into the east shelf. I’ve been drying a whole village’s births on a string.", "again": "How is the east shelf?", "after": "Dry. We only lost one uncle, and nobody seems to miss him." },
+    { "id": "grain", "when": ["Steward"], "told": "I count sacks. Then I count them again, because I don’t like the first number.", "again": "Do you like the number better now?", "after": "No. But I’ve told people, and now it isn’t only my number." },
+    { "id": "mice", "when": ["Steward"], "told": "The cat won’t touch the mice any more.", "again": "And the cat?", "after": "Kittens. That explains it." },
+    { "id": "burnt", "when": ["Apprentice"], "told": "I did everything right today except the bit that mattered.", "again": "Did you get it right this time?", "after": "Yes! Nobody saw. But yes!" },
+    { "id": "sweep", "when": ["Apprentice"], "told": "I swept. They say that’s where everyone starts. They say it every day.", "again": "Still sweeping?", "after": "They let me carry the good tools today." },
+    { "id": "boots", "when": ["Pathfinder"], "told": "Walked to the ford and back for a man who wanted to know if the ford was there.", "again": "Is the ford still there?", "after": "Ha! He asked me again. I sent him to look for himself." },
+    { "id": "tracks", "when": ["Pathfinder"], "told": "Something big crossed the north path. I followed it until I thought about that.", "again": "What made those tracks?", "after": "An ox. I’ve told everyone else it was worse." },
+    { "id": "gate", "when": ["Warden"], "told": "Stood at the gate. Nothing came. That’s a good day, though nobody thanks you for it.", "again": "Quiet at the gate?", "after": "Quiet. You asked, so I’ll say it: I like it best at dawn." },
+    { "id": "recruit", "when": ["Warden"], "told": "I’ve a new recruit who salutes with the hand that holds the spear.", "again": "How is the new recruit?", "after": "Nobody’s hit anybody this week. We’re very proud." },
+    { "id": "spell", "when": ["Arcanist"], "told": "A spell went wrong. My eyebrows will grow back.", "again": "What did the candle say?", "after": "It worked the second time." },
+    { "id": "hum", "when": ["Arcanist"], "told": "The well hums on a low note since the tower went dark. I sat with it all day.", "again": "Does the well still hum?", "after": "Yes. I hum back now. The neighbours are being kind about it." },
+    { "id": "market", "when": ["market"], "told": "Marketday. I went out for thread and came home with a chair.", "again": "How is the chair?", "after": "One leg’s short. I’ve got used to it." },
+    { "id": "rest", "when": ["stillday"], "told": "Nothing. I did nothing, very slowly, and I’d do it again.", "again": "Any more nothing?", "after": "No. It’s been fine since." },
+    { "id": "thaw", "when": ["spring"], "told": "I opened every window. Then I found out what the winter had been covering.", "again": "Done with the cleaning?", "after": "I found my good knife. I’d accused two people of that knife." },
+    { "id": "heat", "when": ["summer"], "told": "Too hot to work, too bright to sleep. I sat with my feet in a bucket.", "again": "How is the bucket?", "after": "There’s a queue for it." },
+    { "id": "dark", "when": ["winter"], "told": "Dark when I got up, dark when I got home. I’m told there was a day between.", "again": "Seen any daylight?", "after": "This morning, for a moment. I stood in it." },
+    { "id": "roof", "when": [], "told": "The roof leaks, but only over the bed.", "again": "How is the roof?", "after": "Mended. Now I can’t sleep for the quiet." },
+    { "id": "bread", "when": [], "told": "I baked. It rose! Then I leaned on the table.", "again": "Any luck with the bread?", "after": "It’s hard as a brick. But it tastes like bread." },
+    { "id": "stranger", "when": [], "told": "A stranger waved at me. I waved back. I still don’t know who it was.", "again": "Did you find out who waved?", "after": "They were waving at a dog. The dog and I are both disappointed." }
+  ],
+  "help": [
+    { "id": "back", "need": "fallen", "from": 9, "title": "At first light", "opens": "{name} is sitting on the step with muddy boots and your pack across their knees.\n\n“I went and got it. Don’t look at me like that. It was only a walk.”", "why": "“You ask how my day was. So: it was long, and I was frightened, and here’s your pack.”" },
+    { "id": "bandage", "need": "hurt", "from": 6, "title": "A knock", "opens": "{name} is at the door with clean linen and a pot of something that smells of willow.\n\n“Sit. Show me. My mother did this for half the street.”", "why": "“You always ask how I am. I can see how you are.”" },
+    { "id": "broth", "need": "ill", "from": 6, "title": "A knock", "opens": "{name} has a covered bowl and stays by the door.\n\n“Broth. Drink all of it. I’ll know if you don’t.”", "why": "“When I had a bad day, you asked. Nobody else did. Drink.”" },
+    { "id": "purse", "need": "poor", "from": 6, "title": "On the sill", "opens": "{name} puts a small purse on the windowsill and looks out the window while you find it.\n\n“I had a good week. You had a bad one.”", "why": "“It isn’t a loan. You always ask how I am. Now I’m asking about you.”" }
+  ],
+  "thanks": [
+    { "say": "Thank you.", "reply": "{name} waves it off, and is very pleased." },
+    { "say": "Why would you do this for me?", "reply": "" }
+  ]
+}

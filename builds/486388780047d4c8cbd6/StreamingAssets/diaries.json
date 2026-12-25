@@ -1,0 +1,545 @@
+{
+  "rules": {
+    "every": 9,
+    "first": 5,
+    "keep": 8,
+    "least": 2,
+    "most": 4,
+    "facts": 2,
+    "weight": 3,
+    "friend": 6,
+    "foe": -3,
+    "warm": 3,
+    "linesKept": 60,
+    "catchPercent": 35,
+    "mourned": 1
+  },
+  "title": "{name}’s daybook",
+  "put": "Put it back",
+  "take": "Take it to {given}",
+  "give": "“You left this at the inn”",
+  "asks": "They have it out of your hands before you’ve finished. “Did you read it?”",
+  "no": "“No”",
+  "some": "“The first page”",
+  "all": "“All of it”",
+  "lines": [
+    {
+      "on": "day",
+      "voice": "",
+      "say": [
+        "Rain. Then no rain. That was the day.",
+        "Woke before the bell. Lay there being angry about it.",
+        "Nothing in the post. There’s no post. I looked anyway.",
+        "The cat has had kittens in my winter hat. It’s hers now.",
+        "Fixed the step. Tripped on it, because it’s higher.",
+        "Soup again. I’m not complaining. I’m writing it down.",
+        "New candle. It smells of the last thing it was kept with, which was fish.",
+        "I’ve lost a button. I know where it is. I’m not going back in there.",
+        "Washed the blankets. It rained. They’re cleaner now than I’d planned.",
+        "Somebody has painted their door green. We’ve all been to see it."
+      ]
+    },
+    {
+      "on": "day",
+      "voice": "Merchant",
+      "say": [
+        "A man came in to look at rope. He comes in every week to look at rope. Today he brought a friend.",
+        "Counted the drawer twice and got two answers. I’m keeping the nicer one."
+      ]
+    },
+    {
+      "on": "day",
+      "voice": "Artisan",
+      "say": [
+        "The new apprentice asked where the left-handed hammer is. I’ve sent them to look for it. It’s quiet now.",
+        "Made a chair. Sat in it. Made it again."
+      ]
+    },
+    {
+      "on": "day",
+      "voice": "Archivist",
+      "say": [
+        "Found a page filed under the wrong letter. It’s been there since before I was born. I moved it, and now I feel I’ve ended something.",
+        "Somebody returned a book with a slice of ham in it. The ham was marking a good bit."
+      ]
+    },
+    {
+      "on": "day",
+      "voice": "Warden",
+      "say": [
+        "Stood at the gate. The gate stayed where it was. That’s a good day, at the gate.",
+        "New boots from the guild. Both left. I’ve asked who has the others."
+      ]
+    },
+    {
+      "on": "day",
+      "voice": "Pathfinder",
+      "say": [
+        "Walked out to the far stone and back. Nobody asked me to. It’s only that it’s there.",
+        "Mended the map where it was worn through. I’ve had to guess at a hill."
+      ]
+    },
+    {
+      "on": "day",
+      "voice": "Arcanist",
+      "say": [
+        "Tried the small spell again. The spoon moved. It may have been the table.",
+        "Set fire to my sleeve. It’s the good sleeve. I only ever set fire to the good one."
+      ]
+    },
+    {
+      "on": "miss",
+      "voice": "",
+      "say": [
+        "I told it differently at supper.",
+        "I haven’t told anybody that last part."
+      ]
+    },
+    {
+      "on": "miss",
+      "voice": "boast",
+      "say": [
+        "That’s how it was. At the inn it’s bigger. They like it bigger, and so do I.",
+        "I’ve told it so often now that I had to write this down, to know which one happened.",
+        "Nobody asked if I was scared. I’d have said no. So I’m writing it here: yes."
+      ]
+    },
+    {
+      "on": "miss",
+      "voice": "quiet",
+      "say": [
+        "I said it was nothing. They said good, and went on eating.",
+        "If anybody asks, I was late because of the road."
+      ]
+    },
+    {
+      "on": "miss",
+      "voice": "fright",
+      "say": [
+        "I’ve slept in my boots since. In case.",
+        "I know it’s over. I’ve told my hands."
+      ]
+    },
+    {
+      "on": "advice.taken",
+      "voice": "",
+      "say": [
+        "I asked the adventurer from the hall. “{what}” was the answer, and I’ve done it. I can still blame them, if it goes wrong.",
+        "The adventurer said “{what}”. I’d wanted somebody else to say it first.",
+        "I did what the adventurer said. “{what}.” It took no time at all. I’d been carrying it about for months.",
+        "“{what}”, the adventurer told me. They were gone before I could find a reason not to.",
+        "I’ve done it. “{what}”, the adventurer had said. I keep going back over what I did."
+      ]
+    },
+    {
+      "on": "advice.left",
+      "voice": "",
+      "say": [
+        "I asked the adventurer from the hall, and got “{what}”. I thanked them. I’m doing the other thing.",
+        "The adventurer said “{what}”, as though it were easy. I’ll do it my way, and if we meet I’ll look busy.",
+        "“{what}”, said the adventurer. They don’t have to live here.",
+        "The adventurer told me: “{what}”. It’s good advice. I’m saving it for somebody else.",
+        "I said I’d do as the adventurer told me. “{what}.” I’ve been taking the long way round since, so as not to be asked."
+      ]
+    },
+    {
+      "on": "advice.open",
+      "voice": "",
+      "say": [
+        "I nearly asked somebody today. Then they said good morning, and it was too late.",
+        "I’ll decide on market day. I’ve said that on two market days.",
+        "I made two lists, for and against. Then I needed the paper.",
+        "If it were somebody else’s trouble I’d know at once.",
+        "I’ll let it lie a while. It’s good at lying."
+      ]
+    },
+    {
+      "on": "sweet",
+      "voice": "",
+      "say": [
+        "{who} said good morning. I said “Tuesday”. I don’t know why. It wasn’t even Tuesday.",
+        "{who} walked by while I was carrying the slops. Of all the things I carry.",
+        "I’ve found out what {who} likes. Pears. I don’t own a pear. I’m looking into it.",
+        "Practiced saying something to {who}. It went well. {who} wasn’t there.",
+        "{who} borrowed my ladder. I’ve told {who} there’s no hurry. There’s a hole in my roof."
+      ]
+    },
+    {
+      "on": "friend",
+      "voice": "",
+      "say": [
+        "{who} came by, and we didn’t say much. We do that better than most people talk.",
+        "I owe {who} a spade, a dinner and an apology. I’ve found the spade.",
+        "If the roof goes, I’m moving in with {who}. I haven’t told {who}.",
+        "{who} says I snore. {who} was in the next house.",
+        "Lent {who} my good knife. I haven’t asked for it back. I like that it’s over there."
+      ]
+    },
+    {
+      "on": "foe",
+      "voice": "",
+      "say": [
+        "{who} was at the well, so I wasn’t. I drank yesterday’s water and it was fine.",
+        "{who} laughed in the street today. It might not have been about me. I’ve gone through the reasons it might.",
+        "I was going to forgive {who} this week. Then I saw that hat.",
+        "{who} has bought the same coat as mine. I’ve worn mine for years. Now I look like {who}.",
+        "Dreamed that {who} apologized. Woke up in quite a good mood, and then I met {who}."
+      ]
+    },
+    {
+      "on": "hero.new",
+      "voice": "",
+      "say": [
+        "There’s somebody new about, from the hall. They walk as if the floor belonged to somebody.",
+        "Saw that adventurer everybody talks about. Shorter than the talk.",
+        "The new one from the hall looked at my door today. I’d swept. I was glad I’d swept.",
+        "They’ve got somebody new at the hall. Somebody always does."
+      ]
+    },
+    {
+      "on": "hero.met",
+      "voice": "",
+      "say": [
+        "Talked to the one from the hall. They listen, or they’ve learned the face for it.",
+        "The adventurer stopped to talk again. I said all of it wrong, and they came back anyway.",
+        "Saw the one from the hall at the well. We both said it was cold. It was.",
+        "That adventurer knows my name now. I’m not sure how I feel about it. I’ve had it a long time.",
+        "The one from the hall asks questions. I’ve started thinking of answers beforehand.",
+        "Said good day to the adventurer. They had blood on one boot. I didn’t mention it. They’d have had to look."
+      ]
+    },
+    {
+      "on": "hero.warm",
+      "voice": "",
+      "say": [
+        "The adventurer asked how I was, and then waited for the answer. I wasn’t ready.",
+        "If the one from the hall doesn’t come back some day, somebody should say it to me sitting down.",
+        "I put a second cup out this morning, in case. They didn’t come. I drank both.",
+        "I told a joke and the adventurer laughed before the end. So they’ve heard it. They laughed anyway.",
+        "The one from the hall hasn’t been by for days. I’ve asked nobody about it, very loudly."
+      ]
+    },
+    {
+      "on": "hero.sour",
+      "voice": "",
+      "say": [
+        "The one from the hall went by. I had something good to say. I’ve written it down for next time, and then I’ve crossed it out.",
+        "I don’t like that adventurer. I’ve tried to write down why, and it comes out small.",
+        "That adventurer again. I said good day. I said it so that they’d notice how I said it."
+      ]
+    },
+    {
+      "on": "hero.class",
+      "voice": "",
+      "say": [
+        "The one from the hall is a {what}. I knew at once. I’m good at people.",
+        "I told them I knew they were a {what}, and they looked at me a bit too long. They must be surprised when somebody sees it."
+      ]
+    },
+    {
+      "on": "fact.hero",
+      "voice": "",
+      "say": [
+        "It was the one from the hall who did it. I saw them after, buying onions, like anybody.",
+        "They say it was that adventurer. I’d have done it too, if I’d been there, and been somebody else."
+      ]
+    },
+    {
+      "on": "fact.theft",
+      "voice": "",
+      "say": [
+        "I’ve counted the spoons. I had to borrow one to know how many I had.",
+        "I bolted the door, and then lay there thinking about the window."
+      ]
+    },
+    {
+      "on": "fact.shortage",
+      "voice": "",
+      "say": [
+        "I’ve moved the flour to the top shelf. I’m the only one who bakes. I don’t know who I’m hiding it from.",
+        "I said I wasn’t hungry and gave mine away. I’m writing this instead of sleeping."
+      ]
+    },
+    {
+      "on": "fact.plague",
+      "voice": "",
+      "say": [
+        "I held my breath all the way past that house. Then I went back and knocked. They only wanted wood.",
+        "I washed my hands until they hurt. Then I shook hands with the baker."
+      ]
+    },
+    {
+      "on": "fact.migration",
+      "voice": "",
+      "say": [
+        "I helped carry a bed. You’d be surprised what people keep under a bed.",
+        "Nobody says it, but we all looked at our own doors."
+      ]
+    },
+    {
+      "on": "fact.omen",
+      "voice": "",
+      "say": [
+        "I don’t believe in signs. I’ve turned the mirror round, that’s all.",
+        "Mother would have known what it means. Mother always knew, and it was always my cousin."
+      ]
+    },
+    {
+      "on": "fact.beast",
+      "voice": "",
+      "say": [
+        "I heard something in the yard. I said “Who’s there?” I’m so glad nobody answered.",
+        "The dog won’t go out. I’ve told the dog that somebody has to."
+      ]
+    },
+    {
+      "on": "fact.rescue",
+      "voice": "",
+      "say": [
+        "I took something over. Everybody was taking something over. We stood about holding soup.",
+        "I’m going tomorrow too. I’ve said so out loud, so now I have to."
+      ]
+    },
+    {
+      "on": "fact.peace",
+      "voice": "",
+      "say": [
+        "It’s quiet. I’d forgotten that the river makes a noise.",
+        "I don’t trust it. But I’ve hung the washing out in front."
+      ]
+    },
+    {
+      "on": "fact.making",
+      "voice": "",
+      "say": [
+        "I went to have a look. So had everybody else. We mostly looked at each other.",
+        "Everybody’s an expert now. I heard the priest explain it to the smith."
+      ]
+    },
+    {
+      "on": "fact.building",
+      "voice": "",
+      "say": [
+        "I held a ladder for most of it. Somebody has to. I’m very good at it.",
+        "My nail’s the third from the left. I’ve shown two people."
+      ]
+    },
+    {
+      "on": "fact.philosophy",
+      "voice": "",
+      "say": [
+        "They argued about it until the lamp went out, and then they argued about the lamp.",
+        "I had an opinion on the way there. I can’t find it now."
+      ]
+    },
+    {
+      "on": "fact.betrayal",
+      "voice": "",
+      "say": [
+        "I’d have said the same, before, about anybody in this street. I’ve been looking at the street.",
+        "I never liked it. I didn’t say so. I’m writing it down so that I’ll have said so."
+      ]
+    },
+    {
+      "on": "fact.slaying",
+      "voice": "",
+      "say": [
+        "There was singing. I went home early. I kept thinking that something out there is still waiting for it to come back.",
+        "They let people touch the teeth. I touched a tooth."
+      ]
+    },
+    {
+      "on": "fact.oath",
+      "voice": "",
+      "say": [
+        "Easy to say, a thing like that, with people watching. I’d like to see it in the rain.",
+        "I was a witness. I had to write my name, and I spelled it carefully, and wrong."
+      ]
+    },
+    {
+      "on": "fact.marriage",
+      "voice": "",
+      "say": [
+        "I cried. It was the onions. There weren’t any onions.",
+        "I danced with somebody’s aunt. I think I’m engaged to do it again."
+      ]
+    },
+    {
+      "on": "fact.death",
+      "voice": "",
+      "say": [
+        "I’d borrowed a pan. I don’t know who to give it back to.",
+        "I keep hearing that door. It’s a different door."
+      ]
+    },
+    {
+      "on": "fact.ruin",
+      "voice": "",
+      "say": [
+        "You can see right through to the hill now. I never knew there was a hill.",
+        "I picked up a piece of it. I don’t know what for. It’s on the shelf."
+      ]
+    },
+    {
+      "on": "fact.discovery",
+      "voice": "",
+      "say": [
+        "Everybody says they’d half thought of it already. I hadn’t even a quarter thought of it.",
+        "They showed me how it works. I nodded. I nodded all the way home."
+      ]
+    },
+    {
+      "on": "fact.quest",
+      "voice": "",
+      "say": [
+        "I’d have gone along. Nobody asked. I had my coat on, in case.",
+        "By tomorrow it’ll have been twice as big."
+      ]
+    },
+    {
+      "on": "close",
+      "voice": "",
+      "say": [
+        "Early start tomorrow. I’ve written that down on every page so far.",
+        "I must stop. The candle’s leaning over to read this.",
+        "If somebody’s reading this, it isn’t yours.",
+        "Must remember where I put this book.",
+        "Page is full. I could write smaller.",
+        "Nothing else. The mouse is back.",
+        "I meant to write about something else."
+      ]
+    },
+    {
+      "on": "close",
+      "voice": "boast",
+      "say": [
+        "If somebody finds this: I’m braver than it sounds."
+      ]
+    },
+    {
+      "on": "close",
+      "voice": "quiet",
+      "say": [
+        "That’s all."
+      ]
+    },
+    {
+      "on": "close",
+      "voice": "fright",
+      "say": [
+        "I’ve checked the door. I’ll check it once more and then I’ll have checked it."
+      ]
+    },
+    {
+      "on": "found",
+      "voice": "",
+      "say": [
+        "It was under a bench by the window. There’s a name inside the cover, and under it: Private.",
+        "Somebody left it beside an empty plate. The landlord has been using it to level the table.",
+        "It was in the pocket of a coat that nobody has asked for. It’s a warm coat.",
+        "It was behind the settle, with a spoon and a great deal of dust.",
+        "It came back from the wash with the tablecloths. Some of it has run.",
+        "A child brought it in from the yard and asked for a copper. The landlord paid the copper.",
+        "It was propping the back door open. It has been propping it open for days."
+      ]
+    },
+    {
+      "on": "found.died",
+      "voice": "",
+      "say": [
+        "It came down from {given}’s room with the blankets. Nobody has liked to put it on the fire.",
+        "{given}’s things fit in one box. This was on top."
+      ]
+    },
+    {
+      "on": "found.left",
+      "voice": "",
+      "say": [
+        "{given} went away in a hurry, and this stayed behind, under the mattress, where they’ll remember it one day."
+      ]
+    },
+    {
+      "on": "found.missing",
+      "voice": "",
+      "say": [
+        "It’s {given}’s. The landlord keeps it dry, in case.",
+        "It was on {given}’s table, open, with a pen in it."
+      ]
+    },
+    {
+      "on": "note.died",
+      "voice": "",
+      "say": [
+        "{name} meant to go on. The next page has the day written at the top."
+      ]
+    },
+    {
+      "on": "note.left",
+      "voice": "",
+      "say": [
+        "The last pages have been cut out, neatly. Whoever did it took the knife along."
+      ]
+    },
+    {
+      "on": "note.missing",
+      "voice": "",
+      "say": [
+        "There’s a list on the last page. Rope, bread, lamp oil. The bread is crossed out."
+      ]
+    },
+    {
+      "on": "back.honest",
+      "voice": "",
+      "say": [
+        "All of it? Then you know about the hat. Good. I’ve wanted to talk to somebody about that hat.",
+        "All of it. Well. I’d have liked to be asked. But you came and said so, and I don’t know who else would have."
+      ]
+    },
+    {
+      "on": "back.honest",
+      "voice": "boast",
+      "say": [
+        "Then you know what really happened. If you tell them at the inn, I’ll say you can’t read."
+      ]
+    },
+    {
+      "on": "back.honest",
+      "voice": "quiet",
+      "say": [
+        "Hm. Then I needn’t say it."
+      ]
+    },
+    {
+      "on": "back.honest",
+      "voice": "fright",
+      "say": [
+        "All of it. Even the part about, no, don’t say. All of it. I’m going to go and stand somewhere else for a bit."
+      ]
+    },
+    {
+      "on": "back.some",
+      "voice": "",
+      "say": [
+        "The first pages are only weather. Mostly weather. How far did you get? No. Don’t say.",
+        "And then you stopped? I wouldn’t have stopped. I’d like you to know that I think that’s decent."
+      ]
+    },
+    {
+      "on": "back.no",
+      "voice": "",
+      "say": [
+        "It’s only sums. Dull sums. Thank you. You’d tell me if you’d read it.",
+        "Thank you. I’ve been walking round like somebody who’s left the stove on."
+      ]
+    },
+    {
+      "on": "back.caught",
+      "voice": "",
+      "say": [
+        "You looked at my hat when I said good morning. Nobody looks at that hat unless they’ve read about it.",
+        "No? It opens at a different place now. You’ve cracked the back.",
+        "You’re a kind liar. I’d still have liked the other thing."
+      ]
+    }
+  ]
+}

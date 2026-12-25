@@ -1,0 +1,251 @@
+{
+  "about": "Company meetings at a quest's turning points (Combat/Muster.cs, MusterView.cs, Docs/Musters.md). Person 2026-12-23 22:13Z. Each point: the leader's pages (what happened, why it matters), two ways with the leader's plan, the hero's words for it, a short name for a vote, who it pulls (tired, hurt, bold, careful, kind) and what somebody who wants it says.",
+  "rules": {
+    "speaks": 30,
+    "ownPlan": 20,
+    "heroVoice": 15,
+    "swayPart": 4,
+    "voice": 10,
+    "tie": 1,
+    "overrule": 45,
+    "mood": 12,
+    "heedWon": 2,
+    "heedLost": 1,
+    "voteBond": 1,
+    "overruledBond": 3,
+    "curtBond": 1,
+    "voices": 2
+  },
+  "words": {
+    "agree": "Agreed.",
+    "vote": "Let’s vote on it.",
+    "go": "Let’s just go.",
+    "voteAsk": "How do you vote?",
+    "agreed": [
+      "Good. Then that’s settled.",
+      "Right. Let’s get on with it.",
+      "Good. Glad we agree."
+    ],
+    "swayed": [
+      "Fair point. We’ll do it your way.",
+      "All right. You’ve talked me round.",
+      "Hm. Yes, you’re right. Your way, then."
+    ],
+    "firm": [
+      "I hear you. But no, we keep to the plan.",
+      "No. We do it my way this time.",
+      "Not today. We stick to what I said."
+    ],
+    "voteCall": [
+      "Fine. Hands up, everyone.",
+      "All right, let’s see hands.",
+      "Then we vote. Quickly."
+    ],
+    "aye": [
+      "I say {way}.",
+      "{way}. Easy.",
+      "Me? {way}.",
+      "{way}, for what it’s worth."
+    ],
+    "carried": [
+      "That’s it, then. {way}.",
+      "The hands say {way}. So {way}.",
+      "{way} it is."
+    ],
+    "tied": [
+      "Even split. Then it’s my call.",
+      "Half and half. I’ll decide, then."
+    ],
+    "overrule": [
+      "I know what the hands say. We’re still doing it my way.",
+      "I heard you all. My answer’s still no."
+    ],
+    "grumble": [
+      "Fine. Don’t say I didn’t warn you.",
+      "If you say so.",
+      "Hm. We’ll see."
+    ],
+    "patient": [
+      "Fair enough. Let’s move.",
+      "You’re right, we’ve talked enough.",
+      "All right. Feet first, talk later."
+    ],
+    "curt": [
+      "Good. Talking never carried any bread.",
+      "Finally, someone with sense.",
+      "Then stop standing about."
+    ],
+    "familiar": "Have you done a job like this before?",
+    "knowIt": "Yes. I know how it goes.",
+    "dontKnow": "Not really.",
+    "talkAsk": "Want to go over it with everyone?",
+    "talkOver": "Let’s talk it over.",
+    "figure": "I think I can figure it out.",
+    "anyQuestions": "Any questions?",
+    "noQuestions": "No questions.",
+    "sendTo": "Ask {other}. They’d know better than me.",
+    "figured": [
+      "Good. Shout if you need us.",
+      "Fair enough. We’re right behind you."
+    ],
+    "knows": [
+      "Good. Then you know what to do.",
+      "Good. Less talking, then."
+    ],
+    "whatNow": "What are we doing again?"
+  },
+  "points": [
+    {
+      "id": "cart",
+      "what": [
+        "The wolves are gone. Nobody’s badly hurt.",
+        "That’s the last of them. Everyone still on their feet?",
+        "Well. That’s the wolves dealt with."
+      ],
+      "whatFell": [
+        "The wolves are gone. {fallen} went down, but {fallen}’s all right now.",
+        "That was close. {fallen} took a bad one. Still standing, though."
+      ],
+      "why": [
+        "This is the late watch’s supper. They haven’t eaten since morning.",
+        "The late watch is waiting on this bread. Nothing to eat till it comes.",
+        "No bread, no supper for the late watch. That’s why we’re here."
+      ],
+      "ways": [
+        {
+          "id": "home",
+          "plan": "So we carry it back to {inn}. Now, before anything else smells it.",
+          "planLate": "So we carry it back to {inn}. Now, while it’s still light.",
+          "ask": "Let’s take it back now.",
+          "name": "back now",
+          "tired": -20,
+          "hurt": -10,
+          "bold": 25,
+          "careful": 10,
+          "kind": 15,
+          "wants": [
+            "The sooner we’re back, the sooner we eat.",
+            "More wolves could come. I’d rather not wait for them.",
+            "Let’s not keep the cook waiting."
+          ],
+          "wantsWorn": [
+            "I’d rather limp home now than sit out here.",
+            "I’m sore, but I’ll rest better behind a door."
+          ],
+          "done": ""
+        },
+        {
+          "id": "rest",
+          "plan": "We sit for a bit first. Then back to {inn}.",
+          "ask": "Can we catch our breath first?",
+          "name": "rest first",
+          "tired": 45,
+          "hurt": 40,
+          "bold": -20,
+          "careful": -5,
+          "kind": 0,
+          "wants": [
+            "What’s the hurry? The bread won’t spoil.",
+            "Let’s catch our breath. Nobody fights well winded.",
+            "A short rest. Then I’ll carry the whole cart if you like."
+          ],
+          "wantsWorn": [
+            "My legs are done. Just a moment, please.",
+            "Can we sit a bit? I can barely stand.",
+            "I need a moment. That bite’s still bleeding."
+          ],
+          "done": "You sit by the cart a while. It helps.",
+          "rest": 25,
+          "minutes": 20
+        }
+      ],
+      "note": "Bread saved from the wolves at the cart. It goes back to {inn} for the late watch’s supper.",
+      "check": "We’re just taking the bread back to {inn}, right?",
+      "checkedLine": "That’s right. You got it.",
+      "questions": [
+        {
+          "ask": "Where do we take it?",
+          "answer": "Back to {inn}. The kitchen door, round the side.",
+          "other": false
+        },
+        {
+          "ask": "Will there be more wolves?",
+          "answer": "Not by day, I’d say. They don’t like the open road.",
+          "other": true
+        }
+      ]
+    },
+    {
+      "id": "guard",
+      "what": [
+        "Wait. Something’s already here. We’re not alone.",
+        "Hear that? Something got here before us.",
+        "Down. There’s something up ahead, and it isn’t ours."
+      ],
+      "why": [
+        "We didn’t come all this way to turn round now.",
+        "This is what we came for. We finish it today.",
+        "If we walk away now, it’ll still be here next time. Bigger."
+      ],
+      "ways": [
+        {
+          "id": "head",
+          "plan": "We go straight in, all together. Before they know what hit them.",
+          "ask": "Let’s go straight at them.",
+          "name": "straight in",
+          "tired": 15,
+          "hurt": -10,
+          "bold": 30,
+          "careful": -15,
+          "kind": 0,
+          "wants": [
+            "Straight in. Waiting only makes me nervous.",
+            "I’m not creeping about in the mud. Let’s go.",
+            "The longer we wait, the more of them there are."
+          ],
+          "wantsWorn": [
+            "Let’s get it over with. I won’t last a long walk round."
+          ],
+          "done": ""
+        },
+        {
+          "id": "quiet",
+          "plan": "We go round and come at them quietly. Let them find out too late.",
+          "ask": "Can we come round quietly?",
+          "name": "quietly",
+          "tired": -15,
+          "hurt": 10,
+          "bold": -20,
+          "careful": 30,
+          "kind": 5,
+          "wants": [
+            "Round the side. No sense walking into their teeth.",
+            "Quietly. Let them be the ones surprised.",
+            "Give me a minute and I’ll find us a way round."
+          ],
+          "wantsWorn": [
+            "I can’t take them head on like this. Let’s be clever."
+          ],
+          "done": "You go the long way round, low and slow.",
+          "minutes": 30,
+          "unseen": true
+        }
+      ],
+      "note": "Something guards the place the company came for. Deal with it first.",
+      "check": "We deal with whatever’s here, then do the job. Right?",
+      "checkedLine": "That’s it exactly.",
+      "questions": [
+        {
+          "ask": "What are we up against?",
+          "answer": "Can’t tell from here. Whatever it is, it’s made itself at home.",
+          "other": true
+        },
+        {
+          "ask": "Do we get paid more for this?",
+          "answer": "No. The pay’s the same. That’s the job.",
+          "other": false
+        }
+      ]
+    }
+  ]
+}

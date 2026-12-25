@@ -1,0 +1,160 @@
+{
+  "rules": {
+    "near": 120,
+    "far": 350,
+    "beyond": 700,
+    "travelerPercent": 200,
+    "traderPercent": 150,
+    "elderPercent": 125,
+    "elderAge": 55,
+    "least": 7,
+    "rough": 5,
+    "guess": 14,
+    "guessMiss": 20,
+    "boastMiss": 12,
+    "lieMiss": 45,
+    "boastFrom": 45,
+    "doubtFrom": 15,
+    "shrugFrom": 15,
+    "lieTrust": -1,
+    "liePercent": 55,
+    "offered": 4,
+    "staleDays": 80
+  },
+  "words": {
+    "show": "Can you show me {place} on my map?",
+    "around": "What is there to see around here?",
+    "back": "Never mind.",
+    "wrong": "{place} wasn’t where you said it was.",
+    "which": "“Where do you want to get to?”",
+    "places": "Can you show me on my map?"
+  },
+  "lines": [
+    {
+      "on": "Refused",
+      "say": [
+        "Do I look like a signpost?",
+        "Find it yourself. It’ll be good for you.",
+        "I could tell you. I won’t, but I could.",
+        "Not today. Ask somebody with a kinder face."
+      ]
+    },
+    {
+      "on": "Unknown",
+      "say": [
+        "{place}? No. I’ve heard the name, and that’s all I’ve heard.",
+        "{place}. No idea. I’ve never been further than the mill, and I didn’t like the mill.",
+        "I don’t know, and I won’t guess. People have died of guessing.",
+        "{place}? You’d better ask somebody who walks for a living."
+      ]
+    },
+    {
+      "on": "Toward",
+      "say": [
+        "{place}? {Way} of here. After that I’d be making it up.",
+        "My uncle set out for {place} once. He went {way}. We never heard, but he did go {way}.",
+        "{Way}. Keep going {way}, and ask again when the bread changes.",
+        "All I know is which gate the carts for {place} leave by. I’ll draw you an arrow."
+      ]
+    },
+    {
+      "on": "Guess",
+      "say": [
+        "{place}, that’d be somewhere about here. Give or take. Mostly give.",
+        "Let me see your map. Here? No. Here. Somewhere under my thumb, anyway, and I’ve got a big thumb.",
+        "I think it’s about here. I was asleep in the cart for that part.",
+        "If I had to say. And you’re making me say. Around here."
+      ]
+    },
+    {
+      "on": "Rough",
+      "say": [
+        "{place}? It’s in this bit here. I’d know it if I saw it, but I couldn’t put a finger on it.",
+        "I went there once, for a wedding. It’s about here. There was a lot of wedding.",
+        "Round about here, {way} of {home}. You’ll see it when you’re close. Or you’ll smell it.",
+        "I’ll draw you a ring. It’s in the ring. Don’t come back and ask me where in the ring."
+      ]
+    },
+    {
+      "on": "Sure",
+      "say": [
+        "{place}? Give me that. There. That’s it, and don’t let anybody tell you otherwise.",
+        "I could walk to {place} with a sack on my head. I have. It’s right here.",
+        "Here. I’ll put a cross on it. I’ve even drawn the gate, look.",
+        "That’s just {way} of us. Here. My sister lives this side of it. Don’t stop there, she’ll feed you."
+      ]
+    },
+    {
+      "on": "Boast",
+      "say": [
+        "{place}! I know it like my own kitchen. It’s here. Exactly here.",
+        "Everybody gets {place} wrong. Not me. Here. You can thank me later.",
+        "Here. Don’t ask how I know. I know.",
+        "{place}? Been there a dozen times. Here’s your cross, and I’ve pressed hard, so you’ll find it in the dark."
+      ]
+    },
+    {
+      "on": "Lie",
+      "say": [
+        "{place}? Oh, that’s here. Lovely walk. Take your time.",
+        "Here you are. Straight there. No need to ask anybody else.",
+        "It’s here. I’d go tonight, if I were you.",
+        "For you? Of course. There. A nice, big cross."
+      ]
+    },
+    {
+      "on": "doubt",
+      "say": [
+        "It’s here. I’m sure it’s here. I was sure. Now that you’re writing it down, I’m less sure.",
+        "{place} is there. I think. No, it is, I was born next to it. Unless they’ve moved it.",
+        "Here. But ask somebody else too, would you? I’d feel better.",
+        "It’s right here. Don’t hold me to it. All right, hold me to it."
+      ]
+    },
+    {
+      "on": "around",
+      "say": [
+        "Has nobody told you about {place}?",
+        "There’s {place}. We don’t talk about it much. We talk about it a bit.",
+        "Well, there’s {place}, if you like that sort of thing.",
+        "You’ll have seen everything here by noon. Then there’s {place}."
+      ]
+    },
+    {
+      "on": "nothing",
+      "say": [
+        "Around here? You’ve seen it. That was it.",
+        "There’s the well, and there’s the other well.",
+        "Nothing you haven’t walked past already.",
+        "If there was anything else, I’d be there."
+      ]
+    },
+    {
+      "on": "owned",
+      "say": [
+        "{place} wasn’t there? Oh. Then what have I been telling people all these years?",
+        "I sent you the wrong way. I’m sorry. I drew it from memory, and I’ve only got the one.",
+        "It was the thumb. I put my thumb on it, and then I marked the wrong side of the thumb. I’m sorry.",
+        "I heard you’d gone the wrong way for {place}. I hid when I saw you coming. I’m sorry about that too."
+      ]
+    },
+    {
+      "on": "shrugged",
+      "say": [
+        "It’s where I said. You must have held the map wrong.",
+        "You found it in the end, didn’t you? You’re welcome.",
+        "{place}? I never said it was there. I said it like that, but I never said it.",
+        "And you had a nice walk. People pay for that."
+      ]
+    },
+    {
+      "on": "twice",
+      "say": [
+        "I’ve told you. It hasn’t moved.",
+        "It’s on your map. I put it there. I watched me do it.",
+        "Same as before. Shall I sing it?",
+        "I’ve told you all I know about {place}, and a little more than that."
+      ]
+    }
+  ]
+}

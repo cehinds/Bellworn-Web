@@ -1,0 +1,62 @@
+{
+  "patient": [
+    "You’re awake. Good. I’m {name}. I’ve had nobody to talk to but the ceiling.",
+    "They brought you in at first light. You kept saying something about a hill.",
+    "I came off a wagon on the north road. Or the wagon came off me.",
+    "My boots are under the bed somewhere. Don’t let anyone throw them out.",
+    "Funny. The healer walks right past me. All morning, past me.",
+    "If anybody asks for {name}, tell them I’m here. Somebody ought to know."
+  ],
+  "patientGap": 7,
+  "bootsAfter": 90,
+  "boots": {
+    "asks": "“These were under the bed next to yours. Are they yours?”",
+    "empty": "“No? That bed’s been empty all week.”",
+    "theirs": "“They’re {name}’s. They talked all morning.”",
+    "look": "{who} looks at you for a long while.",
+    "slowly": "“{name},” they say, slowly.",
+    "take": "Take the boots and say nothing",
+    "taken": "“Good. They were getting under my feet.”",
+    "notMine": "“Then they’re nobody’s.”",
+    "given": "“Then they go out for the poor.”"
+  },
+  "metOn": true,
+  "metAfter": 360,
+  "well": {
+    "sits": "{person} sits by the road with a bundle on their knees. They got out.",
+    "asks": "“Sorry, have we met?”",
+    "tell": "Tell them about {place}",
+    "drawn": "They listen. Then their hand draws a street in the dust, slowly, as if it might be wrong.",
+    "street": "“There was a bakery on the corner. Wasn’t there?”",
+    "mistake": "“No. My mistake.”",
+    "kind": "“You’ve got a kind face, anyway.”",
+    "leaves": "They pick up their bundle and take the east road.",
+    "ask": "Ask what they do remember",
+    "remembers": "“Waking up. A road. Somebody shouting a name.”",
+    "yours": "The name they say is yours.",
+    "greet": "“{person}! You made it!”",
+    "againTold": "“{place}. I keep saying it to myself. It almost sounds like something.”",
+    "againAsked": "“I’ve been asking about that name. Nobody knows it but you.”"
+  },
+  "book": {
+    "asks": "“Sign first. Name, and where from.”",
+    "truth": "“{place}.”",
+    "truthSaid": "“How’s that spelled?”",
+    "emptyLine": "The steward looks for it in the old pages. “Funny. There’s a line here with nothing on it.”",
+    "elsewhere": "“{town}.”",
+    "elsewhereSaid": "“Nice town. Good cheese.”",
+    "forget": "“I don’t remember.”",
+    "forgetSaid": "“I’ll leave room.”"
+  },
+  "hill": {
+    "won": "“We went up to bury what you’d killed. Only ash. And your name, scratched in the dirt. Half of it.”",
+    "lost": "“It had you. We all saw it. And it walked round you and went back north.”",
+    "road": "“We found you on the road below the hill. Nobody could say how you’d got that far.”"
+  },
+  "king": {
+    "sight": "The king in the grass",
+    "said": "Some king. There was a name under it.",
+    "answer": "Rain doesn’t take just the one line.",
+    "near": 8
+  }
+}

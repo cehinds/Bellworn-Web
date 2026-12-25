@@ -1,0 +1,38 @@
+{
+  "rules": {
+    "exactFirst": 1, "leastRadius": 7, "mostRadius": 14, "shareOfWay": 40, "besideFrom": 35, "besideTo": 60,
+    "shrink": 60, "clues": 3, "berth": 3, "friendLooks": 1,
+    "fairSeconds": 75, "keenSeconds": 12, "guideSeconds": 25, "leastSeconds": 25
+  },
+  "clues": [
+    { "id": "cairn", "name": "Piled stones", "thing": "Grave_Cairn", "called": "Piled stones! The top one points {way}!", "reads": [
+      "Somebody piled these so they could find the way back. The top stone is long and thin, and it points {way}.",
+      "The stones are stacked by hand. A bit of red thread is caught under one, and its loose end lies {way}."
+    ] },
+    { "id": "basket", "name": "Dropped basket", "thing": "Basket", "called": "A basket! Somebody dropped it, coming from the {way}!", "reads": [
+      "The handle is torn through. Whoever dropped it was in a hurry, and they came from the {way}.",
+      "There’s old moss in the basket, and grit from worked stone. Somebody carried it here from the {way}."
+    ] },
+    { "id": "log", "name": "Notched log", "thing": "Log_A", "called": "There’s an arrow cut in this log! {Way}!", "reads": [
+      "Three notches in the bark, and a fourth cut longer than the rest. It points {way}.",
+      "Somebody sat here and carved a little arrow while they rested. It points {way}."
+    ] },
+    { "id": "hurdle", "name": "Lone hurdle", "thing": "Fence_Hurdle", "called": "Somebody wrote on this! “{Way}. Not at night.”", "reads": [
+      "Nobody keeps sheep out here. It was set up against the wind by somebody who slept behind it, and a rag is tied to the {way} end.",
+      "Somebody wrote on the top rail with a burnt stick. “{Way}. Not at night.”"
+    ] }
+  ],
+  "close": "It can’t be far now.",
+  "pointed": {
+    "guide": [ "“Wait. Over there, {way}. That didn’t grow there.”", "“See that, {way} of here? Somebody left it.”" ],
+    "friend": [ "“We’ve been round here twice. What’s that, {way}?”", "“My feet hurt. Can we look at that thing over there, {way}?”" ],
+    "alone": [ "Something lies {way} of here that didn’t grow there.", "You stop and look again. There is something {way} of here." ]
+  },
+  "found": {
+    "guide": [ "“I have it. {Way} of here. Come on.”" ],
+    "friend": [ "“There! {Way}! I told you we’d find it.”" ],
+    "alone": [ "Now you see it, {way} of here. You must have walked past it." ]
+  },
+  "arrive": "Somewhere around here. Look for whatever people left behind.",
+  "known": "You have read this one already. It said {way}."
+}

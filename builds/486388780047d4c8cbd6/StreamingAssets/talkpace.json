@@ -1,0 +1,18 @@
+{
+  "words": 15,
+  "sentences": 2,
+  "longest": 20,
+  "shortest": 5,
+  "pages": 3,
+  "letter": 0.022,
+  "comma": 0.08,
+  "stop": 0.15,
+  "call": 0.3,
+  "both": 0.45,
+  "trail": 0.42,
+  "most": 0.5,
+  "quick": 0.55,
+  "slow": 1.72,
+  "holdAfter": 0.5,
+  "holdEach": 0.16
+}

@@ -1,0 +1,186 @@
+{
+  "sources": [
+    { "id": "fire",  "weight": 1, "opposite": "frost", "aspect": "Ember",   "adjective": "Burning",  "art": "flameToBlade", "ward": "aegisOfEmbers", "makes": "It burns.", "lore": "fire" },
+    { "id": "frost", "weight": 1, "opposite": "fire",  "aspect": "Frost",   "adjective": "Frozen",   "art": "frostNova",    "ward": "frostVeil", "makes": "It is cold as a well in winter.", "lore": "frost" },
+    { "id": "storm", "weight": 1, "opposite": "",      "aspect": "Storm",   "adjective": "Crackling", "art": "starSlicer",  "ward": "guardCounter", "makes": "It cracks like a summer storm.", "lore": "storms" },
+    { "id": "life",  "weight": 1, "opposite": "grave", "aspect": "Dawn",    "adjective": "Living",   "art": "starSlicer",   "ward": "guardCounter", "makes": "It grows and closes.", "lore": "living things" },
+    { "id": "grave", "weight": 1, "opposite": "life",  "aspect": "Grave",   "adjective": "Withering", "art": "strike",      "ward": "iron", "makes": "It withers.", "lore": "the grave" },
+    { "id": "star",  "weight": 1, "opposite": "",      "aspect": "Arcane",  "adjective": "Starlit",  "art": "starSlicer",   "ward": "guardCounter", "makes": "It shines like the night sky.", "lore": "starlight" },
+    { "id": "mind",  "weight": 1, "opposite": "",      "aspect": "Arcane",  "adjective": "Quiet",    "art": "starSlicer",   "ward": "guardCounter", "makes": "It is quiet, and works in their heads.", "lore": "the mind" }
+  ],
+  "works": [
+    { "id": "harm",   "weight": 2, "helps": false, "noun": "Bolt",    "wide": "Storm",   "rider": 3, "worth": 1, "makes": "It hurts them.", "lore": "harming with magic" },
+    { "id": "expose", "weight": 1, "helps": false, "noun": "Brand",   "wide": "Glare",   "rider": 1, "worth": 1.5, "makes": "It lays them open to the next blow.", "lore": "finding weak spots" },
+    { "id": "weaken", "weight": 1, "helps": false, "noun": "Curse",   "wide": "Blight",  "rider": 2, "worth": 1, "makes": "It takes the strength out of their blows.", "lore": "draining strength" },
+    { "id": "mend",   "weight": 2, "helps": true,  "noun": "Mending", "wide": "Spring",  "rider": 2, "worth": 1.3, "words": "Mend {n}", "makes": "It closes wounds.", "lore": "closing wounds" },
+    { "id": "shield", "weight": 1, "helps": true,  "noun": "Ward",    "wide": "Bulwark", "rider": 3, "worth": 0.96, "words": "Gain {n} Block", "makes": "It stands between you and a blow.", "lore": "warding" },
+    { "id": "kindle", "weight": 2, "helps": true,  "noun": "Edge",    "wide": "Banner",  "rider": 1, "worth": 7, "lasts": true, "words": "+{n} {element} on weapon blows", "makes": "It lives on a weapon for a while.", "lore": "putting magic into a weapon" },
+    { "id": "reveal", "weight": 1, "helps": false, "noun": "Insight", "wide": "Chorus",  "rider": 1, "worth": 3, "lasts": true, "words": "See blows coming, −{n} damage", "makes": "It shows what they are about to do.", "lore": "reading others" },
+    { "id": "hold",   "weight": 8, "helps": false, "noun": "Grip",    "wide": "Stillness", "rider": 1, "worth": 1, "lasts": true, "words": "They cannot move", "makes": "It keeps one of them still.", "lore": "holding somebody fast" },
+    { "id": "images",  "weight": 6, "helps": true, "noun": "Likeness", "wide": "Crowd",   "rider": 1, "worth": 7, "words": "Images of you take the next {n} blow{s}", "makes": "Somebody who looks like you takes the blow.", "lore": "likenesses" },
+    { "id": "coat",    "weight": 5, "helps": true, "noun": "Coat",     "wide": "Livery",  "rider": 1, "worth": 4.5, "words": "Gain {n} Block every turn, for the whole fight", "makes": "You wear it until the fight is over.", "lore": "weaving magic to be worn" },
+    { "id": "unseen",  "weight": 6, "helps": true, "noun": "Absence",  "wide": "Hush",    "rider": 1, "worth": 2, "lasts": true, "words": "Unseen until you strike or are found", "makes": "Eyes slide off you.", "lore": "going unseen" },
+    { "id": "shelter", "weight": 2, "helps": true, "noun": "Shelter",  "wide": "Roof",    "rider": 1, "worth": 4, "words": "Half damage from the next {n} blow{s} of {element}", "makes": "It turns away its own kind.", "lore": "turning blows aside" },
+    { "id": "net",     "weight": 4, "helps": false, "noun": "Net",     "wide": "Thicket", "rider": 1, "worth": 5, "words": "Held fast for {n} turn{s}", "makes": "It holds them by the feet.", "lore": "snaring" },
+    { "id": "topple",  "weight": 3, "helps": false, "noun": "Fall",    "wide": "Landslip", "rider": 1, "worth": 3.5, "words": "Knocks down: {n} Vulnerable, and slow to rise", "makes": "It takes their feet from under them.", "lore": "throwing people off their feet" }
+  ],
+  "shapes": [
+    { "id": "touch", "weight": 0, "reach": 1, "makes": "You have to be close." },
+    { "id": "far",   "weight": 1, "reach": 3, "makes": "It reaches the back rows." },
+    { "id": "wide",  "weight": 4, "reach": 3, "everyone": true, "makes": "It reaches everybody." }
+  ],
+  "extras": [
+    { "id": "focus", "weight": -1, "focus": true, "makes": "It lasts while you concentrate, and asks less mana.", "without": "It is done at once. No need to concentrate." },
+    { "id": "blood", "weight": -2, "blood": 2, "makes": "You pay part of it with your own blood.", "without": "No blood in it." }
+  ],
+  "strengths": [
+    { "weight": 0, "word": "" },
+    { "weight": 3, "word": "Strong" },
+    { "weight": 6, "word": "Great" }
+  ],
+  "schools": [
+    { "id": "flame",   "name": "Flame",   "sources": ["fire"],           "lighter": ["harm", "kindle"],   "heavier": ["mend", "reveal"] },
+    { "id": "winter",  "name": "Winter",  "sources": ["frost"],          "lighter": ["expose", "shield"], "heavier": ["kindle", "mend"] },
+    { "id": "tempest", "name": "Tempest", "sources": ["storm"],          "lighter": ["harm", "wide"],     "heavier": ["shield", "mend"] },
+    { "id": "growth",  "name": "Growth",  "sources": ["life"],           "lighter": ["mend", "shield"],   "heavier": ["harm", "weaken"] },
+    { "id": "grave",   "name": "Grave",   "sources": ["grave"],          "lighter": ["weaken", "blood"],  "heavier": ["mend", "shield"] },
+    { "id": "stars",   "name": "Stars",   "sources": ["star"],           "lighter": ["shield", "far"],    "heavier": ["mend", "weaken"] },
+    { "id": "mind",    "name": "Mind",    "sources": ["mind"],           "lighter": ["reveal", "focus"],  "heavier": ["harm", "shield"] }
+  ],
+  "pairs": [
+    { "one": "expose", "other": "wide", "weight": 1 },
+    { "one": "kindle", "other": "harm", "weight": 1 },
+    { "one": "weaken", "other": "reveal", "weight": 1 },
+    { "one": "mend", "other": "shield", "weight": 1 },
+    { "one": "mend", "other": "focus", "weight": 1 }
+  ],
+  "ranks": [
+    { "from": -99, "sp": 1, "mp": 0, "fair": -1.4, "name": "Cantrip" },
+    { "from": 5,   "sp": 1, "mp": 2, "fair": 0.2, "name": "First rank" },
+    { "from": 8,   "sp": 1, "mp": 3, "fair": 0.2, "name": "Second rank" },
+    { "from": 11,  "sp": 2, "mp": 4, "fair": 0.2, "name": "Third rank" },
+    { "from": 14,  "sp": 2, "mp": 5, "fair": 0.2, "name": "Fourth rank" }
+  ],
+  "forms": {
+    "lowerLoss": 1.5, "higherLoss": 1, "exerts": 60, "knows": [2, 3, 5, 7],
+    "words": ["Lighter", "As learned", "Greater"], "worn": "You are worn out. Not this turn.",
+    "cards": ["iceShard", "splitSky", "blueFlash", "stillAir", "cometCrash", "cinderMaul", "cinderScript", "flareVerse", "wisp", "snowlight",
+      "learned_omen", "learned_veil", "learned_rime", "joined_coldstep", "guild_frostbind", "guild_glacier", "class_cutTheVerse", "class_markedPage",
+      "haymaker", "breakLine", "sweepingArc", "executioner", "class_noWayBack"]
+  },
+  "copying": {
+    "perRank": 3, "perChange": 2, "fromLevel": 1, "fromHand": 2, "fromHead": 3, "clearFrom": 4, "missing": 9, "toSpare": 4, "wasteEvery": 3, "mostWaste": 2, "beyond": 12,
+    "practised": [3, 8, 18, 40], "sheets": [1, 1, 2, 2, 3], "easier": 12, "manual": 1200,
+    "slip": 8, "slipPerStep": 10, "slipPerHead": 4, "mostSlip": 60, "slipPage": [12, 0, -8],
+    "notes": [30, 50, 70], "price": [60, 100, 150], "pricePerRank": 40, "pricePerChange": 25, "forAnybody": 40,
+    "finds": [
+      "You have found the order of the strokes. No more wasted ink.",
+      "Written small enough, it fits on a sheet twice.",
+      "You cut a stencil for the hard part.",
+      "Less ink, the same glow. A sheet now holds three."
+    ]
+  },
+  "making": {
+    "perRank": 3, "perExtraWork": 1, "fromLevel": 1, "fromHand": 3, "fromHead": 3, "burdenEvery": 3, "mostBurden": 2, "hours": 1, "hoursPerRank": 2, "practice": 1, "fewestLetters": 3, "mostLetters": 24,
+    "names": [
+      { "id": "fire", "words": ["Cinder", "Kiln", "Ashen", "Hearth"] },
+      { "id": "frost", "words": ["Rime", "Hoarfrost", "Winter", "Glass"] },
+      { "id": "storm", "words": ["Thunder", "Gale", "Skyfire", "Copper"] },
+      { "id": "life", "words": ["Moss", "Spring", "Root", "Honey"] },
+      { "id": "grave", "words": ["Barrow", "Dusk", "Marrow", "Rust"] },
+      { "id": "star", "words": ["Lantern", "Comet", "Midnight", "Silver"] },
+      { "id": "mind", "words": ["Whisper", "Hush", "Mirror", "Velvet"] },
+      { "id": "harm", "words": ["Lash", "Spear", "Fall", "Tooth"] },
+      { "id": "expose", "words": ["Mark", "Glare", "Needle"] },
+      { "id": "weaken", "words": ["Weight", "Yoke", "Slumber"] },
+      { "id": "mend", "words": ["Balm", "Stitch", "Kindness"] },
+      { "id": "shield", "words": ["Mantle", "Wall", "Vigil"] },
+      { "id": "kindle", "words": ["Oath", "Edge", "Promise"] },
+      { "id": "reveal", "words": ["Eye", "Ear", "Window"] },
+      { "id": "hold", "words": ["Knot", "Snare", "Patience"] },
+      { "id": "images", "words": ["Twin", "Masque", "Company"] },
+      { "id": "coat", "words": ["Coat", "Sleeve", "Weave"] },
+      { "id": "unseen", "words": ["Absence", "Gap", "Doorway"] },
+      { "id": "shelter", "words": ["Roof", "Lee", "Porch"] },
+      { "id": "net", "words": ["Bramble", "Mesh", "Tangle"] },
+      { "id": "topple", "words": ["Stumble", "Rug", "Undertow"] }
+    ]
+  },
+  "core": [
+    { "id": "ember",    "name": "Ember",         "parts": ["fire", "kindle", "touch", "focus"] },
+    { "id": "frost",    "name": "Frost",         "parts": ["frost", "harm", "expose", "far"] },
+    { "id": "mending",  "name": "Mending",       "parts": ["life", "mend", "far"] },
+    { "id": "blight",   "name": "Blight",        "parts": ["grave", "harm", "weaken", "far"] },
+    { "id": "ward",     "name": "Ward",          "parts": ["star", "shield", "far"] },
+    { "id": "thoughts", "name": "Read Thoughts", "parts": ["mind", "reveal", "far", "focus"] },
+    { "id": "paralyze", "name": "Paralyze",      "parts": ["mind", "hold", "far", "focus"] },
+    { "id": "lock",     "name": "Lock",          "parts": ["star", "hold", "touch", "focus"] },
+    { "id": "company",  "name": "Good Company",  "parts": ["mind", "images", "touch"] },
+    { "id": "coat",     "name": "Evening Coat",  "parts": ["star", "coat", "touch"] },
+    { "id": "absence",  "name": "Out of Mind",   "parts": ["mind", "unseen", "touch", "focus"] },
+    { "id": "lee",      "name": "In the Lee",    "parts": ["storm", "shelter", "touch"] },
+    { "id": "ashcloak", "name": "Ash Cloak",     "parts": ["fire", "shelter", "touch"] },
+    { "id": "brambles", "name": "Brambles",      "parts": ["life", "net", "wide"] },
+    { "id": "undertow", "name": "Undertow",      "parts": ["storm", "topple", "far"] }
+  ],
+  "pictures": [
+    { "work": "hold",   "source": "mind",  "art": "spellStillness" },
+    { "work": "hold",   "source": "life",  "art": "spellRoots" },
+    { "work": "hold",   "art": "spellLock" },
+    { "work": "mend",   "art": "spellMending" },
+    { "work": "reveal", "art": "spellInsight" },
+    { "work": "shield", "art": "spellWard" },
+    { "work": "weaken", "art": "spellWither" },
+    { "work": "harm",   "source": "grave", "art": "spellWither" },
+    { "work": "harm",   "source": "star",  "art": "spellStarfall" },
+    { "work": "harm",   "source": "mind",  "art": "spellInsight" },
+    { "work": "harm",   "source": "life",  "art": "spellBrand" },
+    { "work": "expose", "art": "spellExpose" },
+    { "work": "kindle", "source": "fire",  "art": "spellKindle" },
+    { "work": "images", "art": "spellImages" },
+    { "work": "coat", "art": "spellCoat" },
+    { "work": "shelter", "source": "fire", "art": "spellFireShelter" },
+    { "work": "shelter", "art": "spellShelter" },
+    { "work": "unseen", "art": "spellUnseen" },
+    { "work": "net", "art": "spellNet" },
+    { "work": "topple", "art": "spellTopple" }
+  ],
+  "natures": [
+    { "id": "fiery",    "source": "fire",  "foes": ["coalLynx", "cinderMantis", "emberStarvedPilgrim", "ashheartDragon", "furnaceSaint"], "species": ["fiend"], "moves": ["Fire"], "resists": ["fire"] },
+    { "id": "icy",      "source": "frost", "foes": ["rimewheelPenitent"], "moves": ["Frost"], "resists": ["frost"] },
+    { "id": "stormy",   "source": "storm", "moves": ["Storm"], "resists": ["storm"] },
+    { "id": "undead",   "source": "grave", "species": ["undead"] },
+    { "id": "growing",  "source": "life",  "species": ["plant"] },
+    { "id": "bodiless", "species": ["spirit"] },
+    { "id": "mindless", "species": ["construct", "plant", "wicker", "undead"] },
+    { "id": "proud",    "species": ["caster", "dragon"], "bosses": true }
+  ],
+  "meetings": [
+    { "met": "nature", "nature": "bodiless", "work": "net", "becomes": "nothing", "percent": 0, "says": "There is nothing of {who} to catch." },
+    { "met": "nature", "nature": "bodiless", "work": "topple", "becomes": "nothing", "percent": 0, "says": "{who} has no feet to lose." },
+    { "met": "nature", "nature": "mindless", "work": "reveal", "becomes": "nothing", "percent": 0, "says": "{who} has no thoughts to read." },
+    { "met": "nature", "nature": "mindless", "source": "mind", "work": "hold", "becomes": "nothing", "percent": 0, "says": "{who} has no mind to hold." },
+    { "met": "same", "becomes": "mend", "percent": 60, "says": "{who} feeds on this." },
+    { "met": "opposite", "work": "mend", "becomes": "harm", "percent": 100, "says": "This burns {who} like fire." },
+    { "met": "opposite", "work": "shield", "becomes": "harm", "percent": 60, "says": "{who} cannot bear this." },
+    { "met": "opposite", "work": "kindle", "becomes": "weaken", "percent": 200, "says": "This saps {who}." },
+    { "met": "nature", "nature": "bodiless", "work": "shield", "becomes": "pin", "percent": 100, "says": "The ward holds {who} in place." },
+    { "met": "nature", "nature": "proud", "work": "reveal", "also": "anger", "percent": 100, "says": "{who} feels it and takes offense." }
+  ],
+  "spread": { "cantripPercent": 60, "spellPercent": 75, "mana": 1 },
+  "focus": { "usualTurns": 3, "worthPercent": 75 },
+  "reading": {
+    "choice": "Read their thoughts",
+    "want": "You stop listening to the words and listen under them. {p} wants {dream}.",
+    "nothing": "You listen under the words. {p} is thinking about supper.",
+    "felt": "{p} stops in the middle of a word and looks at you. “Don’t do that again.”",
+    "about": ", and {who} is in it",
+    "hero": "your face",
+    "anger": "There is anger there{about}.",
+    "grief": "Somebody is missing from every thought{about}.",
+    "fear": "Something in there is afraid{about}.",
+    "confidence": "Today {p} thinks they could do anything{about}.",
+    "calm": "It is quiet in there{about}."
+  },
+  "pinDrag": 30, "angerPower": 2, "kindledWeakPercent": 200
+}

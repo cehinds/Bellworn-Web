@@ -1,0 +1,93 @@
+{
+  "about": "What the hero eats and what it does to a body over the months (Combat/Physique.cs, Docs/Food.md). weight: how much work a dish asks for afterwards. Never shown.",
+  "rules": {
+    "easyWork": 200, "hardWork": 900, "richDay": 250, "marchPerMinute": 4,
+    "mostADay": 7, "backADay": 3, "bedADay": 4, "full": 1000, "from": 300, "clear": 650,
+    "breathHeavy": 40, "breathThin": 15, "tireHeavy": 12, "tireThin": 5, "slowHeavy": 7, "slowThin": 4,
+    "standHeavy": 25, "standThin": 15, "shoveHeavy": 3, "shoveThin": 2,
+    "illHeavy": 40, "illThin": 60, "bedHeavy": 15, "bedThin": 25,
+    "mightEases": 9, "mightMost": 63, "gearPercent": 2, "gearMost": 45,
+    "aleWeight": 90, "sandwichPrice": 25, "sandwichHeals": 60, "sandwichWeight": 700, "sandwichesCarried": 2,
+    "folkWeek": 7, "folkStep": 20, "folkOwn": 420, "folkHunger": 6, "notice": 12
+  },
+  "dishes": [
+    { "id": "stew", "name": "Pepper beef stew", "gifts": [{ "stat": "Might", "add": 1 }], "hours": 8, "price": 35, "weight": 250, "heals": 15, "look": "It would keep you going until evening." },
+    { "id": "pie", "name": "Wild berry tart", "gifts": [{ "stat": "Agility", "add": 1 }], "hours": 8, "price": 35, "weight": 300, "heals": 10, "look": "Mostly berries. Not entirely." },
+    { "id": "broth", "name": "Barley broth", "gifts": [{ "stat": "Vigor", "add": 1 }], "hours": 8, "price": 35, "weight": 0, "heals": 10, "look": "Light. You could walk straight after." },
+    { "id": "tea", "name": "Moonmint tea", "gifts": [{ "stat": "Mind", "add": 1 }], "hours": 6, "price": 20, "sobers": true, "weight": 0, "heals": 0, "look": "It warms your hands more than your belly." }
+  ],
+  "specials": [
+    { "id": "trout", "name": "Trout in hazelnut butter", "gifts": [{ "stat": "Agility", "add": 1 }, { "stat": "Mind", "add": 1 }], "hours": 8, "price": 80, "weight": 300, "heals": 20, "look": "River fish, for a clear head and quick hands.", "said": "You take your time over the bones. The room seems a little sharper when you look up." },
+    { "id": "marrow", "name": "Garlic and marrowbone soup", "gifts": [{ "stat": "Vigor", "add": 1 }], "hours": 8, "price": 90, "eases": true, "weight": 250, "heals": 30, "look": "The cook makes it for people who come in shivering.", "said": "It burns all the way down, and then it goes on being warm." },
+    { "id": "venison", "name": "Venison pie with juniper", "gifts": [{ "stat": "Might", "add": 1 }, { "stat": "Agility", "add": 1 }, { "stat": "Vigor", "add": 1 }], "hours": 10, "price": 160, "weight": 600, "heals": 40, "look": "What people order before something hard.", "said": "Nobody talks to you while you eat it. You feel ready for whatever is next." }
+  ],
+  "feasts": [
+    { "id": "lamb", "name": "Lamb and butter dumplings", "gifts": [{ "stat": "Vigor", "add": 2 }], "hours": 8, "price": 110, "weight": 850, "heals": 70, "look": "Heavy. It wants a long day after it.", "said": "You stop talking somewhere around the third dumpling. You feel a lot better." },
+    { "id": "cream", "name": "Pancakes with cream and honey", "gifts": [{ "stat": "Agility", "add": 2 }], "hours": 8, "price": 110, "weight": 800, "heals": 65, "look": "It looks light. It isn’t.", "said": "They keep bringing more, and you keep saying it’s the last. You feel much better." },
+    { "id": "pork", "name": "Roast pork with the crackling on", "gifts": [{ "stat": "Might", "add": 2 }], "hours": 8, "price": 110, "weight": 950, "heals": 75, "look": "Heavy, for a day with some digging in it.", "said": "Nobody hurries you. You get up slowly, feeling almost whole again." },
+    { "id": "pudding", "name": "Goose, and the pudding boiled with it", "gifts": [{ "stat": "Might", "add": 1 }, { "stat": "Vigor", "add": 1 }], "hours": 10, "price": 110, "weight": 1000, "heals": 80, "look": "Winter food, for people who chop wood.", "said": "The window has steamed up by the time you finish. You don’t feel the cold any more." }
+  ],
+  "fullness": {
+    "most": 1000, "start": 480, "perHour": 22, "asleepPercent": 40,
+    "hungry": 180, "starved": 40, "stuffed": 880, "satisfied": 420, "breakfast": 480,
+    "hungryTire": 15, "hungryMend": 20, "hungryBreath": 12, "stuffedBreath": 25, "stuffedSlow": 4,
+    "longAfter": 6, "longTire": 25, "holdFrom": 230, "holdMinutes": 60, "holdMost": 480, "holdPercent": 45,
+    "kindMinutes": 360, "teaches": 30, "mends": 35, "mana": 30, "warm": 40,
+    "ration": 240, "mug": 30, "supper": 300, "companyHold": 10, "usualFrom": 3,
+    "awake": [{ "hours": 16, "more": 0 }, { "hours": 24, "more": 50 }, { "hours": 36, "more": 100 }], "bedRest": 5, "groundRest": 3
+  },
+  "kinds": [
+    { "id": "hearty", "good": "Good before hard work or a day of drill." },
+    { "id": "broth", "good": "Good when something still hurts." },
+    { "id": "bright", "good": "Good for study, and for magic." }
+  ],
+  "fills": [
+    { "id": "stew", "kind": "hearty", "fills": 360, "hot": true },
+    { "id": "pie", "kind": "bright", "fills": 260 },
+    { "id": "broth", "kind": "broth", "fills": 230, "hot": true },
+    { "id": "tea", "kind": "bright", "fills": 30, "hot": true },
+    { "id": "trout", "kind": "bright", "fills": 300, "hot": true },
+    { "id": "marrow", "kind": "broth", "fills": 300, "hot": true },
+    { "id": "venison", "kind": "hearty", "fills": 480, "hot": true },
+    { "id": "sandwich", "kind": "hearty", "fills": 420 },
+    { "id": "lamb", "kind": "hearty", "fills": 520, "hot": true },
+    { "id": "cream", "kind": "broth", "fills": 480 },
+    { "id": "pork", "kind": "hearty", "fills": 540, "hot": true },
+    { "id": "pudding", "kind": "hearty", "fills": 560, "hot": true }
+  ],
+  "after": {
+    "warm": "Keeps the cold out.",
+    "justRight": ["That was just what you wanted.", "You scrape the plate clean and feel like yourself again.", "Just right. You sit back for a moment.", "You hadn’t known how much you needed that."],
+    "tooFull": ["That was a spoonful too many. Maybe five.", "You undo a button. Nobody saw.", "You’d like to lie down now.", "You are very full. It was worth it."],
+    "hungry": ["Your stomach growls.", "You catch yourself thinking about bread.", "It’s been a while since you ate."],
+    "starved": ["You’re light-headed with hunger. Anything would do.", "You’re so hungry even the grass looks good."],
+    "upLate": ["You’ve been up a long time. Everything takes more out of you.", "Your eyes sting. You should sleep soon.", "It’s late, and your legs know it."],
+    "noSleep": ["You haven’t slept. Even small things wear you out now.", "You read the same sign twice. You need a bed.", "A whole night without sleep. Your arms feel like someone else’s."]
+  },
+  "trades": [
+    { "role": "Merchant", "lean": 260 }, { "role": "Steward", "lean": 180 }, { "role": "Archivist", "lean": 60 },
+    { "role": "Artisan", "lean": 60 }, { "role": "Warden", "lean": 0 }, { "role": "Arcanist", "lean": -80 }, { "role": "Pathfinder", "lean": -160 }
+  ],
+  "sandwich": { "name": "Ferryman’s sandwich", "gifts": [{ "stat": "Vigor", "add": 1 }], "hours": 4, "look": "Half a loaf, bacon, cheese, and the other half of the loaf.", "eaten": "It takes both hands. You feel almost new, but you won’t be running anywhere.", "full": "You couldn’t. Not after the last one.", "fine": "Nothing hurts. It will keep." },
+  "words": [
+    { "at": 3, "word": "Heavyset" }, { "at": 1, "word": "Sturdy" }, { "at": 0, "word": "" }, { "at": -1, "word": "Lean" }, { "at": -3, "word": "Gaunt" }
+  ],
+  "mornings": [
+    { "to": 1, "up": true, "text": "Your belt sits a hole further out this morning." },
+    { "to": 3, "up": true, "text": "You sit down to pull your boots on now." },
+    { "to": 1, "up": false, "text": "Your belt goes back a hole." },
+    { "to": 0, "up": false, "text": "Your shirt hangs straight again." },
+    { "to": 0, "up": true, "text": "You’ve put on weight. The bench feels softer." },
+    { "to": -1, "up": false, "text": "You cut a new hole in your belt with the bread knife. You’ve felt cold a lot lately." },
+    { "to": -3, "up": false, "text": "Your rings slip round your fingers. You need to eat more." },
+    { "to": -1, "up": true, "text": "Your belt needs another new hole." }
+  ],
+  "hails": [
+    { "id": "f01", "event": "sturdy", "priority": 1, "known": "met,familiar", "regard": "warm,friend", "text": "You look well. Somebody’s been feeding you." },
+    { "id": "f02", "event": "sturdy", "priority": 1, "known": "met,familiar", "text": "I wouldn’t want to meet you in a narrow doorway." },
+    { "id": "f03", "event": "sturdy", "priority": 1, "regard": "warm,friend", "text": "Stand there a moment, would you? You keep the wind off." },
+    { "id": "f04", "event": "lean", "priority": 1, "known": "met,familiar", "regard": "warm,friend", "text": "Have you eaten today? Properly?" },
+    { "id": "f05", "event": "lean", "priority": 1, "known": "met,familiar", "text": "You’ve got quick. I didn’t even hear you." },
+    { "id": "f06", "event": "lean", "priority": 1, "regard": "warm,friend", "text": "Take this apple. Don’t argue, I have a tree." }
+  ]
+}

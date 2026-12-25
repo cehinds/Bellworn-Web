@@ -1,0 +1,165 @@
+{
+  "rules": {
+    "line": 0, "story": 90, "nothing": -55,
+    "trustStep": 6, "company": 60, "conversation": 20, "selling": 10, "opennessShare": 4, "aggressionShare": 3,
+    "night": 20, "tired": 30, "busy": 5, "tiring": 25, "frustrated": 60,
+    "matters": 55, "liked": 30, "sore": 40,
+    "dear": 12, "hated": 70, "feared": 80, "guarding": 45, "smitten": 40,
+    "moodTalker": 70, "moodOther": 15, "moodOpens": 30,
+    "talkerFrom": 15, "quietFrom": -10,
+    "dearTie": 6, "hatedTie": -3, "fearCourage": -10, "fearLevels": 3,
+    "focusPercent": 35,
+    "wish": 40, "tellHeroPercent": 60
+  },
+  "manner": [
+    { "on": "Hated", "say": ["{p} looks past you at {who}, and doesn’t finish the sentence.", "{p} turns their back on {who} before answering you.", "{p} waits for {who} to leave. {who} doesn’t."] },
+    { "on": "Feared", "say": ["{p} glances at {who} and lowers their voice.", "{p} has moved so that you stand between them and {who}.", "{p} keeps watching {who}, not you."] },
+    { "on": "Guarding", "say": ["{p} looks at {who}, then at you, and shakes their head a little.", "{p} puts a hand on {who}’s shoulder and talks about the weather."] },
+    { "on": "Smitten", "say": ["{p} talks to you a little louder than they need to, so that {who} hears.", "{p} loses track of what they were saying when {who} walks past.", "{p} has fixed their hair twice since {who} came."] },
+    { "on": "Dear", "say": ["{p} pulls {who} into the talk by the sleeve.", "{p} talks more easily with {who} there."] },
+    { "on": "Tired", "say": ["{p} is leaning on whatever is nearest.", "{p} yawns, says sorry, and yawns again."] },
+    { "on": "Matters", "say": ["{p} puts down what they were holding.", "{p} moves over to make room. This could take a while."] },
+    { "on": "Sore", "say": ["{p} looks for something to do with their hands.", "{p} steps back, though you haven’t moved."] },
+    { "on": "Angry", "say": ["{p} answers before you have finished asking.", "{p} is sweeping a floor that’s already clean."] },
+    { "on": "Sad", "say": ["{p} starts to answer and stops halfway.", "{p} has been staring at the same spot for a while."] },
+    { "on": "Embarrassed", "say": ["{p} suddenly looks up at the roof.", "{p} asks about your boots before you can ask about anything."] },
+    { "on": "Unsure", "say": ["{p} says it, then takes half of it back.", "{p} watches you to see if that was the right answer."] },
+    { "on": "Focused", "say": ["{p} holds up one finger and goes on counting.", "{p} nods without looking up from the work."] },
+    { "on": "Content", "say": ["{p} makes room for you and says nothing. They seem glad you came.", "{p} has their eyes half closed, content as a cat in the sun."] }
+  ],
+  "brief": [
+    { "on": "Hated", "say": ["Not while {who} is standing there.", "Ask me later. Not with {who} around.", "Later. Somebody’s listening who shouldn’t."] },
+    { "on": "Feared", "say": ["I didn’t see anything. Good day.", "Not here.", "Come by when it’s quieter. Please."] },
+    { "on": "Guarding", "say": ["Not in front of {who}.", "Another time. When we’re alone."] },
+    { "on": "Smitten", "say": ["What? Yes. No. What did you ask?", "I had an answer. I’ve lost it."] },
+    { "on": "Tired", "say": ["Ask me after I’ve slept.", "I’m too tired. Tomorrow."] },
+    { "on": "Sore", "say": ["Let’s not.", "Ask me something else."] },
+    { "on": "Angry", "say": ["No.", "Not today. And don’t ask why.", "I’m not good company today."] },
+    { "on": "Sad", "say": ["I was going to say something. It’s gone.", "Some other day. If you’d… some other day."] },
+    { "on": "Embarrassed", "say": ["Nice boots. Are those new? Well. I have to go.", "Lovely weather. Isn’t it? I thought so."] },
+    { "on": "Unsure", "say": ["I wouldn’t know. Ask someone else.", "I think so. Don’t tell anybody I said that."] },
+    { "on": "Focused", "say": ["Later. If I stop now I’ll lose count.", "Forty-one. Forty-two. Later. Forty… oh, thank you."] },
+    { "on": "Content", "say": ["Mm.", "Nothing to say today."] }
+  ],
+  "mind": [
+    { "on": "trade", "say": ["A customer came in today who actually knew what they wanted. I had to sit down.", "It’s all in the wrist. And in getting up before everyone else.", "I’ve done this for years, and this morning it went wrong in a way I’d never seen.", "You want to know about the work? Properly?", "People see the finished thing. Nobody asks what went wrong first."] },
+    { "on": "family", "say": ["There were five of us at the table last night, and nobody shouted. I don’t know what got into them.", "The children have started walking like me. I didn’t know I walked like that.", "I’m making them something. It was supposed to be a horse.", "The house is always loud. I complain, but I still hurry home.", "I was wondering what to bring home. They’ll say they don’t want anything, then look at my hands."] },
+    { "on": "home", "say": ["The pump squeaks. Everybody hates it, but you can find it in the dark by the sound.", "People ask why I stay. I ask them where they slept last night.", "You can smell the rain here before it comes.", "Same street, same door, same draught. I couldn’t sleep anywhere else.", "Somebody wants to widen the road. Through whose house, I’d like to know."] },
+    { "on": "belief", "say": ["My mother lit a candle for travellers. I light two. One’s for the mule.", "They changed the order of the songs. I sang them the old way. Loudly.", "I left something at the shrine this morning. By noon it was gone, so it worked.", "I say the words every evening. I don’t trust the neighbours to do it.", "There’s a right way to do things. It’s written down. Nobody reads it."] },
+    { "on": "grudge", "say": ["I crossed the street this morning so I wouldn’t have to say hello. Twice.", "There are two sides to it. I’ll tell you mine.", "I’ve written them a letter. It’s very polite. Very.", "You know what they did? No. Nobody does, that’s the trouble.", "I’m not angry. I’ve only been thinking about it since breakfast."] },
+    { "on": "past", "say": ["I found an old key this morning. It doesn’t fit anything now. I remember the door, though.", "They’ve cut down the tree I fell out of as a child. Took them all day.", "I used to know everybody in this street. Now I just know the street.", "When I was your age, this was all mud.", "You stand in a doorway just like somebody I used to know."] }
+  ],
+  "more": [
+    { "on": "trade", "say": ["Nobody will notice if I do it badly. I’ll notice.", "I could show you. You’d have to wash first.", "And that’s only half of it. The other half is keeping it dry.", "My teacher did it the other way round. We don’t talk about that."] },
+    { "on": "family", "say": ["Somebody has to cut the bread straight. In our house nobody does.", "They’ll be asleep when I get back. I’ll look in on them anyway.", "They get it from my side. The good bits.", "Don’t tell them I said so."] },
+    { "on": "home", "say": ["Stay long enough and they stop asking where you’re from. Takes about twenty years.", "The well’s good, though. I’ll give it that.", "My grandmother planted that hedge. Nobody’s dared cut it since.", "I went away once. For two days. The bread was all wrong."] },
+    { "on": "belief", "say": ["I don’t ask for much. A roof, mostly.", "Laugh if you like. You’ll be glad of it at night.", "You don’t have to believe it. It works anyway.", "I asked the priest about that. The priest told me to ask somebody older."] },
+    { "on": "grudge", "say": ["We used to share a ladder.", "I won’t say who started it. It was them.", "And then they had the nerve to wave.", "I’ve still got their bucket. I keep it where they can see it."] },
+    { "on": "past", "say": ["I never told anybody how that ended. It didn’t, really.", "It was colder back then. Or I had fewer blankets.", "There was a bridge there then. And I had good knees.", "Everybody in that story is dead now, except the goose."] },
+    { "on": "interest", "say": ["My family go for a walk when I start on this.", "Stop me if you’ve somewhere to be. No? Good.", "Nobody ever asks me that. Sit down.", "I could go on. I usually do."] },
+    { "on": "news", "say": ["That’s what I heard. Twice.", "You didn’t hear it from me."] },
+    { "on": "stories", "say": ["It was bigger than that. I made it smaller so you’d believe me.", "The mule tells it differently."] }
+  ],
+  "noticed": [
+    {
+      "on": "Hated",
+      "say": [
+        "{p} was fine until {who} came near. Ask again once {who}’s gone home.",
+        "Did you see how {p} looked at {who}? I’d hide the knives.",
+        "Whatever’s between {p} and {who}, it goes back a long way."
+      ]
+    },
+    {
+      "on": "Feared",
+      "say": [
+        "{p} isn’t rude. {p}’s afraid of {who}.",
+        "{p} never turned their back on {who}. I’d try them somewhere else.",
+        "If I were {p}, I wouldn’t say it with {who} standing there either."
+      ]
+    },
+    {
+      "on": "Guarding",
+      "say": [
+        "{p} didn’t want {who} to hear it, that’s all.",
+        "That wasn’t about us. That was about {who}."
+      ]
+    },
+    {
+      "on": "Smitten",
+      "say": [
+        "{p} can’t talk to anybody while {who}’s there. It’s sweet, but it’s no help to us.",
+        "Did {p} hear a word you said? No. {who} was there."
+      ]
+    },
+    {
+      "on": "Sore",
+      "say": [
+        "You touched a sore spot there. I don’t know what. {p} does.",
+        "I wouldn’t bring that up with {p} again. Not today."
+      ]
+    },
+    {
+      "on": "Tired",
+      "say": [
+        "{p} was asleep on their feet.",
+        "Let {p} sleep. You won’t get anything out of them now."
+      ]
+    },
+    {
+      "on": "Patience",
+      "say": [
+        "You asked {p} one thing too many.",
+        "{p} had a hand on the door the whole time."
+      ]
+    },
+    {
+      "on": "Angry",
+      "say": [
+        "{p}’s angry. Not at us, I think. We were just there.",
+        "I’d keep away from {p} today."
+      ]
+    },
+    {
+      "on": "Sad",
+      "say": [
+        "Something’s happened to {p}. You could tell they were leaving something out.",
+        "{p} wasn’t being short with you. {p} was trying not to cry."
+      ]
+    },
+    {
+      "on": "Embarrassed",
+      "say": [
+        "{p}’s sorry about yesterday. They’ll never say it.",
+        "{p} couldn’t look at you. Be kind to them tomorrow."
+      ]
+    },
+    {
+      "on": "Unsure",
+      "say": [
+        "{p} wanted somebody to tell them it’s all right. I nearly did.",
+        "{p} kept listening for something. I looked. There was nothing there."
+      ]
+    },
+    {
+      "on": "Focused",
+      "say": [
+        "{p} was counting, and you made them lose count.",
+        "Try {p} after work. They’ll be in a better mood."
+      ]
+    },
+    {
+      "on": "Content",
+      "say": [
+        "Nothing’s wrong with {p}. {p}’s happy, that’s all. You don’t see it often.",
+        "I think {p} was enjoying the sun, and we were standing in it."
+      ]
+    }
+  ],
+  "misread": [
+    "{p} likes you. I can always tell.",
+    "{p}’s hiding something. It’ll be treasure.",
+    "I thought that went well.",
+    "{p}’s shy. I was shy once.",
+    "It’s your boots. People won’t say it, but it’s your boots."
+  ]
+}

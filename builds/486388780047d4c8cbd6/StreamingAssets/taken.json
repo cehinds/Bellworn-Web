@@ -1,0 +1,629 @@
+{
+ "rules": {
+  "quiet": 9,
+  "percent": 35,
+  "sure": 1,
+  "unsure": 1,
+  "claimHard": 13,
+  "doubtFrom": 2,
+  "doubtPercent": 60,
+  "warmth": 1,
+  "passEvery": 4,
+  "passPercent": 25,
+  "mostTold": 2,
+  "truthPercent": 35,
+  "comesOutAfter": 3,
+  "toldPercent": 35,
+  "laughLean": 0,
+  "askAfter": 5,
+  "askPercent": 50
+ },
+ "uncounted": [
+  "mail",
+  "plate"
+ ],
+ "words": {
+  "correct": "“No. I’m {a hero}.”",
+  "correctNote": "Set {name} right.",
+  "stand": "Let it stand",
+  "standNote": "{name} will go on thinking so.",
+  "claim": "“{A class}. That’s right.”",
+  "claimNote": "Say it yourself. {name} isn’t certain.",
+  "mend": "“I should have told you.”",
+  "mendNote": "Say it plainly.",
+  "brush": "“You never asked.”",
+  "brushNote": "It’s true. It may not help.",
+  "truth": "“I’m not {a class}. I’m {a hero}.”",
+  "truthNote": "Tell {name} before it goes any further.",
+  "later": "Not today",
+  "laterReply": "No. Well. It’s waited this long.",
+  "owned": "{A hero}? But I’d told everybody. Well. Thank you for saying it before I found out."
+ },
+ "lines": [
+  {
+   "topic": "gear",
+   "voice": "plain",
+   "say": [
+    "That’s {a thing}. So you’re {a class}.",
+    "You’re {a class}, then. I know it by the {thing}.",
+    "{A class}! My cousin was one. Had {a thing} too. Sold it for a goat.",
+    "We could use {a class} here. Nobody’s said what for."
+   ]
+  },
+  {
+   "topic": "gear",
+   "voice": "blunt",
+   "say": [
+    "{A class}. Don’t tell me, I can see the {thing}.",
+    "You’re {a class}. Wipe your feet anyway."
+   ]
+  },
+  {
+   "topic": "gear",
+   "voice": "keen",
+   "say": [
+    "You’re {a class}! It’s the {thing}, isn’t it? I knew it! I knew it from the door!",
+    "{A class}! Wait there. No, wait there. I want my sister to see.",
+    "My first {class}! Don’t move. All right, you can move."
+   ]
+  },
+  {
+   "topic": "gear",
+   "voice": "worrier",
+   "say": [
+    "You’re {a class}, aren’t you? Please keep the {thing} away from the curtains.",
+    "{A class}. In here. Right. That’s fine. That’s fine.",
+    "{A class}. I’ll just move the good cups."
+   ]
+  },
+  {
+   "topic": "gear",
+   "voice": "flirt",
+   "say": [
+    "I’ve always had time for {a class}. It’s the {thing}, I think.",
+    "{A class}. You’ll have to tell me all about the {thing}. I’m in no hurry."
+   ]
+  },
+  {
+   "topic": "gear",
+   "voice": "rival",
+   "say": [
+    "Another {class}. They give anybody {a thing} these days.",
+    "So you’re the {class}. I thought you’d be taller.",
+    "{A class}. I suppose somebody has to be."
+   ]
+  },
+  {
+   "topic": "look",
+   "voice": "plain",
+   "say": [
+    "You’ll be {a class}. It’s how you stand.",
+    "{A class}, are you? You have the look."
+   ]
+  },
+  {
+   "topic": "look",
+   "voice": "rival",
+   "say": [
+    "{A class}. I could tell from the door. It wasn’t praise."
+   ]
+  },
+  {
+   "topic": "saw",
+   "voice": "plain",
+   "say": [
+    "I saw what you did out there. So that’s {a class} at work.",
+    "I’ve seen {a class} now. My mother won’t believe it."
+   ]
+  },
+  {
+   "topic": "saw",
+   "voice": "worrier",
+   "say": [
+    "I saw you out there. I didn’t know {a class} could do that. I went home and moved the bed against the door."
+   ]
+  },
+  {
+   "topic": "saw",
+   "voice": "keen",
+   "say": [
+    "I saw you! You’re {a class}! I told everybody. I did the voice and everything."
+   ]
+  },
+  {
+   "topic": "saw",
+   "voice": "rival",
+   "say": [
+    "I’ve seen better from {a class}. Not here. But I’ve seen it."
+   ]
+  },
+  {
+   "topic": "heard",
+   "voice": "plain",
+   "say": [
+    "{who} says you’re {a class}.",
+    "You’re {who}’s {class}. I pictured a hat.",
+    "So this is the {class}. {who} hasn’t talked about anything else."
+   ]
+  },
+  {
+   "topic": "heard",
+   "voice": "keen",
+   "say": [
+    "{who} told me! {A class}! Is it true about the owl?",
+    "{who} said {a class} was in town, and I said no, and here you are!"
+   ]
+  },
+  {
+   "topic": "heard",
+   "voice": "rival",
+   "say": [
+    "{who} says you’re {a class}. {who} says a lot of things.",
+    "So you’re what {who} was on about. {A class}. Hm."
+   ]
+  },
+  {
+   "topic": "heardOf",
+   "voice": "plain",
+   "say": [
+    "You’re the {class} they talk about.",
+    "They say there’s {a class} about. I suppose that’s you."
+   ]
+  },
+  {
+   "topic": "bestKnown",
+   "voice": "plain",
+   "say": [
+    "I’ve been calling you {a class}. I don’t know the proper word for what you do.",
+    "You’re {a class}. Or something next to it."
+   ]
+  },
+  {
+   "topic": "bestKnown",
+   "voice": "blunt",
+   "say": [
+    "{A class}, is it? Near enough. It’s all hitting."
+   ]
+  },
+  {
+   "topic": "bestKnown",
+   "voice": "keen",
+   "say": [
+    "You’re like {a class}, but there’s more of it! What’s it called when there’s more of it?"
+   ]
+  },
+  {
+   "topic": "sorry",
+   "voice": "plain",
+   "say": [
+    "My mistake. {A hero}. I’ll remember.",
+    "Ah. {A hero}. That explains the boots."
+   ]
+  },
+  {
+   "topic": "sorry",
+   "voice": "worrier",
+   "say": [
+    "Oh. Oh no. I’ve told my mother.",
+    "And I bowed. Why did nobody stop me?",
+    "{A hero}. I’m so sorry. I’ll go and stand over there."
+   ]
+  },
+  {
+   "topic": "sorry",
+   "voice": "blunt",
+   "say": [
+    "{A hero}, then. You should wear a sign."
+   ]
+  },
+  {
+   "topic": "sorry",
+   "voice": "flirt",
+   "say": [
+    "{A hero}. Even better. Say it again, slower."
+   ]
+  },
+  {
+   "topic": "sorry",
+   "voice": "rival",
+   "say": [
+    "{A hero}. That’s worse.",
+    "{A hero}. And that’s allowed?"
+   ]
+  },
+  {
+   "topic": "impressed",
+   "voice": "plain",
+   "say": [
+    "{A hero}. You don’t look it. I mean that well.",
+    "{A hero}! And here I was, talking about goats."
+   ]
+  },
+  {
+   "topic": "impressed",
+   "voice": "keen",
+   "say": [
+    "{A hero}! That’s better! That’s so much better!",
+    "A real {hero}! Would you hold my hat? I want to say you held it.",
+    "{A hero}! I take back everything I said about you! It was all nice, but still!"
+   ]
+  },
+  {
+   "topic": "impressed",
+   "voice": "flirt",
+   "say": [
+    "{A hero}. I was going to go home early. I’m not now."
+   ]
+  },
+  {
+   "topic": "learned",
+   "voice": "plain",
+   "say": [
+    "{A hero}? Never heard of it. Is it catching?",
+    "{A hero}. Huh. And people pay for that?",
+    "{A hero}. I’ll have to ask somebody what that is. Not you. That’d be rude."
+   ]
+  },
+  {
+   "topic": "learned",
+   "voice": "keen",
+   "say": [
+    "{A hero}! I’ve never even heard of one! What do they eat?"
+   ]
+  },
+  {
+   "topic": "learned",
+   "voice": "worrier",
+   "say": [
+    "{A hero}. I don’t know what that is. Should I sit down?"
+   ]
+  },
+  {
+   "topic": "doubt",
+   "voice": "plain",
+   "say": [
+    "If you say so.",
+    "That’s just what {a class} would say."
+   ]
+  },
+  {
+   "topic": "doubt",
+   "voice": "blunt",
+   "say": [
+    "No, you’re not.",
+    "{A hero}. With the {thing}. Pull the other one."
+   ]
+  },
+  {
+   "topic": "doubt",
+   "voice": "rival",
+   "say": [
+    "{A hero}. You. I’ll believe it when it hits me."
+   ]
+  },
+  {
+   "topic": "stands",
+   "voice": "plain",
+   "say": [
+    "I’m never wrong about people.",
+    "I knew it. I’ll tell {friend}.",
+    "Thought so. You can always tell."
+   ]
+  },
+  {
+   "topic": "stands",
+   "voice": "keen",
+   "say": [
+    "I knew it! {friend} owes me a pie!",
+    "I’ve never been right before! I’m going to tell {friend}!"
+   ]
+  },
+  {
+   "topic": "stands",
+   "voice": "worrier",
+   "say": [
+    "I won’t tell anybody. I’ll tell {friend}. But that’s all.",
+    "I thought so. I wasn’t going to say anything. And then I did."
+   ]
+  },
+  {
+   "topic": "stands",
+   "voice": "rival",
+   "say": [
+    "Didn’t think you’d deny it.",
+    "No? Nothing? Fine."
+   ]
+  },
+  {
+   "topic": "claimed",
+   "voice": "plain",
+   "say": [
+    "I knew it the moment you walked in.",
+    "A real {class}. In my own town."
+   ]
+  },
+  {
+   "topic": "claimed",
+   "voice": "keen",
+   "say": [
+    "Say something the way {a class} would say it! That’s it! That’s exactly it!"
+   ]
+  },
+  {
+   "topic": "claimed",
+   "voice": "rival",
+   "say": [
+    "Hm. Well. You’ve the hands for it, I’ll give you that."
+   ]
+  },
+  {
+   "topic": "seen",
+   "voice": "plain",
+   "say": [
+    "Say something {a class} would say. No. No, that wasn’t it.",
+    "You had to think about it. Nobody has to think about it."
+   ]
+  },
+  {
+   "topic": "seen",
+   "voice": "blunt",
+   "say": [
+    "My brother’s {a class}. You’re not."
+   ]
+  },
+  {
+   "topic": "seen",
+   "voice": "worrier",
+   "say": [
+    "You blinked. I’m sorry. You did, though."
+   ]
+  },
+  {
+   "topic": "outLaugh",
+   "voice": "plain",
+   "say": [
+    "You let me call you {a class}. In front of people! I’d have done the same.",
+    "{A hero}! All this time! {who} laughed so hard they had to sit down."
+   ]
+  },
+  {
+   "topic": "outLaugh",
+   "voice": "keen",
+   "say": [
+    "You’re not even {a class}! That’s the best thing that’s happened all year!",
+    "I told {friend} you’re {a class}, and {friend} told me I’m an idiot! We’re both so happy!"
+   ]
+  },
+  {
+   "topic": "outLaugh",
+   "voice": "flirt",
+   "say": [
+    "{A hero}, I hear. What else haven’t you told me? Start small."
+   ]
+  },
+  {
+   "topic": "outHurt",
+   "voice": "plain",
+   "say": [
+    "{who} says you’re {a hero}. You could have told me. I was standing right here.",
+    "I went about telling people you’re {a class}. You let me."
+   ]
+  },
+  {
+   "topic": "outHurt",
+   "voice": "worrier",
+   "say": [
+    "I’d told everybody. I had to go round again and tell them no. It took two days.",
+    "You’re {a hero}. I see. I’ll just go back through every single thing I’ve said to you."
+   ]
+  },
+  {
+   "topic": "outHurt",
+   "voice": "blunt",
+   "say": [
+    "You’re no {class}. You knew, and you let me talk."
+   ]
+  },
+  {
+   "topic": "outHurt",
+   "voice": "rival",
+   "say": [
+    "I knew there was something. {A class}! You must have laughed all the way home.",
+    "So you’re {a hero}. You might have stopped me. I was telling it to the whole table."
+   ]
+  },
+  {
+   "topic": "outClaimed",
+   "voice": "plain",
+   "say": [
+    "You looked at me and said {class}. I keep going over what else you’ve said."
+   ]
+  },
+  {
+   "topic": "outClaimed",
+   "voice": "blunt",
+   "say": [
+    "I asked you, and you said yes. So that’s what your yes is worth."
+   ]
+  },
+  {
+   "topic": "outDoubt",
+   "voice": "plain",
+   "say": [
+    "{A hero}. You did say. I’ll give you that.",
+    "So you are {a hero}. I owe you a drink. A small one."
+   ]
+  },
+  {
+   "topic": "outDoubt",
+   "voice": "rival",
+   "say": [
+    "Fine. {A hero}. Don’t look at me like that."
+   ]
+  },
+  {
+   "topic": "outHeard",
+   "voice": "plain",
+   "say": [
+    "{who} told me you were {a class}. I’ve stopped buying {who} drinks.",
+    "It turns out you’re {a hero}. {who} had it wrong. {who} usually does."
+   ]
+  },
+  {
+   "topic": "mend",
+   "voice": "plain",
+   "say": [
+    "You should have. Well. You’ve said it now.",
+    "All right. Next time, say it before I’ve told the baker."
+   ]
+  },
+  {
+   "topic": "mend",
+   "voice": "rival",
+   "say": [
+    "Yes. You should."
+   ]
+  },
+  {
+   "topic": "brush",
+   "voice": "laugh",
+   "say": [
+    "No. I didn’t, did I? All right. That’s fair."
+   ]
+  },
+  {
+   "topic": "brush",
+   "voice": "plain",
+   "say": [
+    "No. I thought I didn’t have to."
+   ]
+  },
+  {
+   "topic": "tell",
+   "voice": "plain",
+   "say": [
+    "That’s {a class}, that is. The one from the guild.",
+    "You know who’s in town? {A class}. I talked to them."
+   ]
+  },
+  {
+   "topic": "tell",
+   "voice": "keen",
+   "say": [
+    "I’ve met {a class}! A real one! We’re practically friends!"
+   ]
+  },
+  {
+   "topic": "told",
+   "voice": "plain",
+   "say": [
+    "I heard they were {a class}. They told me so themselves. {A hero}, more like.",
+    "They’re no {class}. {A hero}. Ask anybody."
+   ]
+  }
+ ],
+ "asks": [
+  {
+   "classId": "warrior",
+   "talent": 0,
+   "hard": 13,
+   "say": "My brother’s ox has sat down on the road. It won’t get up. You’re {a class}. Would you have a word with it?",
+   "offer": "Go and see the ox",
+   "note": "It’s a large ox.",
+   "won": "You carried it. Nobody asked you to carry it. It’s never looked so surprised.",
+   "lost": "It leaned on you, didn’t it? It does that. I thought {a class} would know."
+  },
+  {
+   "classId": "mage",
+   "talent": 3,
+   "hard": 13,
+   "say": "My soup won’t go cold. It’s been hot since Tuesday. That’s your sort of thing, isn’t it? You’re {a class}.",
+   "offer": "Look at the soup",
+   "note": "It’s good soup.",
+   "won": "There was a hot stone in the pot! From the smith’s! You knew that from the smell?",
+   "lost": "You ate it. That’s one way. I’d thought {a class} would do something else."
+  },
+  {
+   "classId": "rogue",
+   "talent": 1,
+   "hard": 13,
+   "say": "Could you take something out of my uncle’s coat? It’s his birthday present. He found it before I’d wrapped it. You’re {a class}, you’d know how.",
+   "offer": "Get it back",
+   "note": "He’s asleep in the coat.",
+   "won": "He never even turned over! I’ve known that man all my life and I couldn’t do that.",
+   "lost": "He says you shook his hand and wished him a happy birthday. I thought you were {a class}!"
+  },
+  {
+   "classId": "warrior",
+   "talent": 0,
+   "hard": 13,
+   "say": "My cellar door’s stuck. Three men have tried. But you’re {a class}.",
+   "offer": "Try the door",
+   "note": "It’s a very old door.",
+   "won": "Well, it’s open. It’s also in the garden.",
+   "lost": "It’s stuck worse now. Are you sure you’re {a class}?"
+  },
+  {
+   "classId": "mage",
+   "talent": 3,
+   "hard": 13,
+   "say": "My well whistles at night. You’re {a class}. Could you make it stop?",
+   "offer": "Look at the well",
+   "note": "Somebody has put a chair beside it for you.",
+   "won": "It was a loose stone, wasn’t it? I saw you put it back. I saw you wave your hand afterwards, too.",
+   "lost": "It still whistles. It has learned a second tune. Are you sure you’re {a class}?"
+  },
+  {
+   "classId": "rogue",
+   "talent": 1,
+   "hard": 13,
+   "say": "I’ve locked my keys in my own strongbox. And you being {a class}. I’m not saying anything. I’m only saying it’s a box.",
+   "offer": "Try the lock",
+   "note": "They have turned their back, to be polite.",
+   "won": "That was quick. I’ll count the spoons later. No offense.",
+   "lost": "My nephew got it open with a fork. Are you sure you’re {a class}?"
+  },
+  {
+   "classId": "paladin",
+   "talent": 5,
+   "hard": 13,
+   "say": "Would you say something over my goat? It bites, and you’re {a class}.",
+   "offer": "Say something over the goat",
+   "note": "The goat is already looking at you.",
+   "won": "It’s asleep! It has never slept! What did you say to it?",
+   "lost": "It bit you. It doesn’t bite {a class}. Everybody knows that."
+  },
+  {
+   "classId": "barbarian",
+   "talent": 0,
+   "hard": 13,
+   "say": "There’s a stump in my field. I’ve asked it nicely for ten years. You’re {a class}. Shout at it, or whatever it is you do.",
+   "offer": "See to the stump",
+   "note": "It has a name. The children gave it one.",
+   "won": "It’s out. The children are crying, but it’s out.",
+   "lost": "It’s still there. You’re out of breath, and it isn’t. Are you sure you’re {a class}?"
+  }
+ ],
+ "guards": [
+  {
+   "classId": "mage",
+   "say": "{name} has wax in both ears, against spells. They don’t hear you coming."
+  },
+  {
+   "classId": "warrior",
+   "say": "{name} has put on every coat they own, to fight {a class}. They can hardly lift their arms."
+  },
+  {
+   "classId": "rogue",
+   "say": "{name} has sewn their pockets shut and keeps looking behind them. You’re in front of them."
+  },
+  {
+   "classId": "paladin",
+   "say": "{name} has practiced a speech, to fight {a class}. They’re still on the first line."
+  },
+  {
+   "classId": "barbarian",
+   "say": "{name} expected shouting, and has brought a bucket of cold water. It’s in the way."
+  }
+ ]
+}

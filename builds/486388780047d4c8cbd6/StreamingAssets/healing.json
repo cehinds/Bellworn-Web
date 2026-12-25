@@ -1,0 +1,118 @@
+{
+  "about": "People who need a hand (Combat/Healing.cs, Docs/Healing.md): hurt by the road, or lying ill while somebody knocks for you. {name} the patient, {who} whoever comes to fetch you, {herb} the herb. No numbers in any line.",
+  "rules": {
+    "firstDay": 2, "firstWins": 3, "everyDays": 2, "oneIn": 2, "stays": 1, "opens": 7, "shuts": 19,
+    "near": 9, "far": 18, "townClear": 8,
+    "herbMinutes": 15, "spellMinutes": 10, "bindMinutes": 60, "homeMinutes": 180, "callMinutes": 90,
+    "evenOdds": 50, "perRank": 15, "leastOdds": 15, "mostOdds": 95, "ownBody": 1,
+    "skilledRanks": [4, 9], "nursedDays": 3,
+    "askAfter": 2, "forgetAfter": 40, "herbGift": 2, "goldGift": 6,
+    "knownFor": 2, "knownInNeed": 1, "needy": 50, "quietDays": 6, "callOneIn": 3, "callGold": 30,
+    "warmth": 2, "trust": 1,
+    "foeEveryDays": 5, "foeOneIn": 3, "foeTask": 2, "foeFlaskMinutes": 10
+  },
+  "cases": [
+    { "id": "fall", "kind": "legWound", "task": 1, "hail": "Hello? Is somebody there? Please.",
+      "opens": "“I slipped on a stone.” There’s a lot of blood on the grass. “Don’t laugh.”", "ask": "How’s the leg?" },
+    { "id": "cheese", "kind": "legWound", "task": 2, "hail": "Over here. Quietly. It might come back.",
+      "opens": "“It wanted my cheese. I should have let it have the cheese.” The bite is deep. Somebody has tied a stocking round it.", "ask": "How’s that bite?" },
+    { "id": "cart", "kind": "bruisedRibs", "task": 1, "hail": "You there. Did you pass a cart?",
+      "opens": "“The cart ran over me and kept going.” They take short, careful breaths. “It wasn’t even my cart.”", "ask": "Can you breathe again?" },
+    { "id": "stove", "kind": "tornMuscle", "task": 2, "hail": "Careful, there’s a stove in the ditch.",
+      "opens": "“I tried to carry a stove on my own. Everybody told me not to.” One arm hangs wrong. “It was a very good price.”", "ask": "How’s the arm?" },
+    { "id": "shade", "kind": "marshFever", "task": 1, "hail": "Is it evening already?",
+      "opens": "“I sat down for a moment this morning.” Their teeth are chattering in the sun. “Is it cold, or is it me?”", "ask": "Is the fever gone?" },
+    { "id": "nail", "kind": "lockjaw", "task": 3, "hail": "Would you stop a minute? Only a minute.",
+      "opens": "“It was only a nail. My jaw’s been stiff since the bridge.” They have to say it twice. “Talk to me, will you? It’s too quiet.”", "ask": "How’s the jaw?" }
+  ],
+  "ways": [
+    { "id": "herb", "wound": "Use your {herb}", "sick": "Give them your {herb}", "note": "You won’t have it for yourself." },
+    { "id": "spell", "wound": "Cast {spell} on it", "sick": "Cast {spell} on them", "note": "It’s quick, but it takes something out of you." },
+    { "id": "bind", "wound": "Clean it and bind it", "sick": "Sit with them until the worst is over", "note": "" },
+    { "id": "home", "wound": "Take them to the next house", "sick": "Take them to the next house", "note": "It’s a long way at that pace. The day will be gone." },
+    { "id": "leave", "wound": "“I can’t stop.”", "sick": "“I can’t stop.”", "note": "" }
+  ],
+  "hands": [ "You’ve never really learned this. About an hour, if it goes well.", "You’ve done this before. It takes about an hour.", "You know how to do this. It still takes an hour." ],
+  "happened": [
+    { "way": "herb", "sick": false, "text": "It stings, and {name} says so. Then the bleeding stops, and {name} looks at the empty cloth in your hand. “That was yours. You might have needed it.”" },
+    { "way": "herb", "sick": true, "text": "{name} drinks it all and pulls a face. After a while the shaking stops. “That was your last one,” {name} says. “I saw.”" },
+    { "way": "spell", "sick": false, "text": "The skin draws together under your hand. {name} watches it happen, then pokes it. “Does it do that for everybody?”" },
+    { "way": "spell", "sick": true, "text": "The heat goes out of {name} and up your arm. You both sit down for a while. “You look worse than I do now,” says {name}." },
+    { "way": "well", "sick": false, "text": "You take your time. {name} watches your hands. When you’ve tied it off, they stand up carefully, and stay up. “Well,” says {name}. “Look at that.”" },
+    { "way": "well", "sick": true, "text": "You give them water a little at a time and talk about nothing. After a while {name} makes sense again, then says something rude, and you both feel better." },
+    { "way": "rough", "sick": false, "text": "The knot slips twice. You do what you can, and it more or less holds. “It’s fine,” says {name}. It isn’t, and you both know it." },
+    { "way": "rough", "sick": true, "text": "You do what you’ve seen others do. It doesn’t help much. “You stayed, though,” says {name}, and shuts their eyes." },
+    { "way": "brief", "sick": false, "text": "You leave the knot half tied. “I’ll hold it,” says {name}. “Go.”" },
+    { "way": "brief", "sick": true, "text": "You get up. “Oh,” says {name}. “Is it late?” It isn’t." },
+    { "way": "home", "sick": false, "text": "{name} is heavier than they look. You stop at every wall. At the first lit house someone opens the door before you knock, says “Oh, no,” and then “Come in, come in.”" },
+    { "way": "home", "sick": true, "text": "{name} talks the whole way, to you and to somebody called Anna. At the first lit house they take {name} from you, feel their forehead, and shut the door." },
+    { "way": "leave", "sick": false, "text": "“No,” says {name}. “Of course not.” When you look back, they’re trying to stand so you’ll see them standing." },
+    { "way": "leave", "sick": true, "text": "“Oh,” says {name}. “I’ll just sit, then.” When you look back, they’ve raised a hand, maybe to wave." }
+  ],
+  "between": [
+    { "way": "bind", "sick": true, "text": "It’s quieter with two." },
+    { "way": "bind", "sick": true, "text": "" },
+    { "way": "bind", "sick": true, "text": "Say something. Anything." },
+    { "way": "bind", "sick": true, "text": "" },
+    { "way": "bind", "sick": false, "text": "I’m not looking. Tell me when it’s done." },
+    { "way": "bind", "sick": false, "text": "" },
+    { "way": "bind", "sick": false, "text": "Is it meant to be that color?" },
+    { "way": "bind", "sick": false, "text": "" }
+  ],
+  "later": [
+    { "way": "herb", "sick": false, "gift": "herb", "text": "“Healed up nicely.” {name} puts a little bag in your hand. “I picked these. Twice what you used on me.”" },
+    { "way": "herb", "sick": true, "gift": "herb", "text": "“All better. I slept two days, then ate a whole loaf.” {name} has a bag ready for you. “For the next fool who sits down by the road.”" },
+    { "way": "spell", "sick": false, "gift": "word", "text": "“There isn’t even a mark.” {name} pulls the cloth back to show you. “Nobody believes me.”" },
+    { "way": "spell", "sick": true, "gift": "word", "text": "“I was up the same evening. I ate everything in the house.” {name} looks you over. “Did you get some rest, after?”" },
+    { "way": "well", "sick": false, "gift": "word", "text": "“Good as new. The healer asked who did it, and wrote your name down.” {name} looks pleased. “I’ve told everybody.”" },
+    { "way": "well", "sick": true, "gift": "word", "text": "“I don’t remember much. Somebody kept talking about geese.” {name} laughs. “I’ve told everyone it was you.”" },
+    { "way": "rough", "sick": false, "gift": "", "text": "“It healed. It isn’t pretty.” {name} shrugs. “You’ll do better next time.”" },
+    { "way": "rough", "sick": true, "gift": "", "text": "“It took a while. But I wasn’t alone for the worst of it.” {name} thinks. “That helped more than I expected.”" },
+    { "way": "brief", "sick": false, "gift": "", "text": "“Somebody else had to tie it again.” {name} isn’t angry. “You did start it, though.”" },
+    { "way": "brief", "sick": true, "gift": "", "text": "“I remember you leaving.” {name} thinks. “Not much else.”" },
+    { "way": "home", "sick": false, "gift": "gold", "text": "“They wouldn’t take anything for the bed, so you take this.” {name} folds your fingers over the coins. “You lost a whole day for me.”" },
+    { "way": "home", "sick": true, "gift": "gold", "text": "“They say you carried me the last bit. Did I say anything?” You tell them no. “Good,” says {name}, and gives you some coins without looking at you." },
+    { "way": "leave", "sick": false, "gift": "", "text": "“Somebody came by in the end.” {name} looks at the wound. “You were in a hurry. I hope you got there in time.”" },
+    { "way": "leave", "sick": true, "gift": "", "text": "“I got home somehow.” {name} waits to see if you’ll say anything. “Did you get where you were going?”" }
+  ],
+  "calls": [
+    { "sick": true, "opens": "“You know about fevers, don’t you? It’s {name}. They’ve been talking to the wall since supper.” {who} has come out without a coat." },
+    { "sick": true, "opens": "“I’m sorry, I know it’s early. The healer has gone out to somebody else, and {name} can’t keep water down.” {who} is already half turned to the stairs." },
+    { "sick": false, "opens": "“They said you tie a good bandage.” {who} is out of breath. “It’s {name}. They keep saying it’s nothing, and it’s been two days.”" },
+    { "sick": false, "opens": "“Would you look at {name}? Just look. The healer can’t come till tomorrow, and it smells wrong.” {who} has brought your boots." }
+  ],
+  "callWays": { "go": "Go with them", "refuse": "“I can’t, not today.”", "refused": "“No. Of course, you’re busy.” {who} stands there a moment longer. “I’ll sit with them, then.”", "note": "The morning will be gone." },
+  "called": [
+    { "way": "well", "sick": false, "text": "It takes most of the morning. When you’re done, {name} is asleep with their mouth open. {who} finds some coins in a jar and insists you take them." },
+    { "way": "well", "sick": true, "text": "You send people for water, mostly to give them something to do. By noon {name} knows where they are again. {who} cries a little in the pantry, then comes out with some coins and a cake." },
+    { "way": "rough", "sick": false, "text": "You clean it and make them comfortable. The rest is beyond you, and you say so. “At least somebody was honest,” says {who}." },
+    { "way": "rough", "sick": true, "text": "You sit and wring out cloths, and nothing much changes. “Go on,” says {who} at last. “You’ve stayed longer than the healer ever does.”" }
+  ],
+  "camp": {
+    "ask": "See to {name}", "own": "See to yourself",
+    "well": "You sit close to the fire and do it properly. {name} holds the light.",
+    "rough": "It’s dark, you’re both tired, and the bandage won’t sit right. Maybe another night.",
+    "ownWell": "You bite down on a strap and do it properly.",
+    "ownRough": "It’s hard to bandage yourself. Maybe another night."
+  },
+  "foe": {
+    "opens": [
+      "The others don’t move. This one does. The {name} has crawled to a stone and sits against it, watching you. “Well?”",
+      "You hear someone trying to breathe quietly. The {name} has one hand pressed to their side. They hold up the other, empty, to show you.",
+      "“Is it over?” the {name} asks from the grass. They sound younger lying down. “I can’t tell from here.”"
+    ],
+    "ways": [
+      { "id": "flask", "wound": "Give them a crimson flask", "note": "You may want it before the next town." },
+      { "id": "bind", "wound": "Put your weapon down and see to it", "note": "" },
+      { "id": "leave", "wound": "Leave them where they are", "note": "" }
+    ],
+    "happened": [
+      { "way": "flask", "text": "They look at the flask, then at you, then drink it quickly. “I’d have left you,” says the {name}. It seems to bother them." },
+      { "way": "well", "text": "Neither of you says much. When you tie the last knot they flinch. “You did this to me,” says the {name}, looking at the bandage. “Both of these.”" },
+      { "way": "rough", "text": "It isn’t good work, and they know it, but the bleeding slows. “All right,” says the {name}. “Go away now, before I say something.”" },
+      { "way": "leave", "text": "You clean your blade and go. Nobody calls after you." }
+    ]
+  },
+  "after": "“Go on. I’ll sit a little longer. It’s a nice day, now I look at it.”",
+  "better": "You are getting better at this."
+}

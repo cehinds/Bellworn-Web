@@ -1,0 +1,1236 @@
+{
+ "rules": {
+  "most": 2,
+  "speaksFrom": 20,
+  "contrast": 14,
+  "ownWords": 16,
+  "gain": 8,
+  "gainOther": 4,
+  "risk": 7,
+  "need": 8,
+  "kind": 10,
+  "late": 9,
+  "cost": 5,
+  "voicePart": 30,
+  "tie": 2,
+  "heroVoice": 8,
+  "swayPart": 3,
+  "knows": 5,
+  "trusted": 5,
+  "mostTrusted": 3,
+  "backed": 6,
+  "mood": 16,
+  "chance": 88,
+  "chanceRisk": 9,
+  "chanceSkill": 8,
+  "chanceShort": 15,
+  "chanceLeast": 12,
+  "chanceMost": 97,
+  "thinPurse": 30,
+  "pleased": 1,
+  "sore": 2,
+  "defied": 3,
+  "fright": 18,
+  "pride": 14
+ },
+ "stopping": {
+  "need": 16,
+  "healer": 20,
+  "friend": 6,
+  "tired": 24,
+  "night": 12,
+  "mood": 12,
+  "from": 52,
+  "coldFrom": -6,
+  "peril": 12,
+  "bond": 1,
+  "hurtBond": 2,
+  "foe": -2,
+  "luck": 4,
+  "woundDays": 2,
+  "oathBond": 3
+ },
+ "stops": {
+  "trouble": [
+   "Hold on. I want to hear what’s wrong.",
+   "Go ahead, I’ll catch up. Somebody’s in trouble there.",
+   "Wait. Did you see their face?"
+  ],
+  "hurt": [
+   "Somebody’s hurt. Wait!",
+   "That one can’t get up. I’m going over.",
+   "Stop. Somebody’s sitting there, and not to rest."
+  ],
+  "attacked": [
+   "They’ll kill them! Come on!",
+   "Weapons! Over there!",
+   "We’re not watching this happen."
+  ],
+  "cold": [
+   "Keep walking. Don’t look.",
+   "Not my trouble.",
+   "If we stop now, we’ll never get there.",
+   "Somebody else will come by."
+  ],
+  "shame": [
+   "You really mean that, don’t you?",
+   "I’ll remember you said that.",
+   "One day that’s you out here."
+  ],
+  "done": [
+   "That’ll hold. Go home, slowly.",
+   "There. Better than it looks."
+  ],
+  "alone": [
+   "Fine. I’ll catch up.",
+   "Nobody else? All right."
+  ],
+  "left": [
+   "Go, then. I’m staying till this is done.",
+   "I thought better of you."
+  ],
+  "scold": [
+   "And now we’re late. For a stranger.",
+   "You can’t stop for every one of them.",
+   "They’d not have stopped for you."
+  ],
+  "together": ["We did it. All of us.", "You came with me. I saw that."],
+    "afraid": ["Did you see the size of it? I can’t. I can’t.", "Somebody should help. Somebody bigger.", "My legs won’t go. I’m sorry."],
+    "fought": [
+   "It ran. They’re alive.",
+   "There. Gone."
+  ],
+  "bled": [
+   "It’s gone. It got me, though.",
+   "They’re safe. Give me a moment. That’s my blood."
+  ],
+  "oath": [
+   "You swore an oath. I heard you swear it.",
+   "So that’s what your oath is worth."
+  ]
+ },
+ "convictions": [
+  {
+   "role": "Paladin",
+   "need": 3,
+   "reach": 14,
+   "line": [
+    "I took an oath. Out of my way.",
+    "Not while I’m standing here."
+   ]
+  }
+ ],
+ "asking": {
+  "tired": 30,
+  "danger": 16,
+  "pay": 18,
+  "poorPay": 12,
+  "friend": 7,
+  "tales": 10,
+  "easy": 12,
+  "mood": 8,
+  "leads": 26,
+  "leader": 16,
+  "heroVoice": 16,
+  "swayPart": 4,
+  "trusted": 5,
+  "asked": 1,
+  "unasked": 1,
+  "defied": 2,
+  "doubt": 22
+ },
+ "towning": {
+  "most": 2,
+  "speaksFrom": 19,
+  "objectsFrom": 24,
+  "leader": 8,
+  "mood": 6,
+  "passed": ["Your call, then.", "Not how I’d have done it.", "Hm. I’d have done the other thing."]
+ },
+ "towns": [
+  {
+   "id": "raid",
+   "voices": [
+    {
+     "kind": "bold",
+     "way": "fight",
+     "line": "Then we stand in that gate. Now!"
+    },
+    {
+     "kind": "careful",
+     "way": "fight",
+     "against": true,
+     "line": "Look how many torches. We’d be dead before the cart moves."
+    },
+    {
+     "kind": "kind",
+     "way": "talk",
+     "line": "Somebody should ask them what they want. Hungry people carry torches too."
+    },
+    {
+     "kind": "hard",
+     "way": "talk",
+     "against": true,
+     "line": "You don’t talk to people who bring fire."
+    },
+    {
+     "kind": "careful",
+     "way": "hide",
+     "line": "Get everyone below ground first. Walls can be built again."
+    },
+    {
+     "kind": "purse",
+     "way": "pay",
+     "against": true,
+     "line": "Pay them once and they’re back next month."
+    },
+    {
+     "kind": "hard",
+     "way": "hide",
+     "against": true,
+     "line": "Hide? And let them take it all?"
+    }
+   ]
+  },
+  {
+   "id": "relic",
+   "voices": [
+    {
+     "kind": "bold",
+     "way": "chase",
+     "line": "The tracks are still wet. Run!"
+    },
+    {
+     "kind": "hard",
+     "way": "rouse",
+     "line": "Wake everybody. Somebody here knows who did it."
+    },
+    {
+     "kind": "kind",
+     "way": "rouse",
+     "against": true,
+     "line": "Wake a frightened town, and they’ll find somebody. Anybody."
+    },
+    {
+     "kind": "careful",
+     "way": "ask",
+     "line": "Nobody broke that door. Ask about that first."
+    }
+   ]
+  },
+  {
+   "id": "rivals",
+   "voices": [
+    {
+     "kind": "bold",
+     "way": "fight",
+     "line": "They’re in trouble. In we go!"
+    },
+    {
+     "kind": "kind",
+     "way": "bind",
+     "line": "That one is bleeding badly. The rest can wait."
+    },
+    {
+     "kind": "hard",
+     "way": "watch",
+     "line": "Let them finish what they started."
+    },
+    {
+     "kind": "kind",
+     "way": "watch",
+     "against": true,
+     "line": "We’re not standing here watching people die."
+    },
+    {
+     "kind": "careful",
+     "way": "fight",
+     "against": true,
+     "line": "We don’t even know what’s in there."
+    }
+   ]
+  },
+  {
+   "id": "bridge",
+   "voices": [
+    {
+     "kind": "bold",
+     "way": "haul",
+     "line": "I’ve got the rope. Go!"
+    },
+    {
+     "kind": "careful",
+     "way": "haul",
+     "against": true,
+     "line": "Those planks won’t carry two. Think!"
+    },
+    {
+     "kind": "careful",
+     "way": "horse",
+     "line": "The horse. Cut it loose, it’ll pull them out."
+    },
+    {
+     "kind": "careful",
+     "way": "shout",
+     "line": "They have to jump. Tell them, loudly!"
+    }
+   ]
+  },
+  {
+   "id": "prophet",
+   "voices": [
+    {
+     "kind": "kind",
+     "way": "listen",
+     "line": "Let her finish. Nobody ever does."
+    },
+    {
+     "kind": "hard",
+     "way": "listen",
+     "against": true,
+     "line": "Every word she says, another house packs up."
+    },
+    {
+     "kind": "kind",
+     "way": "stay",
+     "line": "Don’t let them walk off after her. Say something."
+    },
+    {
+     "kind": "careful",
+     "way": "ask",
+     "line": "Ask her who she was before all this."
+    }
+   ]
+  },
+  {
+   "id": "sickness",
+   "voices": [
+    {
+     "kind": "kind",
+     "way": "carry",
+     "line": "There’s a second bucket. Give it here."
+    },
+    {
+     "kind": "careful",
+     "way": "carry",
+     "against": true,
+     "line": "Behind those doors we catch it too."
+    },
+    {
+     "kind": "purse",
+     "way": "pay",
+     "against": true,
+     "line": "That’s our coin. Nobody here will pay it back."
+    },
+    {
+     "kind": "kind",
+     "way": "pay",
+     "line": "This needs somebody who knows how. Whatever it costs."
+    },
+    {
+     "kind": "kind",
+     "way": "herb",
+     "line": "We carry the very thing they need."
+    }
+   ]
+  }
+ ],
+ "quests": {
+  "thinks": [
+   {
+    "why": "tired",
+    "say": [
+     "I can hardly stand. Let somebody else have it.",
+     "Not today. Look at us."
+    ],
+    "against": true
+   },
+   {
+    "why": "danger",
+    "say": [
+     "People don’t come back from that sort of work.",
+     "That’s too big for us. I mean it."
+    ],
+    "against": true
+   },
+   {
+    "why": "pay",
+    "say": [
+     "For that little? They’re laughing at us.",
+     "That won’t even buy new boots."
+    ],
+    "against": true
+   },
+   {
+    "why": "dull",
+    "say": [
+     "We’re not errand boys.",
+     "I didn’t join the guild for this."
+    ],
+    "against": true
+   },
+   {
+    "why": "friend",
+    "say": [
+     "I know them. If they ask, it’s serious.",
+     "I owe them that much."
+    ],
+    "against": false
+   },
+   {
+    "why": "easy",
+    "say": [
+     "We’ve done worse before breakfast.",
+     "I see nothing wrong with it."
+    ],
+    "against": false
+   },
+   {
+    "why": "kind",
+    "say": [
+     "They need somebody. Why not us?",
+     "I’d not sleep well if we said no."
+    ],
+    "against": false
+   },
+   {
+    "why": "coin",
+    "say": [
+     "That’s good money. Before somebody else hears of it!",
+     "For that much I’d go alone."
+    ],
+    "against": false
+   },
+   {
+    "why": "tales",
+    "say": [
+     "That’s the kind of work they tell stories about.",
+     "Finally something worth the walk."
+    ],
+    "against": false
+   }
+  ],
+  "takes": [
+   "We’ll do it. Tell us where.",
+   "Then you’ve found your people. We’ll come with you."
+  ],
+  "refuses": [
+   "No. Find somebody else for that.",
+   "Sorry. Not us, not now."
+  ],
+  "won": [
+   "Hm. All right. Your way, this once.",
+   "You may be right. Fine."
+  ],
+  "firm": [
+   "No. My mind’s made up.",
+   "I heard you. The answer stays."
+  ],
+  "unasked": [
+   "You could have asked us first.",
+   "So that’s settled, is it? Good to know."
+  ],
+  "defied": [
+   "I said what I think. You’ll remember it.",
+   "On your head, then."
+  ],
+  "newcomer": [
+   "{name}, with us? I don’t like it. Who answers for them?",
+   "Since when do we take strangers along? Not {name}."
+  ]
+ },
+ "scenes": [
+  {
+   "id": "struckOak",
+   "there": "thing",
+   "risk": 2,
+   "team": "{name} climbs up and works it loose. It comes free with a note you all feel in your teeth. “A bellfounder’s rod,” somebody says. “It gives the lightning somewhere better to go.”",
+   "badTeam": "The bark gives way and {name} comes down faster than planned, rod and all. Nothing broken. Nobody laughs until {name} does.",
+   "otherTeam": "{name} swings the branch. The rod drops, rings once and stands upright in the grass. Every hair leans toward it. You all wait a while before anybody picks it up.",
+   "bad": "The bark gives way and you come down faster than you went up, rod and all. Nothing broken. Somebody helps you to your feet.",
+   "otherRisk": 3,
+   "otherLoses": true,
+   "otherBad": "You hit the trunk where the bark is warm. Half the crown comes down. The rod is under it, in three pieces.",
+   "otherBadTeam": "{name} hits the trunk where the bark is warm. Half the crown comes down. The rod is under it, in three pieces.",
+   "ask": "Somebody could climb up?",
+   "otherAsk": "Knock it down with a branch?",
+   "leaveAsk": "Let’s leave it where it is?",
+   "voices": [
+    {
+     "kind": "careful",
+     "way": "other",
+     "against": true,
+     "line": "Put your hand on the bark. It’s still warm. I don’t like that."
+    },
+    {
+     "kind": "skill",
+     "way": "other",
+     "against": true,
+     "line": "Hit it there and half the crown comes down. Look at that split."
+    },
+    {
+     "kind": "purse",
+     "way": "pass",
+     "line": "That’s bell metal. A founder would pay for that."
+    },
+    {
+     "kind": "bold",
+     "way": "pass",
+     "line": "I’ve climbed worse for less. Hold my pack."
+    },
+    {
+     "kind": "tired",
+     "way": "leave",
+     "line": "It’s a stick in a tree. My feet hurt."
+    }
+   ],
+   "answers": [
+    {
+     "on": "persuaded",
+     "way": "other",
+     "line": "Fine. Your idea, your branch."
+    },
+    {
+     "on": "danger",
+     "way": "leave",
+     "line": "It’s still warm. Nobody touches it."
+    },
+    {
+     "on": "danger",
+     "way": "pass",
+     "line": "Nobody hits that trunk. We climb."
+    }
+   ],
+   "after": [
+    {
+     "on": "told",
+     "way": "other",
+     "line": "I said it was warm."
+    },
+    {
+     "on": "good",
+     "way": "pass",
+     "line": "Not a bad climb, that."
+    }
+   ]
+  },
+  {
+   "id": "stuckCarter",
+   "there": "person",
+   "risk": 1,
+   "need": 1,
+   "team": "The cart comes up all at once. {name} and the carter sit down in the mud together. “It’s held worse than you,” the carter says, and hands over the rope, hook and all.",
+   "badTeam": "The rope slips. {name} stands in the ditch to the waist. The carter starts unloading by hand. “Take the hook. I’m done pulling for today.”",
+   "otherTeam": "{name} wedges a stone, then another. The cart walks itself out. The carter looks at the stones for a while and hands over the hook. “I won’t be needing this, then.”",
+   "bad": "The rope slips and you stand in the ditch to the waist. The carter starts unloading by hand. “Take the hook. I’m done pulling for today.”",
+   "ask": "We could pull with them?",
+   "otherAsk": "Chock the wheel first?",
+   "leaveAsk": "They’ll manage without us?",
+   "voices": [
+    {
+     "kind": "kind",
+     "way": "pass",
+     "line": "We’ve got four hands to spare. Come on."
+    },
+    {
+     "kind": "skill",
+     "way": "other",
+     "line": "Don’t pull yet. Get a stone behind that wheel."
+    },
+    {
+     "kind": "hard",
+     "way": "leave",
+     "line": "Every ditch has a carter in it. We can’t stop for them all."
+    },
+    {
+     "kind": "careful",
+     "way": "other",
+     "line": "If that rope goes, somebody loses teeth."
+    },
+    {
+     "kind": "bold",
+     "way": "pass",
+     "line": "Give me the rope. This is one good pull."
+    },
+    {
+     "kind": "purse",
+     "way": "pass",
+     "line": "Carters pay what they owe. Mostly."
+    }
+   ],
+   "answers": [
+    {
+     "on": "kind",
+     "way": "pass",
+     "line": "Packs down. We’re not walking past that."
+    },
+    {
+     "on": "persuaded",
+     "way": "other",
+     "line": "Stones, then. If it rolls on me, I’ll haunt you."
+    }
+   ],
+   "after": [
+    {
+     "on": "told",
+     "way": "pass",
+     "line": "A stone behind the wheel. That’s all it needed."
+    }
+   ]
+  },
+  {
+   "id": "lostHerd",
+   "there": "person",
+   "risk": 0,
+   "need": 1,
+   "team": "{name} shouts until nothing is left of the voice. Seven cows come out of the hollow, looking offended. “Take the horn,” the drover whispers. “You’ve got the lungs for it.”",
+   "badTeam": "",
+   "otherTeam": "{name}’s first note is terrible. The second rolls down the valley and seven cows walk out of it. “Keep it,” the drover says. “It never did that for me.”"
+  },
+  {
+   "id": "cart",
+   "there": "person",
+   "risk": 2,
+   "need": 2,
+   "team": "{name} gets under the axle and lifts. The drover slips free. The guild stamp goes into the ditch. He insists you take the fittings.",
+   "badTeam": "{name} wedges the wheel long enough for him to crawl clear. He presses a red vial into your hand.",
+   "otherTeam": ""
+  },
+  {
+   "id": "ledger",
+   "there": "person",
+   "risk": 1,
+   "team": "",
+   "badTeam": "",
+   "otherTeam": ""
+  },
+  {
+   "id": "constellation",
+   "there": "person",
+   "risk": 1,
+   "team": "{name} sets the last stone. A thousand swallows break from the ice. The woman waves as the river takes her reflection. Her chart stays dry.",
+   "badTeam": "The pool turns the sky a little. One blue star drops into {name}’s hand and melts.",
+   "otherTeam": ""
+  },
+  {
+   "id": "squire",
+   "there": "person",
+   "risk": 1,
+   "team": "",
+   "badTeam": "",
+   "otherTeam": ""
+  },
+  {
+   "id": "hound",
+   "there": "beast",
+   "risk": 1,
+   "team": "{name} slips the wire off. The hound runs ahead, turns, and waits for you all to catch up.",
+   "badTeam": "",
+   "otherTeam": "The hound eats from {name}’s palm. Then it pads after you like an old friend."
+  },
+  {
+   "id": "hive",
+   "there": "person",
+   "risk": 1,
+   "team": "",
+   "badTeam": "",
+   "otherTeam": "She hangs it in her window. A single moth curls up inside an empty flask."
+  },
+  {
+   "id": "cistern",
+   "there": "person",
+   "risk": 1,
+   "team": "",
+   "badTeam": "{name}’s arms shake. The bearer takes over as the first bucket comes up. He hands you his wages.",
+   "otherTeam": ""
+  },
+  {
+   "id": "powder",
+   "there": "thing",
+   "risk": 3,
+   "team": "{name} reaches clean air with a sealed crate. Two firepots inside still carry the furnace seal.",
+   "badTeam": "The smoke forces {name} back. One firepot rolls free as the wagon shifts.",
+   "otherTeam": ""
+  },
+  {
+   "id": "silk",
+   "there": "person",
+   "risk": 2,
+   "team": "",
+   "badTeam": "The thread sags. {name} comes back with a fistful of silver thread. The spinner buys it back.",
+   "otherTeam": ""
+  },
+  {
+   "id": "confession",
+   "there": "person",
+   "risk": 0,
+   "team": "",
+   "badTeam": "",
+   "otherTeam": ""
+  },
+  {
+   "id": "hoist",
+   "there": "person",
+   "risk": 2,
+   "team": "",
+   "badTeam": "The brake slips. {name} catches the lamp and a tin of blasting oil before the cage drops out of sight.",
+   "otherTeam": ""
+  },
+  {
+   "id": "rations",
+   "there": "person",
+   "risk": 1,
+   "team": "By first light the bowls have gone. The cook counts {name}’s wages into your hand.",
+   "badTeam": "{name}’s hands go numb before the first pot boils. The cook waves you all to a seat and fills a flask.",
+   "otherTeam": ""
+  },
+  {
+   "id": "draw",
+   "there": "thing",
+   "risk": 2,
+   "team": "",
+   "badTeam": "The last letter sends a chill through {name}’s teeth. Two coins fall out of the folded page.",
+   "otherTeam": ""
+  },
+  {
+   "id": "thawGate",
+   "there": "person",
+   "risk": 1,
+   "team": "",
+   "badTeam": "The bar slips. Half the shift leans in beside {name}. As the boats catch the current, the old miner hands over a cordial for the shoulder.",
+   "otherTeam": "{name} walks the bank with a long pole, fishing out wrecks. The last comes up heavy with a handful of coins."
+  },
+  {
+   "id": "lampRace",
+   "there": "person",
+   "risk": 1,
+   "team": "{name} clears the loose sleepers without spilling a drop of oil. The quartermaster trades the tokens for a pair of sealed cinder pots.",
+   "badTeam": "{name}’s wick gutters on the bridge. The apprentice cups both hands around it in time. One token, one pot, and a cheer from the yard.",
+   "otherTeam": ""
+  },
+  {
+   "id": "emptyChair",
+   "there": "person",
+   "risk": 0,
+   "team": "",
+   "badTeam": "The ink runs under {name}’s thumb. A retired digger offers to testify at dawn. The widow folds one frost ward into your hand.",
+   "otherTeam": ""
+  },
+  {
+   "id": "lastBrazier",
+   "there": "person",
+   "risk": 1,
+   "team": "",
+   "badTeam": "The cold drives {name} back before dawn. Inside, the watchman pours a measure of winter cordial.",
+   "otherTeam": ""
+  },
+  {
+   "id": "starStag",
+   "there": "beast",
+   "risk": 2,
+   "team": "{name} reaches for the knot in the sky. It falls loose in the water. The stag bounds away, leaving two frost wards drifting on the surface.",
+   "badTeam": "The knot takes {name}’s knife with it. As the stag slips free, a small purse falls from its antlers.",
+   "otherTeam": ""
+  },
+  {
+   "id": "glassOrchard",
+   "there": "person",
+   "risk": 1,
+   "team": "{name} catches two. The squire takes the one that smells of bread. The other opens onto a sunlit forge and leaves a piece of travelling gear behind.",
+   "badTeam": "",
+   "otherTeam": "{name} shakes a single low branch over the squire’s pack. A little dawn glows through the canvas. The Hollow Squire shoulders a shield and joins you."
+  },
+  {
+   "id": "fawn",
+   "there": "beast",
+   "risk": 1,
+   "team": "",
+   "badTeam": "{name}’s hands bleed, but the fawn slips loose. The poacher’s satchel holds a red vial.",
+   "otherTeam": "{name} lays the knife by the snare and steps back. The doe frees her young. A frost ward hangs on the thorns."
+  },
+  {
+   "id": "lostLantern",
+   "there": "thing",
+   "risk": 1,
+   "team": "",
+   "badTeam": "",
+   "otherTeam": ""
+  },
+  {
+   "id": "burnerHut",
+   "there": "person",
+   "risk": 2,
+   "need": 1,
+   "team": "",
+   "badTeam": "{name} smothers one flare and burns a sleeve. He wraps the arm and hands you a red vial.",
+   "otherTeam": ""
+  },
+  {
+   "id": "tinkersWell",
+   "there": "person",
+   "risk": 2,
+   "need": 1,
+   "team": "The stones hold. {name} comes up with the kit and a buckle nobody has claimed.",
+   "badTeam": "",
+   "otherTeam": ""
+  },
+  {
+   "id": "tollChild",
+   "there": "person",
+   "risk": 0,
+   "need": 1,
+   "team": "",
+   "badTeam": "",
+   "otherTeam": ""
+  },
+  {
+   "id": "fallenBeam",
+   "there": "beast",
+   "risk": 2,
+   "team": "The dog goes past {name} like an arrow, then comes back to lick every hand. It was lying on somebody’s strongbox.",
+   "badTeam": "",
+   "otherTeam": ""
+  },
+  {
+   "id": "lastLetter",
+   "there": "thing",
+   "risk": 0,
+   "team": "",
+   "badTeam": "",
+   "otherTeam": ""
+  },
+  {
+   "id": "oakJudge",
+   "there": "person",
+   "risk": 0,
+   "team": "",
+   "badTeam": "",
+   "otherTeam": "He carves your company’s name under hers, very small. Then he hands you two pots of pitch he won’t be needing."
+  },
+  {
+   "id": "honeyTree",
+   "there": "thing",
+   "risk": 2,
+   "team": "The bees never turn their heads. The shining thing is a clasp, and it cleans up beautifully.",
+   "badTeam": "{name} is quick. The bees are quicker. You keep the honey, and it does the stings some good.",
+   "otherTeam": ""
+  },
+  {
+   "id": "lostHerbalist",
+   "there": "person",
+   "risk": 1,
+   "need": 1,
+   "team": "The forest calls you all by name, all night. At dawn there is a road. She empties half her basket into your pack.",
+   "badTeam": "{name} sits down once, and the trees close in. She pulls {name} up. It was she who saw you all home.",
+   "otherTeam": ""
+  },
+  {
+   "id": "owlLantern",
+   "there": "beast",
+   "risk": 1,
+   "team": "",
+   "badTeam": "",
+   "otherTeam": "The flame steadies. When {name} looks up the owl is gone, and a rolled page lies where it sat."
+  },
+  {
+   "id": "windPiper",
+   "there": "person",
+   "risk": 0,
+   "team": "",
+   "badTeam": "",
+   "otherTeam": ""
+  },
+  {
+   "id": "leaningStone",
+   "there": "thing",
+   "risk": 2,
+   "team": "",
+   "badTeam": "",
+   "otherTeam": ""
+  },
+  {
+   "id": "peatCutter",
+   "there": "person",
+   "risk": 1,
+   "team": "",
+   "badTeam": "{name}’s hands blister. He sends you off with a red flask, and says he can manage now that he knows it’s only a man.",
+   "otherTeam": "None of you knows the right ones. He covers the hand again. There were coins on the bank, and he wants none of them."
+  },
+  {
+   "id": "kiteLetter",
+   "there": "person",
+   "risk": 0,
+   "team": "",
+   "badTeam": "",
+   "otherTeam": ""
+  },
+  {
+   "id": "tithePig",
+   "there": "beast",
+   "risk": 1,
+   "team": "",
+   "badTeam": "It enjoys this far more than {name} does. The noise brings the neighbours, and one of them brings a drink.",
+   "otherTeam": ""
+  },
+  {
+   "id": "seedVault",
+   "there": "person",
+   "risk": 1,
+   "team": "",
+   "badTeam": "{name} bares the hinges and no more. He says his sons can lift it, now they’ll believe him. He pays for the day.",
+   "otherTeam": ""
+  },
+  {
+   "id": "scarecrowCoat",
+   "there": "thing",
+   "risk": 0,
+   "team": "",
+   "badTeam": "",
+   "otherTeam": ""
+  },
+  {
+   "id": "millWheel",
+   "there": "person",
+   "risk": 2,
+   "need": 1,
+   "team": "She saws. The river leans on {name} and on her. When the wheel turns she whoops, and pulls a good find from the grating.",
+   "badTeam": "{name} loses the rope, but the tree shifts. She finishes with a neighbour. A warm loaf and a flask are waiting for you.",
+   "otherTeam": ""
+  },
+  {
+   "id": "bellRinger",
+   "there": "person",
+   "risk": 1,
+   "need": 1,
+   "team": "",
+   "badTeam": "She takes the rope back from {name}. Between them it is enough. She presses a red flask on you while they thaw.",
+   "otherTeam": ""
+  },
+  {
+   "id": "ledgeNest",
+   "there": "beast",
+   "risk": 3,
+   "team": "{name} is down again before the shadow crosses the wall. The spoon stayed up there.",
+   "badTeam": "The nest is out of {name}’s reach, but not everything stayed in it. You gather a handful of bright coins from the scree.",
+   "otherTeam": ""
+  },
+  {
+   "id": "deafMiner",
+   "there": "person",
+   "risk": 0,
+   "need": 1,
+   "team": "",
+   "badTeam": "",
+   "otherTeam": ""
+  },
+  {
+   "id": "frozenCart",
+   "there": "thing",
+   "risk": 1,
+   "team": "",
+   "badTeam": "{name} frees one crate. It holds blue flasks, frozen so hard that they ring.",
+   "otherTeam": ""
+  },
+  {
+   "id": "reedFerryman",
+   "there": "person",
+   "risk": 1,
+   "team": "",
+   "badTeam": "",
+   "otherTeam": ""
+  },
+  {
+   "id": "eelBride",
+   "there": "person",
+   "risk": 1,
+   "team": "",
+   "badTeam": "",
+   "otherTeam": ""
+  },
+  {
+   "id": "sinkingPew",
+   "there": "thing",
+   "risk": 3,
+   "team": "{name} steps where the nails are. The box is lighter than it looks, and the floor waits until everybody is off it.",
+   "badTeam": "The beam rolls. {name} comes back with wet boots and a purse that was hanging from a nail.",
+   "otherTeam": ""
+  },
+  {
+   "id": "heronPole",
+   "there": "person",
+   "risk": 1,
+   "need": 1,
+   "team": "{name} feels for the old stones and sets each pole beside them. The warden gives you a spare kit.",
+   "badTeam": "The cold drives {name} out early. The worst turn is marked, at least. You are given a red flask for the shivers.",
+   "otherTeam": ""
+  }
+ ],
+ "lines": [
+  {
+   "kind": "careful",
+   "there": "any",
+   "way": "pass",
+   "against": true,
+   "say": [
+    "I don’t like the look of that.",
+    "Slowly. Things like that go wrong quickly.",
+    "Somebody gets hurt doing that. It’s usually me.",
+    "Can we think for a moment first?"
+   ]
+  },
+  {
+   "kind": "bold",
+   "there": "any",
+   "way": "pass",
+   "against": false,
+   "say": [
+    "What are we waiting for? Let’s do it.",
+    "I’ll go. It’s nothing.",
+    "Stand back. I’ve done worse before breakfast.",
+    "If we only look, nothing happens."
+   ]
+  },
+  {
+   "kind": "kind",
+   "there": "person",
+   "way": "help",
+   "against": false,
+   "say": [
+    "We can’t just walk on.",
+    "Somebody should help. That’s us, isn’t it?",
+    "They’ve been alone with this long enough.",
+    "I’d want somebody to stop for me."
+   ]
+  },
+  {
+   "kind": "kind",
+   "there": "beast",
+   "way": "help",
+   "against": false,
+   "say": [
+    "Oh, look at it. We have to do something.",
+    "Easy. Nobody move too fast.",
+    "It’s frightened. So would I be."
+   ]
+  },
+  {
+   "kind": "hard",
+   "there": "person",
+   "way": "leave",
+   "against": false,
+   "say": [
+    "We’re not paid for this.",
+    "Not our trouble.",
+    "Everybody on this road wants something.",
+    "Help one and there are ten tomorrow."
+   ]
+  },
+  {
+   "kind": "hard",
+   "there": "beast",
+   "way": "leave",
+   "against": false,
+   "say": [
+    "It bites. They all bite.",
+    "It’s an animal. It’ll manage."
+   ]
+  },
+  {
+   "kind": "purse",
+   "there": "any",
+   "way": "pass",
+   "against": false,
+   "say": [
+    "There’s something in this for us.",
+    "That’s worth a stop.",
+    "I can smell a find.",
+    "The purse could do with it."
+   ]
+  },
+  {
+   "kind": "purse",
+   "there": "any",
+   "way": "other",
+   "against": true,
+   "say": [
+    "With our money? No.",
+    "I keep the purse. It says no.",
+    "That’s supper you’re giving away."
+   ]
+  },
+  {
+   "kind": "skill",
+   "there": "any",
+   "way": "pass",
+   "against": false,
+   "say": [
+    "I know how that’s done.",
+    "I can do that. Give me room.",
+    "My hands know this one."
+   ]
+  },
+  {
+   "kind": "tired",
+   "there": "any",
+   "way": "leave",
+   "against": false,
+   "say": [
+    "Can we not? I’m dead on my feet.",
+    "My legs say no.",
+    "Tomorrow I’d say yes. Today I want to sit."
+   ]
+  }
+ ],
+ "answers": [
+  {
+   "on": "agreed",
+   "plain": [
+    "That’s what I’d do.",
+    "Good. Same thought."
+   ],
+   "warm": [
+    "You took the words out of my mouth.",
+    "I was hoping you’d say that."
+   ]
+  },
+  {
+   "on": "persuaded",
+   "plain": [
+    "Fine. Your idea.",
+    "Hm. All right. If it goes wrong, I’ll remember who said it."
+   ],
+   "warm": [
+    "I wasn’t sure. But all right, we try it your way.",
+    "You really think so? Then we do it."
+   ]
+  },
+  {
+   "on": "voice",
+   "plain": [
+    "{voice} has a point.",
+    "I’m with {voice}."
+   ],
+   "warm": [
+    "Listen to {voice}. That makes sense.",
+    "I think {voice} is right."
+   ]
+  },
+  {
+   "on": "danger",
+   "plain": [
+    "Too risky the other way.",
+    "Nobody gets hurt today."
+   ],
+   "warm": [
+    "I’d never forgive myself if somebody got hurt.",
+    "Let’s do it the safe way."
+   ]
+  },
+  {
+   "on": "need",
+   "plain": [
+    "We need whatever that is.",
+    "The purse is thin. We take it."
+   ],
+   "warm": [
+    "We could really use it.",
+    "It would help us all, wouldn’t it?"
+   ]
+  },
+  {
+   "on": "kind",
+   "plain": [
+    "We’re not walking past that.",
+    "Packs down."
+   ],
+   "warm": [
+    "Of course we help.",
+    "How could we walk on?"
+   ]
+  },
+  {
+   "on": "time",
+   "plain": [
+    "It’s late. We keep moving.",
+    "No time for it. It’s getting dark."
+   ],
+   "warm": [
+    "I’m sorry, it’s too late in the day.",
+    "The light is going. Another time."
+   ]
+  },
+  {
+   "on": "temper",
+   "plain": [
+    "My mind’s made up.",
+    "This is how we do it."
+   ],
+   "warm": [
+    "I’ve got a feeling about this.",
+    "Let’s, shall we?"
+   ]
+  },
+  {
+   "on": "leave",
+   "plain": [
+    "No. We walk on.",
+    "Leave it."
+   ],
+   "warm": [
+    "Not this time. Let’s go on.",
+    "No, let it be."
+   ]
+  }
+ ],
+ "task": {
+  "member": [
+   "{name}, that’s you.",
+   "{name}, you’re the one for it.",
+   "{name}, will you?"
+  ],
+  "hero": [
+   "You do it. We’re right behind you.",
+   "Then it’s yours. Go on."
+  ],
+  "self": [
+   "I’ll do it myself.",
+   "Leave that to me."
+  ],
+  "asked": [
+   "Alright. My turn, then.",
+   "I had a feeling you’d say my name.",
+   "Watch and learn."
+  ]
+ },
+ "after": {
+  "good": [
+   "Well done, {name}.",
+   "That went better than it looked."
+  ],
+  "thanks": [
+   "Good idea, that.",
+   "I’ll listen to you more often."
+  ],
+  "told": [
+   "I said so. I did say so.",
+   "Next time ask me first."
+  ],
+  "blame": [
+   "That was your idea, remember.",
+   "Well. Now we know."
+  ],
+  "defied": [
+   "I said no. You heard me.",
+   "We’ll talk about that later."
+  ],
+  "sulk": [
+   "Nobody asked me, of course.",
+   "Hm."
+  ],
+  "scold": [
+   "You can’t save everybody, you know.",
+   "And who helps us, when it’s our turn?",
+   "Soft heart. It’ll cost us one day."
+  ]
+ }
+}

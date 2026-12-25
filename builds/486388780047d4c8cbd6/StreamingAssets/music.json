@@ -1,0 +1,694 @@
+{
+  "resumeWindowSec": 600,
+  "gainRatePerSec": 0.5,
+  "danger": {
+    "level": 0.35,
+    "levelFloor": 1,
+    "levelCeil": 7,
+    "boss": 0.4,
+    "ambush": 0.25,
+    "lowHp": 0.4,
+    "lowHpBelow": 0.45,
+    "turns": 0.15,
+    "turnsFull": 7,
+    "surgeAt": 0.6,
+    "turnRise": 0.25
+  },
+  "tracks": [
+    {
+      "id": "FourBells",
+      "scene": "title",
+      "clip": "Toll/FourBells",
+      "seconds": 175.21,
+      "barSec": 175.21,
+      "phraseBars": 1,
+      "beats": 1,
+      "resume": false,
+      "fadeInSec": 0.2,
+      "fadeOutSec": 2.5,
+      "surgeBar": -1
+    },
+    {
+      "id": "Lamplight",
+      "scene": "town",
+      "clip": "Toll/Lamplight",
+      "seconds": 96,
+      "barSec": 2,
+      "phraseBars": 4,
+      "beats": 3,
+      "resume": true,
+      "fadeInSec": 1.6,
+      "fadeOutSec": 1.4,
+      "surgeBar": -1
+    },
+    {
+      "id": "GuildHouse",
+      "scene": "guild",
+      "clip": "Toll/GuildGround",
+      "seconds": 72,
+      "barSec": 3,
+      "phraseBars": 4,
+      "beats": 4,
+      "resume": true,
+      "fadeInSec": 1.6,
+      "fadeOutSec": 1.6,
+      "surgeBar": -1,
+      "layers": [
+        {
+          "id": "ground",
+          "clip": "Toll/GuildGround",
+          "gain0": 1,
+          "gain1": 1
+        },
+        {
+          "id": "cello",
+          "clip": "Toll/GuildCello",
+          "gain0": 1,
+          "gain1": 1
+        },
+        {
+          "id": "keys",
+          "clip": "Toll/GuildKeys",
+          "gain0": 1,
+          "gain1": 1
+        },
+        {
+          "id": "drill",
+          "clip": "Toll/GuildDrill",
+          "gain0": 1,
+          "gain1": 1
+        },
+        {
+          "id": "horns",
+          "clip": "Toll/GuildHorns",
+          "gain0": 1,
+          "gain1": 1
+        }
+      ]
+    },
+    {
+      "id": "LongRoad",
+      "scene": "road",
+      "clip": "Toll/LongRoad",
+      "seconds": 89.6,
+      "barSec": 3.2,
+      "phraseBars": 4,
+      "beats": 4,
+      "resume": true,
+      "fadeInSec": 1.7,
+      "fadeOutSec": 1.5,
+      "surgeBar": -1,
+      "layers": [
+        {
+          "id": "day",
+          "clip": "Toll/LongRoad",
+          "gain0": 1,
+          "gain1": 1,
+          "night": -1
+        },
+        {
+          "id": "night",
+          "clip": "Toll/LongRoadNight",
+          "gain0": 1,
+          "gain1": 1,
+          "night": 1
+        }
+      ]
+    },
+    {
+      "id": "Embers",
+      "scene": "camp",
+      "clip": "Toll/Embers",
+      "seconds": 64,
+      "barSec": 64,
+      "phraseBars": 1,
+      "beats": 1,
+      "resume": true,
+      "fadeInSec": 1.2,
+      "fadeOutSec": 3,
+      "surgeBar": -1
+    },
+    {
+      "id": "BrokenBells",
+      "scene": "deep",
+      "clip": "Toll/BrokenBells",
+      "seconds": 80,
+      "barSec": 4,
+      "phraseBars": 4,
+      "beats": 4,
+      "resume": true,
+      "fadeInSec": 2,
+      "fadeOutSec": 2.5,
+      "surgeBar": -1
+    },
+    {
+      "id": "Hunted",
+      "scene": "hunt",
+      "clip": "Toll/Hunted",
+      "seconds": 27.8261,
+      "barSec": 3.4782625,
+      "phraseBars": 4,
+      "beats": 4,
+      "resume": false,
+      "fadeInSec": 1.2,
+      "fadeOutSec": 2.5,
+      "surgeBar": -1
+    },
+    {
+      "id": "IronAnswer",
+      "scene": "fight",
+      "clip": "Toll/IronAnswer",
+      "seconds": 76.5217,
+      "barSec": 1.7391295,
+      "phraseBars": 4,
+      "beats": 4,
+      "resume": false,
+      "fadeInSec": 0.6,
+      "fadeOutSec": 0.85,
+      "surgeBar": 20,
+      "layers": [
+        {
+          "id": "bed",
+          "clip": "Toll/IronAnswerBed",
+          "gain0": 0.42,
+          "gain1": 0
+        },
+        {
+          "id": "full",
+          "clip": "Toll/IronAnswer",
+          "gain0": 0.78,
+          "gain1": 0.78
+        },
+        {
+          "id": "edge",
+          "clip": "Toll/IronAnswerEdge",
+          "gain0": 0,
+          "gain1": 0.49
+        }
+      ]
+    },
+    {
+      "id": "BellBelow",
+      "scene": "boss",
+      "clip": "Toll/BellBelow",
+      "seconds": 55.2,
+      "barSec": 1.2,
+      "phraseBars": 8,
+      "beats": 3,
+      "resume": false,
+      "fadeInSec": 0.45,
+      "fadeOutSec": 1.05,
+      "surgeBar": 24,
+      "layers": [
+        {
+          "id": "full",
+          "clip": "Toll/BellBelow",
+          "gain0": 0.95,
+          "gain1": 0.93
+        },
+        {
+          "id": "wrath",
+          "clip": "Toll/BellBelowWrath",
+          "gain0": 0,
+          "gain1": 0.45
+        }
+      ]
+    },
+    {
+      "id": "BellBelowRisen",
+      "scene": "bossRisen",
+      "clip": "Toll/BellBelowRisen",
+      "seconds": 38.4,
+      "barSec": 1.2,
+      "phraseBars": 8,
+      "beats": 3,
+      "resume": false,
+      "fadeInSec": 0.05,
+      "fadeOutSec": 1.05,
+      "surgeBar": -1
+    },
+    {
+      "id": "LowFire",
+      "scene": "inn",
+      "clip": "Toll/InnGround",
+      "seconds": 64,
+      "barSec": 3.2,
+      "phraseBars": 4,
+      "beats": 4,
+      "resume": true,
+      "fadeInSec": 1.6,
+      "fadeOutSec": 1.6,
+      "surgeBar": -1,
+      "layers": [
+        {
+          "id": "ground",
+          "clip": "Toll/InnGround",
+          "gain0": 1,
+          "gain1": 1
+        },
+        {
+          "id": "cello",
+          "clip": "Toll/InnCello",
+          "gain0": 1,
+          "gain1": 1
+        },
+        {
+          "id": "fiddle",
+          "clip": "Toll/InnFiddle",
+          "gain0": 1,
+          "gain1": 1
+        },
+        {
+          "id": "piano",
+          "clip": "Toll/InnPiano",
+          "gain0": 1,
+          "gain1": 1
+        }
+      ]
+    },
+    {
+      "id": "ByWeight",
+      "scene": "trade",
+      "clip": "Toll/TradeGround",
+      "seconds": 60,
+      "barSec": 2.5,
+      "phraseBars": 4,
+      "beats": 4,
+      "resume": true,
+      "fadeInSec": 1.6,
+      "fadeOutSec": 1.6,
+      "surgeBar": -1,
+      "layers": [
+        {
+          "id": "ground",
+          "clip": "Toll/TradeGround",
+          "gain0": 1,
+          "gain1": 1
+        },
+        {
+          "id": "keys",
+          "clip": "Toll/TradeKeys",
+          "gain0": 1,
+          "gain1": 1
+        },
+        {
+          "id": "cello",
+          "clip": "Toll/TradeCello",
+          "gain0": 1,
+          "gain1": 1
+        },
+        {
+          "id": "iron",
+          "clip": "Toll/TradeIron",
+          "gain0": 1,
+          "gain1": 1
+        }
+      ]
+    },
+    {
+      "id": "NightWatch",
+      "scene": "care",
+      "clip": "Toll/CareGround",
+      "seconds": 64,
+      "barSec": 4,
+      "phraseBars": 4,
+      "beats": 4,
+      "resume": true,
+      "fadeInSec": 1.6,
+      "fadeOutSec": 1.6,
+      "surgeBar": -1,
+      "layers": [
+        {
+          "id": "ground",
+          "clip": "Toll/CareGround",
+          "gain0": 1,
+          "gain1": 1
+        },
+        {
+          "id": "piano",
+          "clip": "Toll/CarePiano",
+          "gain0": 1,
+          "gain1": 1
+        },
+        {
+          "id": "cello",
+          "clip": "Toll/CareCello",
+          "gain0": 1,
+          "gain1": 1
+        }
+      ]
+    },
+    {
+      "id": "FarFromWalls",
+      "scene": "wild",
+      "clip": "Toll/WildGround",
+      "seconds": 75,
+      "barSec": 3.75,
+      "phraseBars": 4,
+      "beats": 4,
+      "resume": true,
+      "fadeInSec": 1.7,
+      "fadeOutSec": 1.6,
+      "surgeBar": -1,
+      "layers": [
+        {
+          "id": "ground",
+          "clip": "Toll/WildGround",
+          "gain0": 1,
+          "gain1": 1
+        },
+        {
+          "id": "wood",
+          "clip": "Toll/WildWood",
+          "gain0": 1,
+          "gain1": 1
+        },
+        {
+          "id": "keys",
+          "clip": "Toll/WildKeys",
+          "gain0": 1,
+          "gain1": 1
+        },
+        {
+          "id": "high",
+          "clip": "Toll/WildHigh",
+          "gain0": 1,
+          "gain1": 1
+        }
+      ]
+    }
+  ],
+  "stingers": [
+    {
+      "id": "victory",
+      "clip": "Toll/HomeAgain",
+      "seconds": 5,
+      "gain": 0.88,
+      "cutSec": 0.32,
+      "handoffSec": 2.5,
+      "nextFadeInSec": 2.4
+    },
+    {
+      "id": "easyWin",
+      "clip": "Toll/AfterEasy",
+      "seconds": 3,
+      "gain": 0.88,
+      "cutSec": 0.32,
+      "handoffSec": 2.2,
+      "nextFadeInSec": 2.4
+    },
+    {
+      "id": "hardWin",
+      "clip": "Toll/AfterHard",
+      "silenceSec": 2,
+      "seconds": 10.5,
+      "gain": 0.95,
+      "cutSec": 0.12,
+      "handoffSec": 9,
+      "nextFadeInSec": 2.4
+    },
+    {
+      "id": "defeat",
+      "clip": "Toll/FourthBell",
+      "seconds": 5.6,
+      "gain": 0.88,
+      "cutSec": 0.52,
+      "handoffSec": 2.8,
+      "nextFadeInSec": 2.9
+    },
+    {
+      "id": "turn",
+      "clip": "Toll/Turn",
+      "seconds": 4.6,
+      "gain": 0.8,
+      "cutSec": 0.05,
+      "handoffSec": 1.724,
+      "nextFadeInSec": 1
+    },
+    {
+      "id": "break",
+      "clip": "Toll/BellBelowBreak",
+      "seconds": 5,
+      "gain": 0.95,
+      "cutSec": 0.05,
+      "handoffSec": 2.4,
+      "nextFadeInSec": 1
+    },
+    {
+      "id": "ash",
+      "clip": "Toll/AshNote",
+      "seconds": 11,
+      "gain": 0.8,
+      "cutSec": 1.5,
+      "handoffSec": 10.5,
+      "nextFadeInSec": 6
+    },
+    {
+      "id": "names",
+      "clip": "Toll/Names",
+      "seconds": 28,
+      "gain": 1.0,
+      "cutSec": 1.5,
+      "handoffSec": 27,
+      "nextFadeInSec": 6
+    }
+  ],
+  "places": [
+    {
+      "id": "guildHall",
+      "scene": "guild",
+      "rooms": [
+        "mainHall",
+        "gallery"
+      ],
+      "mixes": [
+        {
+          "id": "cello",
+          "gains": [1, 1, 0, 0, 0]
+        },
+        {
+          "id": "piano",
+          "gains": [1, 0, 1, 0, 0]
+        },
+        {
+          "id": "both",
+          "gains": [1, 0.85, 0.6, 0, 0]
+        }
+      ]
+    },
+    {
+      "id": "trainingYard",
+      "scene": "guild",
+      "rooms": [
+        "yard"
+      ],
+      "mixes": [
+        {
+          "id": "horns",
+          "gains": [0.7, 0, 0, 0.85, 0.85]
+        },
+        {
+          "id": "cello",
+          "gains": [0.7, 1, 0, 0.7, 0]
+        },
+        {
+          "id": "drums",
+          "gains": [0.8, 0, 0.5, 0.95, 0]
+        }
+      ]
+    },
+    {
+      "id": "guildRooms",
+      "scene": "guild",
+      "rooms": [
+        "kitchen",
+        "passage",
+        "bunks",
+        "kettle",
+        "heron",
+        "chamber",
+        "office",
+        "infirmary"
+      ],
+      "mixes": [
+        {
+          "id": "piano",
+          "gains": [0.8, 0, 0.55, 0, 0]
+        },
+        {
+          "id": "cello",
+          "gains": [0.8, 0.55, 0, 0, 0]
+        }
+      ]
+    },
+    {
+      "id": "inn",
+      "scene": "inn",
+      "rooms": [
+        "inn",
+        "alehouse"
+      ],
+      "mixes": [
+        {
+          "id": "fiddle",
+          "gains": [1, 0, 1, 0]
+        },
+        {
+          "id": "cello",
+          "gains": [1, 1, 0, 0]
+        },
+        {
+          "id": "piano",
+          "gains": [0.7, 0, 0, 1]
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "scene": "inn",
+      "rooms": [
+        "home",
+        "cottage"
+      ],
+      "mixes": [
+        {
+          "id": "piano",
+          "gains": [0.7, 0, 0, 0.6]
+        },
+        {
+          "id": "cello",
+          "gains": [0.7, 0.6, 0, 0]
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "scene": "trade",
+      "rooms": [
+        "market",
+        "bakery",
+        "breadhouse",
+        "workshop",
+        "craftCottage"
+      ],
+      "mixes": [
+        {
+          "id": "piano",
+          "gains": [1, 1, 0, 0]
+        },
+        {
+          "id": "cello",
+          "gains": [1, 0, 0.95, 0]
+        },
+        {
+          "id": "both",
+          "gains": [0.9, 0.6, 0.8, 0]
+        }
+      ]
+    },
+    {
+      "id": "smithy",
+      "scene": "trade",
+      "rooms": [
+        "smithy"
+      ],
+      "mixes": [
+        {
+          "id": "horns",
+          "gains": [0.6, 0, 0, 1]
+        },
+        {
+          "id": "cello",
+          "gains": [0.6, 0, 1, 0.8]
+        },
+        {
+          "id": "piano",
+          "gains": [0.7, 0.6, 0, 0.8]
+        }
+      ]
+    },
+    {
+      "id": "care",
+      "scene": "care",
+      "rooms": [
+        "sickhouse",
+        "hospital"
+      ],
+      "mixes": [
+        {
+          "id": "piano",
+          "gains": [1, 1, 0]
+        },
+        {
+          "id": "cello",
+          "gains": [0.8, 0, 1]
+        },
+        {
+          "id": "both",
+          "gains": [0.7, 0.8, 0.7]
+        }
+      ]
+    },
+    {
+      "id": "wood",
+      "scene": "wild",
+      "rooms": [
+        "wood"
+      ],
+      "mixes": [
+        {
+          "id": "cello",
+          "gains": [1, 1, 0, 0]
+        },
+        {
+          "id": "piano",
+          "gains": [1, 0, 1, 0]
+        },
+        {
+          "id": "both",
+          "gains": [0.9, 0.8, 0.6, 0]
+        }
+      ]
+    },
+    {
+      "id": "heights",
+      "scene": "wild",
+      "rooms": [
+        "high"
+      ],
+      "mixes": [
+        {
+          "id": "horns",
+          "gains": [1, 0, 0, 1]
+        },
+        {
+          "id": "piano",
+          "gains": [0.9, 0, 0.8, 0.6]
+        },
+        {
+          "id": "cello",
+          "gains": [0.9, 0.7, 0, 0.7]
+        }
+      ]
+    },
+    {
+      "id": "village",
+      "scene": "inn",
+      "rooms": [
+        "village"
+      ],
+      "mixes": [
+        {
+          "id": "fiddle",
+          "gains": [0.8, 0, 0.7, 0]
+        },
+        {
+          "id": "both",
+          "gains": [0.8, 0.6, 0, 0.4]
+        }
+      ]
+    }
+  ],
+  "sameMixSec": 60,
+  "landStaySec": 12
+}

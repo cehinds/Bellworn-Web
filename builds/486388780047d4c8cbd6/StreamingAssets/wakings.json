@@ -1,0 +1,104 @@
+{
+  "rules": {
+    "leastNights": 4,
+    "wakesAt": 18,
+    "leads": 2,
+    "mostHeld": 2,
+    "mostFed": 3,
+    "signsAt": [35, 65, 100],
+    "nightAfter": 3,
+    "keptBadly": 5000,
+    "sulksAfter": 4,
+    "speaksEvery": 3,
+    "corneredPercent": 45
+  },
+  "words": {
+    "listen": "Listen to it",
+    "listenText": "Something in your hands is talking",
+    "wokeInFight": "{W} has told you its name. It is {N}.",
+    "sulk": "{N} has not been drawn for days. It does not answer you.",
+    "sulkOver": "{N} is talking to you again.",
+    "nothingFell": "takes it out of you"
+  },
+  "weapons": [
+    {
+      "from": "wWayfarer",
+      "forms": [
+        {
+          "id": "wLongestRoad",
+          "leaning": "held",
+          "temper": "patient",
+          "guard": 0,
+          "late": 8,
+          "about": "Patient. It stops what comes and gives it back. It is a slow sword and will not be hurried.",
+          "signs": [
+            "There is a row of small notches near the guard of the Wayfarer. Eight of them, old and worn smooth. You don’t remember seeing them before.",
+            "When you set the Wayfarer down last night, you felt it hum, very low, the way a table does when a heavy cart goes by. No cart went by.",
+            "The Wayfarer has begun to pull a little, always the same way: between you and whatever is coming."
+          ],
+          "word": "I have carried eight people home. Stand still.",
+          "fight": "“I have carried eight people home,” it said, in the middle of all that. “Stand still, and you’ll be the ninth.”",
+          "night": "You dream of a road, and of eight people walking ahead of you, one behind the other, each with the same sword on their back. The last of them turns round. “It’s called the Longest Road,” they say. “It never liked the other name.”\n\nIn the morning there is a ninth notch by the guard, and it is new.",
+          "says": [
+            "“That was well stood,” says the Longest Road.",
+            "“You’re dropping your left shoulder,” says the Longest Road. “The fourth one did that too.”",
+            "“No hurry,” says the Longest Road, when you wipe it down. “There never was.”"
+          ],
+          "release": {
+            "name": "Stand Here",
+            "text": "It holds with you, and gives back what it stops",
+            "art": "iron",
+            "clip": "block",
+            "kind": "Defend",
+            "stance": "Guard",
+            "when": ["heavy", "cornered"],
+            "sp": 1,
+            "turns": 2,
+            "guard": 320,
+            "returns": 100,
+            "tired": 1,
+            "tiredWord": "leaves your arms like lead"
+          }
+        },
+        {
+          "id": "wRoadsEnd",
+          "leaning": "fed",
+          "temper": "hungry",
+          "guard": 1,
+          "late": 0,
+          "about": "Hungry. It cuts through one and into the next. It has no patience for hiding behind it.",
+          "signs": [
+            "You wiped the Wayfarer clean after the fight. This morning you could not find the cloth’s other half. The edge looks well.",
+            "The Wayfarer is warm. It was warm yesterday too, and it lay outside all night.",
+            "It is lighter on the way down than on the way up now. As if it were in a hurry to arrive."
+          ],
+          "word": "Finally. Don’t hold me back.",
+          "fight": "“Finally,” it said, in the middle of all that. “Eight of them, and every one held me back.”",
+          "night": "You dream that you are walking, and that something behind you is eating the road. You don’t dare turn round. “You can look,” it says. “I’m called Road’s End. I’m on your side. Mostly.”\n\nIn the morning the old bronze along the blade has split, and there is a red light in the crack that does not go out.",
+          "says": [
+            "“Was that all of them?” asks Road’s End.",
+            "“I like you,” says Road’s End. “The third one used to apologize to people.”",
+            "Road’s End hums while you walk. It is not a tune anybody would dance to."
+          ],
+          "release": {
+            "name": "No Further",
+            "text": "If nothing falls, it wants more",
+            "art": "kilnCleave",
+            "clip": "smash",
+            "kind": "Smash",
+            "stance": "Attack",
+            "when": ["cornered", "open", "heavy"],
+            "sp": 1,
+            "turns": 2,
+            "blow": 190,
+            "all": true,
+            "price": 10,
+            "edge": 80,
+            "carry": 70,
+            "hunger": 10
+          }
+        }
+      ]
+    }
+  ]
+}

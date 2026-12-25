@@ -1,0 +1,72 @@
+{
+  "about": "A wound that puts the hero to bed (Combat/Sickbed.cs, Docs/Sickbed.md). `when`: any, a season, early, late, company, or a town mood with its name. {name} visits.",
+  "rules": { "fewest": 14, "most": 28, "inTenThousand": 500, "hurtMore": 500, "tiredMore": 500, "notBefore": 20, "apart": 96, "restThirds": 4, "otherThirds": 3, "eventFrom": 3, "eventTo": 6, "visitFrom": 3, "readXp": 4, "letterDays": 3, "studyDays": 4, "studyXp": 2, "healerGold": 50, "healerMends": 4 },
+  "wakes": [
+    "You remember the ground, and hands, and somebody counting stairs. Now there is a ceiling. When you try to sit up, your body says no, very clearly.\n\n“You’ll live,” says the healer. “If you lie still. You won’t like it.”"
+  ],
+  "ways": [
+    { "id": "rest", "say": "Lie still", "note": "Sleep, and let it knit. The quickest way out of here.", "doing": "You sleep, and wake, and sleep." },
+    { "id": "read", "say": "Read", "note": "Somebody has left a stack of books by the bed.", "doing": "You read until the candle gutters." },
+    { "id": "write", "say": "Write letters", "note": "To people you know, near and far.", "doing": "You write, and wait, and write again." },
+    { "id": "study", "say": "Go over the fight again", "note": "What it did, and when. What you should have done.", "doing": "You go through it once more, blow by blow." }
+  ],
+  "windows": [
+    { "season": "spring", "lines": ["Rain on the glass, then sun, then rain.", "Somebody is beating carpets in the yard.", "A blackbird has taken the gutter and will not discuss it.", "The first green on the far hill."] },
+    { "season": "summer", "lines": ["The window stands open all night now.", "Children are playing at being you. One of them has to be the monster.", "Carts go by, white with dust.", "It is still light when they bring your supper."] },
+    { "season": "autumn", "lines": ["The far hill has gone the color of rust.", "Smoke lies flat over the roofs.", "They are carrying barrels in across the street.", "Leaves come in when the door opens."] },
+    { "season": "winter", "lines": ["Frost has drawn ferns on the lower panes.", "Snow on the sill, and one set of cat’s feet.", "The street is so quiet that you can hear the well rope.", "The lamps are lit at four."] }
+  ],
+  "events": [
+    { "id": "healer", "art": "bottle", "when": "any", "title": "The healer", "opens": "The healer presses where it hurts, and nods, and presses again.\n\n“I can do more for you than time can. It costs what it costs.”", "choices": [
+      { "say": "Do what you can.", "reply": "It is a bad hour. The night after it is the first good one.", "mends": true }, { "say": "Time will do.", "reply": "“Time is cheap,” they agree, and pack the bag." } ] },
+    { "id": "dream", "when": "early", "title": "In the night", "opens": "You are back there. It turns round, slowly, as if it had all the time in the world, and it knows your name.", "choices": [
+      { "say": "Stay, and watch how it moves", "reply": "You make yourself look. In the morning you know something you didn’t.", "study": 2 }, { "say": "Wake up", "reply": "The ceiling. The good, dull ceiling.", "days": 0 } ] },
+    { "id": "stairs", "when": "late", "title": "Eleven stairs", "opens": "There is nobody about. The door stands open, and past it are eleven stairs. You have counted them going up and down under other people’s feet.", "choices": [
+      { "say": "Try the stairs", "reply": "Down is easy. You sit at the bottom until somebody finds you, and they are not pleased, but you did it.", "days": 2 }, { "say": "Only to the window", "reply": "You stand. You stand for a whole breath, and the street has no idea.", "days": 1 } ] },
+    { "id": "child", "art": "bread", "when": "any", "title": "A small visitor", "opens": "There is a child at the foot of the bed. Nobody seems to have let them in.\n\n“Are you going to die?”", "choices": [
+      { "say": "Not today.", "reply": "“Oh,” says the child, a little let down, and gives you half a biscuit.", "days": 1 }, { "say": "Do you want to hear how it happened?", "reply": "You tell it. It gets better in the telling. By evening the whole street has it, with a bigger monster.", "days": 0 } ] },
+    { "id": "book", "art": "openBook", "when": "any", "title": "Between the pages", "opens": "One of the books has another hand in the margins, small and angry, arguing with every page.", "choices": [
+      { "say": "Read the margins", "reply": "The margins are right, mostly.", "xp": 12 }, { "say": "Write an answer", "reply": "You disagree, in ink. It feels wonderful.", "xp": 6 } ] },
+    { "id": "cat", "when": "any", "title": "Weight on the blanket", "opens": "A cat has decided that your good side is hers. She is heavier than she looks.", "choices": [
+      { "say": "Lie very still", "reply": "You sleep for eleven hours. It’s the best thing anybody has done for you.", "days": 2 }, { "say": "Move her, gently", "reply": "She lets you, in the way that a hill lets you." } ] },
+    { "id": "company", "art": "mug", "when": "company", "title": "Boots on the stairs", "opens": "Your company is in the doorway, all of them, trying to be quiet. Something falls over.\n\n“We kept your place,” one of them says. “Nobody sits in it. It’s a stupid thing. We just don’t.”", "choices": [
+      { "say": "Tell me what I’ve missed.", "reply": "They all tell it at once. You laugh, and it hurts, and it’s worth it.", "days": 1 }, { "say": "Go. Get some work.", "reply": "“Bossy,” they say on the stairs, sounding relieved.", "gold": 10 } ] },
+    { "id": "sickness", "art": "jar", "when": "sickness", "title": "Coughing below", "opens": "There is coughing downstairs, and more of it than yesterday. The healer has not sat down for two days.", "choices": [
+      { "say": "See to the others first.", "reply": "They look at you for a moment. “I’ll remember that,” they say, and go.", "days": -1, "warm": true }, { "say": "Don’t forget me.", "reply": "They don’t. They look tired.", "days": 1 } ] },
+    { "id": "beasts", "art": "lantern", "when": "beasts", "title": "The bell at night", "opens": "The bell. Running feet, torches, a gate. You have your hand on a sword that isn’t there.", "choices": [
+      { "say": "Get to the window", "reply": "You can’t help. You see how they come in, though, and where they stop.", "study": 2, "days": -1 }, { "say": "Lie down again", "reply": "It’s the hardest thing you’ve done all year." } ] },
+    { "id": "storm", "art": "lantern", "when": "autumn", "title": "Storm", "opens": "The wind has the roof by one corner. Down the street a shutter goes, and then another.", "choices": [
+      { "say": "Listen to it", "reply": "In the morning there’s a new sky, and one chimney less.", "days": 1 }, { "say": "Call somebody", "reply": "The stable boy comes, and stays, and pretends that it’s for your sake." } ] },
+    { "id": "snow", "when": "winter", "title": "First snow", "opens": "Somebody has put a snowball on the sill, with two twigs for arms and a very small sword.", "choices": [
+      { "say": "Leave it there", "reply": "It lasts longer than you’d think.", "days": 1 }, { "say": "Throw it", "reply": "From the street comes a shout, then laughing. You lie back, badly out of breath and very happy." } ] },
+    { "id": "swallows", "art": "flowers", "when": "spring", "title": "Under the eaves", "opens": "Swallows are building over your window. It’s going slowly. They keep dropping it.", "choices": [
+      { "say": "Watch them all day", "reply": "By evening it holds.", "days": 1 }, { "say": "Back to your book", "reply": "They go on without you. Everything does, it turns out.", "xp": 6 } ] },
+    { "id": "singers", "art": "mug", "when": "summer", "title": "Late singing", "opens": "They’re singing in the street, badly, in three different songs. One of them is about you. You die in the second verse.", "choices": [
+      { "say": "Sing back", "reply": "It goes quiet. Then somebody shouts your name, and somebody else pays somebody else.", "days": 1 }, { "say": "Close the window", "reply": "You hum it for days." } ] }
+  ],
+  "visits": [
+    { "opens": "{name} has brought a chair up all those stairs, because you haven’t got one.\n\n“You always ask about my day,” they say. “So. How was yours?”", "reply": "You talk until the light goes. It’s easier to breathe afterwards.", "days": 2 },
+    { "opens": "{name} puts soup on the sill and sits down as if there were nothing else to do today.\n\n“I won’t stay long,” they say, and stay long.", "reply": "The soup is too salty. You eat every drop.", "days": 3 },
+    { "opens": "{name} has a book under one arm. “I thought of you. It’s about a siege. Everybody is worse off than you.”", "reply": "They read you the first chapter themselves, doing the voices.", "days": 1, "xp": 12 },
+    { "opens": "{name} stands in the doorway for a while before you notice.\n\n“They said I shouldn’t. I said you’d have come.”", "reply": "You would have. You both know it.", "days": 2 },
+    { "opens": "{name} has fresh linen, and opinions about whoever tied the old one.\n\n“Hold still. Talk about something else.”", "reply": "You ask about their day, out of habit. They laugh so hard that they have to start the knot again.", "days": 3 }
+  ],
+  "alone": "There are feet on the stairs. They go past.",
+  "news": [ "The girl who brings the water has it from a carter:", "You hear it through the floor, twice, from different voices:", "The innkeeper sits down to tell you, which is a bad sign:" ],
+  "up": { "whole": "You put your feet on the floor, and the floor stays where it is.\n\nDown the stairs, then. The common room is louder than you remember.", "early": "You get up. It lets you, and it does not forgive you: something has set wrong, and you can feel it with every step.", "earlySay": "Get up", "earlyNote": "You can stand, just. It won’t have healed straight.", "wholeNote": "It has healed." },
+  "recovery": {
+    "askFrom": 15, "longest": 60,
+    "offer": "Rest until you’re well", "onSeat": "Days, if it takes days. Somebody will find you a bed at night.",
+    "title": "Taking it slowly", "seat": "It is good to sit. How long will you stay?", "breather": "Half an hour", "breatherNote": "Just to catch your breath.",
+    "onlyHealer": "Rest won’t mend this: {wound}. A healer has to see to it.",
+    "passing": "You rest, and let it mend.",
+    "whole": "Nothing hurts when you stand up. You’re well again.",
+    "wholeBut": "You feel better. For the rest you need a healer: {wound}.",
+    "early": "You get up. It still hurts.",
+    "soft": "Your legs are weak from lying still. Training will bring it back.",
+    "ailing": "You wake up feeling worse. It is something new: {wound}.",
+    "waits": "{name} is still waiting for you. After today it will be too late.",
+    "news": "Somebody stops to tell you the news.",
+    "goOn": "Go on resting", "goOnNote": "It can wait.", "up": "Get up", "upNote": "You’re not quite well yet."
+  }
+}

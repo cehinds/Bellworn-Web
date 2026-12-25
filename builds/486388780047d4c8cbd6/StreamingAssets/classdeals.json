@@ -1,0 +1,39 @@
+{
+  "opinionPercent": 60,
+  "least": -20,
+  "most": 25,
+  "wishPercent": 55,
+  "extraPay": 25,
+  "wrong": "I’m not {a class}.",
+  "righted": "You’re not? Then it’s the usual price, and I’m sorry.",
+  "deals": [
+    { "trade": "smith", "classId": "warrior", "percent": -12, "say": "You’re {a class}, so you’ll be back with it broken. I’ll round it down." },
+    { "trade": "smith", "classId": "warrior", "percent": 10, "say": "The last {class} in here left a hole in my door. It’s in the price." },
+    { "trade": "smith", "classId": "mage", "percent": -10, "say": "{A class} lit my forge once when the coal was wet. You pay less here." },
+    { "trade": "smith", "classId": "mage", "percent": 15, "say": "What does {a class} want with steel? It costs more when I have to wonder." },
+    { "trade": "smith", "classId": "rogue", "percent": -8, "say": "{A class} got me back into my own strongbox last spring. You get the friendly price." },
+    { "trade": "smith", "classId": "rogue", "percent": 20, "say": "I counted my knives after {a class} came by. You’re paying for the one that was missing." },
+    { "trade": "smith", "classId": "paladin", "percent": -15, "say": "My mother would come back and haunt me if I overcharged {a class}." },
+    { "trade": "smith", "classId": "barbarian", "percent": 12, "say": "Please don’t test it on the counter. {A class} always tests it on the counter." },
+    { "trade": "merchant", "classId": "warrior", "percent": -10, "say": "{A class} walked beside my cart all the way from the river. You pay less here." },
+    { "trade": "merchant", "classId": "warrior", "percent": 10, "say": "{A class} turned around in here last week. That was the whole top shelf, so it’s all a bit dearer." },
+    { "trade": "merchant", "classId": "mage", "percent": -12, "say": "{A class} reads the labels. I like that, so I’ll take a bit off." },
+    { "trade": "merchant", "classId": "mage", "percent": 12, "say": "My cat’s been strange since {a class} stopped by. You’re paying for her fish." },
+    { "trade": "merchant", "classId": "rogue", "percent": -10, "say": "{A class} brought my purse back once, with everything in it. You pay less here." },
+    { "trade": "merchant", "classId": "rogue", "percent": 20, "say": "Hands where I can see them, please. For {a class} it’s a bit more." },
+    { "trade": "merchant", "classId": "thief", "percent": 25, "say": "I know what {a class} is. It gets dearer the longer you stand there." },
+    { "trade": "merchant", "classId": "bard", "percent": -10, "say": "{A class}! Hum something while you look, and I’ll take a bit off." },
+    { "trade": "merchant", "classId": "ranger", "percent": -10, "say": "{A class} showed me a dry way home once. I’ve been taking a bit off ever since." },
+    { "trade": "merchant", "classId": "cleric", "percent": -12, "say": "{A class} sat with my father at the end. I won’t take the full price from you." }
+  ],
+  "wishes": [
+    { "kind": 0, "classIds": ["warrior", "fighter", "ranger"], "hoped": "I was hoping for {a class}, if I’m honest.", "glad": "You’re {a class}, they say. Then I’ll find a little more." },
+    { "kind": 0, "classIds": ["mage", "wizard", "sorcerer"], "hoped": "Swords didn’t help last time. I was hoping for {a class}.", "glad": "Swords didn’t help last time, and you’re {a class}. I’ll pay more for that." },
+    { "kind": 1, "classIds": ["warrior", "paladin", "fighter"], "hoped": "I’d sleep better if it were {a class}.", "glad": "I’ll sleep better, knowing it’s {a class}. That’s worth something." },
+    { "kind": 2, "classIds": ["rogue", "ranger", "thief"], "hoped": "It’s work for {a class}, really.", "glad": "It’s work for {a class}, and here you are. That’s worth more to me." },
+    { "kind": 3, "classIds": ["mage", "cleric", "paladin"], "hoped": "They might listen to {a class}. They don’t listen to us.", "glad": "They might listen to {a class}. I’ll add to it if you go." },
+    { "kind": 3, "classIds": ["rogue", "bard"], "hoped": "Somebody with a quick tongue would be best. {A class}, say.", "glad": "You’re {a class}, so you’ll know what to say. Take the egg money too." },
+    { "kind": 4, "classIds": ["mage", "cleric", "bard"], "hoped": "I thought {a class} might know what to say.", "glad": "You’re {a class}. You’ll know what to say, and I’ll pay for every word." },
+    { "kind": 4, "classIds": ["rogue", "bard", "thief"], "hoped": "The door’s barred. {A class} would get in.", "glad": "The door’s barred, but you’re {a class}. There’s more in it if the lock survives." }
+  ]
+}

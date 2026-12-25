@@ -1,0 +1,1316 @@
+{
+  "version": 1,
+  "about": "People at a camp who can be talked to: Docs/CampFolk.md. Chances, costs and words; check with Sim --check-camp-folk and read them with --camp-page.",
+  "names": [
+    "Hob",
+    "Tansy",
+    "Wick",
+    "Marrow",
+    "Odo",
+    "Pim",
+    "Sorrel",
+    "Brandt",
+    "Iven",
+    "Quill",
+    "Moss",
+    "Hesk",
+    "Dunnock",
+    "Ambry",
+    "Teasel",
+    "Corvin",
+    "Lark",
+    "Rusk",
+    "Nettle",
+    "Bram",
+    "Osk",
+    "Fenn",
+    "Yarrow",
+    "Tolly",
+    "Grist",
+    "Maud",
+    "Sedge",
+    "Perrin",
+    "Kestrel",
+    "Wren"
+  ],
+  "patience": 6,
+  "spottedCosts": 1,
+  "refusedCosts": 1,
+  "steep": 1.5,
+  "warmOne": 14,
+  "warmAll": 7,
+  "almost": 12,
+  "caught": -20,
+  "hearsay": 10,
+  "roll": {
+    "middling": 11,
+    "key": 5,
+    "push": 2,
+    "mostPush": 8,
+    "near": 2
+  },
+  "drawnWords": -14,
+  "drawnThreats": 8,
+  "enrageAggression": 15,
+  "lonelyCourage": 0,
+  "sharpMind": 2,
+  "scatter": 8,
+  "spread": 1,
+  "askEase": 72,
+  "ways": [
+    {
+      "id": "ask",
+      "openness": 30,
+      "aggression": -30
+    },
+    {
+      "id": "calm",
+      "openness": 40,
+      "aggression": -50,
+      "dull": -25
+    },
+    {
+      "id": "bargain",
+      "openness": 10,
+      "aggression": -10,
+      "mind": 1,
+      "dull": -15
+    },
+    {
+      "id": "feed",
+      "openness": 10,
+      "aggression": -10,
+      "dull": 20
+    },
+    {
+      "id": "lie",
+      "openness": 10,
+      "nerves": 30,
+      "mind": -5,
+      "dull": 6
+    },
+    {
+      "id": "shame",
+      "openness": 40,
+      "aggression": -40,
+      "dull": -20
+    },
+    {
+      "id": "scare",
+      "aggression": -30,
+      "nerves": 20,
+      "courage": -70,
+      "dull": 8,
+      "might": 4
+    },
+    {
+      "id": "jest",
+      "openness": 50,
+      "aggression": -20,
+      "nerves": -20
+    },
+    {
+      "id": "turn",
+      "openness": 20,
+      "nerves": 20,
+      "dull": -30
+    }
+  ],
+  "common": [
+    {
+      "way": "scare",
+      "ease": 36,
+      "label": "Frighten them",
+      "lines": [
+        "You take one step, and stop where they have to look up.",
+        "“I’ve had a long day,” you say. “Make it shorter.”"
+      ],
+      "does": "leave",
+      "yes": {
+        "dull": "{name} looks at your arms, and then at their own, and does a slow sum. They don’t like what’s left. They go.",
+        "plain": "“It isn’t worth it,” says {name}, to nobody in particular, and is gone between the trees.",
+        "sharp": "{name} thinks it through to the end. You can watch them get there. Then they take their bag and go."
+      },
+      "no": {
+        "dull": "{name} looks behind them, to see who you’re talking to.",
+        "plain": "“I’ve been threatened by better,” says {name}.",
+        "sharp": "“If you could,” says {name}, “you’d have started.”"
+      }
+    },
+    {
+      "way": "jest",
+      "ease": 44,
+      "label": "Make them laugh",
+      "lines": [
+        "You tell the one about the miller and the goose.",
+        "You look at the camp, and at them. “I’ve seen worse inns,” you say. “I’ve paid for them.”"
+      ],
+      "friend": {
+        "lines": [
+          "“I’ve slept in worse,” {who} says, looking round. “That was a ditch.”"
+        ],
+        "yes": {
+          "dull": "{name} laughs a good while after everybody else, and then the longest.",
+          "plain": "{name} tries not to laugh. Then everybody is trying not to.",
+          "sharp": "“What was wrong with the ditch?” asks {name}, and moves over a little."
+        },
+        "no": {
+          "dull": "{name} would like to know which ditch.",
+          "plain": "Nobody laughs. Somebody puts down a cup.",
+          "sharp": "“So was this,” says {name}, “before we tidied up.”"
+        }
+      },
+      "does": "warm",
+      "yes": {
+        "dull": "It takes a while. Then {name} laughs so hard that they have to hold on to a tree, and the others can’t help it.",
+        "plain": "{name} tries not to. Then everybody is trying not to, and the fire seems a bit larger.",
+        "sharp": "“That’s old,” says {name}, “but you told it well.” They move their knife to the side that’s away from you."
+      },
+      "no": {
+        "dull": "“Why?” asks {name}. You try to explain it. It doesn’t help.",
+        "plain": "Nobody laughs. Somebody puts down a cup.",
+        "sharp": "“Is that how you usually do it?” asks {name}, with interest."
+      }
+    },
+    {
+      "way": "calm",
+      "ease": 50,
+      "label": "Sit down and put your hands in sight",
+      "lines": [
+        "You put your hands where they can see them, and sit down.",
+        "“I’m only walking through,” you say. “Go on with your supper.”"
+      ],
+      "friend": {
+        "lines": [
+          "“Don’t get up,” {who} says. “We’re only passing through.”"
+        ],
+        "yes": {
+          "dull": "{name} hadn’t been going to. They nod, pleased to have it settled.",
+          "plain": "“Well,” says {name}. “Nobody’s said anything yet that can’t be taken back.”",
+          "sharp": "{name} puts the knife down, but not far. “All right,” they say. “I’m listening.”"
+        },
+        "no": {
+          "dull": "{name} gets up.",
+          "plain": "“People who are passing through,” says {name}, “pass through.”",
+          "sharp": "“That’s what we said,” says {name}, “the last time.”"
+        }
+      },
+      "does": "calm",
+      "yes": {
+        "dull": "{name} looks at your hands for a while. “No stick,” they say, pleased.",
+        "plain": "“Well,” says {name}. “Nobody’s said anything yet that can’t be taken back.”",
+        "sharp": "{name} looks at you properly for the first time. “All right,” they say. “I’m listening.”"
+      },
+      "no": {
+        "dull": "{name} watches your mouth move.",
+        "plain": "“People who are only walking through,” says {name}, “walk through.”",
+        "sharp": "“You’ve done this before,” says {name}. “So have I.”"
+      }
+    }
+  ],
+  "pack": {
+    "way": "shame", "ease": 46, "label": "Ask for {owner}’s pack", "does": "pack",
+    "lines": [
+      "You point at the pack with the belt round it. “That’s {owner}’s,” you say.",
+      "“{owner} walked home without that,” you say, and look at the pack until everybody else does."
+    ],
+    "yes": {
+      "dull": "{name} looks at the pack, and at the belt, and goes red. “We were minding it,” they say, and carry it over with both arms.",
+      "plain": "Nobody says anything for a bit. Then {name} picks it up and puts it down in front of you. “Tell them we’re sorry about the head,” they say.",
+      "sharp": "{name} pushes it over with one foot. “I said it was a mistake at the time,” they say, to the others."
+    },
+    "no": {
+      "dull": "“It was on the ground,” says {name}. “So was {owner}.”",
+      "plain": "“It’s ours now,” says {name}, and puts their feet on it.",
+      "sharp": "“Then {owner} can come and ask for it,” says {name}."
+    }
+  },
+  "packThere": {
+    "way": "shame", "ease": 46, "label": "Ask for {owner}’s pack", "does": "pack",
+    "lines": [
+      "“That one’s mine,” says {owner}, and points at the belt. You hold out your hand for it.",
+      "“You remember {owner},” you say. {owner} looks at the pack, and then at each of them in turn."
+    ],
+    "yes": {
+      "dull": "{name} looks at {owner}, and at the belt, and goes red. “We were minding it,” they say, and carry it over with both arms.",
+      "plain": "Nobody says anything for a bit. Then {name} picks it up and puts it down in front of {owner}. “Sorry about the head,” they say.",
+      "sharp": "{name} pushes it over to {owner} with one foot. “I said it was a mistake at the time,” they say, to the others."
+    },
+    "no": {
+      "dull": "“It was on the ground,” says {name}, and doesn’t look at {owner}.",
+      "plain": "“It’s ours now,” says {name}, to you and not to {owner}.",
+      "sharp": "“{owner} didn’t want it when we left,” says {name}, and smiles."
+    }
+  },
+  "nearlyWords": {
+    "dull": "{name} opens their mouth, and then forgets what they were going to say.",
+    "plain": "{name} starts to answer, and doesn’t. You nearly had them.",
+    "sharp": "“Hm,” says {name}. It isn’t a no."
+  },
+  "quiet": {
+    "hush": 26,
+    "refused": 12,
+    "uneasy": 8,
+    "most": 40,
+    "opens": 24,
+    "label": "Ask them to walk a few steps with you",
+    "note": "Out of hearing",
+    "heard": "{who} has stopped chewing to listen. {name} has seen it too.",
+    "aside": [
+      "You ask {name} where the water is. They could have pointed. They get up and show you.",
+      "“Give me a hand with the wood,” you say. {name} comes at once. There’s plenty of wood by the fire.",
+      "You walk a little way off and look at a tree. After a while {name} is looking at it too."
+    ],
+    "hushed": [
+      "{name} looks at {who} first, and then at you.",
+      "{name} opens their mouth. {who} coughs. {name} closes it again.",
+      "{name} moves over to make room for you, and then looks at {who} and moves back."
+    ],
+    "sore": [
+      "{name} is busy with a bootlace. It was tied before you came.",
+      "“Me again?” says {name}.",
+      "{name} looks past you, at a part of the field where there’s nothing."
+    ],
+    "warm": [
+      "{name} has already made room for you.",
+      "{name} starts talking before you’ve sat down.",
+      "“You’re back,” says {name}, and wipes the good cup."
+    ],
+    "more": [
+      "“And you?” says {name}. “Where do you go, when you’re not doing this?” They listen to the whole answer.",
+      "{name} goes on for some time after that. There’s a dog in it, and a bridge, and the dog was right about the bridge.",
+      "“I haven’t said that to anybody,” says {name}. “It’s shorter than I thought.”"
+    ]
+  },
+  "words": {
+    "speakTo": "Speak to {who}",
+    "others": "Turn to the others",
+    "turned": "They look at each other, to see who you’ll pick now.",
+    "back": "Step back",
+    "fewer": "There are two of them now. Nobody looks at the empty place by the fire.",
+    "only": "Only {who} is still here, sitting where they can see the road.",
+    "drawn": "You draw. By the fire, somebody puts a cup down, carefully, so as not to spill it.",
+    "fight": "Draw your weapon",
+    "fightNote": "Talking is over.",
+    "tooPoor": "You don’t have it with you.",
+    "chronicle": "talked out of a fight",
+    "listens": {
+      "dull": "{name} looks at you, and goes on looking.",
+      "plain": "{name} looks up. “Well?”",
+      "sharp": "{name} has been watching you since you came. “Go on,” they say."
+    },
+    "spotted": "They saw you long before you saw them, and they are already on their feet.",
+    "uneasy": "They have stopped eating.",
+    "last": "Somebody has picked up something heavy. You have time for about one more sentence.",
+    "over": "That was the last of the talking. They get up, all of them.",
+    "enraged": "{name} has heard enough. They come at you over the fire.",
+    "caught": "Now they are all looking at you in the same way.",
+    "brilliant": "It comes out better than you had planned it. You see {name} notice.",
+    "stone": "“No,” says {name}, as pleasantly as you could wish.",
+    "alone": "{name} looks at the empty places by the fire, and decides that this was never their idea.",
+    "empty": "In a little while there is nobody here but you. The fire is still good.",
+    "shared": "You can stay as long as you like. By morning they’ll be gone.",
+    "stands": "{name} stands with you.",
+    "kindly": "“I know you,” says {chief}. “You let {foe} walk away. We heard.” Somebody makes a little room.",
+    "badly": "“I know you,” says {chief}. “{foe} told us about you. Whatever you’re going to say, we’ve heard how it ends.”",
+    "join": "Ask {name} to come along",
+    "joinNote": "They’d walk with you for a while.",
+    "joined": "“With you?” says {name}. They look at the road behind them, which doesn’t take long. “All right.”",
+    "declined": "“I’ve only just stopped,” says {name}. “Let me have that for a bit.”",
+    "go": "Go on your way",
+    "spare": "Let them go",
+    "spared": "{name} gets up in stages. “You could have,” they say, and think about it. “I’ll remember that you could have.”",
+    "rob": "Take what they’re carrying",
+    "robbed": "It isn’t much. You take it. {name} watches you do it, carefully, the way one learns a face.",
+    "owed": "I came about what you promised.",
+    "pay": "Keep your promise",
+    "refuse": "Say it will have to wait",
+    "kept": "“I wasn’t sure,” says {name}. “I came all this way, and I wasn’t sure.” They hold it with both arms.",
+    "broken": "{name} nods, for longer than they need to. “No,” they say. “I thought it might be like that.”",
+    "goldNote": "Costs {n} gold",
+    "foodNote": "Costs a meal",
+    "flaskNote": "Costs a crimson flask",
+    "timeNote": "Takes a while",
+    "owesNote": "You’d have to keep it",
+    "deedNote": "A hard thing to do to somebody"
+  },
+  "robGold": 6,
+  "joinWins": 3,
+  "joinPercent": 70,
+  "strength": [
+    {
+      "health": 84,
+      "damage": 90
+    },
+    {
+      "health": 87,
+      "damage": 95
+    },
+    {
+      "health": 91,
+      "damage": 101
+    },
+    {
+      "health": 95,
+      "damage": 107
+    },
+    {
+      "health": 100,
+      "damage": 114
+    },
+    {
+      "health": 104,
+      "damage": 120
+    },
+    {
+      "health": 108,
+      "damage": 126
+    },
+    {
+      "health": 113,
+      "damage": 132
+    },
+    {
+      "health": 120,
+      "damage": 142
+    },
+    {
+      "health": 126,
+      "damage": 150
+    }
+  ],
+  "alone": {
+    "health": 150,
+    "damage": 145
+  },
+  "pair": {
+    "health": 125,
+    "damage": 122
+  },
+  "perConstitution": 5,
+  "perMight": 5,
+  "swiftAgility": 2,
+  "dullHabit": 1.6,
+  "midFight": -14,
+  "hurtDivisor": 4,
+  "fallen": 8,
+  "helper": {
+    "health": 30,
+    "healthPerLevel": 3,
+    "moves": [
+      {
+        "id": "camp_blow",
+        "name": "Old Quarrel",
+        "art": "strike",
+        "kind": "Attack",
+        "clip": "attack",
+        "element": "Steel",
+        "spCost": 2,
+        "description": "They have wanted to do this for a while.",
+        "damage": 7
+      },
+      {
+        "id": "camp_guard",
+        "name": "Stand Beside",
+        "art": "guardCounter",
+        "kind": "Defend",
+        "clip": "block",
+        "element": "",
+        "spCost": 2,
+        "description": "They step in front of you.",
+        "heroBlock": 5,
+        "selfBlock": 3
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "pardon",
+      "name": "Strangers at a small fire",
+      "scene": "Three people share the fire, and they have laid it the army way, small and in a trench. Their coats still have loose thread where the badges were.",
+      "overheard": "You stay low and listen. “Tell them about the letter,” says one. “In spring,” says the one with ink on their fingers. “I’ll tell them in spring.”",
+      "told": "One of them is hiding a letter from the others. They’ll tell them in spring, they said.",
+      "hears": "letter",
+      "people": [
+        {
+          "tag": "The Sergeant",
+          "known": "the one in uniform",
+          "foe": "wanderingSoldier",
+          "gifts": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "nature": [
+            5,
+            10,
+            0,
+            20
+          ],
+          "moves": [
+            {
+              "id": "ask",
+              "way": "ask",
+              "label": "Ask where their company is",
+              "line": "“Three is a small company,” you say.",
+              "yes": "“It was ninety,” says {chief}. “Then somebody gave an order about a hill, and I decided I hadn’t heard it. We can’t go home. They hang people for bad ears.”",
+              "no": "“You’re looking at it,” says {chief}.",
+              "tells": "hill"
+            },
+            {
+              "id": "sheep",
+              "way": "lie",
+              "ease": 36,
+              "label": "Say nobody is looking for them",
+              "line": "“I’ve walked past that hill,” you say. “There are sheep on it. Nobody is counting soldiers.”",
+              "yes": "{chief} thinks about the sheep. “All this time we’ve been posting a watch,” they say. Then, to the others: “Pack up. We’re going home.”",
+              "no": "“What colour was the gate?” asks {chief}. You pick a colour. It’s the wrong one.",
+              "does": "all",
+              "needs": "hill"
+            },
+            {
+              "id": "letter",
+              "way": "turn",
+              "ease": 58,
+              "label": "Ask what was in the letter",
+              "line": "“Have you told them about the letter?” you ask {third}. It gets quiet enough to hear the pot.",
+              "yes": "{third} takes it out, very slowly, and {chief} reads it twice. It is a pardon, for two people. “There are three of us,” says {chief}. “I can count,” says {third}. “That’s why I kept it.” {chief} folds it small and puts it in the fire. “Then we go home by night,” they say. “All three.”",
+              "no": "“What letter?” says {chief}. “There’s no letter,” says {third}, much too quickly. But {chief} is looking at you.",
+              "does": "all",
+              "needs": "letter",
+              "about": "third"
+            },
+            {
+              "id": "coins",
+              "way": "bargain",
+              "ease": 50,
+              "label": "Pay for a place at the fire",
+              "line": "You put some coins down where everybody can see them.",
+              "yes": "{chief} counts them, and gives two back. “It’s a fire,” they say. “It’s not an inn.”",
+              "no": "“We’re not that kind of camp,” says {chief}, though you can see that it was close.",
+              "does": "share",
+              "needs": "",
+              "gold": 12
+            }
+          ],
+          "later": "I’ve got a door of my own now. I still sleep across it.",
+          "wronged": "I walked past that hill on the way here. There aren’t any sheep.",
+          "beaten": "{chief} is sitting up, with both hands where you can see them. “Go on, then,” they say. “I’d only like to be told first.”",
+          "stays": "",
+          "follows": ""
+        },
+        {
+          "tag": "The Pot Guard",
+          "known": "the one guarding the pot",
+          "foe": "tollgateHookman",
+          "gifts": [
+            4,
+            -1,
+            3,
+            -3
+          ],
+          "nature": [
+            10,
+            5,
+            -10,
+            15
+          ],
+          "moves": [
+            {
+              "id": "ask",
+              "way": "ask",
+              "label": "Ask what’s in the pot",
+              "line": "You nod at the pot. “What is it?”",
+              "yes": "“Soup,” says {brute}, and moves it a little further from you. “It’s for after the war.”",
+              "no": "“Mine,” says {brute}.",
+              "tells": "soup"
+            },
+            {
+              "id": "bacon",
+              "way": "feed",
+              "ease": 50,
+              "label": "Give them something to put in it",
+              "line": "You hold out bread and a piece of bacon, and nod at the pot.",
+              "yes": "{brute} looks at the bacon as though somebody had come home. They sit down with the pot between their knees, and that is the end of the war for {brute}.",
+              "no": "{brute} takes the bacon, and goes on guarding the pot, now from you in particular.",
+              "does": "leave",
+              "needs": "",
+              "food": 1
+            },
+            {
+              "id": "order",
+              "way": "lie",
+              "ease": 42,
+              "label": "Give them an order",
+              "line": "“Soldier!” you say, in the right voice. “Stand down.”",
+              "yes": "{brute} stands down. It is done so well, heels and all, that {chief} has to look away.",
+              "no": "“You’re not the sergeant,” says {brute}, kindly. “That’s the sergeant.”",
+              "does": "leave",
+              "needs": ""
+            }
+          ],
+          "later": "The soup was good. You should have come.",
+          "wronged": "It was our soup.",
+          "beaten": "{brute} has got as far as the pot, and put the lid back on. “It’s not spoiled,” they tell you.",
+          "stays": "chief",
+          "follows": "{brute} picks up the pot, and goes where {chief} goes."
+        },
+        {
+          "tag": "The Clerk",
+          "known": "the one with inky fingers",
+          "hush": "chief",
+          "foe": "mirrorScribe",
+          "gifts": [
+            -2,
+            0,
+            -1,
+            4
+          ],
+          "nature": [
+            -10,
+            0,
+            25,
+            -25
+          ],
+          "moves": [
+            {
+              "id": "ask",
+              "way": "ask",
+              "label": "Ask about the ink",
+              "line": "“You don’t get that from soldiering,” you say.",
+              "yes": "“Company clerk,” says {third}. “I wrote down who was where. It’s surprising how much trouble that can be.” They glance at {chief}. “There was a letter, later. It isn’t important.”",
+              "no": "{third} puts the hand in a pocket.",
+              "tells": "letter"
+            },
+            {
+              "id": "quiet",
+              "way": "shame",
+              "ease": 38,
+              "label": "Say you’ll keep quiet about it",
+              "line": "“I won’t bring it up,” you say, too low for the others. “But you should.”",
+              "yes": "{third} says nothing for so long that {chief} asks what’s wrong. “I think we can let this one by,” says {third}. “I’ll explain tonight.”",
+              "no": "“I don’t know what you mean,” says {third}, to the wrong person.",
+              "does": "share",
+              "needs": "letter"
+            }
+          ],
+          "later": "People keep asking me to write their letters. I tell them what’s in it first.",
+          "wronged": "I wrote down what you did. I write everything down.",
+          "beaten": "{third} isn’t badly hurt. They are lying very still, in the hope that you won’t notice.",
+          "stays": "chief",
+          "follows": "{third} goes too. Somebody has to write down where."
+        }
+      ]
+    },
+    {
+      "id": "debt",
+      "name": "Strangers with a long rope",
+      "scene": "Somebody has tied a rope from a tree, and everything along it has a label. A kettle. A wedding shirt. A child’s sledge. Three people are having supper underneath.",
+      "overheard": "You stay low and listen. “Put the sledge down as firewood,” somebody whispers. “Then it isn’t worth taking.” “That’s the third sledge,” says somebody else. “Nobody has that much firewood.”",
+      "told": "They take sledges for a debt. One of them wants to write them down as firewood.",
+      "hears": "own",
+      "people": [
+        {
+          "tag": "The Collector",
+          "known": "the one with the list",
+          "foe": "waxsealBailiff",
+          "gifts": [
+            1,
+            0,
+            1,
+            3
+          ],
+          "nature": [
+            5,
+            -10,
+            -5,
+            5
+          ],
+          "moves": [
+            {
+              "id": "ask",
+              "way": "ask",
+              "label": "Ask what the labels are for",
+              "line": "You read a label. It says sixpence.",
+              "yes": "“It’s owed,” says {chief}. “I bring it in, and the lender takes a little off what I owe. I’ve done this for nine years.” They look along the rope. “I owe more than when I started.”",
+              "no": "“They’re for reading,” says {chief}.",
+              "tells": "nine"
+            },
+            {
+              "id": "sum",
+              "way": "calm",
+              "ease": 42,
+              "label": "Do the sum with them",
+              "line": "You sit down and do it in the dirt with a stick. Nine years, so much a year. It takes a while.",
+              "yes": "{chief} looks at the number. Then they add it up again from the bottom. “I paid this off,” they say. “I paid this off when I had brown hair.” They take the first label down, and then the rest.",
+              "no": "“It’s the interest,” says {chief}. “You’ve forgotten the interest. Everybody does.”",
+              "does": "all",
+              "needs": "nine",
+              "minutes": 30
+            },
+            {
+              "id": "buy",
+              "way": "bargain",
+              "ease": 58,
+              "label": "Pay for what’s on the rope",
+              "line": "“How much for all of it?” you ask.",
+              "yes": "{chief} names a price that is a good deal lower than the labels. They help you carry it to the road, where people will find it.",
+              "no": "“It’s not for sale,” says {chief}. “It’s only taken.”",
+              "does": "all",
+              "needs": "",
+              "gold": 20
+            },
+            {
+              "id": "desk",
+              "way": "lie",
+              "ease": 52,
+              "label": "Say you’re from the guild",
+              "line": "“I’m here about the labels,” you say. “The guild has some questions.”",
+              "yes": "“I’ve kept everything,” says {chief} at once, and begins to look for it. After a while it becomes clear that they are looking for it somewhere else, and quite fast.",
+              "no": "“Which desk?” says {chief}. “I know them all. They all owe.”",
+              "does": "leave",
+              "needs": ""
+            }
+          ],
+          "later": "Nine years. I’ve bought a kettle. Nobody has put a label on it.",
+          "wronged": "I’ve put you on a list. You’re the only thing on it.",
+          "beaten": "{chief} is sitting among the labels. “Put me down as damaged,” they say.",
+          "stays": "",
+          "follows": ""
+        },
+        {
+          "tag": "The Rope Holder",
+          "known": "the one holding the rope",
+          "foe": "tollgateHookman",
+          "gifts": [
+            4,
+            -2,
+            2,
+            -2
+          ],
+          "nature": [
+            0,
+            10,
+            0,
+            10
+          ],
+          "moves": [
+            {
+              "id": "ask",
+              "way": "ask",
+              "label": "Ask why they’re holding the rope",
+              "line": "“Why are you holding that?” you ask.",
+              "yes": "“If I let go, it falls down,” says {brute}. They have plainly been here since morning. “I’m hungry,” they add.",
+              "no": "“It’s a rope,” {brute} explains.",
+              "tells": "hungry"
+            },
+            {
+              "id": "bread",
+              "way": "feed",
+              "ease": 50,
+              "label": "Offer them something to eat",
+              "line": "You hold out some bread, a little further away than they can reach.",
+              "yes": "{brute} looks at the bread, and at the rope. Then they let go of the rope. It turns out that it does fall down.",
+              "no": "{brute} leans, and gets it, and eats it with one hand. The other hand hasn’t moved.",
+              "does": "leave",
+              "needs": "",
+              "food": 1
+            },
+            {
+              "id": "tree",
+              "way": "jest",
+              "ease": 38,
+              "label": "Show them the other tree",
+              "line": "“You could tie it to that,” you say, and point at the tree.",
+              "yes": "{brute} studies the tree. A great slow happiness spreads across their face. They tie the rope, and walk off to see what else there is to do with two hands.",
+              "no": "“It’s my rope,” says {brute}.",
+              "does": "leave",
+              "needs": "hungry"
+            }
+          ],
+          "later": "I’m a carter. There’s a horse on the rope now.",
+          "wronged": "You made me drop it.",
+          "beaten": "{brute} is lying down, and has picked up the end of the rope again.",
+          "stays": "chief",
+          "follows": "{brute} follows {chief}, as they always have."
+        },
+        {
+          "tag": "The Heir",
+          "known": "the one looking away",
+          "hush": "chief",
+          "foe": "mirrorScribe",
+          "gifts": [
+            -1,
+            1,
+            -1,
+            2
+          ],
+          "nature": [
+            -10,
+            25,
+            10,
+            -10
+          ],
+          "moves": [
+            {
+              "id": "ask",
+              "way": "ask",
+              "label": "Ask what’s wrong with the rope",
+              "line": "“You’ve got your back to it,” you say.",
+              "yes": "“The lender’s my mother,” says {third}. “I’m here to learn the trade.” They have a pencil, and on every label something is crossed out, and something cheaper written in. “I’m not good at it.”",
+              "no": "“It’s the smoke,” says {third}.",
+              "tells": "own"
+            },
+            {
+              "id": "page",
+              "way": "shame",
+              "ease": 32,
+              "label": "Ask whose list it will be",
+              "line": "“It’ll be your list one day,” you say. “You could start with this page.”",
+              "yes": "{third} holds out a hand for the list, and {chief} gives it to them, because one doesn’t say no to the lender’s child. {third} tears out the page, and after a moment all the others. “Tell her it rained,” they say.",
+              "no": "“She counts the pages,” says {third}.",
+              "does": "all",
+              "needs": "own"
+            },
+            {
+              "id": "side",
+              "way": "turn",
+              "ease": 30,
+              "label": "Ask whose side they’re on",
+              "line": "“You’ve been on these people’s side since the first label,” you say. “You may as well stand there.”",
+              "yes": "“Yes,” says {third}, surprised. They come and stand next to you, holding the pencil like a knife, until they remember that they also have a knife.",
+              "no": "“I’m on my mother’s side,” says {third}. “That’s what’s wrong with it.”",
+              "does": "side",
+              "needs": "own"
+            }
+          ],
+          "later": "She’s cut me off. It’s very peaceful.",
+          "wronged": "I told my mother about you. She’d like to lend you something.",
+          "beaten": "“I never learned this part either,” says {third}, from the ground.",
+          "stays": "",
+          "follows": "",
+          "joins": true
+        }
+      ]
+    },
+    {
+      "id": "hams",
+      "name": "Strangers with three hams",
+      "scene": "They have a fire, three hams, and no idea how to hang a ham. One of them is wearing an apron. Only one of them looks up as if this were ordinary.",
+      "overheard": "You stay low and listen. “Your money or your life,” somebody says. “Now you.” “Your money, please,” says somebody else. “No,” says the first. “Again.” “We used to have a field,” says the second, a bit later.",
+      "told": "They were practising how to rob us. They said please. They had a field once, I think.",
+      "hears": "flood",
+      "people": [
+        {
+          "tag": "The Teacher",
+          "known": "the one who isn’t afraid",
+          "foe": "chainScavenger",
+          "gifts": [
+            2,
+            3,
+            1,
+            2
+          ],
+          "nature": [
+            25,
+            -25,
+            -15,
+            20
+          ],
+          "moves": [
+            {
+              "id": "ask",
+              "way": "ask",
+              "label": "Ask what they’re teaching",
+              "line": "“Is this a school?” you ask.",
+              "yes": "“Their fields are under water,” says {chief}. “Mine’s the only trade that pays in a wet year.” They smile at you. “First lesson was hams. You could be the second.”",
+              "no": "“Stay and see,” says {chief}.",
+              "tells": "flood"
+            },
+            {
+              "id": "purse",
+              "way": "bargain",
+              "ease": 50,
+              "label": "Pay to walk on",
+              "line": "You take out your purse, slowly.",
+              "yes": "“There,” {chief} says to the others, and throws the coins up and catches them. “See how easy that was?” They let you by. The other two don’t look at you.",
+              "no": "“That’s not how it’s done,” says {chief}. “You wait until I ask.”",
+              "does": "share",
+              "needs": "",
+              "gold": 15
+            }
+          ],
+          "later": "No hard feelings. Show me your hands.",
+          "wronged": "You cost me two good pupils.",
+          "beaten": "{chief} grins up at you, with blood on it. “Third lesson,” they say. “Don’t.”",
+          "stays": "",
+          "follows": "",
+          "stone": true
+        },
+        {
+          "tag": "The Farmhand",
+          "known": "the one watching your boots",
+          "foe": "tollgateHookman",
+          "gifts": [
+            3,
+            -1,
+            3,
+            -1
+          ],
+          "nature": [
+            -20,
+            10,
+            20,
+            -5
+          ],
+          "moves": [
+            {
+              "id": "ask",
+              "way": "ask",
+              "label": "Ask when they last slept indoors",
+              "line": "“When did you last sleep indoors?” you ask.",
+              "yes": "“Before the river,” says {brute}. “It came in at the door. It didn’t even hurry.” They look at the ham in their hand. “I knew this pig,” they say.",
+              "no": "{brute} shakes their head, and looks at {chief}.",
+              "tells": "flood"
+            },
+            {
+              "id": "roof",
+              "way": "calm",
+              "ease": 48,
+              "label": "Say where there’s work",
+              "line": "“They want people on the town walls,” you say. “They pay by the day, and there’s a roof.”",
+              "yes": "“A roof,” says {brute}. They put the ham down on a clean leaf, and go and get their coat.",
+              "no": "“Who’d have us,” says {brute}. “Now.”",
+              "does": "leave",
+              "needs": "flood"
+            },
+            {
+              "id": "pig",
+              "way": "shame",
+              "ease": 54,
+              "label": "Ask what the pig was called",
+              "line": "“What was the pig’s name?” you ask.",
+              "yes": "“Button,” says {brute}. It takes them a moment. Then they turn round, and it isn’t you they are angry with. “That was Button,” they tell {chief}.",
+              "no": "“Don’t,” says {brute}. Their voice isn’t steady, but they stay where they are.",
+              "does": "side",
+              "needs": "flood"
+            }
+          ],
+          "later": "There’s a roof. It leaks, but only water.",
+          "wronged": "I’d have shared the ham.",
+          "beaten": "“I’m sorry about your ham,” says {brute}. It isn’t your ham.",
+          "stays": "third",
+          "follows": "{brute} looks at {chief}, and at {third}’s back, and runs after the back.",
+          "joins": true
+        },
+        {
+          "tag": "The Baker",
+          "known": "the one in the apron",
+          "foe": "emberStarvedPilgrim",
+          "gifts": [
+            0,
+            -1,
+            0,
+            1
+          ],
+          "nature": [
+            -25,
+            15,
+            10,
+            5
+          ],
+          "moves": [
+            {
+              "id": "ask",
+              "way": "ask",
+              "label": "Ask about the apron",
+              "line": "“What do you bake?” you ask.",
+              "yes": "“I had an oven,” says {third}. “It’s still there. You can see the top of it when the river’s low.” They take the apron off, look at it, and put it on again.",
+              "no": "“Nothing,” says {third}.",
+              "tells": "flood"
+            },
+            {
+              "id": "one",
+              "way": "shame",
+              "ease": 32,
+              "label": "Ask how many they’ve robbed",
+              "line": "“How many so far?” you ask.",
+              "yes": "“One,” says {third}. “A woman with hams. She told us to keep warm.” Nobody says anything. “I’m taking them back,” says {third}, and starts to. {chief} tells them to sit down, and they don’t.",
+              "no": "“You’d be the second,” says {third}, and lifts the knife a little. It’s a bread knife.",
+              "does": "leave",
+              "needs": "flood"
+            },
+            {
+              "id": "flour",
+              "way": "bargain",
+              "ease": 44,
+              "label": "Promise them flour",
+              "line": "“Come to the inn,” you say. “There’ll be a sack of flour there with your name on it.”",
+              "yes": "{third} tells you the name, and spells it. Then they fold up the apron. “We’re bakers,” they inform {chief}. “We only forgot.”",
+              "no": "“People promise flour,” says {third}. “It’s always sand by the time it comes.”",
+              "does": "leave",
+              "needs": "flood",
+              "owes": 18
+            }
+          ],
+          "later": "I’ve got an oven again. Here. It’s yesterday’s, but it was a good yesterday.",
+          "wronged": "I waited for that flour.",
+          "beaten": "{third} is holding the bread knife by the blade, and offering you the handle.",
+          "stays": "",
+          "follows": ""
+        }
+      ]
+    },
+    {
+      "id": "bell",
+      "name": "Strangers at a great fire",
+      "scene": "The fire is far too big. They have burned a fence, a cart and most of a chapel door, and somebody is bringing more.",
+      "overheard": "You stay low and listen. “What if it rings and we don’t hear it?” somebody asks. “We’ll hear it.” “I slept last year,” says the first, so quietly that only you seem to notice. “A whole night. Nothing happened.”",
+      "told": "They’re waiting for a bell to ring. One of them slept a whole night last year. Nothing happened.",
+      "hears": "bell,doubt",
+      "people": [
+        {
+          "tag": "The Firekeeper",
+          "known": "the one talking to the fire",
+          "foe": "ferrumVotary",
+          "gifts": [
+            0,
+            -1,
+            2,
+            2
+          ],
+          "nature": [
+            5,
+            -35,
+            5,
+            35
+          ],
+          "moves": [
+            {
+              "id": "ask",
+              "way": "ask",
+              "label": "Ask what the fire is for",
+              "line": "“What’s it for?” you ask.",
+              "yes": "“It has to burn until the bell rings,” says {chief}. “Then it can go out, and so can we.” They don’t say which bell. They seem to think that you’d know.",
+              "no": "“Stand back,” says {chief}. “You’re in its light.”",
+              "tells": "bell"
+            },
+            {
+              "id": "rung",
+              "way": "lie",
+              "ease": 50,
+              "label": "Say that it has rung",
+              "line": "“It rang this morning,” you say. “I heard it from the road. Everybody stopped walking.”",
+              "yes": "Nobody moves. Then {chief} lets out a breath that must have been in there for years. “I was asleep,” they say. “Of course I was.” They watch the fire go down, all of it, and then they thank you. You wish they hadn’t.",
+              "no": "“How many times?” asks {chief}. You say a number. {chief} only shakes their head, and picks up a burning stick.",
+              "does": "all",
+              "needs": "bell"
+            },
+            {
+              "id": "wood",
+              "way": "calm",
+              "ease": 72,
+              "label": "Carry wood until evening",
+              "line": "You don’t say anything. You take off your pack, and go and get wood.",
+              "yes": "By evening you have a blister, and a place by the fire. {chief} nods to you as though you had been coming here for years. Nobody asks you for anything else.",
+              "no": "",
+              "does": "share",
+              "needs": "bell",
+              "minutes": 180,
+              "sure": true
+            }
+          ],
+          "later": "I’m learning to sleep in the dark. It’s all right, if somebody leaves a door open.",
+          "wronged": "I asked about that bell. Nobody heard it but you.",
+          "beaten": "{chief} has crawled to the fire, and is feeding it grass. “Help me or go away,” they say.",
+          "stays": "",
+          "follows": "",
+          "never": [
+            "scare",
+            "jest",
+            "shame"
+          ]
+        },
+        {
+          "tag": "The Woodcutter",
+          "known": "the one with half a door",
+          "foe": "tollgateHookman",
+          "gifts": [
+            5,
+            -2,
+            3,
+            -2
+          ],
+          "nature": [
+            0,
+            5,
+            -15,
+            20
+          ],
+          "moves": [
+            {
+              "id": "ask",
+              "way": "ask",
+              "label": "Ask where the door came from",
+              "line": "“Where did you get that?” you ask.",
+              "yes": "“The god’s house,” says {brute}. “The god wasn’t using it.” They put it on the fire. “{third} says I’m good at this,” they add.",
+              "no": "“It’s wood,” says {brute}.",
+              "tells": "good"
+            },
+            {
+              "id": "share",
+              "way": "feed",
+              "ease": 48,
+              "label": "Share your food",
+              "line": "You sit down on a log, which is a risk here, and share out what you have.",
+              "yes": "{brute} sits down as well. After a while they look at the log you’re both on, and at the fire. Then they decide not to. They don’t get up again.",
+              "no": "{brute} puts it on the fire. They watch it, to see if it’s the right sort.",
+              "does": "leave",
+              "needs": "",
+              "food": 1
+            }
+          ],
+          "later": "I make doors now. I’m good at this.",
+          "wronged": "I remember you. I’m slow, but I remember.",
+          "beaten": "{brute} sits up, and looks at the fire first. “Is it out?” they ask.",
+          "stays": "third",
+          "follows": "{brute} puts down the wood, and goes after {third}."
+        },
+        {
+          "tag": "The Doubter",
+          "known": "the one facing away",
+          "hush": "chief",
+          "foe": "reedpipePoacher",
+          "gifts": [
+            -1,
+            2,
+            0,
+            3
+          ],
+          "nature": [
+            -10,
+            20,
+            15,
+            -10
+          ],
+          "moves": [
+            {
+              "id": "ask",
+              "way": "ask",
+              "label": "Ask how long they’ve been here",
+              "line": "“How long have you been at this?” you ask.",
+              "yes": "“Two winters,” says {third}. “I came to fetch {brute} home. We’re from the same street.” They lower their voice. “I’ve never heard of any bell,” they say.",
+              "no": "“As long as it takes,” says {third}. It sounds learned by heart.",
+              "tells": "doubt"
+            },
+            {
+              "id": "moon",
+              "way": "calm",
+              "ease": 34,
+              "label": "Say it’s a good night to go home",
+              "line": "“It’s dry,” you say, “and there’s a moon. You could be home in three days.”",
+              "yes": "{third} gets up and takes hold of a sleeve. “Come on,” they tell {brute}. “We’ve run out of doors.” {chief} doesn’t turn round.",
+              "no": "“You don’t leave {brute} alone with a fire,” says {third}.",
+              "does": "leave",
+              "needs": "doubt"
+            },
+            {
+              "id": "slept",
+              "way": "turn",
+              "ease": 30,
+              "label": "Ask who fell asleep last year",
+              "line": "“Who was asleep last year?” you ask, loudly.",
+              "yes": "“I was,” says {third}. “A whole night with nobody watching. And nothing happened.” {chief} turns round with a face you haven’t seen before. {third} steps behind you, and then, to their credit, beside you.",
+              "no": "“Nobody slept,” says {third} at once. {chief} looks at them for a long time.",
+              "does": "side",
+              "needs": "doubt"
+            }
+          ],
+          "later": "We’re home. {brute} keeps looking at my mother’s door.",
+          "wronged": "You talk well. I hope somebody does it to you.",
+          "beaten": "“I don’t suppose you’re the bell,” says {third}, lying on their back.",
+          "stays": "",
+          "follows": "",
+          "joins": true
+        }
+      ]
+    },
+    {
+      "id": "spoons",
+      "name": "Strangers standing at a fire",
+      "scene": "One of them is standing very straight, with an arm round somebody much bigger. It looks like friendship, until you see which of them is being held up. The third has a doctor’s bag, and is holding it shut.",
+      "overheard": "You stay low and listen. “They’ll see it,” somebody whispers. “Then hold me straighter,” says somebody else, through their teeth.",
+      "told": "One of them is hurt. The others are holding them up so that we don’t see it.",
+      "hears": "hurt",
+      "people": [
+        {
+          "tag": "The Captain",
+          "known": "the one standing straight",
+          "foe": "courtDuelist",
+          "gifts": [
+            1,
+            2,
+            -2,
+            2
+          ],
+          "nature": [
+            15,
+            -5,
+            5,
+            25
+          ],
+          "moves": [
+            {
+              "id": "ask",
+              "way": "ask",
+              "label": "Ask who’s hurt",
+              "line": "“Which of you is hurt?” you ask.",
+              "yes": "“Nobody,” says {chief}. There is blood in their boot, and they can see that you’ve seen it. “Somebody,” says {chief}.",
+              "no": "“You will be,” says {chief}, and sits down rather suddenly, as if they had meant to.",
+              "tells": "hurt"
+            },
+            {
+              "id": "flask",
+              "way": "bargain",
+              "ease": 70,
+              "label": "Hold out a crimson flask",
+              "line": "You put the flask on a stone between you, and step back from it.",
+              "yes": "{brute} fetches it, because {chief} won’t. It’s quiet while they drink. “We were going to rob you,” says {chief}. “I’d like that remembered. We had a plan.”",
+              "no": "",
+              "does": "share",
+              "needs": "hurt",
+              "flask": 1,
+              "sure": true
+            },
+            {
+              "id": "wait",
+              "way": "scare",
+              "ease": 48,
+              "label": "Say that you can wait",
+              "line": "“I’m in no hurry,” you say, and sit down. “How’s the boot?”",
+              "yes": "It takes a quarter of an hour, and nobody says anything in it. Then {chief} says, “Take us to the road, {brute},” and is carried off with their chin up.",
+              "no": "“{brute},” says {chief}. “Put me down and deal with this.”",
+              "does": "all",
+              "needs": "hurt",
+              "minutes": 15,
+              "cold": true
+            }
+          ],
+          "later": "I walk with a stick. I’ve hit two people with it. It’s a good stick.",
+          "wronged": "You sat and watched me bleed. I’ve had time to think about it.",
+          "beaten": "{chief} is on the ground, and still, somehow, standing very straight.",
+          "stays": "",
+          "follows": ""
+        },
+        {
+          "tag": "The Bearer",
+          "known": "the big one",
+          "hush": "chief",
+          "foe": "carrionHeadsman",
+          "gifts": [
+            5,
+            -1,
+            4,
+            -1
+          ],
+          "nature": [
+            5,
+            -5,
+            15,
+            30
+          ],
+          "moves": [
+            {
+              "id": "ask",
+              "way": "ask",
+              "label": "Ask how far they’ve carried them",
+              "line": "“How long have you been holding them?” you ask.",
+              "yes": "“From the sea,” says {brute}. You try to work out how far that is, and stop. “It’s the leg,” says {brute}, and gets a look from {chief}.",
+              "no": "“I’m not tired,” says {brute}.",
+              "tells": "hurt"
+            },
+            {
+              "id": "turn",
+              "way": "calm",
+              "ease": 56,
+              "label": "Offer to take a turn",
+              "line": "“I can hold them for a bit,” you say.",
+              "yes": "{brute} looks at you for a long time. Then, as if it were made of glass, they pass you an elbow. They sit down. They’re asleep before they have finished sitting.",
+              "no": "“I’ve got them,” says {brute}. It isn’t a thing one should have asked.",
+              "does": "leave",
+              "needs": "hurt"
+            }
+          ],
+          "later": "My arms didn’t know what to do. I carry the firewood now.",
+          "wronged": "I can carry people. I can drop them, too.",
+          "beaten": "{brute} is on their knees, with their arms out. “Not {chief},” they say. “Me, if you have to.”",
+          "stays": "chief",
+          "follows": "{brute} goes with {chief}. It was never a question.",
+          "never": [
+            "scare"
+          ]
+        },
+        {
+          "tag": "The Physician",
+          "known": "the one with the bag",
+          "hush": "chief",
+          "foe": "courtSurgeon",
+          "gifts": [
+            -3,
+            0,
+            -1,
+            2
+          ],
+          "nature": [
+            -15,
+            10,
+            30,
+            -20
+          ],
+          "moves": [
+            {
+              "id": "ask",
+              "way": "ask",
+              "label": "Ask what’s in the bag",
+              "line": "You look at the bag. It clinks.",
+              "yes": "“Instruments,” says {third}, and lets you see. It’s spoons. “I told them I was a surgeon,” {third} whispers. “I was hungry. And then somebody got hurt.”",
+              "no": "“Instruments,” says {third}, and holds it tighter. It clinks.",
+              "tells": "spoons,hurt"
+            },
+            {
+              "id": "bind",
+              "way": "calm",
+              "ease": 42,
+              "label": "Show them how to bind a leg",
+              "line": "“Like this,” you say, on your own arm. “Tight, and then not so tight.”",
+              "yes": "{third} does it twice on your arm, and then once where it counts. {chief} swears, which everybody agrees is a good sign. When you get up to go, somebody has filled your water bottle.",
+              "no": "{third} tries it on your arm, and your hand goes blue. “I’ll keep practising,” they say.",
+              "does": "share",
+              "needs": "spoons",
+              "minutes": 30
+            },
+            {
+              "id": "show",
+              "way": "turn",
+              "ease": 42,
+              "label": "Ask to see the instruments",
+              "line": "“Show {chief} your instruments,” you say.",
+              "yes": "There’s a silence with spoons in it. “It’s been five days,” says {chief}. {third} is already running.",
+              "no": "“They’re being cleaned,” says {third}. {chief} is too tired to ask by whom.",
+              "does": "leave",
+              "needs": "spoons",
+              "cold": true
+            }
+          ],
+          "later": "I’ve got real ones now. Look. This one’s still a spoon.",
+          "wronged": "Five days I’d kept that up. Five days.",
+          "beaten": "{third} has both hands up. There’s a spoon in one of them.",
+          "stays": "",
+          "follows": "",
+          "joins": true
+        }
+      ]
+    }
+  ]
+}

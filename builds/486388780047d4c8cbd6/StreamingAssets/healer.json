@@ -1,0 +1,91 @@
+{
+  "about": "The healer of a town (Combat/Healers.cs, Docs/Healers.md): what they sell and when, what they teach and to whom, what they say at night. {name} is the healer, {home} their house. No numbers in any line.",
+  "rules": { "restockDays": 7, "badlyHurt": 50, "callMinutes": 40, "visitMinutes": 90, "nightGold": 20,
+    "handsTrust": 1, "handsMinutes": 120, "handsRank": 6, "brewTrust": 2, "warmTrust": 1, "openFrom": 15, "closedFrom": -15, "lessonMinutes": 30 },
+  "houses": [
+    { "town": "town", "id": "atlas.home.healer", "name": "The Hospital", "about": "It smells of vinegar and mint. Somebody has mended every blanket twice.", "lane": 36, "station": "atlas.homeInn" },
+    { "town": "atlas.town", "id": "atlas.home.healer.river", "name": "The Physic House", "about": "Bundles hang from every beam. The floor has been scrubbed white.", "lane": 60, "station": "atlas.inn" }
+  ],
+  "wares": [
+    { "ware": { "kind": "belt", "id": "salve" }, "left": [3, 3, 3, 2], "say": "Salve", "note": "For cuts, and for what gets into them." },
+    { "ware": { "kind": "belt", "id": "hp" }, "left": [2, 2, 2, 2], "say": "Crimson flask", "note": "Willow and mint. It closes wounds." },
+    { "ware": { "kind": "belt", "id": "draught" }, "left": [1, 1, 2, 3], "say": "Snow draught", "note": "For burns, and for fingers gone white." },
+    { "ware": { "kind": "belt", "id": "salts" }, "left": [2, 2, 2, 2], "say": "Smelling salts", "note": "For whoever has been hit on the head." },
+    { "ware": { "kind": "bench", "id": "willow", "price": 2 }, "left": [4, 3, 2, 1], "say": "Willow bark", "note": "Peeled in spring, when it comes off in one piece." },
+    { "ware": { "kind": "bench", "id": "mint", "price": 1 }, "left": [2, 5, 3, 0], "say": "River mint", "note": "There is none once the river freezes." },
+    { "ware": { "kind": "bench", "id": "dew", "price": 3 }, "left": [1, 2, 2, 0], "say": "Moon dew", "note": "Gathered before sunrise, a thimble at a time." },
+    { "ware": { "kind": "bench", "id": "bottle", "price": 2 }, "left": [3, 3, 3, 3], "say": "Empty bottle", "note": "Boiled clean." }
+  ],
+  "herbs": [
+    { "id": "willow", "gold": 3, "says": "“Chew it. Go on. Bitter? Good, that’s how you tell it from birch. Birch does nothing.”" },
+    { "id": "mint", "gold": 3, "says": "“Square stem. Always check the stem. There’s a plant that looks just like it and isn’t.”" },
+    { "id": "dew", "gold": 5, "says": "“Pick it before the sun’s on it, and never a leaf with holes. I got it wrong once and slept for two days.”" }
+  ],
+  "brews": [
+    { "id": "hp", "gold": 8, "says": "“Bark first, cold water, slow fire. Add the mint after you take it off the heat. Everybody adds it too early.”" },
+    { "id": "mp", "gold": 10, "says": "“You don’t boil dew. You breathe on the glass until it gathers. Yes, it takes all evening. Sit down.”" }
+  ],
+  "hands": [
+    "{name} holds the lamp while you tie the bandage. They undo it without a word and hand it back to you.",
+    "An old woman’s hand, a carter’s foot, a boy who swallowed a button. By the end you’ve stopped looking away.",
+    "You wash linen, boil it, and wash it again. Then {name} lets you close a cut, and watches your fingers closely.",
+    "“Talk to them while you work,” says {name}. “They’ll hold still for a story.” You tell one."
+  ],
+  "words": {
+    "greet": "Sit by the light. Let me see where it hurts.",
+    "well": "Your pulse is steady and your wounds have closed. Keep your money.",
+    "buy": "What have you got on the shelf?",
+    "buyNote": "Bandage things, herbs, bottles.",
+    "shelf": "“That’s all I have. Read the labels.”",
+    "bare": "“The shelf’s empty until I’ve been out again. Come back next week.”",
+    "winter": "“It’s winter. I can’t pick anything now.”",
+    "bought": "{name} wraps it in a strip of old sheet.",
+    "learn": "Could you teach me?",
+    "learnNote": "Herbs, brewing, looking after people.",
+    "lessons": "“Ask. I’d rather you ask than guess.”",
+    "herb": "What is {herb} good for?",
+    "brew": "Show me how you make the {herb}",
+    "hands": "Let me help with your patients",
+    "handsNote": "Two hours, and you’ll learn to tend wounds.",
+    "handsAgain": "“That’s enough for today.”",
+    "handsMaster": "“I’ve nothing left to teach you.”",
+    "notYet": "“I don’t teach that to people I’ve just met. Help somebody first, then come back.”",
+    "curt": "“I had a pupil once who was in a hurry. Bring me someone you’ve patched up yourself, then we’ll talk.”",
+    "herbsFirst": "“First you learn what goes in it.”",
+    "known": "You know this one.",
+    "talk": "Let’s talk about something else",
+    "home": "Where do you live?",
+    "homeSays": "“{home}. Look for the green sign with the leaf. I’m there in the mornings, then I do my rounds. At night, knock only if it’s bad.”",
+    "homeInn": "“Upstairs, at the back, over the kitchen. I’m down here in the mornings. At night, knock only if it’s bad.”",
+    "away": "The cots are made up and empty. The healer isn’t here.",
+    "awayHome": "{name} lives at {home}.",
+    "send": "Send for {name}",
+    "sendNote": "Somebody will run over.",
+    "sent": "The kitchen boy runs off. After a while {name} comes in with a bag, still chewing.",
+    "sendNight": "Wake {name}",
+    "sendNightNote": "Nobody likes being woken for a scratch.",
+    "leave": "Leave"
+  },
+  "night": [
+    { "bad": true, "openFrom": 15, "says": "A light comes down the stairs before you have knocked twice. “Oh, love. Come in, come in. Mind the step.”" },
+    { "bad": true, "openFrom": -15, "says": "The bolt slides back. {name} has a coat on over a nightshirt. They look at you, then open the door wider. “Sit. Not there.”" },
+    { "bad": true, "openFrom": -100, "says": "“Do you know what time it is?” Then they hold up the lamp. “Oh, for pity’s sake. Come in. Don’t bleed on the rug.”" },
+    { "bad": false, "openFrom": 15, "says": "A window opens. “Are you dying?” You say you aren’t. “Then come back in the morning.” It shuts." },
+    { "bad": false, "openFrom": -15, "says": "“Is it bad?” asks a voice behind the door. It waits. “Then come back in the morning.”" },
+    { "bad": false, "openFrom": -100, "says": "“You’re standing up and talking. Go to bed.” The light goes out." }
+  ],
+  "talk": [
+    { "id": "healer.greet.boil", "on": "greet", "role": "Healer", "text": "Mind the pot. It’s full of hot linen." },
+    { "id": "healer.greet.look", "on": "greet", "role": "Healer", "text": "Hold out your hands. Both. Good." },
+    { "id": "healer.greet.sour", "on": "greet", "role": "Healer", "trust": "sour", "text": "If you’re bleeding, sit down. If not, I’m busy." },
+    {"id": "healer.opinion.wash", "on": "opinion", "role": "Healer", "trust": "sour,neutral", "text": "If I could teach the valley one thing, it would be to wash."},
+    {"id": "healer.opinion.wait", "on": "opinion", "role": "Healer", "trust": "sour,neutral", "text": "People wait until it smells, then they want it fixed today."},
+    {"id": "healer.opinion.price", "on": "opinion", "role": "Healer", "trust": "warm,friend", "text": "I charge for bandages. Listening is free."},
+    {"id": "healer.opinion.brave", "on": "opinion", "role": "Healer", "trust": "warm,friend", "text": "It’s always the brave ones who faint first."},
+    { "id": "healer.remark.boots", "on": "remark", "role": "Healer", "text": "Half of what I see is wet boots. Dry your boots." },
+    { "id": "healer.remark.priest", "on": "remark", "role": "Healer", "text": "They send for the priest first. They should send for me." },
+    { "id": "healer.remark.thumb", "on": "remark", "role": "Healer", "text": "Somebody brought me a thumb in a jar. Their own." },
+    { "id": "healer.remark.night", "on": "remark", "role": "Healer", "period": "Dusk", "text": "I sleep in my boots. People always come at night." },
+    { "id": "healer.remark.winter", "on": "remark", "role": "Healer", "season": "Rimehush", "text": "Coughs, all day. I hear them in my sleep." }
+  ]
+}

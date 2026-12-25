@@ -1,0 +1,26 @@
+{
+  "fight": {
+    "rescued": "Next thing I knew, you were standing over me. Thank you.",
+    "close": "You were bleeding and you kept going. Don’t make a habit of it.",
+    "untouched": "Not a scratch on you. Where did you learn that?",
+    "other": "My hands are shaking. Are yours?",
+    "alone": "You did that alone? Sit down. I’ll write it up myself."
+  },
+  "night": {
+    "paid": "The healer says you paid. Nobody pays.",
+    "lamp": "Your lamp’s still burning. I looked.",
+    "alone": "You went out by yourself. We counted the hours, you know.",
+    "with": "This morning you couldn’t stand. Then you walked all that way."
+  },
+  "bread": {
+    "hurt": "There’s blood on this sack. Is it yours? Sit down.",
+    "shared": "There’s some missing. Did they eat? Good. Then it isn’t missing.",
+    "all": "All of it? I’d only counted on half.",
+    "paysAll": "The cook counts twelve gold into your hand.",
+    "paysNothing": "The cook pays you nothing.",
+    "paysHalf": "The cook pays you half.",
+    "story": "He told me his name this evening. He said it twice.",
+    "truth": "She took him home. He held the door for her.",
+    "silence": "He ate his piece. He asked whether you’d got home."
+  }
+}

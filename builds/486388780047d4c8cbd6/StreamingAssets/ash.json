@@ -1,0 +1,59 @@
+{
+  "book": "The guild’s book",
+  "written": "You write your name down slowly.",
+  "stopped": [
+    "“Write it again. The ink won’t hold on the second half.”",
+    "“The fire’s been at your name. And it stopped.”",
+    "“I’ve never seen it stop.”"
+  ],
+  "steward": "“You’ve come for the bell, then. It says every name in this book, at dusk.”",
+  "forgot": [
+    {"past": "miner", "text": "The widow at the pithead forgot you first. She had thanked you every morning."},
+    {"past": "shepherd", "text": "Your dog forgot you first. It stood in the gate and barked."},
+    {"past": "bellRinger", "text": "The sexton forgot you first. They asked what you were doing in their tower."},
+    {"past": "novice", "text": "The cloister forgot you first. Somebody else’s blanket was on your bed."},
+    {"past": "foundling", "text": "The one who found you forgot you first. They asked whose child you were."},
+    {"past": "reaver", "text": "Your sergeant forgot you first. They counted the line, and stopped before you."},
+    {"past": "rogue", "text": "Your fence forgot you first. They charged you the full price."},
+    {"past": "starseer", "text": "Your teacher forgot you first. They showed you the North Star, very kindly."}
+  ],
+  "names": ["Wen Tallow", "Pim Harrow", "Old Anselm", "Marra Finch", "Tobit Lane", "Isa Quill", "Corin Weir", "Dorrit Shaw", "Hale Ostler", "Nan Sedge", "Bettany Cope", "Rafe Miller"],
+  "rings": "The bell says names. {one}. {two}. {three}.",
+  "yours": "The bell says names. {one}. {two}. Yours.",
+  "gap": "The bell says {one}. It waits, as if somebody were late. Then {two}.",
+  "hush": "Shh. That’s the names.",
+  "heard": "That was you. It’s got you now.",
+  "cinder": {
+    "foe": "Somebody on the road",
+    "name": "Edda Marl",
+    "opens": "This one has a cinder where the breath should be. It glows when they talk.",
+    "asks": "“Say my name. {name}. Say it before it’s read.”",
+    "say": "Say it",
+    "said": "“{name}.” The cinder goes dark.\n“There,” they say. “That’s me.”",
+    "goes": "They get up, and go off down the road quite slowly, like anybody.",
+    "who": "Who is reading it?",
+    "reads": "“It was at the door. It had my mother’s name already.”",
+    "leave": "Walk on",
+    "left": "Behind you they say it themselves.\nEach time there is a little less of it."
+  },
+  "door": {
+    "title": "The doorway",
+    "opens": "Somebody cut a name over the door.\nYou read it twice, and can’t say it.",
+    "feel": "Feel the letters",
+    "felt": "They are warm, like a cup just put down.",
+    "through": "Go in",
+    "gone": "The same field on the other side.\nYou wipe your feet. You couldn’t say why.",
+    "leave": "Walk on",
+    "friend": "I bought wool here once. From... I bought wool here."
+  },
+  "fire": {
+    "sit": "Stay by the fire a while",
+    "asks": "“Say your name. Go on. I’ll tell you if there’s any missing.”",
+    "say": "Say it",
+    "said": "“All there,” says {friend}. “Same as yesterday. Good.”",
+    "know": "You know my name",
+    "knows": "“I do. I like to hear that you do.”",
+    "silent": "Say nothing",
+    "quiet": "“I’ll do it, then.” {friend} says it for you, and nods at the fire."
+  }
+}

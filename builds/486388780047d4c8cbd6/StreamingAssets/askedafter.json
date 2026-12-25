@@ -1,0 +1,28 @@
+{
+  "ask": "Have you heard of {place}?",
+  "no": [
+    "Is that a place or a person?",
+    "Never. And I’ve lived here all my life.",
+    "Say it again? No. Sorry.",
+    "No. Should I have?",
+    "Not that I remember. And I remember most things.",
+    "Sorry. Not a word of it.",
+    "Can’t say I have. Is it far?"
+  ],
+  "sure": [
+    "{first}! Down by the mill. No. That’s {second}.",
+    "{first}? Course. My cousin married there. Or was that {second}?"
+  ],
+  "found": [
+    "Funny. I’ve a cask here with that burned into the lid. I thought it was the cooper.",
+    "My grandmother sang something with that in it. I never knew it was a place.",
+    "There’s a stone by the ford with letters like that. Most of them rubbed off.",
+    "A woman paid me with a coin from there once. I kept it. Nobody else will take it."
+  ],
+  "stranger": "Somebody came in this morning who can’t say where from. They sit by the road in Bellhaven.",
+  "foundEvery": 5,
+  "sureEvery": 6,
+  "sureMost": 2,
+  "strangerAfter": 3,
+  "foundBy": 2
+}

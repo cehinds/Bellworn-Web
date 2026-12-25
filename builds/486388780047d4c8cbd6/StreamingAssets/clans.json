@@ -1,0 +1,80 @@
+{
+  "unnamed": [{ "id": "eye", "odds": 7 }, { "id": "breath", "odds": 5 }],
+  "clans": [
+    { "id": "varrow", "name": "Varrow", "does": "You notice things other people miss.", "talent": 4,
+      "story": "The Varrows kept the hill beacons. They watched for riders long after there was anyone to warn.",
+      "rumor": "Shepherds say a Varrow never needed the beacon to see who was coming.",
+      "traits": [{ "id": "eye", "odds": 26 }, { "id": "breath", "odds": 4 }] },
+    { "id": "tolm", "name": "Tolm", "does": "You hold on when others let go.", "talent": 2,
+      "story": "The Tolms hauled salt over the pass, winter and summer. Most of them are buried beside the road.",
+      "rumor": "They say one of them walked for nine days, and only sat down when somebody asked.",
+      "traits": [{ "id": "breath", "odds": 24 }, { "id": "eye", "odds": 4 }] },
+    { "id": "sabrel", "name": "Sabrel", "does": "Your hands are quick.", "talent": 1,
+      "story": "The Sabrels taught dancing and fencing in the same room. The money was in the dancing.",
+      "rumor": "People close their shutters when a Sabrel stares. Nobody will say why.",
+      "traits": [{ "id": "eye", "odds": 18 }] },
+    { "id": "orrin", "name": "Orrin", "does": "People listen when you talk.", "talent": 5,
+      "story": "The Orrins settled other people’s quarrels. In the end nobody was left to settle theirs.",
+      "rumor": "Their hearth is said to burn without wood. It’s been cold for years.",
+      "traits": [{ "id": "eye", "odds": 22 }] }
+  ],
+  "eye": {
+    "wound": "strainedEyes",
+    "lowHealth": 25, "momentsMost": 3,
+    "seeCost": 6, "wayCost": 11,
+    "seenPercent": 150, "readPercent": 50,
+    "strainSight": 1, "strainWay": 2, "strainWarn": 4, "strainHurt": 7, "nightEase": 4,
+    "tearsLeast": 2, "tearsMost": 3,
+    "bossLearns": 2, "bossNudge": 20,
+    "growth": [6, 16], "growthSight": 1, "growthBoss": 2,
+    "sleepTurns": 2, "dreadHealth": 30, "bindVulnerable": 1, "turnMark": 2,
+    "wakes": "Everything slows. For a moment you see exactly what it’s going to do.",
+    "warns": "Your sight swims",
+    "hurts": "Something burns behind your eyes",
+    "tears": "Something tears behind your eyes, and it’s quiet",
+    "shrugs": "won’t meet your eyes",
+    "learned": "has learned not to look at you",
+    "changing": "Your eyes are changing", "page": "Behind your eyes", "picture": "eyeOpens",
+    "sight": { "id": "sight", "name": "The Long Look", "does": "You see where it’s open, and where its next blow will go", "hurtDoes": "It hurts to look. Rest, or you could lose this" },
+    "ways": [
+      { "id": "forget", "name": "Lost Thought", "does": "It forgets the move it was about to make", "price": "Your guard drops while you look.", "told": "forgets what it was doing" },
+      { "id": "turn", "name": "Wrong Friend", "does": "It strikes one of its own instead", "price": "The others see you do it, and hit you harder.", "told": "looks at its own side" },
+      { "id": "dread", "name": "Old Fear", "does": "If it’s badly hurt, it sees what it fears most and runs", "price": "You see it too. Your next blow is softer.", "told": "sees something behind you, and runs" },
+      { "id": "sleep", "name": "Heavy Lids", "does": "It sleeps until somebody strikes it", "price": "Your own arms get heavy.", "told": "falls asleep on its feet" },
+      { "id": "bind", "name": "Hold Still", "does": "It can’t move or guard itself", "price": "Neither can your legs.", "told": "can’t move" }
+    ]
+  },
+  "breath": {
+    "wound": "rawLungs",
+    "lowHealth": 25, "momentsMost": 3,
+    "strainWarn": 5, "strainHurt": 8, "nightEase": 4,
+    "tearsLeast": 2, "tearsMost": 3,
+    "growth": [6, 18],
+    "ebbTurns": 1,
+    "ribsGuard": 4, "ribsEbb": 1, "furyHarder": 25, "longTurns": 1, "longHunger": 180, "rushCost": 150, "rushDraw": 1,
+    "runs": 60, "eats": 35,
+    "wakes": "Your lungs open, all the way down. You didn’t know there was that much of you.",
+    "warns": "Your ribs ache",
+    "hurts": "Something gives in your chest",
+    "tears": "Something tears in your chest, and a breath is only a breath again",
+    "leaves": "It leaves you. Your arms are like lead",
+    "emptied": "You could eat the table",
+    "changing": "Your breath is deeper", "page": "Under your ribs", "picture": "breathOpens",
+    "hurtDoes": "It hurts to breathe in. Rest, or you could lose this",
+    "limits": [
+      { "name": "Deep Breath", "does": "You’re stronger for a few turns. Then your arms give out", "told": "breathes in, and in",
+        "turns": 3, "sp": 1, "harder": 0, "openCost": 6, "turnCost": 2, "strain": 1, "hunger": 90, "tires": 30 },
+      { "name": "Past the Burn", "does": "You hit harder and tire less. It costs more, too", "told": "stops feeling it",
+        "turns": 3, "sp": 2, "harder": 15, "openCost": 8, "turnCost": 4, "strain": 2, "hunger": 180, "tires": 60 },
+      { "name": "Nothing Held Back", "does": "Everything you have, for a moment. Win before it ends", "told": "lets go of all of it",
+        "turns": 2, "sp": 3, "harder": 35, "openCost": 12, "turnCost": 6, "strain": 3, "hunger": 300, "tires": 110 }
+    ],
+    "ways": [
+      { "id": "ribs", "name": "Iron Ribs", "does": "Your chest locks, and blows glance off it", "price": "Your arms stay heavy for longer afterwards." },
+      { "id": "fury", "name": "Hot Blood", "does": "Your blows land harder while it lasts", "price": "You don’t guard yourself as well." },
+      { "id": "slow", "name": "Slow Heart", "does": "Once you’ve breathed in, holding it doesn’t hurt", "price": "You stay calm, and hit no harder than usual." },
+      { "id": "long", "name": "Long Wind", "does": "It lasts longer", "price": "You’ll be starving afterwards." },
+      { "id": "rush", "name": "Racing Heart", "does": "You always see one more move", "price": "Every breath hurts more." }
+    ]
+  }
+}

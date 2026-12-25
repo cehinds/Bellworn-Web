@@ -1,0 +1,423 @@
+{
+  "version": 1,
+  "pointsPerClear": 1,
+  "counter": 3,
+  "items": [
+    {
+      "id": "reaver",
+      "armor": "aOldMail",
+      "cardTint": "#e8603c",
+      "name": "Warrior",
+      "heirloom": "forsakenMedallion",
+      "kit": "greatsword",
+      "passive": "counter",
+      "amount": 0,
+      "passiveText": "What your guard stops, your next blow gives back.",
+      "strategy": "Guard then Strike to empower Smash. Hold the Line: +Block after an Attack, Counter as 2nd+ card.",
+      "cards": [
+        {
+          "id": "turningCut",
+          "name": "Turning Cut",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 5,
+          "trigger": "Guard",
+          "bonusHit": 4,
+          "replaces": "nova",
+          "tags": [
+            "steel",
+            "recipe:strike",
+            "accent:sweep",
+            "backdrop:guard",
+            "motion:counter",
+            "opener",
+            "school:martial",
+            "damage:slashing",
+            "role:strike",
+            "camp:physical"
+          ],
+          "vulnerable": 1
+        },
+        {
+          "id": "holdLine",
+          "name": "Hold the Line",
+          "art": "guardCounter",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "trigger": "Attack",
+          "replaces": "ember",
+          "tags": [
+            "steel",
+            "subject:guard",
+            "role:skill",
+            "accent:counter",
+            "school:martial",
+            "role:defend",
+            "camp:physical"
+          ],
+          "block": 5,
+          "bonusBlock": 4,
+          "grammar": [
+            "Chain 2+ → Gain Counter 1"
+          ]
+        }
+      ],
+      "hand": 4,
+      "starterKit": "greatsword",
+      "starterIds": [
+        "strike_2",
+        "guard_2",
+        "strike_3",
+        "guard_3",
+        "holdLine"
+      ],
+      "revision4": {
+        "kit": "greatsword",
+        "hand": 4,
+        "ids": [
+          "strike_2",
+          "guard_2",
+          "strike_3",
+          "guard_3",
+          "strike_4",
+          "guard_4",
+          "holdLine"
+        ]
+      },
+      "revision3": {
+        "kit": "greatsword",
+        "hand": 4,
+        "ids": [
+          "strike_2",
+          "guard_2",
+          "strike_3",
+          "guard_3"
+        ],
+        "attributes": [
+          3,
+          1,
+          1,
+          0
+        ]
+      },
+      "revision2": {
+        "kit": "greatsword",
+        "hand": 4,
+        "ids": [
+          "reply",
+          "openingCut",
+          "turningCut",
+          "holdLine"
+        ]
+      },
+      "attributes": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "rogue",
+      "armor": "aLacedJerkin",
+      "cardTint": "#4fd6a0",
+      "name": "Rogue",
+      "heirloom": "cutpursesCoin",
+      "kit": "twinDaggers",
+      "passive": "sequence",
+      "amount": 3,
+      "passiveText": "Your third card each turn does more. Two blows at one foe open it for friends.",
+      "strategy": "Chill a foe with Slipstep. Save Nightfall or a defense for your third play to gain Sequence.",
+      "cards": [
+        {
+          "id": "slipstep",
+          "name": "Slipstep",
+          "art": "riposte",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Counter",
+          "replaces": "reply",
+          "tags": [
+            "born:arcane/frost",
+            "frost",
+            "ward",
+            "role:skill",
+            "subject:counter"
+          ],
+          "block": 4,
+          "chill": 3,
+          "element": "Frost"
+        },
+        {
+          "id": "nightStitch",
+          "name": "Night Stitch",
+          "art": "starSlicer",
+          "clip": "attack",
+          "sp": 2,
+          "stance": "Attack",
+          "hit": 7,
+          "replaces": "nova",
+          "tags": [
+            "storm",
+            "signature",
+            "subject:counter",
+            "school:martial",
+            "damage:piercing",
+            "camp:physical"
+          ],
+          "grammar": [
+            "Per Card · Deal 3"
+          ],
+          "element": "Storm",
+          "magic": 5
+        },
+        {
+          "id": "wisp",
+          "name": "Wisp",
+          "art": "flameToBlade",
+          "clip": "cast",
+          "stance": "Attack",
+          "hit": 2,
+          "replaces": "ember",
+          "tags": [
+            "fire",
+            "attack",
+            "opener"
+          ],
+          "element": "Fire",
+          "mp": 1,
+          "burn": 1
+        }
+      ],
+      "starterKit": "twinDaggers",
+      "starterIds": [
+        "twinStrike_2",
+        "twinGuard_2",
+        "looseArrow",
+        "twinGuard_3",
+        "flungDagger",
+        "slipstep"
+      ],
+      "revision4": {
+        "kit": "twinDaggers",
+        "ids": [
+          "twinStrike_2",
+          "twinGuard_2",
+          "twinStrike_3",
+          "twinGuard_3",
+          "twinStrike_4",
+          "twinGuard_4",
+          "slipstep"
+        ]
+      },
+      "revision3": {
+        "kit": "twinDaggers",
+        "ids": [],
+        "attributes": [
+          1,
+          3,
+          0,
+          1
+        ]
+      },
+      "attributes": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "keepsake": "aHuntingBow",
+      "basics": [
+        {
+          "id": "looseArrow",
+          "name": "Loose an Arrow",
+          "art": "strike",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 3,
+          "tags": [
+            "basic",
+            "steel",
+            "recipe:strike",
+            "school:martial",
+            "camp:physical",
+            "damage:piercing",
+            "delivery:ranged",
+            "accent:keen",
+            "subject:arrow",
+            "shot:arrow"
+          ],
+          "reach": 3
+        },
+        {
+          "id": "flungDagger",
+          "name": "Thrown Dagger",
+          "art": "riposte",
+          "clip": "attack",
+          "sp": 1,
+          "stance": "Attack",
+          "hit": 3,
+          "tags": [
+            "basic",
+            "steel",
+            "recipe:strike",
+            "school:martial",
+            "camp:physical",
+            "damage:piercing",
+            "delivery:ranged",
+            "subject:keen",
+            "shot:dagger"
+          ],
+          "reach": 3
+        }
+      ],
+      "revision5": {
+        "kit": "twinDaggers",
+        "ids": [
+          "twinStrike_2",
+          "twinGuard_2",
+          "twinStrike_3",
+          "twinGuard_3",
+          "slipstep"
+        ]
+      }
+    },
+    {
+      "id": "starseer",
+      "armor": "aWoolRobe",
+      "cardTint": "#a79bff",
+      "name": "Mage",
+      "heirloom": "starstoneShard",
+      "kit": "stave",
+      "passive": "elements",
+      "amount": 1,
+      "amountPerMind": 2,
+      "amountEveryLevels": 2,
+      "memorizes": true,
+      "passiveText": "Elements: switch element between spells for bonus damage or Block.",
+      "strategy": "Cast Bolt before Blast to save 1 SP. Ward lasts. Spend 1 SP to recover 2 MP; Recovery casts as Storm.",
+      "cards": [
+        {
+          "id": "arcaneRecovery",
+          "name": "Arcane Recovery",
+          "art": "frostVeil",
+          "clip": "cast",
+          "sp": 1,
+          "stance": "Guard",
+          "replaces": "skill",
+          "tags": [
+            "storm",
+            "school:arcane",
+            "role:skill",
+            "camp:spell",
+            "subject:ward"
+          ],
+          "element": "Storm",
+          "magic": 1,
+          "restoreMp": 2
+        },
+        {
+          "id": "astralVeil",
+          "name": "Astral Veil",
+          "art": "aegisOfEmbers",
+          "clip": "block",
+          "sp": 1,
+          "stance": "Guard",
+          "replaces": "reply",
+          "tags": [
+            "born:arcane/fire",
+            "fire",
+            "ward",
+            "opener"
+          ],
+          "block": 4,
+          "element": "Fire",
+          "burn": 2
+        },
+        {
+          "id": "equinox",
+          "name": "Equinox",
+          "art": "astralCleave",
+          "clip": "cast",
+          "sp": 2,
+          "stance": "Smash",
+          "hit": 3,
+          "replaces": "nova",
+          "tags": [
+            "storm",
+            "signature",
+            "subject:smash",
+            "school:arcane",
+            "damage:slashing",
+            "camp:spell"
+          ],
+          "element": "Storm",
+          "magic": 4,
+          "kind": "Smash",
+          "all": true,
+          "chain": 5
+        },
+        {
+          "id": "snowlight",
+          "name": "Snowlight",
+          "art": "frostVeil",
+          "clip": "cast",
+          "stance": "Counter",
+          "replaces": "ember",
+          "tags": [
+            "frost",
+            "ward"
+          ],
+          "block": 4,
+          "chill": 3,
+          "element": "Frost",
+          "mp": 2
+        }
+      ],
+      "starterKit": "stave",
+      "starterIds": [
+        "rodStrike_2",
+        "rodGuard_2",
+        "rodStrike_3",
+        "rodGuard_3",
+        "arcaneRecovery"
+      ],
+      "revision4": {
+        "kit": "stave",
+        "ids": [
+          "rodStrike_2",
+          "rodGuard_2",
+          "rodStrike_3",
+          "rodGuard_3",
+          "rodStrike_4",
+          "rodGuard_4",
+          "arcaneRecovery"
+        ]
+      },
+      "revision3": {
+        "kit": "stave",
+        "ids": [],
+        "attributes": [
+          1,
+          1,
+          0,
+          3
+        ]
+      },
+      "attributes": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "keepsake": "aFirstBook",
+      "arts": [
+        "focusBinding"
+      ]
+    }
+  ]
+}

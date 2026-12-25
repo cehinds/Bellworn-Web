@@ -1,0 +1,53 @@
+{
+  "fadesAfter": 9,
+  "knownFrom": 4,
+  "keeps": 24,
+  "known": "I know it.",
+  "marked": "Mark it for me.",
+  "led": "Lead the way.",
+  "never": { "warm": ["Do you know where {place} is?"], "dry": ["Do you know where {place} is? Be honest."], "gruff": ["You know where {place} is?"] },
+  "faded": { "warm": ["Do you remember where {place} is?"], "dry": ["You’ve been to {place}. Remember the way?"], "gruff": ["You’ve been to {place}. Still know the way?"] },
+  "onKnown": { "warm": ["Good. Lead on, then."], "dry": ["We’ll see."], "gruff": ["Then don’t get us lost."] },
+  "onMarked": { "warm": ["There. Can’t miss it."], "dry": ["There. Try not to miss it."], "gruff": ["There."] },
+  "onLed": { "warm": ["Stay close, then."], "dry": ["Follow me. It’s not hard."], "gruff": ["Keep up."] },
+  "roughly": { "warm": ["Somewhere round here. Don’t hold me to it."], "dry": ["About there. Give or take a field."], "gruff": ["Round there. Ask when you’re close."] },
+  "missed": { "warm": ["Wasn’t that our turn?"], "dry": ["That was the turn. Back there."], "gruff": ["Wrong way."] },
+  "behind": { "warm": ["No need to keep looking back. It’s this way."], "dry": ["Look where we’re going. It helps."], "gruff": ["Eyes front."] },
+  "ways": [
+    "Out by the {gate} gate, over {bridge}, and look for {sign}.",
+    "Out by the {gate} gate and over {bridge}.",
+    "Out by the {gate} gate, and look for {sign}.",
+    "Over {bridge}, and look for {sign}.",
+    "Out by the {gate} gate.",
+    "Over {bridge}.",
+    "Look for {sign}.",
+    "Out by the {gate} gate, then {way}.",
+    "Go {way}, and look for {sign}.",
+    "Go {way}."
+  ],
+  "streets": ["{street}, {side} of {known}", "{street}, by {known}", "{street}", "{side} of {known}", "by {known}"],
+  "near": "It’s not far. You’ll see it.",
+  "ask": "Lead the way.",
+  "own": "I’ll find it myself.",
+  "onAsked": { "warm": ["Of course. Come on, it’s this way."], "dry": ["Fine. Stay where I can see you."], "gruff": ["This way. Don’t dawdle."] },
+  "herePerson": { "warm": ["There’s {place}. Go on."], "dry": ["{place}, as promised."], "gruff": ["There. {place}."] },
+  "hereDoor": { "warm": ["In here. After you."], "dry": ["It’s through here."], "gruff": ["In there."] },
+  "herePlace": { "warm": ["Here we are."], "dry": ["This is it."], "gruff": ["Here."] },
+  "quiet": {
+    "halt": { "warm": ["Wait. Everybody down. We go softly from here."], "dry": ["Stop. Heads down, and mind the twigs."], "gruff": ["Halt. Down. Not a sound."] },
+    "low": { "warm": ["Get down. They’ll see you."], "dry": ["You’re standing up. Everybody can see that."], "gruff": ["Down. Now."] },
+    "lowAgain": { "warm": ["Please. Down here, with us."], "dry": ["Lower. No, lower than that."], "gruff": ["I said down."] },
+    "given": { "warm": ["Well. They’ve seen us now."], "dry": ["So much for quiet."], "gruff": ["They heard you."] },
+    "givenAngry": { "warm": ["I asked you to keep down! Somebody could have died."], "dry": ["I said quiet. Which part was hard?"], "gruff": ["Are you deaf? I said down!"] },
+    "unseen": { "warm": ["They never knew we were there. That was well done.", "Not a sound. Breathe now, all of you."], "dry": ["Not one head turned. I’m almost impressed.", "In and out. They’ll be wondering for weeks."], "gruff": ["Good feet.", "Clean. Move on."] },
+    "laterGood": { "warm": ["You were quiet as a cat back there. I’d take you along again.", "I keep thinking about back there. Not one twig. Where did you learn that?"], "dry": ["You can be quiet, then. Good to know.", "That was nicely done back there. Don’t let it go to your head."], "gruff": ["You kept your head down. Good.", "Quiet back there. Do it like that again."] },
+    "laterBad": { "warm": ["Next time I say down, get down. Please. I worry.", "Back there. I’m not angry. I was frightened, that’s all."], "dry": ["About the sneaking. We should practise. You should.", "They heard you from the next valley. I’m only saying."], "gruff": ["Next time you stand up, you go in alone.", "You nearly got us killed. Don’t do it twice."] }
+  },
+  "idle": {
+    "toHall": { "warm": ["Shall we go by the guild hall? There may be work."], "dry": ["There’s always somebody in the guild hall who needs something."], "gruff": ["Guild hall. Let’s find work."] },
+    "board": { "warm": ["Let’s see what’s up there.", "Come on, before somebody takes the good one.", "You read them out. I like how you do the voices."], "dry": ["There’s a new sheet on the board.", "Somebody’s nailed up another one. Crooked.", "Shall we look? It’s that or more soup."], "gruff": ["Board’s fresh. Come on.", "Board. Then food."] },
+    "news": { "warm": ["Something new went up on the board this morning.", "Have you been to the board yet? I ran out of nails.", "The board’s full again. I had to take my own list down."], "dry": ["Something new went up on the board this morning.", "I’ve put up fresh ones. Three of them can even spell.", "The board’s behind you. It doesn’t bite."], "gruff": ["Board’s fresh.", "New paper on the board."] },
+    "bed": { "warm": ["I can’t keep my eyes open. Sleep well, you."], "dry": ["That’s enough for one day. I’m off to bed."], "gruff": ["Bed. You too."] },
+    "company": { "warm": ["On your own? Come here. I know who could use another hand."], "dry": ["On your own? I know who could use another hand."], "gruff": ["On your own? Come here."] }
+  }
+}

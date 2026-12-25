@@ -1,0 +1,102 @@
+{
+  "overheard": {
+    "first": "They’re awake.",
+    "leader": [
+      "So they can walk. Good.",
+      "Leave them be. They’ll want some peace.",
+      "Already? Ha! I said three days!",
+      "We did our part. What more do they want?",
+      "Already? Should they be up?",
+      "The left leg’s slower than the right.",
+      "They stood up to that thing alone.",
+      "What if it comes looking for them?"
+    ],
+    "friend": [
+      "You carried them the whole way down. Go and say hello.",
+      "You’ve asked after them twice this morning.",
+      "You said they’d die. Go on.",
+      "A name, maybe. Go and ask.",
+      "Go and ask, before you wear through the floor.",
+      "Try hello first.",
+      "Then go and tell them so.",
+      "Then it’s better to be friends. Go on."
+    ]
+  },
+  "desk": {
+    "greets": "You’re on your feet. The healer said another week.",
+    "money": "I need money.",
+    "work": "Then you want work. It’s on the board, and we pay when it’s done.",
+    "notAlone": "I wouldn’t go alone. Not the way you’re standing.",
+    "whoCarried": "Who carried me in?",
+    "carried": "Behind you. The loud table.",
+    "what": "What is this place?",
+    "place": "People bring us their trouble. We bring it back smaller.",
+    "interrupt": "I have."
+  },
+  "leader": {
+    "howAre": [
+      "You look better. Last time you looked dead.",
+      "You’re up. Good.",
+      "Look at you! You were mostly blood!",
+      "You’re standing. So the healer does know something.",
+      "How’s the arm? Can you feel your fingers? All of them?",
+      "You sleep with your hand closed. As if you had hold of somebody.",
+      "Anybody who goes up there alone, I’ll stand next to.",
+      "You’re not bleeding, are you? Good. I can’t look at it."
+    ],
+    "thank": "Thank you for carrying me.",
+    "thanked": [
+      "Save it. Hit something for me one day.",
+      "It was on our way.",
+      "Thank my friend, who had the legs. I did the talking.",
+      "Anybody from the guild would have done it. That’s the rule.",
+      "Don’t thank me yet. You’re as white as the wall.",
+      "You’d turned back for somebody. So did we.",
+      "No need. Best thing that’s happened all month.",
+      "I said we should run. The others wouldn’t. I’m glad."
+    ],
+    "name": "I’m {leader}. You I only know half of.",
+    "saw": "What did you see up there?",
+    "sawWon": "You were standing there with your eyes shut. You wouldn’t let go of your weapon.",
+    "sawLost": "You lay where it had left you. It hadn’t even stepped on your hand.",
+    "sawRoad": "Only you, on the road. Nobody else for a mile.",
+    "tracks": "There were tracks down the far side. People, running. We lost them at the stream.",
+    "weapon": "Where’s my own weapon?",
+    "gone": "Gone. Something had dragged it off. North.",
+    "needWork": "I need work.",
+    "asksFor": "This one needs work, {leader}."
+  },
+  "offer": {
+    "asks": [
+      "We leave now. If you can stand, you can come.",
+      "There’s room for one more.",
+      "Come with us! It’s only bread.",
+      "We don’t take strangers. We’ll take you.",
+      "We could use one more. No. You should be in bed.",
+      "We’re one short, and you keep looking at the door.",
+      "Come with us. If your legs go, lean on me.",
+      "I like it better with more of us."
+    ],
+    "then": [
+      "",
+      "If you’re up to it.",
+      "If you’re well enough, I mean.",
+      "You walk at the back till that arm’s right.",
+      "",
+      "We’ll walk slowly.",
+      "",
+      "Can you run? Just in case."
+    ],
+    "friendThen": [
+      "",
+      "",
+      "",
+      "",
+      "Let them decide.",
+      "",
+      "",
+      ""
+    ],
+    "smallJob": "Or there’s something small, here in town. The lamp at the {side} gate wants oil before dark."
+  }
+}

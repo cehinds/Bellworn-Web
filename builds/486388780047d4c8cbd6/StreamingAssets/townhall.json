@@ -1,0 +1,40 @@
+{
+  "rules": {
+    "ground": 900, "scarcer": 35, "gift": 300,
+    "standing": 2, "harshMore": 1, "openLess": 1, "eachMore": 1, "giftHonor": 5, "trust": 2,
+    "firstPercent": 50
+  },
+  "models": [
+    {"id": "small", "name": "A small house", "about": "One floor under a low roof, a hearth and a bed.", "price": 3000, "days": 16, "storeys": 1, "stone": false},
+    {"id": "upper", "name": "A house with an upper floor", "about": "Timber on stone footings, and stairs to sleep above.", "price": 4200, "days": 24, "storeys": 2, "stone": false},
+    {"id": "stone", "name": "A stone house", "about": "Dressed walls, two floors. Your grandchildren will curse the stairs.", "price": 5800, "days": 32, "storeys": 2, "stone": true}
+  ],
+  "words": {
+    "greet": "{l} puts the pen down. “Sit, if you like. What does the town owe you, or you the town?”",
+    "greetKnown": "{l} waves you past the bench. “You again. Good. What is it this time?”",
+    "leads": "“I keep the list of who is angry with whom,” says {l}. “That’s most of the work. The rest is roofs.”",
+    "sign": "A board under a little roof. “Town ground. Ask {l} at the town hall.”",
+    "own": "The board has your name on it, spelled almost right. Nothing has been built here yet.",
+    "works": "A scrap of paper is nailed over your name. “Come back when there’s a roof to talk about. {b}.”",
+    "ready": "{b} leans on the new door. “The rest of the money, and it opens.”",
+    "wanted": "{l} doesn’t offer you the bench. “The watch has your name on a list. Settle that, and then come and talk about ground.”",
+    "debt": "“You owe {o} for a house already,” says {l}. “Pay that first. I have to look people in the eye here.”",
+    "unknown": "“Ground here is for people who stay,” says {l}. “Nobody has told me a thing about you yet. Do something the town will talk about, and ask again.”",
+    "more": "“You hold ground here already,” says {l}. “People count such things. Do a little more for them, and I can defend it.”",
+    "giftNo": "{l} pushes the coins back across the table with one finger. “I’ll forget you did that.”",
+    "giftYes": "{l} looks at the coins, and then at the roof, where it leaks. “The town thanks you.” The paper is already on the table.",
+    "granted": "{l} takes a fresh sheet and writes slowly. “You may build. Pick your ground, pay for it, and don’t block the street.”",
+    "choose": "{l} turns the map round for you. “These are free. Don’t mind the wine.”",
+    "none": "“It’s all built on,” says {l}. “Come back when somebody has died or given up.”",
+    "bought": "{l} presses the town’s seal into the wax. “That’s yours, down to the worms. Now find somebody to build on it. {b} is honest, and slow.”",
+    "catalogue": "{b} unrolls three drawings and holds the corners down with a hammer. “Half now, for the timber. The rest when you have the key.”",
+    "begun": "{b} spits in both hands. “We start tomorrow. Come by, but don’t stand under anything.”",
+    "stakes": "The ground is staked out, and somebody has stolen one of the stakes.",
+    "walls": "The walls are up on your ground. {b} says the back one is straight.",
+    "done": "{b} finds you, with sawdust in both ears. “It’s finished. Half the money is still open, and then the key is yours.”",
+    "waiting": "“No hurry,” says {b}. “It won’t walk off. But the key stays with me.”",
+    "key": "{b} counts, nods and drops the key into your hand. It’s still warm. “The third stair creaks. I left it that way so you hear the children.”",
+    "keyLow": "{b} counts, nods and drops the key into your hand. It’s still warm. “Don’t lean on the wall by the hearth before spring.”",
+    "inside": "It smells of sawn wood and wet plaster. Nobody has slept here before you."
+  }
+}

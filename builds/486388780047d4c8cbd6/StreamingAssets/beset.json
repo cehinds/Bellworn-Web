@@ -1,0 +1,229 @@
+{
+  "rules": {
+    "sees": 14,
+    "leaves": 24,
+    "blowSeconds": 4,
+    "personLands": 52,
+    "foeLands": 58,
+    "levelLands": 5,
+    "personLeast": 6,
+    "personMost": 15,
+    "foeLeast": 7,
+    "foeMost": 20,
+    "helpLands": 8,
+    "helpHurts": 4,
+    "guardHurts": 5,
+    "helpCovers": 9,
+    "helperLands": 45,
+    "turnsOnHero": 9,
+    "near": 6,
+    "tiredFrom": 60,
+    "givesUp": 16,
+    "beaten": 82,
+    "left": 28,
+    "mostWound": 75,
+    "fallen": 35,
+    "hurtFrom": 30,
+    "badFrom": 65,
+    "bindMinutes": 15,
+    "restMinutes": 60,
+    "buryMinutes": 60,
+    "homeMinutes": 90,
+    "bindEases": 25,
+    "restEases": 20,
+    "joins": 84,
+    "asks": 98,
+    "kindness": 14,
+    "watched": 2,
+    "convictionOpen": 25,
+    "kept": 16,
+    "callEvery": 3
+  },
+  "cries": [
+    "Help! Over here!",
+    "Somebody! Please!",
+    "Get it off me!",
+    "Is anybody there?"
+  ],
+  "bleeds": [
+    "I can’t hold it much longer!",
+    "My arm! Quick!",
+    "It’s got my leg!",
+    "Please. Hurry."
+  ],
+  "runsLines": [
+    "Run! Run!",
+    "I’m not dying here!"
+  ],
+  "won": [
+    "Go on, then! Get away!",
+    "And stay away!"
+  ],
+  "helper": [
+    "Hold on! I’m coming!",
+    "Leave them alone!",
+    "I’m going in!",
+    "Over here, you! Try me!"
+  ],
+  "guards": [
+    "In the name of the road, get back!",
+    "Shields up! Help them!",
+    "You there! Away from them!"
+  ],
+  "late": [
+    "We were too slow.",
+    "No. No, no. Look at me.",
+    "A little sooner. Just a little."
+  ],
+  "stood": [
+    "We stood there. We just stood there.",
+    "I could have gone. I looked at you instead.",
+    "I’ll remember that we watched."
+  ],
+  "opens": {
+    "well": "{Foe} has a traveller cornered. They see you and call for help.",
+    "hurt": "{Foe} has a traveller cornered. They’re bleeding, and still on their feet.",
+    "bad": "{Foe} stands over a traveller who can hardly lift their arms.",
+    "tired": "It is limping.",
+    "worn": "It is badly cut and breathing hard."
+  },
+  "stepIn": "Help them",
+  "stayBack": "Not yet",
+  "enters": "It turns from them to you.",
+  "loose": "It breaks loose and comes for you.",
+  "bind": "Let me see that wound",
+  "rest": "Sit down with us a while",
+  "ask": "What happened?",
+  "offer": "Come along with us",
+  "home": "We’ll walk you home",
+  "bye": "Get home safe",
+  "comeAlong": "Then walk with us",
+  "notNow": "Not this time",
+  "boundSaid": "You wash it and tie it up. They hiss through their teeth, then nod.",
+  "restSaid": "You share water and bread. After a while their hands stop shaking.",
+  "homeSaid": "It’s an hour to the first houses. They wave until the road bends.",
+  "happened": [
+    "It came out of the trees. I never even heard it.",
+    "I sat down to fix my boot. That was all I did.",
+    "It followed me from the last bend. I thought it would lose interest."
+  ],
+  "full": "You’ve somebody along already. Ask for me at the inn, then.",
+  "gone": "{name} goes on alone. You may find them at the inn.",
+  "dead": "They’re dead. {name}, it says inside the coat. There’s a letter for {kin} in {town}.",
+  "deadAlone": "They’re dead. There’s no name on anything they carry.",
+  "bury": "Bury them",
+  "letter": "Take the letter",
+  "leave": "Leave them",
+  "buried": "You pile stones until nothing can get at them. Nobody says much.",
+  "letterTaken": "You put the letter away. {kin} of {town} should hear it from somebody.",
+  "tell": "I have a letter from {name}",
+  "told": [
+    "Where? Was anybody with them?",
+    "I told them to wait for the cart. I told them.",
+    "Thank you for bringing it. Sit with me a minute."
+  ],
+  "toldWatched": "You were there? And you only watched?",
+  "toldBuried": "You buried them. Then they’re not lying out there. Thank you.",
+  "names": [
+    "Hanne",
+    "Wilm",
+    "Agnes",
+    "Dorrit",
+    "Jory",
+    "Elspet",
+    "Merrick",
+    "Sorrel",
+    "Colm",
+    "Brida",
+    "Edda",
+    "Harl",
+    "Nessa",
+    "Tamsin",
+    "Oswin",
+    "Ragna",
+    "Lief",
+    "Mabel",
+    "Corwin",
+    "Ysolde"
+  ],
+  "roles": [
+    "Pathfinder",
+    "Fighter",
+    "Healer",
+    "Rogue"
+  ],
+  "voices": [
+    {
+      "manner": "Fierce",
+      "thanks": "I had it. Nearly. All right, I didn’t have it.",
+      "asks": "I like how you hit. Can I come along?",
+      "hurt": "It’s a scratch. Stop looking at it.",
+      "yes": "Good. I was going to follow you anyway.",
+      "no": "No. I’ve my own fight to get to.",
+      "part": "Next time I save you."
+    },
+    {
+      "manner": "Quiet",
+      "thanks": "Thank you.",
+      "asks": "I could walk with you. If you want.",
+      "hurt": "It hurts a bit.",
+      "yes": "All right.",
+      "no": "No. But thank you for asking.",
+      "part": "Safe road."
+    },
+    {
+      "manner": "Open",
+      "thanks": "You came! I’d stopped hoping, honestly. Thank you!",
+      "asks": "You’re good people. Have you room for one more?",
+      "hurt": "It hurts, but I’m alive to say so!",
+      "yes": "Really? Yes! Yes, of course!",
+      "no": "I’d love to. But they’re waiting for me at home.",
+      "part": "I’ll tell everybody about you!"
+    },
+    {
+      "manner": "Stubborn",
+      "thanks": "I’d have managed. But thank you.",
+      "asks": "I don’t like owing people. Let me walk with you till it’s paid.",
+      "hurt": "I can stand. Look, I’m standing.",
+      "yes": "Fine. But I carry my own pack.",
+      "no": "No. I set out alone and I’ll get there alone.",
+      "part": "I’ll pay you back. I always do."
+    },
+    {
+      "manner": "Nervy",
+      "thanks": "Is it gone? Is it really gone?",
+      "asks": "Can I stay with you? I can’t walk this road alone now.",
+      "hurt": "There’s so much blood. Is that all mine?",
+      "yes": "Oh, thank you. Can I walk in the middle?",
+      "no": "With you? Out here? No. I want a door and a bolt.",
+      "part": "You’re sure it’s gone?"
+    },
+    {
+      "manner": "Sharp",
+      "thanks": "You took your time. Still, thank you.",
+      "asks": "You need somebody who watches the trees. I’m looking for work.",
+      "hurt": "Two ribs, I think. The arm’s only cut.",
+      "yes": "Good choice. I’d have asked by the next bend.",
+      "no": "I’ve seen how you fight. I’ll live longer alone.",
+      "part": "Mind the left side of the road."
+    },
+    {
+      "manner": "Brave",
+      "thanks": "Thank you. That was well done, all of you.",
+      "asks": "Let me come along. I owe you a fight.",
+      "hurt": "I’ve had worse. Not often.",
+      "yes": "Then I’ll go in front.",
+      "no": "I can’t. Somebody’s waiting for what I carry.",
+      "part": "If you ever call, I’ll come."
+    },
+    {
+      "manner": "Careful",
+      "thanks": "Thank you. Give me a moment. I have to count my fingers.",
+      "asks": "Would you mind if I walked with you for a while?",
+      "hurt": "I’d rather not move that arm.",
+      "yes": "Yes. Tell me where to walk.",
+      "no": "I think I’ve had enough road for this year.",
+      "part": "I’ll keep to the wide road now."
+    }
+  ]
+}

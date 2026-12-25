@@ -1,0 +1,67 @@
+{
+  "about": "When a sickness or a wound turns bad (Combat/Fevers.cs, Docs/Fevers.md): a few days at a time, somebody steps in or nobody does. Nothing here is shown as a number.",
+  "rules": {
+    "firstDay": 4, "stretch": 3, "worst": 3, "perHousehold": 1, "perTown": 2,
+    "even": 38, "healer": 34, "family": 18, "neighbor": 22, "coin": 6, "healerComes": 35, "familyComes": 45, "neighborComes": 45, "hopeMost": 36, "season": [0, 4, 0, -10], "hunger": 15, "dearlyHeld": 10, "least": 8, "most": 90,
+    "herb": 36, "handsWell": 26, "handsRough": 4, "fetched": 42, "soup": 14, "fades": 50, "soupGold": 5,
+    "herbMinutes": 30, "handsMinutes": 90, "fetchMinutes": 60, "soupMinutes": 20,
+    "workShare": 25, "carrierShare": 30, "careful": 40, "carefulFrom": 3, "mood": 5,
+    "savedTrust": 3, "triedTrust": 1, "leftTrust": -1, "warmth": 3, "tellFor": 14, "kept": 60, "goodTurn": 30
+  },
+  "turns": [
+    { "kind": "marshFever", "oneIn": 24 }, { "kind": "herdFever", "oneIn": 14 }, { "kind": "lockjaw", "oneIn": 6 }, { "kind": "graveWound", "oneIn": 3 }, { "kind": "legWound", "oneIn": 45 }
+  ],
+  "doors": [
+    { "stage": 1, "sick": true, "text": "The shutters are closed, and somebody has chalked the door. A voice inside: “Not today. {name} has a fever. Best you don’t come in.”" },
+    { "stage": 1, "sick": true, "text": "The door opens as wide as a hand. A child looks out through it. “{name} is hot,” the child says. “And I’m not to let anyone in, and I don’t know what to do.”" },
+    { "stage": 2, "sick": true, "text": "The chalk on the door is old enough to have run. It takes a long time for anybody to come. “{name} doesn’t know us any more,” says the voice inside." },
+    { "stage": 1, "sick": false, "text": "Somebody has put straw down in front of the door, so the carts go quietly. A voice inside: “{name} was hurt. It was getting better, and now it isn’t.”" },
+    { "stage": 2, "sick": false, "text": "It smells of vinegar in front of the door. “{name} is asleep,” says the voice inside. “We think it’s sleep.”" }
+  ],
+  "asks": [
+    { "stage": 1, "sick": true, "text": "I’m sorry, so early. It’s {name}. The fever won’t go down, and I’ve done everything my mother used to do. You’ve seen more of the world than we have. Would you look in?" },
+    { "stage": 2, "sick": true, "text": "It’s {name}. They were talking to somebody all night, and there wasn’t anybody there. Please. I don’t mind what it costs, only I haven’t got it." },
+    { "stage": 1, "sick": false, "text": "It’s about {name}. The wound was closing, and now it’s hot, and it smells. You’ll know more about wounds than we do. Would you look in?" },
+    { "stage": 2, "sick": false, "text": "It’s {name}. They don’t complain any more. They complained all week, and since last night they don’t." }
+  ],
+  "states": [
+    { "stage": 1, "sick": true, "text": "No better. {name} drinks if you hold the cup." },
+    { "stage": 2, "sick": true, "text": "Worse. We take it in turns to sit there, {name} and whoever it is." },
+    { "stage": 1, "sick": false, "text": "No better. {name} says it’s nothing, and holds the bedpost while saying it." },
+    { "stage": 2, "sick": false, "text": "Worse. We’ve stopped asking {name} how it is." }
+  ],
+  "question": "How is {name}?",
+  "questionNote": "They haven’t slept much either.",
+  "ways": [
+    { "id": "herb", "label": "Leave them the {herb}, and say how it is brewed", "note": "It helps with this" },
+    { "id": "hands", "label": "Go in and do what you can", "note": "An hour or two at the bedside" },
+    { "id": "healer", "label": "Pay for the healer", "note": "{gold} gold" },
+    { "id": "soup", "label": "Leave money for wood and soup", "note": "{gold} gold" },
+    { "id": "leave", "label": "Wish them well, and go", "note": "" }
+  ],
+  "done": [
+    { "way": "herb", "text": "They hold it in both hands. You explain it twice, and the second time they say it along with you." },
+    { "way": "well", "text": "You open the window, and wash what has to be washed, and change what has to be changed. After an hour {name} is breathing more slowly. It isn’t over. It’s quieter." },
+    { "way": "rough", "text": "You do what you’ve seen others do. {name} lets you. When you leave, you couldn’t say whether it helped, and nobody asks you." },
+    { "way": "healer", "text": "The healer comes with the bag already open, asks three questions, and sends everybody out of the room but the cat." },
+    { "way": "soup", "text": "They count it, and then look at you as if they’d counted wrong. By evening there is smoke from the chimney." },
+    { "way": "leave", "text": "“Yes,” says the voice. “Thank you for stopping.” The door closes carefully, so that it makes no noise." },
+    { "way": "again", "text": "“You’ve done what there was to do today,” they say. “Now we wait. We’re good at it by now.”" }
+  ],
+  "ends": [
+    { "lived": true, "by": "you", "morning": "The shutters are open at {name}’s, and the bedding is hanging out of the window. Somebody waves at you with a pillow.", "told": "{name} ate an egg this morning. And then mine. We know very well who that was, and we’ll still know it when we’re old." },
+    { "lived": true, "by": "healer", "morning": "The chalk is gone from {name}’s door. The healer has gone home to sleep.", "told": "The healer sat there for three nights. {name} is up, and already complaining about the soup." },
+    { "lived": true, "by": "family", "morning": "{name} is sitting in front of the house in a blanket, looking at the street as if it were new.", "told": "We did it between us, in turns. I can sleep standing now, if you ever need that." },
+    { "lived": true, "by": "neighbor", "morning": "{name} is up again. A neighbor went in there every evening with a covered pot, and nobody had asked for it.", "told": "It was the neighbor. Every evening, with a pot. We’d hardly said good day to each other before." },
+    { "lived": true, "by": "luck", "morning": "{name} is up again. Nobody can say why, {name} least of all.", "told": "It just stopped. One morning {name} asked what day it was, and was annoyed at the answer." },
+    { "lived": false, "by": "you", "morning": "They’ve opened the window at {name}’s, though it’s cold. {name} died in the night.", "told": "You came. You came in when others crossed the street. It wasn’t enough, and it wasn’t nothing. I want you to know that I know the difference." },
+    { "lived": false, "by": "left", "morning": "They’ve opened the window at {name}’s, though it’s cold. {name} died in the night.", "told": "You stood at the door. I heard your boots go away. I don’t say it would have made a difference. I only heard them." },
+    { "lived": false, "by": "nobody", "morning": "{name} has died. It was a fever, or what came after it, and by the time people heard of it there was nothing to be done.", "told": "Nobody knew how bad it was. We didn’t say. You think there’s still time to say it, and you don’t want to be a bother." }
+  ],
+  "mourned": "{name} died of what they had, and it was quicker than anybody had thought.",
+  "hails": [
+    { "id": "fv1", "event": "sickhouse", "priority": 3, "text": "Not too close. We’ve got it in the house." },
+    { "id": "fv2", "event": "sickhouse", "priority": 3, "known": "met,familiar", "text": "I can’t stop. They mustn’t be alone too long." },
+    { "id": "fv3", "event": "sickhouse", "priority": 3, "regard": "warm,friend", "text": "Oh, it’s you. No, it’s not all right. Have you got a moment?" }
+  ]
+}

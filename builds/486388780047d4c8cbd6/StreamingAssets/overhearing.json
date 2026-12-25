@@ -1,0 +1,49 @@
+{
+  "about": "Two residents talking, and the hero listening (Combat/Overhearing.cs, Docs/Overhearing.md). Person 2026-12-24 16:39Z. wave: come over; shoo: go away; hush: voices drop, only scraps after; change: another subject, then quiet; caught: they were talking about the hero; stop: they stop.",
+  "wholeTo": 45,
+  "edgeWords": 30,
+  "notice": 40,
+  "noticeAboutHero": 70,
+  "leans": 15,
+  "wave": [
+    "Come here, you might as well hear this.",
+    "Don’t stand there. Come and listen.",
+    "You’ll want to hear this too."
+  ],
+  "shoo": [
+    "Do you mind? This is private.",
+    "Go on. Nothing for you here.",
+    "Ears to yourself, friend."
+  ],
+  "hush": [
+    "Not so loud. Someone’s listening.",
+    "Later. Not here.",
+    "Shh. Keep your voice down."
+  ],
+  "change": [
+    "Anyway. Nice weather, isn’t it?",
+    "So. How’s your mother keeping?",
+    "Well. The bread’s gone dear again."
+  ],
+  "caught": [
+    "Oh. We were just talking about you.",
+    "Speak of the devil.",
+    "Ah. You heard that, did you?"
+  ],
+  "stop": [
+    "…",
+    "Oh! I didn’t see you there.",
+    "Never mind. It’s nothing."
+  ],
+  "ask": "About what I overheard",
+  "askOpen": [
+    "Oh, that? We were only talking about {topic}. Nothing secret.",
+    "{topic}, mostly. Ask if you want to know more.",
+    "You heard that? Just {topic}. Folk will talk."
+  ],
+  "askClosed": [
+    "That wasn’t meant for your ears.",
+    "You make a habit of listening at people?",
+    "I’d rather not, if it’s all the same to you."
+  ]
+}

@@ -1,0 +1,346 @@
+{
+ "suits": [
+  {
+   "name": "Torso_TrueWarrior",
+   "stands": [
+    "Torso_OwnMended"
+   ],
+   "cloak": true,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueRogue",
+   "stands": [
+    "Torso_OwnRogue",
+    "Torso_OwnLaced"
+   ],
+   "cloak": true,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueWatch",
+   "stands": [
+    "Torso_OwnWarden",
+    "Torso_Warden+Hat_Helm+man",
+    "Torso_Warden+Hat_Helm+woman",
+    "Torso_Warden+Hat_Sallet+man",
+    "Torso_Warden+Hat_Sallet+woman"
+   ],
+   "cloak": false,
+   "hat": true
+  },
+  {
+   "name": "Torso_TrueOutlaw",
+   "stands": [
+    "Torso_OwnPoacher",
+    "Torso_Raider+Boots_Bound"
+   ],
+   "cloak": false,
+   "hat": true
+  },
+  {
+   "name": "Torso_TrueScout",
+   "stands": [
+    "Torso_Raider"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueChampion",
+   "stands": [
+    "Torso_Armor+Hat_GreatHelm",
+    "Torso_Mail+Hat_GreatHelm"
+   ],
+   "cloak": true,
+   "hat": true
+  },
+  {
+   "name": "Torso_TrueKnight",
+   "stands": [
+    "Torso_Armor"
+   ],
+   "cloak": true,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueFighter",
+   "stands": [
+    "Torso_Vanguard"
+   ],
+   "cloak": true,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueFighterWoman",
+   "stands": [
+    "Torso_Vanguard+woman"
+   ],
+   "cloak": true,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueRanger",
+   "stands": [
+    "Torso_Strider",
+    "Torso_Wayfarer"
+   ],
+   "cloak": true,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueRangerWoman",
+   "stands": [
+    "Torso_Strider+woman",
+    "Torso_Wayfarer+woman"
+   ],
+   "cloak": true,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueWarden",
+   "stands": [
+    "Torso_Warden"
+   ],
+   "cloak": true,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueWardenWoman",
+   "stands": [
+    "Torso_Warden+woman"
+   ],
+   "cloak": true,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueSoldier",
+   "stands": [
+    "Torso_Gambeson"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueSoldierWoman",
+   "stands": [
+    "Torso_Gambeson+woman"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueBoiledWoman",
+   "stands": [
+    "Torso_Leather+woman",
+    "Torso_Raider+woman"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueHauberk",
+   "stands": [
+    "Torso_Mail",
+    "Torso_OldMail"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueHauberkWoman",
+   "stands": [
+    "Torso_Mail+woman",
+    "Torso_OldMail+woman"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueKnightWoman",
+   "stands": [
+    "Torso_Armor+woman"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueMonk",
+   "stands": [
+    "Torso_WoolRobe+man"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueWorker",
+   "stands": [
+    "Torso_Shirt+Torso_Vest+man"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueSmith",
+   "stands": [
+    "Torso_Shirt+Torso_Apron+man",
+    "Torso_Tunic+Torso_Apron+man"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueTunic",
+   "stands": [
+    "Torso_Tunic+man"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueJacket",
+   "stands": [
+    "Torso_Coat+man",
+    "Torso_MerchantCoat+man",
+    "Torso_Shirt+Torso_Vest+Legs_Trousers+man"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueChild",
+   "stands": [
+    "Torso_Tunic+young",
+    "Torso_Shirt+young"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueBoiled",
+   "stands": [
+    "Torso_Raider+man"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueLeather",
+   "stands": [
+    "Torso_Leather+man"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueGreyKnight",
+   "stands": [
+    "Torso_OwnGreyKnight"
+   ],
+   "cloak": true,
+   "hat": true
+  },
+  {
+   "name": "Torso_TruePilgrim",
+   "stands": [
+    "Torso_OwnPilgrim"
+   ],
+   "cloak": false,
+   "hat": true
+  },
+  {
+   "name": "Torso_TrueStarseer",
+   "stands": [
+    "Torso_OwnWoolen"
+   ],
+   "cloak": true,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueMender",
+   "stands": [
+    "Torso_Vestment"
+   ],
+   "cloak": true,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueMenderWoman",
+   "stands": [
+    "Torso_Vestment+woman"
+   ],
+   "cloak": true,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueArcanist",
+   "stands": [
+    "Torso_Vestment+Arcanist+man"
+   ],
+   "cloak": true,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueArcanistWoman",
+   "stands": [
+    "Torso_Vestment+Arcanist+woman"
+   ],
+   "cloak": true,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueLongrobe",
+   "stands": [
+    "Torso_Robe"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueLongrobeWoman",
+   "stands": [
+    "Torso_Robe+woman",
+    "Torso_WoolRobe+woman"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueBodice",
+   "stands": [
+    "Torso_Shirt+woman",
+    "Torso_Tunic+woman",
+    "Torso_Dress+Torso_Apron+woman"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueDress",
+   "stands": [
+    "Torso_Dress+woman",
+    "Torso_Gown+woman"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueShawl",
+   "stands": [
+    "Torso_Coat+woman",
+    "Torso_Shirt+Torso_Vest+Legs_Skirt+woman"
+   ],
+   "cloak": false,
+   "hat": false
+  },
+  {
+   "name": "Torso_TrueFrock",
+   "stands": [
+    "Torso_Dress+young",
+    "Torso_Shirt+Legs_Skirt+young"
+   ],
+   "cloak": false,
+   "hat": false
+  }
+ ]
+}

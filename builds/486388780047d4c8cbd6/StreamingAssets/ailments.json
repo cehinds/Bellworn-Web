@@ -1,0 +1,82 @@
+{
+  "about": "Wounds and sickness that last (Combat/Ailments.cs, Docs/Injuries.md). A kind that world.json society.injuries also has only gets what is written here on top.",
+  "kinds": [
+    { "id": "bruisedRibs", "shows": "ribs", "slow": 4, "herbs": ["willow"] },
+    { "id": "tornMuscle", "shows": "ribs", "slow": 6, "herbs": ["willow", "willow"] },
+    { "id": "fracture", "shows": "limp", "pace": 84, "slow": 12, "guard": 1 },
+    { "id": "oldWound", "shows": "limp", "pace": 94, "slow": 3, "guard": 1 },
+    { "id": "concussion", "shows": "head", "herbs": ["dew"] },
+    { "id": "crackedSkull", "shows": "head" },
+    { "id": "legWound", "name": "Wounded leg", "note": "It holds, as long as you don’t ask it to run.", "pool": "body", "heals": "rest", "weight": 6, "maxStacks": 2,
+      "stages": ["Gashed leg", "Torn leg"], "rampPercent": 100, "restDays": 4, "restMaxStacks": 1, "healerGold": 48, "healerRanks": [1, 2], "cureRarity": ["common", "rare"],
+      "shows": "limp", "pace": 86, "slow": 10, "guard": 1, "herbs": ["willow"], "leaves": "stiffLeg" },
+    { "id": "stiffLeg", "name": "Stiff leg", "note": "It mended by itself, and a little crooked. A master could still set it right.", "pool": "body", "heals": "healer", "weight": 0, "maxStacks": 1,
+      "healerGold": 120, "healerRanks": [3], "shows": "limp", "pace": 96, "slow": 3, "guard": 1 },
+    { "id": "strainedEyes", "name": "Strained eyes", "note": "Light hurts, and nothing holds still when you look at it.", "pool": "head", "heals": "rest", "weight": 0, "maxStacks": 2, "stressPerStack": 4,
+      "stages": ["Strained eyes", "Bleeding eyes"], "rampPercent": 100, "restDays": 3, "healerGold": 56, "healerRanks": [1, 2], "shows": "head", "pace": 98, "slow": 4, "guard": 1, "herbs": ["dew"] },
+    { "id": "rawLungs", "name": "Raw lungs", "note": "Every breath scrapes. Stairs are a long way up.", "pool": "body", "heals": "rest", "weight": 0, "maxStacks": 2, "stressPerStack": 4,
+      "stages": ["Raw lungs", "Bleeding lungs"], "rampPercent": 100, "restDays": 3, "healerGold": 56, "healerRanks": [1, 2], "shows": "ribs", "pace": 94, "slow": 6, "guard": 1, "herbs": ["mint"] },
+    { "id": "graveWound", "name": "Grave wound", "note": "It keeps you in bed. Everything else has to wait.", "pool": "body", "heals": "rest", "weight": 0, "maxStacks": 1,
+      "restDays": 60, "restMaxStacks": 1, "healerGold": 360, "healerRanks": [3], "shows": "ribs", "pace": 78, "slow": 18, "guard": 1, "leaves": "crookedSide" },
+    { "id": "crookedSide", "name": "Badly set side", "note": "You got up too soon. A master could still set it right.", "pool": "body", "heals": "healer", "weight": 0, "maxStacks": 1,
+      "healerGold": 180, "healerRanks": [3], "shows": "ribs", "pace": 94, "slow": 6 },
+    { "id": "marshFever", "name": "Marsh fever", "note": "Cold in the bones, and everything too bright.", "pool": "sickness", "heals": "rest", "weight": 1, "maxStacks": 2,
+      "stages": ["Marsh chill", "Marsh fever"], "rampPercent": 50, "restDays": 3, "restMaxStacks": 1, "healerGold": 40, "healerRanks": [1, 1], "cureRarity": ["common", "uncommon"],
+      "hpPenalty": 1, "mpPenalty": 1, "learningPenalty": 5,
+      "shows": "shiver", "pace": 92, "slow": 5, "herbs": ["mint", "dew"], "spreads": 10, "seasons": [4, 2, 7, 9], "resists": 60 },
+    { "id": "lockjaw", "name": "Lockjaw", "note": "It went in with the rust. Your jaw is stiff, and your hands are slow to open.", "pool": "sickness", "heals": "rest", "weight": 0,
+      "maxStacks": 2, "stages": ["Stiff jaw", "Lockjaw"], "rampPercent": 50, "restDays": 4, "restMaxStacks": 1, "healerGold": 48, "healerRanks": [1, 2],
+      "cureRarity": ["common", "uncommon"], "hpPenalty": 1, "shows": "shiver", "pace": 94, "slow": 8, "herbs": ["willow", "dew"],
+      "spreads": 0, "seasons": [0, 0, 0, 0], "resists": 30 },
+    { "id": "herdFever", "name": "Herd fever", "note": "It came from a sick beast. You are hot, and your legs belong to somebody else.", "pool": "sickness", "heals": "rest", "weight": 0,
+      "maxStacks": 2, "stages": ["Herd chill", "Herd fever"], "rampPercent": 50, "restDays": 4, "restMaxStacks": 1, "healerGold": 44, "healerRanks": [1, 2],
+      "cureRarity": ["common", "uncommon"], "hpPenalty": 1, "shows": "shiver", "pace": 92, "slow": 6, "herbs": ["mint", "dew"],
+      "spreads": 7, "seasons": [0, 0, 0, 0], "resists": 90 }
+  ],
+  "care": {
+    "most": 3, "paceFloor": 72, "slowMost": 25, "notice": 65,
+    "tiredPace": 92, "tiredSlow": 5, "drunkSlow": 10,
+    "roughNight": 5, "tiredTimes": 2, "moodShare": 60, "roadShare": 50, "firstDays": 2,
+    "healerRank": 1, "seasonedLevel": 5, "careDays": 2,
+    "caseShare": 3, "moodPrice": 60, "dearest": 120, "herbGold": 12, "ownHerb": 50, "thanks": 1
+  },
+  "trades": [
+    { "roles": ["Healer", "Cleric", "Starseer"], "wounds": true, "wants": "healers", "moods": ["sickness"] },
+    { "roles": ["Warden", "Reaver", "Barbarian", "Rogue", "Thief", "Monk", "Pathfinder"], "wounds": false, "wants": "guards", "moods": ["beasts", "lawless"] },
+    { "roles": ["Arcanist", "Spellsword", "Wizard"], "wounds": false, "wants": "", "moods": ["fear", "sickness"] }
+  ],
+  "busy": [
+    "Half the street has been through here this week. Linen costs what linen costs.",
+    "Everybody is ill at once, and there is one of me. I’m sorry about the price.",
+    "I’ve not slept since the bell before last. Sit. It will cost more than it did."
+  ],
+  "warnings": [
+    "Don’t let that leg mend by itself. It will, and it will be crooked.",
+    "Have that leg looked at. My uncle didn’t, and now he always walks a little to the left."
+  ],
+  "hails": [
+    { "id": "a01", "event": "limp", "priority": 2, "known": "stranger,vague", "text": "You’re favoring that leg. There’s a healer at the inn." },
+    { "id": "a02", "event": "limp", "priority": 2, "known": "met,familiar", "text": "What happened to your leg?" },
+    { "id": "a03", "event": "limp", "priority": 2, "regard": "warm,friend", "text": "Sit down before that leg does it for you." },
+    { "id": "a04", "event": "limp", "priority": 2, "regard": "sour", "text": "Limping, are we? Good." },
+    { "id": "a05", "event": "limp", "priority": 2, "mood": "Neurotic", "text": "Your leg. Is it, should it bend like that?" },
+    { "id": "a06", "event": "limp", "priority": 2, "mood": "Brave", "text": "Still on your feet, then. That’s the way." },
+    { "id": "a07", "event": "ribs", "priority": 2, "text": "Don’t make me laugh, you’ll say. All right. I’ll be dull." },
+    { "id": "a08", "event": "ribs", "priority": 2, "regard": "warm,friend", "text": "You’re holding your side. Who did that?" },
+    { "id": "a09", "event": "head", "priority": 2, "text": "How many of me are there? No, don’t answer that." },
+    { "id": "a10", "event": "head", "priority": 2, "regard": "warm,friend", "text": "You’ve had a knock on the head. Do you know who I am?" },
+    { "id": "a11", "event": "shiver", "priority": 3, "known": "stranger,vague", "text": "You’re ill. Stay there, please. I can hear you from here." },
+    { "id": "a12", "event": "shiver", "priority": 3, "text": "Is that the fever? Then forgive me if I don’t shake your hand." },
+    { "id": "a13", "event": "shiver", "priority": 3, "regard": "warm,friend", "text": "You’re burning up. Why are you out of bed?" },
+    { "id": "a14", "event": "shiver", "priority": 3, "regard": "sour", "text": "Take your cough somewhere else." },
+    { "id": "a15", "event": "shiver", "priority": 3, "mood": "Cowardly,Neurotic", "text": "Don’t breathe on me. Please. I’ve children." },
+    { "id": "a16", "event": "tired", "priority": 1, "text": "You look as if you slept in a hedge." },
+    { "id": "a17", "event": "tired", "priority": 1, "regard": "warm,friend", "text": "When did you last sleep? In a bed, I mean." },
+    { "id": "a18", "event": "tired", "priority": 1, "regard": "sour", "text": "You look awful. It suits you." },
+    { "id": "a19", "event": "drunk", "priority": 2, "text": "Mind the step. Both of them." },
+    { "id": "a20", "event": "drunk", "priority": 2, "regard": "warm,friend", "text": "Oh, you’ve had a good evening. Come here, before you fall." },
+    { "id": "a21", "event": "drunk", "priority": 2, "regard": "sour", "text": "Drunk. Of course." },
+    { "id": "a22", "event": "rested", "priority": 1, "text": "You look well. Whose bed was that?" },
+    { "id": "a23", "event": "rested", "priority": 1, "regard": "warm,friend", "text": "There’s color in your face again. Good." }
+  ]
+}

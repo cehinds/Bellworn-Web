@@ -1,0 +1,1672 @@
+{
+  "note": "Rooms of a guild house as reusable parts. Metres from the middle of the room: x to the east, y to the north. turn is degrees anticlockwise; at 0 a piece faces south. A part may be turned or mirrored whole, so nothing here names a town.",
+  "pieces": [
+    { "id": "Lamp_Stand", "kind": "Stores", "wide": 0.5, "deep": 0.5, "lights": [ { "kind": "Candles", "x": 0, "y": 0, "high": 1.5, "range": 8 } ] },
+    { "id": "Guild_Ring" },
+    { "id": "Cart_Hay", "kind": "Stores", "wide": 1.6, "deep": 2.6 },
+    { "id": "Guild_Runner" },
+    { "id": "Guild_Column", "kind": "Stores", "wide": 0.5, "deep": 0.5, "lights": [ { "kind": "Candles", "x": 0, "y": -0.5, "high": 2.4, "range": 4.5, "halo": true } ] },
+    { "id": "Guild_Beam" },
+    { "id": "Guild_Mugs" },
+    { "id": "Guild_Kitchen_Table", "kind": "Desk", "wide": 2.8, "deep": 1.0 },
+    { "id": "Guild_Larder", "kind": "Shelf", "wide": 2.0, "deep": 0.5 },
+    { "id": "Guild_Bunk", "kind": "Cot", "wide": 1.1, "deep": 2.1, "lie": 1.62 },
+    { "id": "Guild_Cot", "kind": "Cot", "wide": 1.0, "deep": 2.0, "lie": 0.62 },
+    { "id": "Guild_Remedies", "kind": "Shelf", "wide": 1.8, "deep": 0.6 },
+    { "id": "Guild_Washstand", "kind": "Stores", "wide": 0.7, "deep": 0.6 },
+    { "id": "Guild_Screen", "kind": "Stores", "wide": 1.9, "deep": 0.3 },
+    { "id": "Guild_Butt", "kind": "Stores", "wide": 1.3, "deep": 0.9 },
+    {"id": "Camp_Tent", "kind": "Stores", "wide": 2.6, "deep": 3.0},
+    {"id": "Guild_Tub", "kind": "Stores", "wide": 0.9, "deep": 1.7},
+    {"id": "Guild_Trough", "kind": "Stores", "wide": 1.8, "deep": 0.7 },
+    { "id": "Table", "kind": "Supper", "wide": 1.6, "deep": 0.8 },
+    { "id": "Barrel_Water", "kind": "Stores", "wide": 0.8, "deep": 0.8 },
+    { "id": "Hay_Bale", "kind": "Stores", "wide": 1.2, "deep": 0.8 },
+    { "id": "Chest", "kind": "Stores", "wide": 1.1, "deep": 0.7 },
+    { "id": "Chest_Gilded", "kind": "Stores", "wide": 1.1, "deep": 0.7 },
+    { "id": "Guild_Master_Desk", "kind": "Desk", "wide": 2.3, "deep": 1.1, "lights": [ { "kind": "Candles", "x": 0.9, "y": -0.2, "high": 1.3, "range": 6 } ] },
+    { "id": "Hearth", "kind": "Fire", "wide": 2.0, "deep": 1.0, "lights": [ { "kind": "Fire", "x": 0, "y": -0.2, "high": 0.25, "range": 10 } ] },
+    { "id": "Brazier", "kind": "Stores", "wide": 0.8, "deep": 0.8, "lights": [ { "kind": "Fire", "x": 0, "y": 0, "high": 0.9, "range": 9 } ] },
+    { "id": "Guild_Pots" },
+    { "id": "Guild_Herbs" },
+    { "id": "Guild_Crutches" },
+    { "id": "Guild_Trodden" },
+    { "id": "Guild_Splinters" },
+    { "id": "Guild_Healer_Table", "kind": "Desk", "wide": 2.2, "deep": 0.9, "lights": [ { "kind": "Candles", "x": 0.85, "y": 0.15, "high": 1.3, "range": 6 } ] },
+    { "id": "Guild_Realm_Map" },
+    { "id": "Banner_Standing" },
+    { "id": "Guild_Desk", "kind": "Desk", "wide": 5.2, "deep": 0.9, "lights": [ { "kind": "Candles", "x": -2.25, "y": 0, "high": 1.6, "range": 5 }, { "kind": "Candles", "x": 2.3, "y": 0, "high": 1.6, "range": 5 } ] },
+    { "id": "Guild_Pigeonholes", "kind": "Shelf", "wide": 3.8, "deep": 0.4 },
+    { "id": "Guild_Board", "kind": "Shelf", "wide": 3.4, "deep": 0.6, "lights": [ { "kind": "Lamp", "x": -1.6, "y": -0.4, "high": 2.2, "range": 5 }, { "kind": "Lamp", "x": 1.6, "y": -0.4, "high": 2.2, "range": 5 } ] },
+    { "id": "Guild_Longfire", "kind": "Stores", "wide": 2.4, "deep": 1.5, "lights": [ { "kind": "Fire", "x": 0, "y": 0, "high": 0.32, "range": 24, "size": 1.7 }, { "kind": "Fire", "x": -0.5, "y": 0.05, "high": 0.28, "range": 5, "halo": true }, { "kind": "Fire", "x": 0.5, "y": -0.05, "high": 0.28, "range": 5, "halo": true } ] },
+    { "id": "Guild_Hearth", "kind": "Fire", "wide": 4.2, "deep": 1.3, "lights": [ { "kind": "Fire", "x": 0, "y": -0.3, "high": 0.1, "range": 13, "size": 1.6 } ] },
+    { "id": "Guild_Stair", "kind": "Stores", "wide": 1.5, "deep": 4.8 },
+    { "id": "Guild_Table_Company", "kind": "Supper", "wide": 3.0, "deep": 1.0, "lights": [ { "kind": "Candles", "x": 0, "y": 0, "high": 1.5, "range": 7, "size": 1.7 } ] },
+    { "id": "Guild_Table_Long", "kind": "Supper", "bare": "Guild_Table_Long_Bare", "wide": 3.0, "deep": 1.0, "lights": [ { "kind": "Candles", "x": 0, "y": 0, "high": 1.5, "range": 7, "size": 1.7 } ] },
+    { "id": "Guild_Table_Long_Cleared", "kind": "Supper", "bare": "Guild_Table_Long_Bare", "wide": 3.0, "deep": 1.0, "lights": [ { "kind": "Candles", "x": 0, "y": 0, "high": 1.5, "range": 7, "size": 1.7 } ] },
+    { "id": "Guild_Table_Round", "kind": "Supper", "bare": "Guild_Table_Round_Bare", "wide": 1.5, "deep": 1.5, "lights": [ { "kind": "Candles", "x": 0, "y": 0, "high": 1.4, "range": 7, "size": 1.7 } ] },
+    { "id": "Guild_Table_Round_Cleared", "kind": "Supper", "bare": "Guild_Table_Round_Bare", "wide": 1.5, "deep": 1.5, "lights": [ { "kind": "Candles", "x": 0, "y": 0, "high": 1.4, "range": 7, "size": 1.7 } ] },
+    { "id": "Guild_Table_Round_Cards", "kind": "Supper", "bare": "Guild_Table_Round_Bare", "wide": 1.5, "deep": 1.5, "lights": [ { "kind": "Candles", "x": 0, "y": 0, "high": 1.4, "range": 7, "size": 1.7 } ] },
+    { "id": "Guild_Table_Round_Spilled", "kind": "Supper", "bare": "Guild_Table_Round_Bare", "wide": 1.5, "deep": 1.5, "lights": [ { "kind": "Candles", "x": 0, "y": 0, "high": 1.4, "range": 7, "size": 1.7 } ] },
+    { "id": "Guild_Table_Round_Map", "kind": "Supper", "bare": "Guild_Table_Round_Bare", "wide": 1.5, "deep": 1.5, "lights": [ { "kind": "Candles", "x": 0, "y": 0, "high": 1.4, "range": 7, "size": 1.7 } ] },
+    { "id": "Guild_Table_Long_Bare", "kind": "Supper", "wide": 3.0, "deep": 1.0 },
+    { "id": "Guild_Table_Round_Bare", "kind": "Supper", "wide": 1.5, "deep": 1.5 },
+    { "id": "Guild_Bar", "kind": "Desk", "wide": 4.6, "deep": 0.9, "lights": [ { "kind": "Candles", "x": 0.9, "y": 0, "high": 1.5, "range": 6 } ] },
+    { "id": "Barrel_Stack", "kind": "Stores", "wide": 1.8, "deep": 1.0 },
+    { "id": "Bookcase", "kind": "Shelf", "wide": 1.2, "deep": 0.5 },
+    { "id": "Guild_Dummy", "kind": "Armory", "wide": 0.8, "deep": 0.8 },
+    { "id": "Weapon_Rack", "kind": "Armory", "wide": 1.4, "deep": 0.6 },
+    { "id": "Chair_High", "loose": "chair", "wide": 0.7, "deep": 0.7 },
+    { "id": "Guild_Stool", "loose": "stool" },
+    { "id": "Bench" },
+    { "id": "Stool", "loose": "stool" },
+    { "id": "Guild_Rug_Hearth" },
+    { "id": "Guild_Dog", "kind": "Stores", "wide": 0.9, "deep": 0.7 },
+    { "id": "Guild_Cloaks" },
+    { "id": "Guild_Packs" },
+    { "id": "Guild_Weapons" },
+    { "id": "Guild_Straw" },
+    { "id": "Guild_Rushmat" },
+    { "id": "Crate_Stack", "kind": "Stores", "wide": 1.5, "deep": 1.0 },
+    { "id": "Sacks", "kind": "Stores", "wide": 1.0, "deep": 0.8 },
+    { "id": "Shelf", "kind": "Shelf", "wide": 1.2, "deep": 0.5 },
+    { "id": "Guild_Lantern", "lights": [ { "kind": "Lamp", "x": 0, "y": -0.32, "high": -0.3, "range": 4.5, "size": 0.7 } ] }
+  ],
+  "desk": [
+    { "id": "morning", "from": 6, "to": 11, "words": [
+      "Morning. The board’s fresh. Get to it before the others do.",
+      "You’re up early. Have a look at the board.",
+      "Good morning. Wipe your boots, please." ] },
+    { "id": "day", "from": 11, "to": 17, "words": [
+      "What can I do for you? Speak up, the forge is loud today.",
+      "Most of them are out. It’s too quiet in here.",
+      "There you are. Looking for work, or a bed?" ] },
+    { "id": "evening", "from": 17, "to": 22, "words": [
+      "Evening. They’re coming back in. I always count them.",
+      "Sit down and eat something first. The board will still be there.",
+      "Long day? The kitchen’s open." ] },
+    { "id": "night", "from": 22, "to": 6, "words": [
+      "Keep your voice down. Half the house is asleep.",
+      "Can’t sleep? Go on, what is it?",
+      "It’s late. Do you need a bed, or is something wrong?" ] }
+  ],
+  "looks": [
+    {"piece": "Camp_Tent", "name": "The tent", "verb": "Look inside", "tent": true, "words": ["Two bedrolls, tied up neatly. Whoever can’t pay for a bed may sleep here.", "It smells of rain and socks."]},
+    {"piece": "Guild_Tub", "name": "A tub", "verb": "Have a bath", "wash": "bath", "words": ["The water is hot, and somebody has left soap on the rim."], "guest": ["The tubs are for members. A guest can use the basins."]},
+    {"piece": "Guild_Washstand", "name": "The basin", "verb": "Wash your hands and face", "wash": "basin", "words": ["Cold water and a clean cloth."]},
+    {"piece": "Guild_Dog", "name": "The hall’s hound", "verb": "Pat the dog", "words": ["The dog wags its tail twice and goes back to sleep.", "It lifts one ear, sniffs your hand and lies down again.", "The dog rolls onto its back and takes up more of the rug."]},
+    {"piece": "Weapon_Rack", "breaks": true, "name": "The weapon rack", "verb": "Look at the rack", "words": ["Blunt practice blades. One of them has been sharpened.", "The grips are wrapped in different colors, so people find their own.", "One place in the rack is empty."]},
+    {"piece": "Guild_Weapons", "name": "On the wall", "verb": "Look at the weapons", "words": ["Old weapons, freshly oiled. A name is scratched near one hilt, too worn to read.", "Nobody has hammered the dents out of the shields.", "They belonged to people of the guild."]},
+    {"piece": "Guild_Trough", "name": "The trough", "verb": "Look in the trough", "words": ["Cold water with some straw in it.", "People wash here after a bout."]},
+    {"piece": "Barrel_Water", "breaks": true, "name": "The water barrel", "verb": "Take a sip", "words": ["The water is cold and tastes a little of oak.", "You drink from the ladle. It’s cold."]},
+    {"piece": "Hay_Bale", "breaks": true, "name": "The hay", "verb": "Poke the hay", "words": ["Three arrows are stuck in it. Someone missed the target.", "The hay is pressed flat on top. Somebody sleeps here."]},
+    {"piece": "Chest", "tale": "trunk", "name": "The trunk with the ribbon", "verb": "Look at the trunk", "words": ["It’s locked. Somebody tied a ribbon round the handle, and tied it well."]},
+    {"piece": "Chest", "name": "Somebody’s trunk", "verb": "Look at the trunk", "words": ["A name is burned into the lid. It belongs to somebody who sleeps here.", "Folded shirts, going by the sleeve caught in the lid.", "Closed, with a pair of boots beside it. Somebody will be back for those."]},
+    {"piece": "Guild_Bunk", "name": "A bunk", "verb": "Look at the bunk", "words": ["The blanket is folded. You can sleep here after dark.", "A small boat is carved into the bedpost. The bunks are for the night."], "guest": ["The bunks are for members. Finish your first job for the guild and you can sleep here."], "night": ["Somebody is asleep in this one. Look for an empty bunk."]},
+    {"piece": "Barrel_Stack", "breaks": true, "name": "The barrels", "verb": "Look at the barrels", "words": ["Ale for the month. The bottom one drips.", "Somebody has chalked a tally on the lid and lost count."]},
+    {"piece": "Crate_Stack", "breaks": true, "name": "The crates", "verb": "Look at the crates", "words": ["Rope, lamp oil and a box of odd boots.", "The top crate is marked “Do not open”. It has been opened."]},
+    {"piece": "Sacks", "breaks": true, "name": "The sacks", "verb": "Look at the sacks", "words": ["Flour. A mouse has found the corner.", "Turnips, by the smell of it."]},
+    {"piece": "Bookcase", "breaks": true, "name": "The bookcase", "verb": "Look at the books", "words": ["Old job ledgers and one novel, hidden behind them.", "Somebody has pressed a flower between two maps."]},
+    {"piece": "Shelf", "breaks": true, "name": "The shelf", "verb": "Look at the shelf", "words": ["Cups, all of them chipped, all of them somebody’s favorite."]},
+    {"piece": "Guild_Pigeonholes", "breaks": true, "name": "The pigeonholes", "verb": "Look at the letters", "words": ["Letters nobody has come back for.", "Your own slot is empty."]},
+    {"piece": "Guild_Larder", "breaks": true, "name": "The larder", "verb": "Look in the larder", "words": ["Cheese, onions and a ham with a note on it: “Not for Tuesday”."]},
+    {"piece": "Guild_Remedies", "breaks": true, "name": "The remedies", "verb": "Look at the bottles", "words": ["Every bottle has a label. Two of the labels say “No”."]},
+    {"piece": "Guild_Table_Round", "breaks": true, "name": "The table", "verb": "Look at the table", "words": ["Somebody left half a loaf and a good deal of cheese."]},
+    {"piece": "Guild_Table_Round_Cleared", "breaks": true, "name": "The table", "verb": "Look at the table", "words": ["Wiped clean, apart from the rings of old cups.", "Somebody has carved a very small ship into the edge."]},
+    {"piece": "Guild_Table_Round_Cards", "breaks": true, "name": "The table", "verb": "Look at the table", "words": ["A game of cards, left in the middle. Both hands are bad."]},
+    {"piece": "Guild_Table_Round_Spilled", "breaks": true, "name": "The table", "verb": "Look at the table", "words": ["Spilled ale, still sticky. Nobody admits to it."]},
+    {"piece": "Guild_Table_Round_Map", "breaks": true, "name": "The table", "verb": "Look at the table", "words": ["A map with one road drawn in twice, by two people who disagree."]}
+  ],
+  "trunk": {
+    "ask": "Ask whose it is", "leave": "Leave it",
+    "whose": "“Marrit’s. She took the north road with a cart and a cough. ‘Back before the soup goes cold,’ she said.” The steward looks over at the kitchen. “That was nine winters ago.”",
+    "why": "Why is it still here?",
+    "key": "“She left the key, too. ‘For whoever asks,’ she said.” The steward digs in a drawer. “Nine winters. People sit on it. They put their beer on it. You’re the first who asked.”",
+    "open": "Open it", "later": "Not now",
+    "inside": "Winter boots, stuffed with straw. A tin with {gold} gold in it. Inside the lid, in big square letters: “If I’m late, take what you need. Tie the ribbon again for the next one.”",
+    "all": "Take the whole tin", "half": "Take half and tie the ribbon", "none": "Take nothing and tie the ribbon",
+    "allDone": "The tin is empty. You leave the boots, and the ribbon on the floor.",
+    "halfDone": "You put {gold} gold in your purse and tie the ribbon. Your knot isn’t as good as hers.",
+    "noneDone": "You tie the ribbon again. The steward has watched the whole time. “She’d have liked you,” they say, and put the key back in the drawer.",
+    "bare": "The lid is up. Some straw, a pair of boots, and a ribbon on the floor. People have started to put their beer on it again.",
+    "tied": "The ribbon is tied. Your knot isn’t as good as hers.",
+    "other": "The ribbon is tied, but that isn’t your knot.",
+    "note": "The boots are gone. In their place there’s a healing flask, and a note: “They fit. It snowed all the way to the pass. Thank you, whoever you are.”",
+    "take": "Take the flask", "taken": "You tie the ribbon again. It’s somebody else’s turn.",
+    "over": "The ribbon is tied. It’s somebody else’s turn."
+  },
+  "paid": [
+    "Count it if you like. I won’t mind.",
+    "That’s yours, and well earned. I’ll take the notice down.",
+    "That’s one less on the board. Thank you.",
+    "Here. That was good work. They won’t say it, so I will."
+  ],
+  "askers": {
+    "villages": [
+      "They’re staying. I had a letter, and most of it was about a goat. That’s how I know it’s over.",
+      "You went. I thought you’d nod and forget it, and you went.",
+      "They’ve taken the boards off the windows. I cried a bit, and then I burned the bread."
+    ],
+    "supper": [
+      "They say you sat down and ate with them. I don’t think I could have.",
+      "Every door they took from the village is back where it hung. Somebody even oiled the hinges."
+    ],
+    "stolen": [
+      "They’re home. Thinner, and they won’t say much yet. But they’re home.",
+      "I counted them as they came in. Then I counted them again."
+    ],
+    "fallen": [
+      "I slept last night. The whole night. Thank you.",
+      "I went to the grave and told them. Don’t laugh."
+    ],
+    "heir": [
+      "They got here with dry feet and no idea how the till works. Thank you.",
+      "They talked about you all through supper. You’d think nobody had ever walked a road before."
+    ],
+    "fetched": [
+      "There’s {supply} on the shelf again. I counted it twice, just because I could.",
+      "You brought the {supply}. I owe you one, and I don’t say that often."
+    ],
+    "feud": [
+      "We said good morning today. That was all, but we both said it.",
+      "I don’t know what you told them. I got an apology and half a cheese."
+    ],
+    "calm": [
+      "They ate something this morning. Whatever you said, thank you.",
+      "It’s quiet next door. The good kind."
+    ]
+  },
+  "habits": [
+    { "id": "asleep", "from": 22, "to": 6.5, "words": ["Mm. Is it morning? Then no.", "Unless something’s on fire, it can wait till breakfast.", "Shh. You’ll wake the whole row."] },
+    { "id": "lodging", "words": ["Forgot my gloves. Every time.", "I paid extra for a door that locks.", "I only came up for a dry shirt.", "Mind the third board. It creaks."] },
+    { "id": "training", "from": 8, "to": 18, "words": ["Watch my feet. They move before the blade does.", "Again. Slower this time.", "Better to miss here than out on the road.", "I missed breakfast for this.", "My shoulder hurts. Ten more, then I stop.", "Have you seen my left glove?"] },
+    { "id": "helping", "from": 10, "to": 21, "words": ["We broke a chair last night, so we’re cleaning up.", "The cook says I fight like I knead bread. I think it was meant kindly.", "Grab a cloth if you’re staying. There’s plenty to do."] },
+    { "id": "healing", "from": 6, "to": 23, "calling": "Healer", "words": ["Quietly, please. This one’s only just fallen asleep.", "Drink this. It tastes awful, but it works.", "I patch them up and out they go again. Then they come back worse."] },
+    { "id": "hurt", "hurt": true, "words": ["You should see the other one. Really, somebody should go and check on him.", "The healer says I’m to stay in bed. I’m not arguing with her.", "They went on without me. I hope they’re all right."] },
+    {"id": "washing", "from": 6, "to": 22, "words": ["Mind the floor. It’s wet all the way to the door.", "Whoever used the soap last, I’d like a word.", "You can have the tub by the fire. I’m only doing my shirt.", "You don’t notice the road on you until it starts to come off."]}
+  ],
+  "hours": [
+    { "from": 0, "tables": 2 },
+    { "from": 1.5, "tables": 0 },
+    { "from": 6, "tables": 2 },
+    { "from": 7, "tables": 7 },
+    { "from": 10, "tables": 2 },
+    { "from": 12, "tables": 4 },
+    { "from": 14, "tables": 2 },
+    { "from": 17, "tables": 7 }
+  ],
+  "seats": {
+    "offer": [
+      { "when": "friend", "line": "You look worn out. Take mine." },
+      { "when": "friend", "line": "Here, this one’s warm already." },
+      { "when": "gentle", "line": "Would you like to sit? I don’t mind moving." },
+      { "when": "open", "line": "Sit, sit. I wanted to stretch my legs." },
+      { "when": "any", "line": "Looking for a place? Have this one." }
+    ],
+    "give": [
+      { "when": "friend", "line": "For you? Of course." },
+      { "when": "bold", "line": "Fine. You owe me a cup." },
+      { "when": "nervous", "line": "Oh! Yes. Sorry. I’ll go over there." },
+      { "when": "closed", "line": "If you must." },
+      { "when": "any", "line": "All right. I’ll move over." }
+    ],
+    "keep": [
+      { "when": "friend", "line": "Not tonight. I’ve only just got comfortable." },
+      { "when": "bold", "line": "No. I was here first." },
+      { "when": "gentle", "line": "I’d rather stay, if that’s all right." },
+      { "when": "closed", "line": "This is my place." },
+      { "when": "nervous", "line": "I can see the door from here. I’d like to keep it that way." },
+      { "when": "any", "line": "I’m staying put. There’s room over there." }
+    ]
+  },
+  "table": {
+    "roundPrice": 6,
+    "kept": [
+      "A row of cups stands upside down, untouched. This is {away}’s table. They’re still out.",
+      "A name is cut into the wood: {away}. The places are laid as if they were only late.",
+      "This is where {away} sit. Someone has left a candle burning for them."
+    ],
+    "away": [
+      "That empty table is {away}'s. They're still out on a job.",
+      "Has anyone had word of {away}? No? Pass the bread, then.",
+      "I bet {away} two silver they'd be back before us. I hope I lose."
+    ],
+    "fireside": [
+      "The chair is soft and the fire is warm. The dog moves over a little.",
+      "It’s quiet here. You can hear the desk bell now and then.",
+      "The armrests are worn smooth."
+    ],
+    "alone": [
+      "The seat is worn smooth.",
+      "Somebody has carved a tally into the wood. It stops at nineteen.",
+      "Nobody looks up. They let you be.",
+      "You hear the desk bell, the fire, and somebody telling the same fight for the fourth time."
+    ],
+    "common": [
+      "The bench is still warm from whoever sat here last.",
+      "Your boots steam by the fire.",
+      "Someone has scratched a map into the table.",
+      "For a while there’s nothing you have to do."
+    ],
+    "quiet": [
+      "Nothing much going on. Enjoy it.",
+      "It's quiet. I don't trust it.",
+      "No news. The clerk smiled yesterday, that's about it."
+    ],
+    "noWork": [
+      "The board's bare. We checked twice.",
+      "Nothing on the board."
+    ],
+    "workHint": [
+      "“{work}” is still up there. We talked ourselves out of it. You might not.",
+      "Have a look at “{work}”, if nobody's taken it yet.",
+      "There's “{work}”. The clerk keeps moving it to the front."
+    ],
+    "refuse": [
+      { "when": "beaten", "line": "Not tonight. Ask us another time." },
+      { "when": "missing", "line": "Sorry, that place is taken." },
+      { "when": "proud", "line": "This table’s for people who’ve made a name. Try the one by the door." },
+      { "when": "proud", "line": "We're talking. Find another table." },
+      { "when": "closed", "line": "No. Nothing against you." },
+      { "when": "any", "line": "Another time, if you don't mind." }
+    ],
+    "hush": [
+      { "when": "beaten", "line": "Nobody looks up. A hand moves a helmet onto the empty place." },
+      { "when": "missing", "line": "The talk stops. There’s a full cup at the empty place, and nobody touches it." },
+      { "when": "closed", "line": "The talk stops when you sit down. It doesn't start again." }
+    ],
+    "visit": [
+      { "when": "friend", "line": "Why are you over there? Come and sit before {other} eats your share." },
+      { "when": "open", "line": "You can't eat alone at a whole table. Come and sit with us." },
+      { "when": "open", "line": "You look a bit low. Come and sit with us." },
+      { "when": "bold", "line": "Hey! You haven't heard this one yet. Come here." },
+      { "when": "won", "line": "We've just been paid. Come and have a drink with us." },
+      { "when": "any", "line": "There's room with us, if you want it." }
+    ],
+    "arrive": [
+      { "when": "friend", "line": "Move up, {other}. That one's with us." },
+      { "when": "friend", "line": "There you are. We started without you." },
+      { "when": "proud", "line": "Sit, then. Mind the soup." },
+      { "when": "proud", "line": "New, are you? Sit at the end." },
+      { "when": "proud", "line": "Sit down. {other} was just telling a story." },
+      { "when": "proud", "line": "Sit and listen, if you like." },
+      { "when": "proud", "line": "That stool wobbles. Sorry, it’s the only one free." },
+      { "when": "open", "line": "Sit, sit! {other}, shift your boots." },
+      { "when": "open", "line": "You look worn out. Sit, before {other} finishes the bread." },
+      { "when": "open", "line": "A new face! Settle something for us. Can you fight with a goose?" },
+      { "when": "closed", "line": "The bench is free." },
+      { "when": "closed", "line": "Mm. Salt's by your elbow." },
+      { "when": "any", "line": "There's room. Sit down." }
+    ],
+    "invite": [
+      { "when": "friend", "line": "Sit down before somebody else takes it." },
+      { "when": "proud", "line": "If you're going to stand there, you may as well sit." },
+      { "when": "proud", "line": "You're in our light. Sit down or move." },
+      { "when": "won", "line": "Pull up a bench. We've been paid, so we're in a good mood." },
+      { "when": "beaten", "line": "Sit if you like. We're not much company tonight." },
+      { "when": "missing", "line": "There's a place. Not that one, the other one." },
+      { "when": "open", "line": "Don't just stand there! Sit. Tell us something new." },
+      { "when": "open", "line": "You look like your feet hurt. Sit down." },
+      { "when": "closed", "line": "Bench is free." },
+      { "when": "nervous", "line": "Could you sit? You're in the way of the door." },
+      { "when": "bold", "line": "Sit down and settle a bet for us." },
+      { "when": "any", "line": "Pull up a bench if you like. We're between jobs." }
+    ],
+    "full": [
+      { "when": "friend", "line": "No room, sorry. Come back when the bread's gone. Half of them leave then." },
+      { "when": "proud", "line": "Table’s full." },
+      { "when": "open", "line": "Sorry, no room! Try us tomorrow." },
+      { "when": "any", "line": "No room left on the bench, I'm afraid." }
+    ],
+    "again": [
+      { "when": "friend", "line": "Saved your seat. {other} tried to put their boots on it." },
+      { "when": "friend", "line": "Back already? You've only missed {other} talking." },
+      { "when": "proud", "line": "You again? We're still full." },
+      { "when": "proud", "line": "Still here? So are we." },
+      { "when": "open", "line": "There you are! {other} was just getting to the good part." },
+      { "when": "open", "line": "Back again? The bread's gone, sorry." },
+      { "when": "closed", "line": "Mm. You're back." },
+      { "when": "any", "line": "Your place is still free." }
+    ],
+    "toast": [
+      "To whoever's not back yet.",
+      "To {company}. And to whoever's paying.",
+      "To dry boots!",
+      "There you go. Now you’re one of us."
+    ],
+    "deeds": [
+      "“{deed}” That was you? I owe {other} a drink.",
+      "The clerk hung it the morning you came back. Read it out again, {other}. “{deed}”",
+      "New ones always stop under that trophy. “{deed}” Nobody tells them it was you."
+    ],
+    "talk": [
+      { "when": "won", "line": "Paid in full, and nobody hurt. That doesn't happen often." },
+      { "when": "won", "line": "{other} tells it like there were six of them. There were three." },
+      { "when": "beaten", "line": "We all came back. Let's just talk about that." },
+      { "when": "beaten", "line": "Don't ask {other} about the last one. Not tonight." },
+      { "when": "missing", "line": "We still lay one cup too many. Nobody's said to stop." },
+      { "when": "bold", "line": "I’d rather fight a beast than fill in a report." },
+      { "when": "bold", "line": "{other} says I charge in too early. Well, {other} is still alive." },
+      { "when": "gentle", "line": "I'd rather talk someone down than cut them down. Pays the same." },
+      { "when": "gentle", "line": "I left half my bread for the hound. He warned us once." },
+      { "when": "open", "line": "I grew up two valleys over. We thought the world ended at Bellhaven." },
+      { "when": "open", "line": "Ask {other} to sing. You have to ask three times." },
+      { "when": "closed", "line": "The food's hot. That's all I care about." },
+      { "when": "nervous", "line": "I always count the doors in a room. You should too." },
+      { "when": "nervous", "line": "I heard something under the road last week. {other} says it was water. Water doesn't stop when you stop." },
+      { "when": "calm", "line": "Eat now. You won't want to later." },
+      { "when": "calm", "line": "Everyone watches the blade. Watch their feet instead." },
+      { "when": "friend", "line": "You walk quieter than you used to. {other} noticed first." },
+      { "when": "any", "line": "The clerk knows every name on that board. Even the old ones." },
+      { "when": "any", "line": "See the sword over the bar? It took nine of us to carry it in." }
+    ]
+  },
+  "parts": [
+    {
+      "id": "mainHall",
+      "service": "guild",
+      "width": 25.2,
+      "depth": 16.8,
+      "storeys": 2,
+      "doorway": 3.6,
+      "doors": [
+        {"id": "street", "side": "south", "at": 0, "role": "entrance"},
+        {"id": "kitchen", "side": "north", "at": -7.8, "role": "service"},
+        {"id": "infirmary", "side": "north", "at": 4.2, "role": "infirmary"},
+        {"id": "yard", "side": "west", "at": -4.8, "role": "yard"},
+        {"id": "washroom", "side": "east", "at": 2.4, "role": "service"},
+        {"id": "stairs", "side": "stair", "x": -11.65, "y": 1.25, "role": "chamber"}
+      ],
+      "gallery": {"piece": "Guild_Gallery", "head": "Guild_Gallery_Head", "from": -12.6, "to": 4.2},
+      "windows": {"north": [], "west": [-4.8, 0, 4.8], "east": [-4.8], "south": [-8.4, -3.6, 3.6, 8.4], "street": [-8.4, -3.6, 3.6, 8.4]},
+      "fixtures": [
+        {"id": "desk", "piece": "Guild_Desk", "role": "counter", "x": 0, "y": 5.4, "must": true},
+        {"id": "ledgers", "piece": "Guild_Pigeonholes", "x": 0, "y": 8.2},
+        {"id": "board", "piece": "Guild_Board", "role": "quests", "x": 4.9, "y": 5.8, "must": true},
+        {"id": "hearth", "piece": "Guild_Hearth", "role": "warmth", "x": 9.6, "y": 7.75, "must": true},
+        {"id": "stair", "piece": "Guild_Stair", "x": -11.65, "y": 4.2},
+        {"id": "companyTable", "piece": "Guild_Table_Company", "role": "company", "x": 6.6, "y": 1.95, "deep": 1.92, "must": true, "point": {"id": "chart", "name": "Road maps", "icon": "chart", "kind": "furniture", "high": 166}},
+        {"id": "companyBenchFar", "piece": "Bench", "x": 6.6, "y": 2.72},
+        {"id": "companyBenchNear", "piece": "Bench", "x": 6.6, "y": 1.18},
+        {"id": "companyStool", "piece": "Stool", "x": 4.86, "y": 1.95},
+        {"id": "tableWest1", "piece": "Guild_Table_Long", "role": "meal", "x": -4.0, "y": 2.2, "deep": 1.92, "must": true},
+        {"id": "tableWest2", "piece": "Guild_Table_Long_Cleared", "role": "meal", "x": -8.0, "y": -2.2, "deep": 1.92},
+        {"id": "tableEast", "piece": "Guild_Table_Long", "role": "meal", "x": 5.2, "y": -2.2, "deep": 1.92},
+        {"id": "roundWest", "piece": "Guild_Table_Round", "role": "meal", "x": -4.0, "y": -6.2},
+        {"id": "roundStair", "piece": "Guild_Table_Round_Cards", "role": "meal", "x": -8.0, "y": 2.2, "turn": 90},
+        {"id": "roundYard", "piece": "Guild_Table_Round_Cleared", "role": "meal", "x": -7.6, "y": -6.2, "turn": 180},
+        {"id": "roundEast", "piece": "Guild_Table_Round_Spilled", "role": "meal", "x": 3.3, "y": -6.2, "turn": 180},
+        {"id": "roundSouth", "piece": "Guild_Table_Round_Map", "role": "meal", "x": 6.9, "y": -6.2, "turn": 90},
+        {"id": "bar", "piece": "Guild_Bar", "role": "drink", "x": 9.95, "y": -2.4, "turn": -90},
+        {"id": "casks1", "piece": "Barrel_Stack", "x": 12.05, "y": -1.4, "turn": -90},
+        {"id": "casks2", "piece": "Barrel_Stack", "x": 12.05, "y": -3.4, "turn": -90},
+        {"id": "tomes", "piece": "Bookcase", "role": "study", "x": -4.4, "y": 8.1, "point": {"id": "tome", "name": "Spell tomes", "icon": "tome", "kind": "practice", "high": 204}},
+        {"id": "tomes2", "piece": "Shelf", "role": "study", "x": -3.1, "y": 8.1},
+        {"id": "dummy", "piece": "Guild_Dummy", "role": "training", "x": -11.0, "y": -2.2, "turn": 90, "point": {"id": "dummy", "name": "Training dummy", "icon": "dummy", "kind": "practice", "high": 204}},
+        {"id": "rackWest", "piece": "Weapon_Rack", "x": -12.2, "y": -6.9, "turn": 90},
+        {"id": "seatFire1", "piece": "Chair_High", "role": "rest", "x": 8.1, "y": 5.5, "turn": 150},
+        {"id": "seatFire2", "piece": "Chair_High", "role": "rest", "x": 11.1, "y": 5.5, "turn": 210},
+        {"id": "rugFire", "piece": "Guild_Rug_Hearth", "x": 9.6, "y": 5.5},
+        {"id": "longfire", "piece": "Guild_Longfire", "role": "warmth", "x": -4.0, "y": -2.2},
+        {"id": "columnWest3", "piece": "Guild_Column", "x": -1.95, "y": 3.4},
+        {"id": "columnEast3", "piece": "Guild_Column", "x": 1.95, "y": 3.4},
+        {"id": "hound", "piece": "Guild_Dog", "x": 9.8, "y": 5.8, "turn": 212},
+        {"id": "cloaks", "piece": "Guild_Cloaks", "x": 12.5, "y": 5.6, "turn": -90},
+        {"id": "sacks", "piece": "Sacks", "x": 11.9, "y": -7.5},
+        {"id": "packs1", "piece": "Guild_Packs", "x": -5.8, "y": 7.9, "turn": 0},
+        {"id": "packs2", "piece": "Guild_Packs", "x": -9.9, "y": 7.9, "turn": 0},
+        {"id": "packs3", "piece": "Guild_Packs", "x": 6.7, "y": 7.9, "turn": 0},
+        {"id": "packs4", "piece": "Guild_Packs", "x": 12.1, "y": -6.0, "turn": -90},
+        {"id": "packs5", "piece": "Guild_Packs", "x": 12.1, "y": 4.6, "turn": -90},
+        {"id": "weapons1", "piece": "Guild_Weapons", "x": -9.6, "y": 6.25},
+        {"id": "weapons2", "piece": "Guild_Weapons", "x": 12.5, "y": 6.6, "turn": -90},
+        {"id": "weapons3", "piece": "Guild_Weapons", "x": -12.5, "y": -1.6, "turn": 90},
+        {"id": "mat2", "piece": "Guild_Rushmat", "x": -8.0, "y": 2.2, "turn": 0},
+        {"id": "mat4", "piece": "Guild_Rushmat", "x": 6.9, "y": -6.2, "turn": 0},
+        {"id": "mat6", "piece": "Guild_Rushmat", "x": -4.0, "y": -6.2, "turn": 0},
+        {"id": "mat7", "piece": "Guild_Rushmat", "x": 3.3, "y": -6.2, "turn": 0},
+        {"id": "ribbonTrunk", "piece": "Chest", "tale": "trunk", "x": -3.9, "y": 5.9},
+        {"id": "mat8", "piece": "Guild_Rushmat", "x": 4.4, "y": 4.6, "turn": 0},
+        {"id": "straw1", "piece": "Guild_Straw", "x": -11.2, "y": -3.2, "turn": 0},
+        {"id": "straw2", "piece": "Guild_Straw", "x": 9.0, "y": -7.6, "turn": 180},
+        {"id": "straw3", "piece": "Guild_Straw", "x": -9.6, "y": -7.8, "turn": 90},
+        {"id": "straw4", "piece": "Guild_Straw", "x": 5.8, "y": -7.8, "turn": 180},
+        {"id": "straw5", "piece": "Guild_Straw", "x": -5.8, "y": -7.8, "turn": 0}
+      ],
+      "staff": [{"x": 0, "y": 6.9, "wide": 5.2, "deep": 2.0}],
+      "floor": ["Guild_Floor", "Guild_Floor_Broad", "Guild_Floor", "Guild_Floor_Worn", "Guild_Floor_Broad", "Guild_Floor_Worn", "Guild_Floor"],
+      "lanes": [{"by": [{"x": 0, "y": -8.2}, {"x": 0, "y": -5}, {"x": 0, "y": 0.5}, {"x": 0, "y": 4.4}]}, {"by": [{"x": 0, "y": -4.6}, {"x": -4, "y": -4.6}, {"x": -9.8, "y": -4.7}, {"x": -12, "y": -4.8}]}, {"by": [{"x": 0, "y": -4.7}, {"x": 4.5, "y": -4.6}, {"x": 9, "y": -4.9}, {"x": 12, "y": -6}]}, {"by": [{"x": 0, "y": 4.4}, {"x": 3.9, "y": 4.4}, {"x": 8.2, "y": 4.4}, {"x": 9.6, "y": 5.2}]}, {"by": [{"x": 0, "y": 4.4}, {"x": -3.6, "y": 4.4}, {"x": -7.8, "y": 4.5}, {"x": -10.4, "y": 3.4}, {"x": -10.4, "y": 1.3}]}, {"by": [{"x": -10.4, "y": 1.3}, {"x": -10.4, "y": -4.6}]}, {"by": [{"x": 8.6, "y": 4.4}, {"x": 8.8, "y": 0}, {"x": 8.8, "y": -4.8}]}],
+      "runs": [
+        {"piece": "Guild_Runner", "x": 0, "from": -8.4, "to": 3.6},
+        {"piece": "Guild_Bench", "beside": ["tableWest1", "tableWest2", "tableEast"], "away": 0.8, "every": 1.5, "scale": 0.95},
+        {"piece": "Guild_Stool", "round": ["roundWest", "roundEast", "roundStair", "roundYard", "roundSouth"], "away": 1.05, "count": 4}
+      ],
+      "hangings": [
+        {"piece": "Guild_Beam", "x": 0, "y": 3.4, "z": 4},
+        {"piece": "Guild_Drape", "x": 0, "y": 6.68, "z": 4.03},
+        {"piece": "Guild_Banner", "x": -7.2, "y": 8.2, "z": 5.9},
+        {"piece": "Guild_Banner", "x": -2.4, "y": 8.2, "z": 5.9},
+        {"piece": "Guild_Banner", "x": 2.4, "y": 8.2, "z": 5.9},
+        {"piece": "Guild_Banner", "x": 6.6, "y": 8.2, "z": 5.7},
+        {"piece": "Guild_Trophy", "x": -4.8, "y": 6.6, "z": 2.55},
+        {"piece": "Guild_Trophy_Claw", "x": -12.4, "y": 1.8, "z": 3.3, "turn": 90, "after": 1},
+        {"piece": "Guild_Trophy", "x": 12.4, "y": -5.6, "z": 3.7, "turn": -90, "after": 2},
+        {"piece": "Guild_Trophy_Blade", "x": 12.4, "y": -2.0, "z": 3.5, "turn": -90},
+        {"piece": "Guild_Trophy_Claw", "x": 12.4, "y": 4.4, "z": 3.4, "turn": -90},
+        {"piece": "Guild_Trophy", "x": -12.4, "y": -0.6, "z": 3.4, "turn": 90},
+        {"piece": "Guild_Lantern", "x": -9.6, "y": 6.55, "z": 2.75},
+        {"piece": "Guild_Lantern", "x": -7.2, "y": 6.55, "z": 2.75},
+        {"piece": "Guild_Lantern", "x": 3.0, "y": 6.55, "z": 2.75},
+        {"piece": "Guild_Lantern", "x": -12.45, "y": -3.4, "z": 2.7, "turn": 90},
+        {"piece": "Guild_Lantern", "x": 12.45, "y": -4.6, "z": 2.7, "turn": -90}
+      ],
+      "spots": [
+        {"id": "company.member1", "x": 5.93, "y": 2.72, "turn": 0, "sit": true, "at": "companyTable"},
+        {"id": "company.member2", "x": 7.21, "y": 2.72, "turn": 0, "sit": true, "at": "companyTable"},
+        {"id": "company.member3", "x": 7.21, "y": 1.18, "turn": 180, "sit": true, "at": "companyTable"},
+        {"id": "company.hero", "x": 4.86, "y": 1.95, "turn": 90, "sit": true, "at": "companyTable"},
+        {"id": "company.stand1", "x": 4.43, "y": 3.05, "at": "companyTable"},
+        {"id": "company.stand2", "x": 8.71, "y": 2.77, "at": "companyTable"},
+        {"id": "company.stand3", "x": 6.0, "y": 0.34, "at": "companyTable"},
+        {"id": "desk.keeper", "x": 0, "y": 6.15, "turn": 0, "at": "desk"},
+        {"id": "desk.clerk", "x": -1.7, "y": 6.15, "turn": 0, "at": "desk"},
+        {"id": "desk.queue", "x": -1.0, "y": 4.4, "turn": 180, "at": "desk", "line": {"x": 0, "y": -1.05}},
+        {"id": "board.reader", "x": 4.1, "y": 4.75, "turn": 180, "at": "board", "line": {"x": 0.85, "y": 0}},
+        {"id": "bar.keeper", "x": 10.95, "y": -2.0, "turn": -90, "at": "bar"},
+        {"id": "bar.guest", "x": 9.1, "y": -1.2, "turn": 90, "at": "bar", "line": {"x": 0, "y": -0.95}}
+      ]
+    },
+    {
+      "id": "kitchen",
+      "service": "kitchen",
+      "name": "Guild kitchen",
+      "text": "Bread on the table, a bird over the fire and somebody’s supper going cold.",
+      "beyond": "mainHall.kitchen",
+      "joined": true,
+      "east": -5.4,
+      "north": 14.64,
+      "width": 14.4,
+      "depth": 12,
+      "doorway": 2.4,
+      "doors": [
+        {"id": "hall", "side": "south", "at": -2.4, "role": "entrance"}
+      ],
+      "windows": {"west": [0]},
+      "floor": ["Guild_Flags"],
+      "fixtures": [
+        {"id": "range", "piece": "Hearth", "x": 1.65, "y": 5.5},
+        {"id": "larder1", "piece": "Guild_Larder", "x": -6.0, "y": 5.7},
+        {"id": "larder2", "piece": "Guild_Larder", "x": -3.44, "y": 5.7},
+        {"id": "board", "piece": "Guild_Kitchen_Table", "x": -0.51, "y": 1.62},
+        {"id": "supper", "piece": "Guild_Table_Round", "x": -4.71, "y": -2.08, "role": "meal", "turn": 90},
+        {"id": "casks", "piece": "Barrel_Stack", "x": 6.6, "y": -0.46, "turn": -90},
+        {"id": "sacks", "piece": "Sacks", "x": 6.4, "y": -4.17},
+        {"id": "crates", "piece": "Crate_Stack", "x": 4.33, "y": -4.8, "turn": 180},
+        {"id": "basin", "piece": "Guild_Washstand", "x": -6.6, "y": 3.01},
+        {"id": "water", "piece": "Barrel_Water", "x": 6.6, "y": 2.78},
+        {"id": "straw", "piece": "Guild_Straw", "x": 5.35, "y": -2.78},
+        {"id": "lamp", "piece": "Lamp_Stand", "x": -3.05, "y": 3.01},
+        {"id": "packs", "piece": "Guild_Straw", "x": -2.29, "y": -4.5},
+        {"id": "rug", "piece": "Guild_Rug_Hearth", "x": -4.71, "y": -2.08}
+      ],
+      "runs": [
+        {"piece": "Guild_Stool", "round": ["supper"], "away": 1.05, "count": 4}
+      ],
+      "hangings": [
+        {"piece": "Guild_Pots", "x": 5.95, "y": 5.92, "z": 2.1},
+        {"piece": "Guild_Lantern", "x": -1.78, "y": 5.9, "z": 2.55, "turn": 0},
+        {"piece": "Guild_Lantern", "x": -7.1, "y": -3.01, "z": 2.55, "turn": 90}
+      ],
+      "keepers": [
+        {"id": "cook", "name": "Guild cook", "trade": "Artisan", "x": 2.67, "y": 3.59, "years": 51, "woman": true, "words": ["Either get out of the way or start chopping onions.", "Everybody asks who guards the hall. I do. I've got the knives.", "Eat before you go out. Nobody's ever been sorry they did.", "The stew's been going for days. That's why it's good.", "Bring me back a hare and I'll put it in the pot."], "missing": ["I've kept a pot back for {away}. It's been warm since they left.", "{away} are late. I salt it for them anyway."]}
+      ],
+      "spots": [
+        {"id": "help1", "who": "helping", "x": -1.01, "y": 2.57, "act": "Give", "at": "board"},
+        {"id": "help2", "who": "helping", "x": 0.59, "y": 2.57, "act": "Give", "at": "board"},
+        {"id": "help3", "who": "helping", "x": 5.95, "y": 4.7, "turn": 180}
+      ]
+    },
+    {
+      "id": "washroom",
+      "service": "washroom",
+      "name": "Guild washroom",
+      "text": "Steam, wet flagstones and somebody singing behind a screen.",
+      "beyond": "mainHall.washroom",
+      "joined": true,
+      "east": 16.2,
+      "north": 2.4,
+      "width": 7.2,
+      "depth": 12,
+      "doorway": 0,
+      "storeys": 1,
+      "doors": [
+        {"id": "hall", "side": "west", "at": 0, "role": "entrance"}
+      ],
+      "windows": {"east": [-2.4, 2.4]},
+      "floor": ["Guild_Flags"],
+      "fixtures": [
+        {"id": "fire", "piece": "Hearth", "x": 0, "y": 5.45},
+        {"id": "tub1", "piece": "Guild_Tub", "x": 2.5, "y": 3.4, "turn": -90},
+        {"id": "screen1", "piece": "Guild_Screen", "x": 2.5, "y": 1.9},
+        {"id": "tub2", "piece": "Guild_Tub", "x": 2.5, "y": 0.4, "turn": -90},
+        {"id": "screen2", "piece": "Guild_Screen", "x": 2.5, "y": -1.1},
+        {"id": "tub3", "piece": "Guild_Tub", "x": 2.5, "y": -2.6, "turn": -90},
+        {"id": "basin1", "piece": "Guild_Washstand", "x": -3.1, "y": 3.4, "turn": 90},
+        {"id": "basin2", "piece": "Guild_Washstand", "x": -3.1, "y": 2.3, "turn": 90},
+        {"id": "water1", "piece": "Barrel_Water", "x": -2.0, "y": 5.5},
+        {"id": "water2", "piece": "Barrel_Water", "x": 2.2, "y": 5.5},
+        {"id": "trough", "piece": "Guild_Trough", "x": -2.2, "y": -5.1, "turn": 180},
+        {"id": "bench", "piece": "Bench", "x": 0.9, "y": -5.3, "turn": 180},
+        {"id": "towels", "piece": "Guild_Cloaks", "x": -3.5, "y": -3.2, "turn": 90},
+        {"id": "mat", "piece": "Guild_Rushmat", "x": 0.2, "y": 0.4}
+      ],
+      "hangings": [
+        {"piece": "Guild_Lantern", "x": -3.5, "y": -1.9, "z": 2.4, "turn": 90},
+        {"piece": "Guild_Lantern", "x": -3.5, "y": 4.6, "z": 2.4, "turn": 90},
+        {"piece": "Guild_Lantern", "x": 3.5, "y": -4.4, "z": 2.4, "turn": -90}
+      ],
+      "runs": [],
+      "spots": [
+        {"id": "wash1", "who": "washing", "x": -2.3, "y": 3.4, "turn": -90, "act": "Give", "at": "basin1"},
+        {"id": "wash2", "who": "washing", "x": -2.2, "y": -4.2, "turn": 0, "act": "Give", "at": "trough"}
+      ]
+    },
+    {
+      "id": "gallery",
+      "service": "gallery",
+      "name": "Guild gallery",
+      "text": "The hall below, every table of it, and nobody down there looks up.",
+      "beyond": "mainHall.stairs",
+      "joined": true,
+      "bare": true,
+      "east": -4.2,
+      "north": 4.8,
+      "high": 3,
+      "width": 16.8,
+      "depth": 7.2,
+      "doors": [
+        {"id": "stairs", "side": "stair", "x": -7.45, "y": -3.55, "role": "entrance"},
+        {"id": "bunks", "side": "north", "at": -3.6, "role": "chamber"},
+        {"id": "passage", "side": "north", "at": 1.2, "role": "passage"},
+        {"id": "passageEast", "side": "north", "at": 6.0, "role": "passage"}
+      ],
+      "voids": [{"x": 0.85, "y": -0.9, "wide": 15.1, "deep": 5.4}],
+      "climb": {"from": -3.0, "to": 1.8, "wide": 1.75},
+      "floor": ["Guild_Floor"],
+      "fixtures": [],
+      "hangings": [],
+      "spots": [],
+      "runs": []
+    },
+    {
+      "id": "passage",
+      "service": "passage",
+      "name": "Upstairs passage",
+      "text": "Boards that creak in a known order. Those who come home late step over the third.",
+      "beyond": "gallery.passage",
+      "joined": true,
+      "east": 7.8,
+      "north": 10.44,
+      "high": 3,
+      "also": [{"from": "gallery.passageEast", "door": "galleryEast"}],
+      "width": 24,
+      "depth": 3.6,
+      "doorway": 0,
+      "doors": [
+        {"id": "gallery", "side": "south", "at": -10.8, "role": "entrance"},
+        {"id": "galleryEast", "side": "south", "at": -6.0, "role": "passage"},
+        {"id": "kettle", "side": "north", "at": -10.8, "role": "chamber"},
+        {"id": "heron", "side": "north", "at": -6.0, "role": "chamber"},
+        {"id": "chamber", "side": "north", "at": -1.2, "role": "chamber"},
+        {"id": "magpie", "side": "north", "at": 3.6, "role": "chamber"},
+        {"id": "office", "side": "north", "at": 8.4, "role": "office"},
+        {"id": "wagon", "side": "south", "at": 8.4, "role": "chamber"}
+      ],
+      "windows": {"east": [0]},
+      "floor": ["Guild_Floor_Worn"],
+      "fixtures": [
+        {"id": "packs1", "piece": "Guild_Packs", "x": -8.4, "y": 1.5},
+        {"id": "chest", "piece": "Chest", "x": 1.2, "y": 1.4},
+        {"id": "chair", "piece": "Chair_High", "x": 11.2, "y": -1.1, "turn": -60},
+        {"id": "packs2", "piece": "Guild_Packs", "x": 6.0, "y": 1.5}
+      ],
+      "hangings": [
+        {"piece": "Guild_Lantern", "x": -8.4, "y": 1.7, "z": 2.4},
+        {"piece": "Guild_Lantern", "x": -3.6, "y": 1.7, "z": 2.4},
+        {"piece": "Guild_Lantern", "x": 1.2, "y": 1.7, "z": 2.4},
+        {"piece": "Guild_Lantern", "x": 6.0, "y": 1.7, "z": 2.4},
+        {"piece": "Guild_Trophy_Blade", "x": -3.6, "y": 1.7, "z": 2.0}
+      ],
+      "spots": [],
+      "runs": []
+    },
+    {
+      "id": "bunks",
+      "service": "bunks",
+      "name": "Guild bunks",
+      "text": "Boots by every bed. The last one in puts out the lamp.",
+      "beyond": "gallery.bunks",
+      "joined": true,
+      "east": -8.4,
+      "north": 14.64,
+      "high": 3,
+      "width": 8.4,
+      "depth": 12,
+      "doorway": 2.4,
+      "doors": [
+        {"id": "landing", "side": "south", "at": 0.6, "role": "entrance"}
+      ],
+      "windows": {"north": [0.6]},
+      "floor": ["Guild_Floor", "Guild_Floor_Broad", "Guild_Floor", "Guild_Floor_Worn"],
+      "fixtures": [
+        {"id": "bunk1", "piece": "Guild_Bunk", "x": -3.4, "y": 4.82},
+        {"id": "bunk2", "piece": "Guild_Bunk", "x": -1.5, "y": 4.82},
+        {"id": "bunk3", "piece": "Guild_Bunk", "x": 0.9, "y": 4.82},
+        {"id": "bunk4", "piece": "Guild_Bunk", "x": -3.02, "y": -1.85, "turn": 90},
+        {"id": "bunk5", "piece": "Guild_Bunk", "x": -3.02, "y": 0.93, "turn": 90},
+        {"id": "fire", "piece": "Hearth", "x": 3.1, "y": 5.45, "turn": 0},
+        {"id": "cards", "piece": "Guild_Table_Round_Cards", "x": 1.2, "y": -0.46, "role": "meal", "turn": 90},
+        {"id": "rug", "piece": "Guild_Rug_Hearth", "x": 1.2, "y": -0.46},
+        {"id": "trunk1", "piece": "Chest", "x": -0.3, "y": 5.5},
+        {"id": "cloaks", "piece": "Guild_Cloaks", "x": -4.0, "y": -4.5, "turn": 90},
+        {"id": "packs1", "piece": "Guild_Packs", "x": -3.9, "y": -0.46, "turn": 90},
+        {"id": "packs2", "piece": "Guild_Packs", "x": 3.9, "y": 1.85, "turn": -90},
+        {"id": "weapons", "piece": "Guild_Weapons", "x": 3.9, "y": -2.78, "turn": -90},
+        {"id": "lampEast", "piece": "Lamp_Stand", "x": 3.4, "y": -5.0},
+        {"id": "straw", "piece": "Guild_Straw", "x": -1.6, "y": -4.17}
+      ],
+      "runs": [
+        {"piece": "Guild_Stool", "round": ["cards"], "away": 1.05, "count": 4}
+      ],
+      "hangings": [
+        {"piece": "Guild_Lantern", "x": -4.1, "y": -3.47, "z": 2.4, "turn": 90},
+        {"piece": "Guild_Lantern", "x": 4.1, "y": 1.62, "z": 2.4, "turn": -90}
+      ],
+      "spots": [
+        {"id": "bed1", "who": "asleep", "x": -3.4, "y": 3.2, "act": "Sleep", "at": "bunk1"},
+        {"id": "bed3", "who": "asleep", "x": 0.9, "y": 3.2, "act": "Sleep", "at": "bunk3"},
+        {"id": "bed5", "who": "asleep", "x": -1.4, "y": 0.93, "act": "Sleep", "at": "bunk5"}
+      ]
+    },
+    {
+      "id": "kettle",
+      "service": "lodging",
+      "name": "The Kettle",
+      "text": "A bed, a small fire, and the kettle the room is named for. It whistles a little flat.",
+      "beyond": "passage.kettle",
+      "lodge": true,
+      "joined": true,
+      "east": -1.8,
+      "north": 16.68,
+      "high": 3,
+      "width": 4.8,
+      "depth": 8.4,
+      "doorway": 0,
+      "doors": [
+        {"id": "passage", "side": "south", "at": -1.2, "role": "entrance"}
+      ],
+      "windows": {"north": [1.2]},
+      "floor": ["Guild_Floor_Broad"],
+      "fixtures": [
+        {"id": "bed", "piece": "Guild_Cot", "x": 1.5, "y": 3.1, "point": {"id": "rest", "name": "The Kettle", "icon": "inn", "kind": "rest", "high": 110}},
+        {"id": "trunk", "piece": "Chest", "x": -1.8, "y": 3.7},
+        {"id": "fire", "piece": "Hearth", "x": -1.85, "y": 2.3, "turn": 90},
+        {"id": "rug", "piece": "Guild_Rug_Hearth", "x": 0.0, "y": 1.9, "turn": 90},
+        {"id": "table", "piece": "Guild_Table_Round_Cleared", "x": 1.6, "y": -2.3},
+        {"id": "basin", "piece": "Guild_Washstand", "x": 2.0, "y": -0.4, "turn": -90}
+      ],
+      "hangings": [
+        {"piece": "Guild_Lantern", "x": 2.3, "y": -1.9, "z": 2.4, "turn": -90}
+      ],
+      "runs": [
+        {"piece": "Guild_Runner", "x": -1.2, "from": -4.2, "to": -1.8}
+      ],
+      "spots": [
+        {"id": "bed", "who": "asleep", "x": 1.5, "y": 1.4, "act": "Sleep", "at": "bed"}
+      ]
+    },
+    {
+      "id": "heron",
+      "service": "lodging",
+      "name": "The Heron",
+      "text": "A bed under the window and a peg for every coat. Somebody has carved a heron into the bedpost, badly.",
+      "beyond": "passage.heron",
+      "lodge": true,
+      "joined": true,
+      "east": 3.0,
+      "north": 16.68,
+      "high": 3,
+      "width": 4.8,
+      "depth": 8.4,
+      "doorway": 0,
+      "doors": [
+        {"id": "passage", "side": "south", "at": -1.2, "role": "entrance"}
+      ],
+      "windows": {"north": [-1.2]},
+      "floor": ["Guild_Floor_Broad"],
+      "fixtures": [
+        {"id": "bed", "piece": "Guild_Cot", "x": -1.5, "y": 3.1, "point": {"id": "rest", "name": "The Heron", "icon": "inn", "kind": "rest", "high": 110}},
+        {"id": "trunk", "piece": "Chest", "x": 1.3, "y": 3.7},
+        {"id": "basin", "piece": "Guild_Washstand", "x": 2.0, "y": 1.9, "turn": -90},
+        {"id": "rug", "piece": "Guild_Rug_Hearth", "x": -0.9, "y": 0.7},
+        {"id": "table", "piece": "Guild_Table_Round_Cleared", "x": 1.6, "y": -0.7},
+        {"id": "cloaks", "piece": "Guild_Cloaks", "x": 2.2, "y": -2.9, "turn": -90}
+      ],
+      "hangings": [
+        {"piece": "Guild_Lantern", "x": 2.3, "y": 0.6, "z": 2.4, "turn": -90}
+      ],
+      "runs": [
+        {"piece": "Guild_Runner", "x": -1.2, "from": -4.2, "to": -1.8}
+      ],
+      "spots": [
+        {"id": "bed", "who": "asleep", "x": -1.5, "y": 1.4, "act": "Sleep", "at": "bed"}
+      ]
+    },
+    {
+      "id": "chamber",
+      "service": "chamber",
+      "name": "The Lantern",
+      "text": "Your own fire, your own shelf, and a door that locks. Somebody has turned down the bed.",
+      "beyond": "passage.chamber",
+      "own": true,
+      "lodge": true,
+      "joined": true,
+      "east": 7.8,
+      "north": 16.68,
+      "width": 4.8,
+      "depth": 8.4,
+      "doorway": 0,
+      "doors": [
+        {"id": "passage", "side": "south", "at": -1.2, "role": "entrance"}
+      ],
+      "windows": {"north": [1.2]},
+      "floor": ["Guild_Floor_Broad"],
+      "fixtures": [
+        {"id": "bed", "piece": "Guild_Cot", "x": 1.5, "y": 3.1, "point": {"id": "rest", "name": "The Lantern", "icon": "inn", "kind": "rest", "high": 110}},
+        {"id": "chest", "piece": "Chest", "x": 0.2, "y": 3.7, "point": {"id": "storage", "name": "Storage chest", "icon": "storage", "kind": "furniture", "high": 109}},
+        {"id": "books", "piece": "Bookcase", "x": -1.2, "y": 3.9, "point": {"id": "books", "name": "Bookshelf", "icon": "books", "kind": "furniture", "high": 184}},
+        {"id": "desk", "piece": "Guild_Master_Desk", "x": 1.1, "y": -0.6, "point": {"id": "writing", "name": "Writing desk", "icon": "writing", "kind": "furniture", "high": 135}},
+        {"id": "chair", "piece": "Chair_High", "x": 1.1, "y": 0.6},
+        {"id": "fire", "piece": "Hearth", "x": -1.85, "y": 0.9, "turn": 90},
+        {"id": "seatFire", "piece": "Chair_High", "x": -0.4, "y": 1.4, "turn": -80},
+        {"id": "basin", "piece": "Guild_Washstand", "x": 2.0, "y": -2.6, "turn": -90},
+        {"id": "lamp", "piece": "Lamp_Stand", "x": 2.1, "y": 1.6},
+        {"id": "rugFire", "piece": "Guild_Rug_Hearth", "x": -0.6, "y": 0.9, "turn": 90}
+      ],
+      "hangings": [
+        {"piece": "Guild_Lantern", "x": -2.3, "y": -0.9, "z": 2.4, "turn": 90},
+        {"piece": "Guild_Lantern", "x": 2.3, "y": -1.9, "z": 2.4, "turn": -90}
+      ],
+      "spots": [
+        {"id": "bed", "who": "asleep", "x": 1.5, "y": 1.4, "act": "Sleep", "at": "bed"}
+      ],
+      "runs": [
+        {"piece": "Guild_Runner", "x": -1.2, "from": -4.2, "to": -1.8}
+      ],
+      "high": 3
+    },
+    {
+      "id": "magpie",
+      "service": "lodging",
+      "name": "The Magpie",
+      "text": "Three beds, one fire, and pegs enough for everybody’s coat. Things left on the sill are said to go missing.",
+      "beyond": "passage.magpie",
+      "lodge": true,
+      "beds": 3,
+      "joined": true,
+      "east": 12.6,
+      "north": 16.68,
+      "high": 3,
+      "width": 4.8,
+      "depth": 8.4,
+      "doorway": 0,
+      "doors": [
+        {"id": "passage", "side": "south", "at": -1.2, "role": "entrance"}
+      ],
+      "windows": {"north": [1.2]},
+      "floor": ["Guild_Floor_Broad"],
+      "fixtures": [
+        {"id": "bed", "piece": "Guild_Cot", "x": 1.7, "y": 3.1, "point": {"id": "rest", "name": "The Magpie", "icon": "inn", "kind": "rest", "high": 110}},
+        {"id": "bed2", "piece": "Guild_Cot", "x": 0.1, "y": 3.1},
+        {"id": "bed3", "piece": "Guild_Cot", "x": -1.6, "y": 3.1},
+        {"id": "fire", "piece": "Hearth", "x": 1.85, "y": -0.4, "turn": -90},
+        {"id": "rug", "piece": "Guild_Rug_Hearth", "x": 0.3, "y": -0.4, "turn": 90},
+        {"id": "trunk", "piece": "Chest", "x": 1.7, "y": -3.2, "turn": 180},
+        {"id": "basin", "piece": "Guild_Washstand", "x": -2.0, "y": 0.6, "turn": 90},
+        {"id": "cloaks", "piece": "Guild_Cloaks", "x": -2.3, "y": -0.9, "turn": 90}
+      ],
+      "hangings": [
+        {"piece": "Guild_Lantern", "x": -2.3, "y": -2.2, "z": 2.4, "turn": 90}
+      ],
+      "runs": [
+        {"piece": "Guild_Runner", "x": -1.2, "from": -4.2, "to": -1.8}
+      ],
+      "spots": [
+        {"id": "bed", "who": "asleep", "x": 1.7, "y": 1.4, "act": "Sleep", "at": "bed"},
+        {"id": "bed2", "who": "asleep", "x": 0.1, "y": 1.4, "act": "Sleep", "at": "bed2"},
+        {"id": "bed3", "who": "asleep", "x": -1.6, "y": 1.4, "act": "Sleep", "at": "bed3"}
+      ]
+    },
+    {
+      "id": "wagon",
+      "service": "lodging",
+      "name": "The Wagon",
+      "text": "Five beds round one long table. Whoever slept here last has scratched the score of some game into the wood.",
+      "beyond": "passage.wagon",
+      "lodge": true,
+      "beds": 5,
+      "way": "across from the guildmaster’s office",
+      "joined": true,
+      "east": 16.2,
+      "north": 2.4,
+      "high": 3,
+      "width": 7.2,
+      "depth": 12,
+      "doorway": 0,
+      "doors": [
+        {"id": "passage", "side": "north", "at": 0, "role": "entrance"}
+      ],
+      "windows": {"east": [-2.4, 2.4]},
+      "floor": ["Guild_Floor_Broad", "Guild_Floor"],
+      "fixtures": [
+        {"id": "bed", "piece": "Guild_Cot", "x": 2.5, "y": 4.4, "turn": -90, "point": {"id": "rest", "name": "The Wagon", "icon": "inn", "kind": "rest", "high": 110}},
+        {"id": "bed2", "piece": "Guild_Cot", "x": 2.5, "y": 2.2, "turn": -90},
+        {"id": "bed3", "piece": "Guild_Cot", "x": 2.5, "y": 0, "turn": -90},
+        {"id": "bed4", "piece": "Guild_Cot", "x": -2.5, "y": 4.4, "turn": 90},
+        {"id": "bed5", "piece": "Guild_Cot", "x": -2.5, "y": 2.2, "turn": 90},
+        {"id": "fire", "piece": "Hearth", "x": -3.05, "y": -0.6, "turn": 90},
+        {"id": "rug", "piece": "Guild_Rug_Hearth", "x": 0.6, "y": -2.8},
+        {"id": "table", "piece": "Guild_Table_Round_Cleared", "x": 0.6, "y": -2.8, "turn": 90},
+        {"id": "trunk", "piece": "Chest", "x": 3.1, "y": -3.4, "turn": -90},
+        {"id": "basin", "piece": "Guild_Washstand", "x": -3.1, "y": -2.6, "turn": 90},
+        {"id": "cloaks", "piece": "Guild_Cloaks", "x": -3.5, "y": -3.9, "turn": 90}
+      ],
+      "hangings": [
+        {"piece": "Guild_Lantern", "x": 3.5, "y": -1.2, "z": 2.4, "turn": -90},
+        {"piece": "Guild_Lantern", "x": -3.5, "y": -1.9, "z": 2.4, "turn": 90}
+      ],
+      "runs": [
+        {"piece": "Guild_Stool", "round": ["table"], "away": 1.05, "count": 4},
+        {"piece": "Guild_Runner", "x": 0, "from": 3.6, "to": 6}
+      ],
+      "spots": [
+        {"id": "bed", "who": "asleep", "x": 0.9, "y": 4.4, "act": "Sleep", "at": "bed"},
+        {"id": "bed2", "who": "asleep", "x": 0.9, "y": 2.2, "act": "Sleep", "at": "bed2"},
+        {"id": "bed3", "who": "asleep", "x": 0.9, "y": 0, "act": "Sleep", "at": "bed3"},
+        {"id": "bed4", "who": "asleep", "x": -0.9, "y": 4.4, "act": "Sleep", "at": "bed4"},
+        {"id": "bed5", "who": "asleep", "x": -0.9, "y": 2.2, "act": "Sleep", "at": "bed5"}
+      ]
+    },
+    {
+      "id": "office",
+      "service": "office",
+      "name": "Guildmaster’s office",
+      "text": "A map of the realm, stuck with pins. Every thread on it is a company still out.",
+      "beyond": "passage.office",
+      "joined": true,
+      "east": 17.4,
+      "north": 16.68,
+      "high": 3,
+      "rank": "D",
+      "closed": "The guildmaster sees people whose names have reached this door. Yours is still on its way up the stairs.",
+      "width": 4.8,
+      "depth": 8.4,
+      "doorway": 2.4,
+      "windows": {"east": [0]},
+      "doors": [
+        {"id": "passage", "side": "south", "at": -1.2, "role": "entrance"}
+      ],
+      "floor": ["Guild_Floor_Broad"],
+      "fixtures": [
+        {"id": "desk", "piece": "Guild_Master_Desk", "x": 0, "y": 1.9},
+        {"id": "chair", "piece": "Chair_High", "x": 0, "y": 3.1},
+        {"id": "books1", "piece": "Bookcase", "x": -1.7, "y": 3.9},
+        {"id": "books2", "piece": "Bookcase", "x": 1.7, "y": 3.9},
+        {"id": "ledgers", "piece": "Guild_Pigeonholes", "x": -2.15, "y": 0.8, "turn": 90},
+        {"id": "fire", "piece": "Hearth", "x": 1.85, "y": -2.64, "turn": -90},
+        {"id": "rug", "piece": "Guild_Rug_Hearth", "x": 0, "y": 1.2},
+        {"id": "guest1", "piece": "Chair_High", "x": -0.8, "y": 0.5, "turn": 170},
+        {"id": "guest2", "piece": "Chair_High", "x": 0.8, "y": 0.5, "turn": 190},
+        {"id": "chest", "piece": "Chest_Gilded", "x": 2.0, "y": 0.2, "turn": -90},
+        {"id": "weapons", "piece": "Guild_Weapons", "x": 2.1, "y": 2.2, "turn": -90},
+        {"id": "lampEast", "piece": "Lamp_Stand", "x": 1.5, "y": 2.9}
+      ],
+      "hangings": [
+        {"piece": "Guild_Realm_Map", "x": 0, "y": 4.12, "z": 2.0},
+        {"piece": "Guild_Trophy", "x": 2.3, "y": -1.2, "z": 1.9, "turn": -90},
+        {"piece": "Guild_Trophy_Blade", "x": -2.35, "y": -2.6, "z": 2.0, "turn": 90},
+        {"piece": "Guild_Lantern", "x": -2.3, "y": -1.7, "z": 2.55, "turn": 90},
+        {"piece": "Guild_Lantern", "x": 2.3, "y": 2.9, "z": 2.55, "turn": -90}
+      ],
+      "keepers": [
+        {"id": "master", "name": "Guildmaster", "trade": "Reaver", "x": 1.3, "y": -0.9, "years": 57, "woman": true, "words": ["I read every report. The short ones worry me.", "People think I send them out. Mostly I count them back in.", "Came up to see the map? Good. Most only look at the sword.", "Take a job you can finish. Don't take one just because it sounds good.", "I was your rank once. It doesn't take as long as you think."], "missing": ["That red pin is {away}. I move it every night, a little nearer home.", "No word from {away} yet. If you pass that way, look twice."]}
+      ],
+      "spots": [],
+      "runs": [
+        {"piece": "Guild_Runner", "x": -1.2, "from": -4.2, "to": -0.9}
+      ]
+    },
+    {
+      "id": "infirmary",
+      "service": "infirmary",
+      "name": "Guild infirmary",
+      "text": "Clean linen and bitter herbs. The guild looks after its own.",
+      "beyond": "mainHall.infirmary",
+      "joined": true,
+      "east": 11.4,
+      "north": 14.64,
+      "width": 16.8,
+      "depth": 12,
+      "doorway": 0,
+      "doors": [
+        {"id": "hall", "side": "south", "at": -7.2, "role": "entrance"}
+      ],
+      "windows": {"north": [-4.8, 0, 4.8]},
+      "storeys": 1,
+      "floor": ["Guild_Floor_Broad", "Guild_Floor"],
+      "fixtures": [
+        {"id": "cot1", "piece": "Guild_Cot", "x": -7, "y": 4.9},
+        {"id": "cot2", "piece": "Guild_Cot", "x": -4.2, "y": 4.9},
+        {"id": "cot3", "piece": "Guild_Cot", "x": -1.4, "y": 4.9},
+        {"id": "cot4", "piece": "Guild_Cot", "x": 1.4, "y": 4.9},
+        {"id": "screen1", "piece": "Guild_Screen", "x": -2.8, "y": 4.75, "turn": 90},
+        {"id": "screen2", "piece": "Guild_Screen", "x": 2.8, "y": 4.75, "turn": 90},
+        {"id": "basin", "piece": "Guild_Washstand", "x": 7.7, "y": 5.5},
+        {"id": "remedies1", "piece": "Guild_Remedies", "x": 8.05, "y": 3.36, "turn": -90},
+        {"id": "remedies2", "piece": "Guild_Remedies", "x": 8.05, "y": 1.16, "turn": -90},
+        {"id": "fire", "piece": "Hearth", "x": 7.85, "y": -1.39, "turn": -90},
+        {"id": "board", "piece": "Guild_Healer_Table", "x": 2.16, "y": -1.62},
+        {"id": "supper", "piece": "Guild_Table_Round", "role": "meal", "x": -4.17, "y": -0.69, "turn": 90},
+        {"id": "crutches", "piece": "Guild_Crutches", "x": -8.1, "y": 2.55, "turn": 90},
+        {"id": "visitor1", "piece": "Chair_High", "x": 5.5, "y": 4.2, "turn": -70},
+        {"id": "visitor2", "piece": "Chair_High", "x": 5.72, "y": -1.85, "turn": 80},
+        {"id": "chest", "piece": "Chest", "x": -3.4, "y": -5.1, "turn": 180},
+        {"id": "water", "piece": "Barrel_Water", "x": 7.8, "y": -4.9},
+        {"id": "sacks", "piece": "Sacks", "x": 6.8, "y": -4.9},
+        {"id": "rug", "piece": "Guild_Rug_Hearth", "x": -4.17, "y": -0.69},
+        {"id": "lamp1", "piece": "Lamp_Stand", "x": 0.0, "y": 1.2},
+        {"id": "lamp2", "piece": "Lamp_Stand", "x": 6.8, "y": 5.6},
+        {"id": "cot5", "piece": "Guild_Cot", "x": 4.2, "y": 4.9}
+      ],
+      "runs": [
+        {"piece": "Guild_Stool", "round": ["supper"], "away": 1.05, "count": 4}
+      ],
+      "hangings": [
+        {"piece": "Guild_Herbs", "x": -1.31, "y": 5.9, "z": 2.5},
+        {"piece": "Guild_Herbs", "x": 6.03, "y": 5.9, "z": 2.5},
+        {"piece": "Guild_Herbs", "x": -8.3, "y": 3.71, "z": 2.5, "turn": 90},
+        {"piece": "Guild_Lantern", "x": -5.18, "y": 5.9, "z": 2.55, "turn": 0},
+        {"piece": "Guild_Lantern", "x": 2.55, "y": 5.9, "z": 2.55, "turn": 0},
+        {"piece": "Guild_Lantern", "x": -8.3, "y": -3.94, "z": 2.55, "turn": 90}
+      ],
+      "spots": [
+        {"id": "healer1", "who": "healing", "x": 0.0, "y": 4.4, "turn": -90, "act": "Give"},
+        {"id": "healer2", "who": "healing", "x": 2.16, "y": -0.46, "act": "Give"},
+        {"id": "bed1", "who": "hurt", "x": -7, "y": 3.3, "act": "Sleep", "at": "cot1"},
+        {"id": "bed2", "who": "hurt", "x": -4.2, "y": 3.3, "act": "Sleep", "at": "cot2"},
+        {"id": "bed3", "who": "hurt", "x": -1.4, "y": 3.3, "act": "Sleep", "at": "cot3"},
+        {"id": "bed4", "who": "hurt", "x": 1.4, "y": 3.3, "act": "Sleep", "at": "cot4"},
+        {"id": "bed5", "who": "hurt", "x": 4.2, "y": 3.3, "act": "Sleep", "at": "cot5"}
+      ]
+    },
+    {
+      "id": "yard",
+      "service": "yard",
+      "name": "Training yard",
+      "text": "Trodden earth, split shields and somebody shouting at a straw man.",
+      "beyond": "mainHall.yard",
+      "open": true,
+      "width": 21.6,
+      "depth": 12,
+      "doorway": 0,
+      "wall": "Guild_Paling",
+      "sill": "Guild_Paling_Low",
+      "doors": [
+        {"id": "hall", "side": "east", "at": 0, "role": "entrance"}
+      ],
+      "floor": ["Guild_Yard_Grass", "Guild_Yard", "Guild_Yard", "Guild_Yard", "Guild_Yard_Grass"],
+      "fixtures": [
+        {"id": "dummy1", "piece": "Guild_Dummy", "x": -2.6, "y": 3.9, "point": {"id": "dummy", "name": "Training dummy", "icon": "dummy", "kind": "practice", "high": 204}},
+        {"id": "dummy2", "piece": "Guild_Dummy", "x": 0.2, "y": 4.2, "point": {"id": "dummy2", "name": "Training dummy", "icon": "dummy", "kind": "practice", "high": 204}},
+        {"id": "dummy3", "piece": "Guild_Dummy", "x": 3.0, "y": 3.9, "point": {"id": "dummy3", "name": "Training dummy", "icon": "dummy", "kind": "practice", "high": 204}},
+        {"id": "butt1", "piece": "Guild_Butt", "x": -9.9, "y": 2.4, "turn": 90, "point": {"id": "butt1", "name": "Target", "icon": "target", "kind": "practice", "high": 150}},
+        {"id": "butt2", "piece": "Guild_Butt", "x": -9.9, "y": -0.6, "turn": 90, "point": {"id": "butt2", "name": "Target", "icon": "target", "kind": "practice", "high": 150}},
+        {"id": "rack1", "piece": "Weapon_Rack", "x": 5.6, "y": 5.6},
+        {"id": "rack2", "piece": "Weapon_Rack", "x": 7.4, "y": 5.6},
+        {"id": "trough", "piece": "Guild_Trough", "x": 9.6, "y": 4.0, "turn": -90},
+        {"id": "water", "piece": "Barrel_Water", "x": 10.2, "y": 2.5},
+        {"id": "hay1", "piece": "Hay_Bale", "x": -9.8, "y": 4.9, "turn": 15},
+        {"id": "hay2", "piece": "Hay_Bale", "x": -8.4, "y": 5.2, "turn": -8},
+        {"id": "brazier1", "piece": "Brazier", "x": -5.4, "y": 5.2},
+        {"id": "brazier2", "piece": "Brazier", "x": 9.9, "y": -4.9},
+        {"id": "banner1", "piece": "Banner_Standing", "x": -6.4, "y": 5.5},
+        {"id": "banner2", "piece": "Banner_Standing", "x": 4.3, "y": 5.5},
+        {"id": "bench1", "piece": "Bench", "x": 2.4, "y": -5.2},
+        {"id": "bench2", "piece": "Bench", "x": -2.4, "y": -5.2},
+        {"id": "packs", "piece": "Guild_Packs", "x": 4.3, "y": -5.5, "turn": 0},
+        {"id": "weapons", "piece": "Guild_Weapons", "x": 10.4, "y": -2.6, "turn": -90},
+        {"id": "tent", "piece": "Camp_Tent", "x": 8.4, "y": -2.7},
+        {"id": "crates", "piece": "Crate_Stack", "x": -9.6, "y": -4.9},
+        {"id": "ring", "piece": "Guild_Ring", "x": 0, "y": -0.6},
+        {"id": "cart", "piece": "Cart_Hay", "x": -7.2, "y": -4.0},
+        {"id": "weapons2", "piece": "Guild_Weapons", "x": -3.6, "y": 5.6},
+        {"id": "packs2", "piece": "Guild_Packs", "x": -4.2, "y": -5.5, "turn": 0},
+        {"id": "trodden1", "piece": "Guild_Trodden", "x": 8.6, "y": 0.1, "turn": 0},
+        {"id": "trodden2", "piece": "Guild_Trodden", "x": 5.2, "y": -0.2, "turn": 4},
+        {"id": "trodden3", "piece": "Guild_Trodden", "x": 0, "y": -0.6, "turn": 0},
+        {"id": "trodden4", "piece": "Guild_Trodden", "x": -2.6, "y": 2.9, "turn": 90},
+        {"id": "trodden5", "piece": "Guild_Trodden", "x": 0.2, "y": 3.0, "turn": 90},
+        {"id": "trodden6", "piece": "Guild_Trodden", "x": 3, "y": 2.9, "turn": 90},
+        {"id": "trodden7", "piece": "Guild_Trodden", "x": -7.9, "y": 2.3, "turn": 0},
+        {"id": "trodden8", "piece": "Guild_Trodden", "x": -4.7, "y": 1.7, "turn": 12},
+        {"id": "trodden9", "piece": "Guild_Trodden", "x": -7.6, "y": -0.6, "turn": -6},
+        {"id": "trodden10", "piece": "Guild_Trodden", "x": -3.4, "y": -1.2, "turn": 8},
+        {"id": "splinters1", "piece": "Guild_Splinters", "x": -4.4, "y": 3.6, "turn": 0},
+        {"id": "splinters2", "piece": "Guild_Splinters", "x": 1.6, "y": 3.0, "turn": 70},
+        {"id": "splinters3", "piece": "Guild_Splinters", "x": 5.4, "y": 2.4, "turn": 140},
+        {"id": "splinters4", "piece": "Guild_Splinters", "x": -1.9, "y": -3.4, "turn": 30},
+        {"id": "splinters5", "piece": "Guild_Splinters", "x": 6.4, "y": -3.2, "turn": 200},
+        {"id": "splinters6", "piece": "Guild_Splinters", "x": -8.3, "y": 1, "turn": 80}
+      ],
+      "hangings": [],
+      "spots": [
+        {"id": "spar1", "who": "training", "x": -0.8, "y": -0.6, "turn": 90, "act": "Attack"},
+        {"id": "spar2", "who": "training", "x": 0.8, "y": -0.6, "turn": -90, "act": "Block"},
+        {"id": "dummy1", "who": "training", "x": -2.6, "y": 2.8, "turn": 180, "act": "Attack", "at": "dummy1"},
+        {"id": "dummy3", "who": "training", "x": 3.0, "y": 2.8, "turn": 180, "act": "Attack", "at": "dummy3"},
+        {"id": "archer1", "who": "training", "x": -5.0, "y": 2.4, "turn": -90, "act": "Attack", "at": "butt1"},
+        {"id": "watch1", "who": "training", "x": 2.4, "y": -4.4, "turn": 150},
+        {"id": "watch2", "who": "training", "x": -1.8, "y": -4.2, "turn": 190}
+      ]
+    }
+  ],
+  "formerParts": [
+    {
+      "id": "mainHall",
+      "service": "guild",
+      "width": 25.2,
+      "depth": 16.8,
+      "storeys": 2,
+      "doorway": 3.6,
+      "doors": [
+        { "id": "street", "side": "south", "at": 0, "role": "entrance" },
+        { "id": "kitchen", "side": "north", "at": -7.8, "role": "service" },
+        { "id": "infirmary", "side": "north", "at": 4.2, "role": "infirmary" },
+        { "id": "yard", "side": "west", "at": -4.8, "role": "yard" },
+        { "id": "stairs", "side": "stair", "x": -11.65, "y": 1.25, "role": "chamber" }
+      ],
+      "gallery": { "piece": "Guild_Gallery", "head": "Guild_Gallery_Head", "from": -12.6, "to": 4.2 },
+      "windows": { "north": [], "west": [-4.8, 0, 4.8], "east": [-4.8, 0, 4.8], "south": [-8.4, -3.6, 3.6, 8.4], "street": [-8.4, -3.6, 3.6, 8.4] },
+      "fixtures": [
+        { "id": "desk", "piece": "Guild_Desk", "role": "counter", "x": 0, "y": 5.4, "must": true },
+        { "id": "ledgers", "piece": "Guild_Pigeonholes", "x": 0, "y": 8.2 },
+        { "id": "board", "piece": "Guild_Board", "role": "quests", "x": 4.9, "y": 5.8, "must": true },
+        { "id": "hearth", "piece": "Guild_Hearth", "role": "warmth", "x": 9.6, "y": 7.75, "must": true },
+        { "id": "stair", "piece": "Guild_Stair", "x": -11.65, "y": 4.2 },
+        { "id": "companyTable", "piece": "Guild_Table_Company", "role": "company", "x": 6.6, "y": 1.95, "deep": 1.92, "must": true, "point": { "id": "chart", "name": "Road maps", "icon": "chart", "kind": "furniture", "high": 166 } },
+        { "id": "companyBenchFar", "piece": "Bench", "x": 6.6, "y": 2.72 },
+        { "id": "companyBenchNear", "piece": "Bench", "x": 6.6, "y": 1.18 },
+        { "id": "companyStool", "piece": "Stool", "x": 4.86, "y": 1.95 },
+        { "id": "tableWest1", "piece": "Guild_Table_Long", "role": "meal", "x": -4.0, "y": 2.2, "deep": 1.92, "must": true },
+        { "id": "tableWest2", "piece": "Guild_Table_Long_Cleared", "role": "meal", "x": -8.0, "y": -2.2, "deep": 1.92 },
+        { "id": "tableEast", "piece": "Guild_Table_Long", "role": "meal", "x": 5.2, "y": -2.2, "deep": 1.92 },
+        { "id": "roundWest", "piece": "Guild_Table_Round", "role": "meal", "x": -4.0, "y": -6.2 },
+        { "id": "roundStair", "piece": "Guild_Table_Round_Cards", "role": "meal", "x": -8.0, "y": 2.2, "turn": 90 },
+        { "id": "roundYard", "piece": "Guild_Table_Round_Cleared", "role": "meal", "x": -7.6, "y": -6.2, "turn": 180 },
+        { "id": "roundEast", "piece": "Guild_Table_Round_Spilled", "role": "meal", "x": 3.3, "y": -6.2, "turn": 180 },
+        { "id": "roundSouth", "piece": "Guild_Table_Round_Map", "role": "meal", "x": 6.9, "y": -6.2, "turn": 90 },
+        { "id": "bar", "piece": "Guild_Bar", "role": "drink", "x": 9.95, "y": -2.4, "turn": -90 },
+        { "id": "casks1", "piece": "Barrel_Stack", "x": 12.05, "y": -1.4, "turn": -90 },
+        { "id": "casks2", "piece": "Barrel_Stack", "x": 12.05, "y": -3.4, "turn": -90 },
+        { "id": "tomes", "piece": "Bookcase", "role": "study", "x": -4.4, "y": 8.1, "point": { "id": "tome", "name": "Spell tomes", "icon": "tome", "kind": "practice", "high": 204 } },
+        { "id": "tomes2", "piece": "Shelf", "role": "study", "x": -3.1, "y": 8.1 },
+        { "id": "dummy", "piece": "Guild_Dummy", "role": "training", "x": -11.0, "y": -2.2, "turn": 90, "point": { "id": "dummy", "name": "Training dummy", "icon": "dummy", "kind": "practice", "high": 204 } },
+        { "id": "rackWest", "piece": "Weapon_Rack", "x": -12.2, "y": -6.9, "turn": 90 },
+        { "id": "seatFire1", "piece": "Chair_High", "role": "rest", "x": 8.1, "y": 5.5, "turn": 150 },
+        { "id": "seatFire2", "piece": "Chair_High", "role": "rest", "x": 11.1, "y": 5.5, "turn": 210 },
+        { "id": "rugFire", "piece": "Guild_Rug_Hearth", "x": 9.6, "y": 5.5 },
+        { "id": "longfire", "piece": "Guild_Longfire", "role": "warmth", "x": -4.0, "y": -2.2 },
+        { "id": "columnWest3", "piece": "Guild_Column", "x": -1.95, "y": 3.4 },
+        { "id": "columnEast3", "piece": "Guild_Column", "x": 1.95, "y": 3.4 },
+        { "id": "hound", "piece": "Guild_Dog", "x": 9.8, "y": 5.8, "turn": 212 },
+        { "id": "cloaks", "piece": "Guild_Cloaks", "x": 12.5, "y": 1.6, "turn": -90 },
+        { "id": "crates", "piece": "Crate_Stack", "x": 10.6, "y": -7.4, "turn": 180 },
+        { "id": "sacks", "piece": "Sacks", "x": 11.9, "y": -7.5 },
+        { "id": "cratesWest", "piece": "Crate_Stack", "x": -10.6, "y": -7.4 },
+        { "id": "packs1", "piece": "Guild_Packs", "x": -5.8, "y": 7.9, "turn": 0 },
+        { "id": "packs2", "piece": "Guild_Packs", "x": -9.9, "y": 7.9, "turn": 0 },
+        { "id": "packs3", "piece": "Guild_Packs", "x": 6.7, "y": 7.9, "turn": 0 },
+        { "id": "packs4", "piece": "Guild_Packs", "x": 12.1, "y": 3.0, "turn": -90 },
+        { "id": "packs5", "piece": "Guild_Packs", "x": 12.1, "y": 4.5, "turn": -90 },
+        { "id": "weapons1", "piece": "Guild_Weapons", "x": -9.6, "y": 6.25 },
+        { "id": "weapons2", "piece": "Guild_Weapons", "x": 12.5, "y": 6.6, "turn": -90 },
+        { "id": "weapons3", "piece": "Guild_Weapons", "x": -12.5, "y": -1.6, "turn": 90 },
+        { "id": "mat2", "piece": "Guild_Rushmat", "x": -8.0, "y": 2.2, "turn": 0 },
+        { "id": "mat4", "piece": "Guild_Rushmat", "x": 6.9, "y": -6.2, "turn": 0 },
+        { "id": "mat6", "piece": "Guild_Rushmat", "x": -4.0, "y": -6.2, "turn": 0 },
+        { "id": "mat7", "piece": "Guild_Rushmat", "x": 3.3, "y": -6.2, "turn": 0 },
+        { "id": "mat8", "piece": "Guild_Rushmat", "x": 4.4, "y": 4.6, "turn": 0 },
+        { "id": "straw1", "piece": "Guild_Straw", "x": -11.2, "y": -3.2, "turn": 0 },
+        { "id": "straw2", "piece": "Guild_Straw", "x": 9.0, "y": -7.6, "turn": 180 },
+        { "id": "straw3", "piece": "Guild_Straw", "x": -9.6, "y": -7.8, "turn": 90 },
+        { "id": "straw4", "piece": "Guild_Straw", "x": 5.8, "y": -7.8, "turn": 180 },
+        { "id": "straw5", "piece": "Guild_Straw", "x": -5.8, "y": -7.8, "turn": 0 }
+      ],
+      "staff": [ { "x": 0, "y": 6.9, "wide": 5.2, "deep": 2.0 } ],
+      "floor": ["Guild_Floor", "Guild_Floor_Broad", "Guild_Floor", "Guild_Floor_Worn", "Guild_Floor_Broad", "Guild_Floor_Worn", "Guild_Floor"],
+      "lanes": [
+        { "by": [ { "x": 0, "y": -8.2 }, { "x": 0, "y": -5 }, { "x": 0, "y": 0.5 }, { "x": 0, "y": 4.4 } ] },
+        { "by": [ { "x": 0, "y": -4.6 }, { "x": -4, "y": -4.6 }, { "x": -9.8, "y": -4.7 }, { "x": -12, "y": -4.8 } ] },
+        { "by": [ { "x": 0, "y": -4.7 }, { "x": 4.5, "y": -4.6 }, { "x": 9, "y": -4.9 }, { "x": 12, "y": -6 } ] },
+        { "by": [ { "x": 0, "y": 4.4 }, { "x": 3.9, "y": 4.4 }, { "x": 8.2, "y": 4.4 }, { "x": 9.6, "y": 5.2 } ] },
+        { "by": [ { "x": 0, "y": 4.4 }, { "x": -3.6, "y": 4.4 }, { "x": -7.8, "y": 4.5 }, { "x": -10.4, "y": 3.4 }, { "x": -10.4, "y": 1.3 } ] },
+        { "by": [ { "x": -10.4, "y": 1.3 }, { "x": -10.4, "y": -4.6 } ] },
+        { "by": [ { "x": 8.6, "y": 4.4 }, { "x": 8.8, "y": 0 }, { "x": 8.8, "y": -4.8 } ] }
+      ],
+      "runs": [
+        { "piece": "Guild_Runner", "x": 0, "from": -8.4, "to": 3.6 },
+        { "piece": "Guild_Bench", "beside": ["tableWest1", "tableWest2", "tableEast"], "away": 0.8, "every": 1.5, "scale": 0.95 },
+        { "piece": "Guild_Stool", "round": ["roundWest", "roundEast", "roundStair", "roundYard", "roundSouth"], "away": 1.05, "count": 4 }
+      ],
+      "hangings": [
+        { "piece": "Guild_Beam", "x": 0, "y": 3.4, "z": 4 },
+        { "piece": "Guild_Drape", "x": 0, "y": 6.68, "z": 4.03 },
+        { "piece": "Guild_Banner", "x": -7.2, "y": 8.2, "z": 5.9 },
+        { "piece": "Guild_Banner", "x": -2.4, "y": 8.2, "z": 5.9 },
+        { "piece": "Guild_Banner", "x": 2.4, "y": 8.2, "z": 5.9 },
+        { "piece": "Guild_Banner", "x": 6.6, "y": 8.2, "z": 5.7 },
+        { "piece": "Guild_Trophy", "x": -4.8, "y": 6.6, "z": 2.55 },
+        { "piece": "Guild_Trophy_Claw", "x": -12.4, "y": 1.8, "z": 3.3, "turn": 90, "after": 1 },
+        { "piece": "Guild_Trophy", "x": 12.4, "y": -5.6, "z": 3.7, "turn": -90, "after": 2 },
+        { "piece": "Guild_Trophy_Blade", "x": 12.4, "y": -2.0, "z": 3.5, "turn": -90 },
+        { "piece": "Guild_Trophy_Claw", "x": 12.4, "y": 4.4, "z": 3.4, "turn": -90 },
+        { "piece": "Guild_Trophy", "x": -12.4, "y": -0.6, "z": 3.4, "turn": 90 },
+        { "piece": "Guild_Lantern", "x": -9.6, "y": 6.55, "z": 2.75 },
+        { "piece": "Guild_Lantern", "x": -7.2, "y": 6.55, "z": 2.75 },
+        { "piece": "Guild_Lantern", "x": 3.0, "y": 6.55, "z": 2.75 },
+        { "piece": "Guild_Lantern", "x": -12.45, "y": -3.4, "z": 2.7, "turn": 90 },
+        { "piece": "Guild_Lantern", "x": 12.45, "y": -4.6, "z": 2.7, "turn": -90 }
+      ],
+      "spots": [
+        { "id": "company.member1", "x": 5.93, "y": 2.72, "turn": 0, "sit": true, "at": "companyTable" },
+        { "id": "company.member2", "x": 7.21, "y": 2.72, "turn": 0, "sit": true, "at": "companyTable" },
+        { "id": "company.member3", "x": 7.21, "y": 1.18, "turn": 180, "sit": true, "at": "companyTable" },
+        { "id": "company.hero", "x": 4.86, "y": 1.95, "turn": 90, "sit": true, "at": "companyTable" },
+        { "id": "company.stand1", "x": 4.43, "y": 3.05, "at": "companyTable" },
+        { "id": "company.stand2", "x": 8.71, "y": 2.77, "at": "companyTable" },
+        { "id": "company.stand3", "x": 6.0, "y": 0.34, "at": "companyTable" },
+        { "id": "desk.keeper", "x": 0, "y": 6.15, "turn": 0, "at": "desk" },
+        { "id": "desk.clerk", "x": -1.7, "y": 6.15, "turn": 0, "at": "desk" },
+        { "id": "desk.queue", "x": -1.0, "y": 4.4, "turn": 180, "at": "desk", "line": { "x": 0, "y": -1.05 } },
+        { "id": "board.reader", "x": 4.1, "y": 4.75, "turn": 180, "at": "board", "line": { "x": 0.85, "y": 0 } },
+        { "id": "bar.keeper", "x": 10.95, "y": -2.0, "turn": -90, "at": "bar" },
+        { "id": "bar.guest", "x": 9.1, "y": -1.2, "turn": 90, "at": "bar", "line": { "x": 0, "y": -0.95 } }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "service": "kitchen",
+      "name": "Guild kitchen",
+      "text": "Bread on the table, a bird over the fire and somebody’s supper going cold.",
+      "beyond": "mainHall.kitchen",
+      "joined": true,
+      "east": -6.6,
+      "north": 14.04,
+      "width": 12,
+      "depth": 10.8,
+      "doorway": 2.4,
+      "doors": [
+        { "id": "hall", "side": "south", "at": -1.2, "role": "entrance" }
+      ],
+      "windows": { "west": [0] },
+      "floor": ["Guild_Flags"],
+      "fixtures": [
+        { "id": "range", "piece": "Hearth", "x": 1.3, "y": 4.9 },
+        { "id": "larder1", "piece": "Guild_Larder", "x": -4.8, "y": 5.1 },
+        { "id": "larder2", "piece": "Guild_Larder", "x": -2.7, "y": 5.1 },
+        { "id": "board", "piece": "Guild_Kitchen_Table", "x": -0.4, "y": 1.4 },
+        { "id": "supper", "piece": "Guild_Table_Round", "x": -3.7, "y": -1.8, "role": "meal", "turn": 90 },
+        { "id": "casks", "piece": "Barrel_Stack", "x": 5.4, "y": -0.4, "turn": -90 },
+        { "id": "sacks", "piece": "Sacks", "x": 5.2, "y": -3.6 },
+        { "id": "crates", "piece": "Crate_Stack", "x": 3.4, "y": -4.2, "turn": 180 },
+        { "id": "basin", "piece": "Guild_Washstand", "x": -5.4, "y": 2.6 },
+        { "id": "water", "piece": "Barrel_Water", "x": 5.4, "y": 2.4 },
+        { "id": "straw", "piece": "Guild_Straw", "x": 4.2, "y": -2.4 },
+        { "id": "lamp", "piece": "Lamp_Stand", "x": -2.4, "y": 2.6 },
+        { "id": "packs", "piece": "Guild_Straw", "x": -1.8, "y": -3.9 },
+        { "id": "rug", "piece": "Guild_Rug_Hearth", "x": -3.7, "y": -1.8 }
+      ],
+      "runs": [
+        { "piece": "Guild_Stool", "round": ["supper"], "away": 1.05, "count": 4 }
+      ],
+      "hangings": [
+        { "piece": "Guild_Pots", "x": 4.75, "y": 5.32, "z": 2.1 },
+        { "piece": "Guild_Lantern", "x": -1.4, "y": 5.3, "z": 2.55, "turn": 0 },
+        { "piece": "Guild_Lantern", "x": -5.9, "y": -2.6, "z": 2.55, "turn": 90 }
+      ],
+      "keepers": [
+        { "id": "cook", "name": "Guild cook", "trade": "Artisan", "x": 2.1, "y": 3.1, "years": 51, "woman": true, "words": ["Either get out of the way or start chopping onions.", "Everybody asks who guards the hall. I do. I've got the knives.", "Eat before you go out. Nobody's ever been sorry they did.", "The stew's been going for days. That's why it's good.", "Bring me back a hare and I'll put it in the pot."], "missing": ["I've kept a pot back for {away}. It's been warm since they left.", "{away} are late. I salt it for them anyway."] }
+      ],
+      "spots": [
+        { "id": "help1", "who": "helping", "x": -0.9, "y": 2.35, "act": "Give", "at": "board" },
+        { "id": "help2", "who": "helping", "x": 0.7, "y": 2.35, "act": "Give", "at": "board" },
+        { "id": "help3", "who": "helping", "x": 4.75, "y": 4.1, "turn": 180 }
+      ]
+    },
+    {
+      "id": "gallery",
+      "service": "gallery",
+      "name": "Guild gallery",
+      "text": "The hall below, every table of it, and nobody down there looks up.",
+      "beyond": "mainHall.stairs",
+      "joined": true,
+      "bare": true,
+      "east": -4.2,
+      "north": 4.8,
+      "high": 3,
+      "width": 16.8,
+      "depth": 7.2,
+      "doors": [
+        { "id": "stairs", "side": "stair", "x": -7.45, "y": -3.55, "role": "entrance" },
+        { "id": "bunks", "side": "north", "at": -3.6, "role": "chamber" },
+        { "id": "passage", "side": "north", "at": 1.2, "role": "passage" },
+        { "id": "passageEast", "side": "north", "at": 6.0, "role": "passage" }
+      ],
+      "voids": [
+        { "x": 0.85, "y": -0.9, "wide": 15.1, "deep": 5.4 }
+      ],
+      "climb": { "from": -3.0, "to": 1.8, "wide": 1.75 },
+      "floor": ["Guild_Floor"],
+      "fixtures": [],
+      "hangings": [],
+      "spots": [],
+      "runs": []
+    },
+    {
+      "id": "passage",
+      "service": "passage",
+      "name": "Upstairs passage",
+      "text": "Boards that creak in a known order. Those who come home late step over the third.",
+      "beyond": "gallery.passage",
+      "joined": true,
+      "east": 4.2,
+      "north": 9.84,
+      "high": 3,
+      "also": [
+        { "from": "gallery.passageEast", "door": "galleryEast" }
+      ],
+      "width": 16.8,
+      "depth": 2.4,
+      "doorway": 0,
+      "doors": [
+        { "id": "gallery", "side": "south", "at": -7.2, "role": "entrance" },
+        { "id": "galleryEast", "side": "south", "at": -2.4, "role": "passage" },
+        { "id": "kettle", "side": "north", "at": -7.2, "role": "chamber" },
+        { "id": "heron", "side": "north", "at": -2.4, "role": "chamber" },
+        { "id": "chamber", "side": "north", "at": 0, "role": "chamber" },
+        { "id": "office", "side": "north", "at": 4.8, "role": "office" }
+      ],
+      "windows": { "east": [0] },
+      "floor": ["Guild_Floor_Worn"],
+      "fixtures": [
+        { "id": "packs1", "piece": "Guild_Packs", "x": -4.2, "y": 0.95 },
+        { "id": "chest", "piece": "Chest", "x": 2.2, "y": 0.82 },
+        { "id": "chair", "piece": "Chair_High", "x": 7.6, "y": 0.6, "turn": -60 }
+      ],
+      "hangings": [
+        { "piece": "Guild_Lantern", "x": -4.2, "y": 1.1, "z": 2.4 },
+        { "piece": "Guild_Lantern", "x": 1.7, "y": 1.1, "z": 2.4 },
+        { "piece": "Guild_Lantern", "x": 6.6, "y": 1.1, "z": 2.4 },
+        { "piece": "Guild_Trophy_Blade", "x": -5.2, "y": 1.1, "z": 2.0 }
+      ],
+      "spots": [],
+      "runs": []
+    },
+    {
+      "id": "bunks",
+      "service": "bunks",
+      "name": "Guild bunks",
+      "text": "Boots by every bed. The last one in puts out the lamp.",
+      "beyond": "gallery.bunks",
+      "joined": true,
+      "east": -8.4,
+      "north": 14.04,
+      "high": 3,
+      "width": 8.4,
+      "depth": 10.8,
+      "doorway": 2.4,
+      "doors": [
+        { "id": "landing", "side": "south", "at": 0.6, "role": "entrance" }
+      ],
+      "windows": { "north": [0.6] },
+      "floor": ["Guild_Floor", "Guild_Floor_Broad", "Guild_Floor", "Guild_Floor_Worn"],
+      "fixtures": [
+        { "id": "bunk1", "piece": "Guild_Bunk", "x": -3.4, "y": 4.22 },
+        { "id": "bunk2", "piece": "Guild_Bunk", "x": -1.5, "y": 4.22 },
+        { "id": "bunk3", "piece": "Guild_Bunk", "x": 0.9, "y": 4.22 },
+        { "id": "bunk4", "piece": "Guild_Bunk", "x": -3.02, "y": -1.6, "turn": 90 },
+        { "id": "bunk5", "piece": "Guild_Bunk", "x": -3.02, "y": 0.8, "turn": 90 },
+        { "id": "fire", "piece": "Hearth", "x": 3.1, "y": 4.85, "turn": 0 },
+        { "id": "cards", "piece": "Guild_Table_Round_Cards", "x": 1.2, "y": -0.4, "role": "meal", "turn": 90 },
+        { "id": "rug", "piece": "Guild_Rug_Hearth", "x": 1.2, "y": -0.4 },
+        { "id": "trunk1", "piece": "Chest", "x": -0.3, "y": 4.9 },
+        { "id": "cloaks", "piece": "Guild_Cloaks", "x": -4.0, "y": -3.9, "turn": 90 },
+        { "id": "packs1", "piece": "Guild_Packs", "x": -3.9, "y": -0.4, "turn": 90 },
+        { "id": "packs2", "piece": "Guild_Packs", "x": 3.9, "y": 1.6, "turn": -90 },
+        { "id": "weapons", "piece": "Guild_Weapons", "x": 3.9, "y": -2.4, "turn": -90 },
+        { "id": "lampEast", "piece": "Lamp_Stand", "x": 3.4, "y": -4.4 },
+        { "id": "straw", "piece": "Guild_Straw", "x": -1.6, "y": -3.6 }
+      ],
+      "runs": [
+        { "piece": "Guild_Stool", "round": ["cards"], "away": 1.05, "count": 4 }
+      ],
+      "hangings": [
+        { "piece": "Guild_Lantern", "x": -4.1, "y": -3.0, "z": 2.4, "turn": 90 },
+        { "piece": "Guild_Lantern", "x": 4.1, "y": 1.4, "z": 2.4, "turn": -90 }
+      ],
+      "spots": [
+        { "id": "bed1", "who": "asleep", "x": -3.4, "y": 2.6, "act": "Sleep", "at": "bunk1" },
+        { "id": "bed3", "who": "asleep", "x": 0.9, "y": 2.6, "act": "Sleep", "at": "bunk3" },
+        { "id": "bed5", "who": "asleep", "x": -1.4, "y": 0.8, "act": "Sleep", "at": "bunk5" }
+      ]
+    },
+    {
+      "id": "kettle",
+      "service": "lodging",
+      "name": "The Kettle",
+      "text": "A bed, a small fire, and the kettle the room is named for. It whistles a little flat.",
+      "beyond": "passage.kettle",
+      "lodge": true,
+      "joined": true,
+      "east": -2.4,
+      "north": 15.48,
+      "high": 3,
+      "width": 3.6,
+      "depth": 8.4,
+      "oddEast": true,
+      "doorway": 0,
+      "doors": [
+        { "id": "passage", "side": "south", "at": -0.6, "role": "entrance" }
+      ],
+      "windows": { "north": [-0.6] },
+      "floor": ["Guild_Floor_Broad"],
+      "fixtures": [
+        { "id": "bed", "piece": "Guild_Cot", "x": 0.9, "y": 3.1, "point": { "id": "rest", "name": "The Kettle", "icon": "inn", "kind": "rest", "high": 110 } },
+        { "id": "trunk", "piece": "Chest", "x": -0.7, "y": 3.7 },
+        { "id": "fire", "piece": "Hearth", "x": -1.25, "y": 0.9, "turn": 90 },
+        { "id": "rug", "piece": "Guild_Rug_Hearth", "x": 0.2, "y": 0.9, "turn": 90 },
+        { "id": "table", "piece": "Guild_Table_Round_Cleared", "x": 1.0, "y": -2.3 },
+        { "id": "basin", "piece": "Guild_Washstand", "x": 1.4, "y": -0.4, "turn": -90 }
+      ],
+      "hangings": [
+        { "piece": "Guild_Lantern", "x": 1.7, "y": -1.9, "z": 2.4, "turn": -90 }
+      ],
+      "runs": [
+        { "piece": "Guild_Runner", "x": -0.6, "from": -4.2, "to": -1.8 }
+      ],
+      "spots": [
+        { "id": "bed", "who": "asleep", "x": 0.9, "y": 1.4, "act": "Sleep", "at": "bed" }
+      ]
+    },
+    {
+      "id": "heron",
+      "service": "lodging",
+      "name": "The Heron",
+      "text": "A bed under the window and a peg for every coat. Somebody has carved a heron into the bedpost, badly.",
+      "beyond": "passage.heron",
+      "lodge": true,
+      "joined": true,
+      "east": 1.2,
+      "north": 15.48,
+      "high": 3,
+      "width": 3.6,
+      "depth": 8.4,
+      "doorway": 0,
+      "doors": [
+        { "id": "passage", "side": "south", "at": 0.6, "role": "entrance" }
+      ],
+      "windows": { "north": [0.6] },
+      "floor": ["Guild_Floor_Broad"],
+      "fixtures": [
+        { "id": "bed", "piece": "Guild_Cot", "x": 0.9, "y": 3.1, "point": { "id": "rest", "name": "The Heron", "icon": "inn", "kind": "rest", "high": 110 } },
+        { "id": "trunk", "piece": "Chest", "x": -0.7, "y": 3.7 },
+        { "id": "basin", "piece": "Guild_Washstand", "x": -1.4, "y": 1.9, "turn": 90 },
+        { "id": "rug", "piece": "Guild_Rug_Hearth", "x": 0.3, "y": 0.7 },
+        { "id": "table", "piece": "Guild_Table_Round_Cleared", "x": -1.0, "y": -0.7 },
+        { "id": "cloaks", "piece": "Guild_Cloaks", "x": -1.6, "y": -2.9, "turn": 90 }
+      ],
+      "hangings": [
+        { "piece": "Guild_Lantern", "x": -1.7, "y": 0.6, "z": 2.4, "turn": 90 }
+      ],
+      "runs": [
+        { "piece": "Guild_Runner", "x": 0.6, "from": -4.2, "to": -1.8 }
+      ],
+      "spots": [
+        { "id": "bed", "who": "asleep", "x": 0.9, "y": 1.4, "act": "Sleep", "at": "bed" }
+      ]
+    },
+    {
+      "id": "chamber",
+      "service": "chamber",
+      "name": "The Lantern",
+      "text": "Your own fire, your own shelf, and a door that locks. Somebody has turned down the bed.",
+      "beyond": "passage.chamber",
+      "own": true,
+      "lodge": true,
+      "joined": true,
+      "east": 5.4,
+      "north": 15.48,
+      "width": 4.8,
+      "depth": 8.4,
+      "doorway": 0,
+      "doors": [
+        { "id": "passage", "side": "south", "at": -1.2, "role": "entrance" }
+      ],
+      "windows": { "north": [1.2] },
+      "floor": ["Guild_Floor_Broad"],
+      "fixtures": [
+        { "id": "bed", "piece": "Guild_Cot", "x": 1.5, "y": 3.1, "point": { "id": "rest", "name": "The Lantern", "icon": "inn", "kind": "rest", "high": 110 } },
+        { "id": "chest", "piece": "Chest", "x": 0.2, "y": 3.7, "point": { "id": "storage", "name": "Storage chest", "icon": "storage", "kind": "furniture", "high": 109 } },
+        { "id": "books", "piece": "Bookcase", "x": -1.2, "y": 3.9, "point": { "id": "books", "name": "Bookshelf", "icon": "books", "kind": "furniture", "high": 184 } },
+        { "id": "desk", "piece": "Guild_Master_Desk", "x": 1.1, "y": -0.6, "point": { "id": "writing", "name": "Writing desk", "icon": "writing", "kind": "furniture", "high": 135 } },
+        { "id": "chair", "piece": "Chair_High", "x": 1.1, "y": 0.6 },
+        { "id": "fire", "piece": "Hearth", "x": -1.85, "y": 0.9, "turn": 90 },
+        { "id": "seatFire", "piece": "Chair_High", "x": -0.4, "y": 1.4, "turn": -80 },
+        { "id": "basin", "piece": "Guild_Washstand", "x": 2.0, "y": -2.6, "turn": -90 },
+        { "id": "lamp", "piece": "Lamp_Stand", "x": 2.1, "y": 1.6 },
+        { "id": "rugFire", "piece": "Guild_Rug_Hearth", "x": -0.6, "y": 0.9, "turn": 90 }
+      ],
+      "hangings": [
+        { "piece": "Guild_Lantern", "x": -2.3, "y": -0.9, "z": 2.4, "turn": 90 },
+        { "piece": "Guild_Lantern", "x": 2.3, "y": -1.9, "z": 2.4, "turn": -90 }
+      ],
+      "spots": [
+        { "id": "bed", "who": "asleep", "x": 1.5, "y": 1.4, "act": "Sleep", "at": "bed" }
+      ],
+      "runs": [
+        { "piece": "Guild_Runner", "x": -1.2, "from": -4.2, "to": -1.8 }
+      ],
+      "high": 3
+    },
+    {
+      "id": "office",
+      "service": "office",
+      "name": "Guildmaster’s office",
+      "text": "A map of the realm, stuck with pins. Every thread on it is a company still out.",
+      "beyond": "passage.office",
+      "joined": true,
+      "east": 10.2,
+      "north": 15.48,
+      "high": 3,
+      "rank": "D",
+      "closed": "The guildmaster sees people whose names have reached this door. Yours is still on its way up the stairs.",
+      "width": 4.8,
+      "depth": 8.4,
+      "doorway": 2.4,
+      "windows": { "east": [0] },
+      "doors": [
+        { "id": "passage", "side": "south", "at": -1.2, "role": "entrance" }
+      ],
+      "floor": ["Guild_Floor_Broad"],
+      "fixtures": [
+        { "id": "desk", "piece": "Guild_Master_Desk", "x": 0, "y": 1.9 },
+        { "id": "chair", "piece": "Chair_High", "x": 0, "y": 3.1 },
+        { "id": "books1", "piece": "Bookcase", "x": -1.7, "y": 3.9 },
+        { "id": "books2", "piece": "Bookcase", "x": 1.7, "y": 3.9 },
+        { "id": "ledgers", "piece": "Guild_Pigeonholes", "x": -2.15, "y": 0.8, "turn": 90 },
+        { "id": "fire", "piece": "Hearth", "x": 1.85, "y": -2.64, "turn": -90 },
+        { "id": "rug", "piece": "Guild_Rug_Hearth", "x": 0, "y": 1.2 },
+        { "id": "guest1", "piece": "Chair_High", "x": -0.8, "y": 0.5, "turn": 170 },
+        { "id": "guest2", "piece": "Chair_High", "x": 0.8, "y": 0.5, "turn": 190 },
+        { "id": "chest", "piece": "Chest_Gilded", "x": 2.0, "y": 0.2, "turn": -90 },
+        { "id": "weapons", "piece": "Guild_Weapons", "x": 2.1, "y": 2.2, "turn": -90 },
+        { "id": "lampEast", "piece": "Lamp_Stand", "x": 1.5, "y": 2.9 }
+      ],
+      "hangings": [
+        { "piece": "Guild_Realm_Map", "x": 0, "y": 4.12, "z": 2.0 },
+        { "piece": "Guild_Trophy", "x": 2.3, "y": -1.2, "z": 1.9, "turn": -90 },
+        { "piece": "Guild_Trophy_Blade", "x": -2.35, "y": -2.6, "z": 2.0, "turn": 90 },
+        { "piece": "Guild_Lantern", "x": -2.3, "y": -1.7, "z": 2.55, "turn": 90 },
+        { "piece": "Guild_Lantern", "x": 2.3, "y": 2.9, "z": 2.55, "turn": -90 }
+      ],
+      "keepers": [
+        { "id": "master", "name": "Guildmaster", "trade": "Reaver", "x": 1.3, "y": -0.9, "years": 57, "woman": true, "words": ["I read every report. The short ones worry me.", "People think I send them out. Mostly I count them back in.", "Came up to see the map? Good. Most only look at the sword.", "Take a job you can finish. Don't take one just because it sounds good.", "I was your rank once. It doesn't take as long as you think."], "missing": ["That red pin is {away}. I move it every night, a little nearer home.", "No word from {away} yet. If you pass that way, look twice."] }
+      ],
+      "spots": [],
+      "runs": [
+        { "piece": "Guild_Runner", "x": -1.2, "from": -4.2, "to": -0.9 }
+      ]
+    },
+    {
+      "id": "infirmary",
+      "service": "infirmary",
+      "name": "Guild infirmary",
+      "text": "Clean linen and bitter herbs. The guild looks after its own.",
+      "beyond": "mainHall.infirmary",
+      "joined": true,
+      "east": 6.6,
+      "north": 14.04,
+      "width": 12,
+      "depth": 10.8,
+      "doorway": 0,
+      "doors": [
+        { "id": "hall", "side": "south", "at": -2.4, "role": "entrance" }
+      ],
+      "windows": { "north": [-4.8, 0, 4.8] },
+      "storeys": 1,
+      "floor": ["Guild_Floor_Broad", "Guild_Floor"],
+      "fixtures": [
+        { "id": "cot1", "piece": "Guild_Cot", "x": -4.6, "y": 4.3 },
+        { "id": "cot2", "piece": "Guild_Cot", "x": -2.1, "y": 4.3 },
+        { "id": "cot3", "piece": "Guild_Cot", "x": 0.4, "y": 4.3 },
+        { "id": "cot4", "piece": "Guild_Cot", "x": 2.9, "y": 4.3 },
+        { "id": "screen1", "piece": "Guild_Screen", "x": -3.35, "y": 4.15, "turn": 90 },
+        { "id": "screen2", "piece": "Guild_Screen", "x": 1.65, "y": 4.15, "turn": 90 },
+        { "id": "basin", "piece": "Guild_Washstand", "x": 5.3, "y": 4.9 },
+        { "id": "remedies1", "piece": "Guild_Remedies", "x": 5.65, "y": 2.9, "turn": -90 },
+        { "id": "remedies2", "piece": "Guild_Remedies", "x": 5.65, "y": 1.0, "turn": -90 },
+        { "id": "fire", "piece": "Hearth", "x": 5.45, "y": -1.2, "turn": -90 },
+        { "id": "board", "piece": "Guild_Healer_Table", "x": 1.4, "y": -1.4 },
+        { "id": "supper", "piece": "Guild_Table_Round", "role": "meal", "x": -2.7, "y": -0.6, "turn": 90 },
+        { "id": "crutches", "piece": "Guild_Crutches", "x": -5.7, "y": 2.2, "turn": 90 },
+        { "id": "visitor1", "piece": "Chair_High", "x": 3.95, "y": 3.7, "turn": -70 },
+        { "id": "visitor2", "piece": "Chair_High", "x": 3.7, "y": -1.6, "turn": 80 },
+        { "id": "chest", "piece": "Chest", "x": -5.0, "y": -4.4, "turn": 180 },
+        { "id": "water", "piece": "Barrel_Water", "x": 5.4, "y": -4.3 },
+        { "id": "sacks", "piece": "Sacks", "x": 4.4, "y": -4.3 },
+        { "id": "rug", "piece": "Guild_Rug_Hearth", "x": -2.7, "y": -0.6 },
+        { "id": "lamp1", "piece": "Lamp_Stand", "x": -0.7, "y": 1.2 },
+        { "id": "lamp2", "piece": "Lamp_Stand", "x": 4.4, "y": 5.0 }
+      ],
+      "runs": [
+        { "piece": "Guild_Stool", "round": ["supper"], "away": 1.05, "count": 4 }
+      ],
+      "hangings": [
+        { "piece": "Guild_Herbs", "x": -0.85, "y": 5.3, "z": 2.5 },
+        { "piece": "Guild_Herbs", "x": 3.9, "y": 5.3, "z": 2.5 },
+        { "piece": "Guild_Herbs", "x": -5.9, "y": 3.2, "z": 2.5, "turn": 90 },
+        { "piece": "Guild_Lantern", "x": -3.35, "y": 5.3, "z": 2.55, "turn": 0 },
+        { "piece": "Guild_Lantern", "x": 1.65, "y": 5.3, "z": 2.55, "turn": 0 },
+        { "piece": "Guild_Lantern", "x": -5.9, "y": -3.4, "z": 2.55, "turn": 90 }
+      ],
+      "spots": [
+        { "id": "healer1", "who": "healing", "x": -1.25, "y": 3.6, "turn": -90, "act": "Give" },
+        { "id": "healer2", "who": "healing", "x": 1.4, "y": -0.4, "act": "Give" },
+        { "id": "bed1", "who": "hurt", "x": -4.6, "y": 2.7, "act": "Sleep", "at": "cot1" },
+        { "id": "bed2", "who": "hurt", "x": -2.1, "y": 2.7, "act": "Sleep", "at": "cot2" },
+        { "id": "bed3", "who": "hurt", "x": 0.4, "y": 2.7, "act": "Sleep", "at": "cot3" },
+        { "id": "bed4", "who": "hurt", "x": 2.9, "y": 2.7, "act": "Sleep", "at": "cot4" }
+      ]
+    },
+    {
+      "id": "yard",
+      "service": "yard",
+      "name": "Training yard",
+      "text": "Trodden earth, split shields and somebody shouting at a straw man.",
+      "beyond": "mainHall.yard",
+      "open": true,
+      "width": 21.6,
+      "depth": 12,
+      "doorway": 0,
+      "wall": "Guild_Paling",
+      "sill": "Guild_Paling_Low",
+      "doors": [
+        { "id": "hall", "side": "east", "at": 0, "role": "entrance" }
+      ],
+      "floor": ["Guild_Yard_Grass", "Guild_Yard", "Guild_Yard", "Guild_Yard", "Guild_Yard_Grass"],
+      "fixtures": [
+        { "id": "dummy1", "piece": "Guild_Dummy", "x": -2.6, "y": 3.9, "point": { "id": "dummy", "name": "Training dummy", "icon": "dummy", "kind": "practice", "high": 204 } },
+        { "id": "dummy2", "piece": "Guild_Dummy", "x": 0.2, "y": 4.2, "point": { "id": "dummy2", "name": "Training dummy", "icon": "dummy", "kind": "practice", "high": 204 } },
+        { "id": "dummy3", "piece": "Guild_Dummy", "x": 3.0, "y": 3.9, "point": { "id": "dummy3", "name": "Training dummy", "icon": "dummy", "kind": "practice", "high": 204 } },
+        { "id": "butt1", "piece": "Guild_Butt", "x": -9.9, "y": 2.4, "turn": 90, "point": { "id": "butt1", "name": "Target", "icon": "target", "kind": "practice", "high": 150 } },
+        { "id": "butt2", "piece": "Guild_Butt", "x": -9.9, "y": -0.6, "turn": 90, "point": { "id": "butt2", "name": "Target", "icon": "target", "kind": "practice", "high": 150 } },
+        { "id": "rack1", "piece": "Weapon_Rack", "x": 5.6, "y": 5.6 },
+        { "id": "rack2", "piece": "Weapon_Rack", "x": 7.4, "y": 5.6 },
+        { "id": "trough", "piece": "Guild_Trough", "x": 9.6, "y": 4.0, "turn": -90 },
+        { "id": "water", "piece": "Barrel_Water", "x": 10.2, "y": 2.5 },
+        { "id": "hay1", "piece": "Hay_Bale", "x": -9.8, "y": 4.9, "turn": 15 },
+        { "id": "hay2", "piece": "Hay_Bale", "x": -8.4, "y": 5.2, "turn": -8 },
+        { "id": "brazier1", "piece": "Brazier", "x": -5.4, "y": 5.2 },
+        { "id": "brazier2", "piece": "Brazier", "x": 9.9, "y": -4.9 },
+        { "id": "banner1", "piece": "Banner_Standing", "x": -6.4, "y": 5.5 },
+        { "id": "banner2", "piece": "Banner_Standing", "x": 4.3, "y": 5.5 },
+        { "id": "bench1", "piece": "Bench", "x": 2.4, "y": -5.2 },
+        { "id": "bench2", "piece": "Bench", "x": -2.4, "y": -5.2 },
+        { "id": "packs", "piece": "Guild_Packs", "x": 4.3, "y": -5.5, "turn": 0 },
+        { "id": "weapons", "piece": "Guild_Weapons", "x": 10.4, "y": -2.6, "turn": -90 },
+        { "id": "crates", "piece": "Crate_Stack", "x": -9.6, "y": -4.9 },
+        { "id": "ring", "piece": "Guild_Ring", "x": 0, "y": -0.6 },
+        { "id": "cart", "piece": "Cart_Hay", "x": -7.2, "y": -4.0 },
+        { "id": "weapons2", "piece": "Guild_Weapons", "x": -3.6, "y": 5.6 },
+        { "id": "packs2", "piece": "Guild_Packs", "x": -4.2, "y": -5.5, "turn": 0 },
+        { "id": "barrels", "piece": "Barrel_Stack", "x": 8.2, "y": -4.9, "turn": 180 },
+        { "id": "trodden1", "piece": "Guild_Trodden", "x": 8.6, "y": 0.1, "turn": 0 },
+        { "id": "trodden2", "piece": "Guild_Trodden", "x": 5.2, "y": -0.2, "turn": 4 },
+        { "id": "trodden3", "piece": "Guild_Trodden", "x": 0, "y": -0.6, "turn": 0 },
+        { "id": "trodden4", "piece": "Guild_Trodden", "x": -2.6, "y": 2.9, "turn": 90 },
+        { "id": "trodden5", "piece": "Guild_Trodden", "x": 0.2, "y": 3.0, "turn": 90 },
+        { "id": "trodden6", "piece": "Guild_Trodden", "x": 3, "y": 2.9, "turn": 90 },
+        { "id": "trodden7", "piece": "Guild_Trodden", "x": -7.9, "y": 2.3, "turn": 0 },
+        { "id": "trodden8", "piece": "Guild_Trodden", "x": -4.7, "y": 1.7, "turn": 12 },
+        { "id": "trodden9", "piece": "Guild_Trodden", "x": -7.6, "y": -0.6, "turn": -6 },
+        { "id": "trodden10", "piece": "Guild_Trodden", "x": -3.4, "y": -1.2, "turn": 8 },
+        { "id": "splinters1", "piece": "Guild_Splinters", "x": -4.4, "y": 3.6, "turn": 0 },
+        { "id": "splinters2", "piece": "Guild_Splinters", "x": 1.6, "y": 3.0, "turn": 70 },
+        { "id": "splinters3", "piece": "Guild_Splinters", "x": 5.4, "y": 2.4, "turn": 140 },
+        { "id": "splinters4", "piece": "Guild_Splinters", "x": -1.9, "y": -3.4, "turn": 30 },
+        { "id": "splinters5", "piece": "Guild_Splinters", "x": 6.4, "y": -3.2, "turn": 200 },
+        { "id": "splinters6", "piece": "Guild_Splinters", "x": -8.3, "y": 1, "turn": 80 }
+      ],
+      "hangings": [],
+      "spots": [
+        { "id": "spar1", "who": "training", "x": -0.8, "y": -0.6, "turn": 90, "act": "Attack" },
+        { "id": "spar2", "who": "training", "x": 0.8, "y": -0.6, "turn": -90, "act": "Block" },
+        { "id": "dummy1", "who": "training", "x": -2.6, "y": 2.8, "turn": 180, "act": "Attack", "at": "dummy1" },
+        { "id": "dummy3", "who": "training", "x": 3.0, "y": 2.8, "turn": 180, "act": "Attack", "at": "dummy3" },
+        { "id": "archer1", "who": "training", "x": -5.0, "y": 2.4, "turn": -90, "act": "Attack", "at": "butt1" },
+        { "id": "watch1", "who": "training", "x": 2.4, "y": -4.4, "turn": 150 },
+        { "id": "watch2", "who": "training", "x": -1.8, "y": -4.2, "turn": 190 }
+      ]
+    }
+  ]
+}

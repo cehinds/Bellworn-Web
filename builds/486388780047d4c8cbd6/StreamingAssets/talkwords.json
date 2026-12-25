@@ -1,0 +1,29 @@
+{
+  "about": "Words in a companion's talk the hero may ask about, once (Combat/TalkWords.cs, TalkWordsView.cs). Person 2026-12-24 16:39Z. Plain words; never a key or button name in somebody's mouth.",
+  "colour": "#8ecbff",
+  "list": [
+    { "id": "camp", "words": ["camp", "make camp"], "ask": "How do we make camp?", "knower": "Quartermaster",
+      "answer": "Anywhere off the road, once it’s quiet. We sit, eat, and the tired get some strength back.",
+      "add": "Not too near the road, though. Thieves walk it too." },
+    { "id": "front", "words": ["front row", "the front"], "ask": "What’s the front row?", "knower": "Leader",
+      "answer": "Whoever stands up front takes the blows. The rest of us hit from behind them.",
+      "add": "So if you’re hurt, step back. Somebody else will hold." },
+    { "id": "back", "words": ["back row", "at the back", "from the back"], "ask": "Why stay at the back?", "knower": "Leader",
+      "answer": "Spells and shots are best from behind somebody. Short blades aren’t." },
+    { "id": "bleed", "words": ["bleed", "bleeding"], "ask": "What does bleeding do?", "knower": "Healer",
+      "answer": "It hurts them a little every turn until it stops. Cuts do it best.",
+      "add": "Stops on us too, if somebody binds it." },
+    { "id": "tired", "words": ["tired", "worn out", "spent"], "ask": "What happens when we’re tired?", "knower": "Healer",
+      "answer": "Tired hands hit softer. Too tired and you drop where you stand. Rest before that." },
+    { "id": "contract", "words": ["contract", "the board"], "ask": "How do contracts work?", "knower": "Treasurer",
+      "answer": "Pick one off the guild board, do it, come back to the desk. They pay when it’s done, not before." },
+    { "id": "renown", "words": ["renown", "our name"], "ask": "What’s renown good for?", "knower": "Treasurer",
+      "answer": "People who’ve heard of us pay better, talk sooner and open doors. Lose it and they don’t." },
+    { "id": "sneak", "words": ["sneak", "quietly", "unseen"], "ask": "How do we come at them unseen?", "knower": "Scout",
+      "answer": "Slow, low and off the open ground. Get close before they look up and we strike first." },
+    { "id": "cover", "words": ["cover", "in cover"], "ask": "What’s cover good for?", "knower": "Scout",
+      "answer": "Stand behind a wall, a rock or a cart and arrows mostly miss you. Close blows still find you." },
+    { "id": "guard", "words": ["guard", "block"], "ask": "How does guarding work?", "knower": "Leader",
+      "answer": "Raise your guard and the next blows lose their bite. It fades once your turn comes round again." }
+  ]
+}

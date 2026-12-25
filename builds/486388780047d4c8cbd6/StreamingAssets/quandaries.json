@@ -1,0 +1,569 @@
+{
+  "label": "You look as if something’s bothering you.",
+  "again": "I remember what you said. “{answer}.”",
+  "untaken": [
+    "I didn’t do what you said, in the end.",
+    "I thought about what you told me, and then I did the other thing."
+  ],
+  "taken": [
+    "I did what you said.",
+    "I took your advice, you know."
+  ],
+  "rows": [
+    {
+      "id": "seed",
+      "needs": "any",
+      "roles": [],
+      "ask": "I’ve one sack of seed left, and the bread’s run out. Do I eat it, or put it in the ground?",
+      "a": {
+        "say": "Eat it now",
+        "toward": 0,
+        "good": "Yes. Nobody ever harvested anything lying down.",
+        "bad": "Then what do I eat in autumn?",
+        "after": "We ate the seed. It was good porridge. I wish we hadn’t, now."
+      },
+      "b": {
+        "say": "Plant it",
+        "toward": 4,
+        "good": "That’s what I thought. I wanted somebody else to be hungry with me about it.",
+        "bad": "Easy to say on a full stomach.",
+        "after": "I planted the seed. Something’s coming up. I hope it’s barley."
+      }
+    },
+    {
+      "id": "purse",
+      "needs": "any",
+      "roles": [],
+      "ask": "I found a purse on the road. No name in it, just coins and a child’s tooth.",
+      "a": {
+        "say": "Ask around for the owner",
+        "toward": 7,
+        "good": "I’ll start at the well. Everybody loses things at the well.",
+        "bad": "And have six people swear it’s theirs? With the tooth?",
+        "after": "I found who owned that purse. They took the tooth and told me to keep the coins."
+      },
+      "b": {
+        "say": "Keep it",
+        "toward": 3,
+        "good": "Good. I’d already spent some of it.",
+        "bad": "I’d have to throw the tooth away. I couldn’t.",
+        "after": "I kept the purse. I’ve still got the tooth. I don’t know what to do with it."
+      }
+    },
+    {
+      "id": "dog",
+      "needs": "any",
+      "roles": [],
+      "ask": "A dog keeps following me home. It isn’t mine. Now it waits for me.",
+      "a": {
+        "say": "Let it in",
+        "toward": 0,
+        "good": "It’s raining tonight anyway. All right. One night.",
+        "bad": "It has fleas. So had the last one I was kind to.",
+        "after": "I let the dog in for one night. It’s still here."
+      },
+      "b": {
+        "say": "Find whose it is",
+        "toward": 5,
+        "good": "You’re right. It probably belongs to somebody.",
+        "bad": "I asked what to do with a dog and you’ve given me errands.",
+        "after": "I found out whose dog it was. They said it’s been trying to leave for years."
+      }
+    },
+    {
+      "id": "promise",
+      "needs": "any",
+      "roles": [],
+      "ask": "I promised to help two people on the same morning. One’s a friend. The other one pays.",
+      "a": {
+        "say": "Help the friend",
+        "toward": 7,
+        "good": "I knew it when I said it out loud.",
+        "bad": "The friend won’t fix my roof.",
+        "after": "I helped my friend. We moved a cupboard."
+      },
+      "b": {
+        "say": "Go where the pay is",
+        "toward": 4,
+        "good": "A friend will understand.",
+        "bad": "You’ve never had to look at that friend’s face.",
+        "after": "I went where the pay was. My friend said they understood. They’ve been cool with me since."
+      }
+    },
+    {
+      "id": "noise",
+      "needs": "any",
+      "roles": [],
+      "ask": "Something walks on my roof at night. Too heavy for a cat.",
+      "a": {
+        "say": "Go up and look",
+        "toward": 3,
+        "good": "Tonight, then. I’ll bring a lamp.",
+        "bad": "You go up and look. I’ll hold the ladder and pray.",
+        "after": "I went up on the roof. Nobody there. But someone’s been mending it."
+      },
+      "b": {
+        "say": "Leave it be",
+        "toward": 6,
+        "good": "It hasn’t done me any harm. That’s more than I can say for the neighbors.",
+        "bad": "I’ve left it alone since spring. Now it hums.",
+        "after": "I left it alone. It’s stopped now. I don’t sleep any better."
+      }
+    },
+    {
+      "id": "letter",
+      "needs": "any",
+      "roles": [],
+      "ask": "I got a letter meant for somebody else. I read half of it before I noticed.",
+      "a": {
+        "say": "Close it and pass it on",
+        "toward": 7,
+        "good": "I will. I’ll say it came open in the rain.",
+        "bad": "It’s about a wedding! You can’t stop in the middle of a wedding!",
+        "after": "I passed that letter on. They read it at my door and slammed it in my face."
+      },
+      "b": {
+        "say": "Read the rest",
+        "toward": 2,
+        "good": "Good. I was going to anyway, and now there are two of us.",
+        "bad": "I thought you’d talk me out of it.",
+        "after": "I read the rest of the letter. The second half was about me."
+      }
+    },
+    {
+      "id": "childTrade",
+      "needs": "young",
+      "roles": [],
+      "ask": "My eldest wants to go out on the road, like you. I had them down for a trade with a roof over it.",
+      "a": {
+        "say": "Let them go",
+        "toward": 1,
+        "good": "I left home at that age. Nobody asked me.",
+        "bad": "You would say that. You’ve still got both your hands.",
+        "after": "I let my eldest go. They were back for supper. They’d forgotten their coat."
+      },
+      "b": {
+        "say": "Keep them home a while",
+        "toward": 5,
+        "good": "One more winter. I’ll need the wood carried anyway.",
+        "bad": "I said that last year, and they stopped singing.",
+        "after": "I kept my eldest at home. They’re angry with me. They spend all day building a wall in the yard."
+      }
+    },
+    {
+      "id": "childQuestion",
+      "needs": "young",
+      "roles": [],
+      "ask": "My youngest asked me what happens to us when we die. I said I’d ask around.",
+      "a": {
+        "say": "Tell them you don’t know",
+        "toward": 6,
+        "good": "That’s true, at least. They can always tell when it isn’t.",
+        "bad": "They’re small. You don’t hand something small a thing like that.",
+        "after": "I told my youngest I didn’t know. They said that’s fine, the goose doesn’t know either."
+      },
+      "b": {
+        "say": "Tell them something kind",
+        "toward": 0,
+        "good": "There’s a story my mother had, with a boat in it. I’ll tell them that.",
+        "bad": "They’ll grow up and find out I made up the boat.",
+        "after": "I told my youngest about the boat. Now they want to know who rows."
+      }
+    },
+    {
+      "id": "snore",
+      "needs": "wed",
+      "roles": [],
+      "ask": "I haven’t slept beside my husband or wife for a month. It’s the snoring. They think I’m angry with them.",
+      "a": {
+        "say": "Tell them it’s the snoring",
+        "toward": 4,
+        "good": "Tonight. Before they start.",
+        "bad": "I’d sooner tell them it was something they’d done.",
+        "after": "I told them about the snoring. It turns out I snore too. We laughed about it."
+      },
+      "b": {
+        "say": "Go back and bear it",
+        "toward": 7,
+        "good": "It’s not such a bad noise. At least I know they’re there.",
+        "bad": "You haven’t heard it. The neighbours have.",
+        "after": "I went back and put up with the snoring. I sleep better than I did alone."
+      }
+    },
+    {
+      "id": "anniversary",
+      "needs": "wed",
+      "roles": [],
+      "ask": "It’s our day this week, and I’ve got nothing for them. Last year I gave them a bucket.",
+      "a": {
+        "say": "Make them something",
+        "toward": 0,
+        "good": "They kept the bucket. So it can’t be that hard.",
+        "bad": "With these hands? They’d be polite about it. I couldn’t bear that.",
+        "after": "I made them a stool. It leans. They use it anyway."
+      },
+      "b": {
+        "say": "Ask what they want",
+        "toward": 2,
+        "good": "In all these years I never tried that.",
+        "bad": "If I have to ask, I’ve already lost.",
+        "after": "I asked them what they wanted. They wanted another bucket."
+      }
+    },
+    {
+      "id": "friendDebt",
+      "needs": "friend",
+      "roles": [],
+      "ask": "{friend} owes me money. They’ve forgotten. I haven’t, and it’s starting to show.",
+      "a": {
+        "say": "Say it to their face",
+        "toward": 3,
+        "good": "Quick, like a bad tooth.",
+        "bad": "And then I’d have the money and nobody to drink it with.",
+        "after": "I told {friend} about the money. They’d been waiting for me to ask. They thought I’d forgotten."
+      },
+      "b": {
+        "say": "Let it go",
+        "toward": 0,
+        "good": "It’s not much. I can let it go.",
+        "bad": "I’ve let it go every night for a year. It comes back in the morning.",
+        "after": "I let {friend}’s debt go. The next day they borrowed my ladder."
+      }
+    },
+    {
+      "id": "friendSecret",
+      "needs": "friend",
+      "roles": [],
+      "ask": "I know something {friend} ought to know. If I tell them, they’ll know I knew.",
+      "a": {
+        "say": "Tell them",
+        "toward": 7,
+        "good": "They’d tell me. They’d enjoy it, but they’d tell me.",
+        "bad": "You make it sound like a thing one simply does.",
+        "after": "I told {friend} what I knew. They already knew. Everybody did. They were worried about me."
+      },
+      "b": {
+        "say": "Wait until they ask",
+        "toward": 5,
+        "good": "I can wait. I’m good at standing next to a thing.",
+        "bad": "They’ll never ask. That’s why I’m asking you.",
+        "after": "I waited for {friend} to ask. They asked somebody else, and now I’m the one who didn’t say."
+      }
+    },
+    {
+      "id": "feudHand",
+      "needs": "feud",
+      "roles": [],
+      "ask": "{foe} nodded to me this morning. After all this time. I didn’t know what to do.",
+      "a": {
+        "say": "Nod back",
+        "toward": 0,
+        "good": "One nod. A small one. I can do that.",
+        "bad": "So that they can say I nodded first?",
+        "after": "I nodded back at {foe}. They’d been nodding at the horse behind me."
+      },
+      "b": {
+        "say": "Don’t trust it",
+        "toward": 5,
+        "good": "I didn’t like it either. It was a very smooth nod.",
+        "bad": "I’m tired of not trusting them. It takes up the whole day.",
+        "after": "I didn’t nod back at {foe}. They’ve stopped trying now. I miss it, a bit."
+      }
+    },
+    {
+      "id": "feudFire",
+      "talkOnly": true,
+      "needs": "feud",
+      "roles": [],
+      "ask": "If {foe}’s house was on fire, would I have to help? I’m only asking.",
+      "a": {
+        "say": "Yes, you would",
+        "toward": 7,
+        "good": "I thought so. I’ll keep a bucket by the door.",
+        "bad": "You haven’t heard what they said about my mother.",
+        "after": "There was smoke at {foe}’s, so I ran over with a bucket. It was only supper burning. They gave me some anyway."
+      },
+      "b": {
+        "say": "No, you wouldn’t",
+        "toward": 3,
+        "good": "Thank you. I’ve wanted somebody to say that for years.",
+        "bad": "I hoped you’d be better than me.",
+        "after": "I decided I wouldn’t help {foe} if they burned. I felt fine for about an hour."
+      }
+    },
+    {
+      "id": "lostCoat",
+      "needs": "lost",
+      "roles": [],
+      "ask": "I still have {lost}’s coat on the hook. It’s getting cold, and it’s a good coat.",
+      "a": {
+        "say": "Wear it",
+        "toward": 1,
+        "good": "They’d laugh. It never fitted them either.",
+        "bad": "It still smells of them. After a week it would smell of me.",
+        "after": "I wear {lost}’s coat now. There was a biscuit in the pocket. I kept it a long time before I ate it."
+      },
+      "b": {
+        "say": "Leave it where it is",
+        "toward": 6,
+        "good": "Yes. A hook needs something on it.",
+        "bad": "I’ve left it a long time. I say good morning to it.",
+        "after": "I left {lost}’s coat on the hook. It moves when the door opens. I don’t mind."
+      }
+    },
+    {
+      "id": "lostWord",
+      "needs": "lost",
+      "roles": [],
+      "ask": "The last thing I said to {lost} was about a pot lid. I keep trying to make it mean something.",
+      "a": {
+        "say": "Say the rest at the grave",
+        "toward": 0,
+        "good": "I could do that. I’d feel foolish. I always felt foolish with them.",
+        "bad": "I went. A man was there eating an onion. I couldn’t say it.",
+        "after": "I went and told {lost} the rest. It took all afternoon."
+      },
+      "b": {
+        "say": "A pot lid is fine",
+        "toward": 2,
+        "good": "It was a good lid. We’d had it for years. You’re right, it was fine.",
+        "bad": "It’s not fine. It was our last talk.",
+        "after": "I’ve stopped minding about the last thing I said to {lost}. They asked where the lid was, and I knew."
+      }
+    },
+    {
+      "id": "oldKnees",
+      "needs": "old",
+      "roles": [],
+      "ask": "They want me to stop working. Sit down, they say. I’ve seen what happens to people who sit down.",
+      "a": {
+        "say": "Keep going",
+        "toward": 4,
+        "good": "Until I drop. And then I’ll be lying down, so they’ll be happy.",
+        "bad": "You’re not the one who can hear my knees.",
+        "after": "I kept working. I fell over a goat. I’d have done that at any age."
+      },
+      "b": {
+        "say": "Sit down a little",
+        "toward": 6,
+        "good": "A little. By the window, where I can see them do it wrong.",
+        "bad": "That’s how it starts. First a chair, then a blanket.",
+        "after": "I sat down for a while. People keep asking me for advice. I quite like it."
+      }
+    },
+    {
+      "id": "youngLeave",
+      "needs": "youth",
+      "roles": [],
+      "ask": "Everybody my age has left or married. I don’t know what to do.",
+      "a": {
+        "say": "Go and see something",
+        "toward": 2,
+        "good": "I’ve got the hat for it.",
+        "bad": "And come back with stories, and nobody left to tell them to.",
+        "after": "I went to see the world. I saw a very big bridge. Then I came home."
+      },
+      "b": {
+        "say": "Stay and make it better",
+        "toward": 4,
+        "good": "Somebody has to be here when they all come back.",
+        "bad": "You sound like the people who bought me the hat.",
+        "after": "I stayed, and I’m fixing things up. I started with the gate."
+      }
+    },
+    {
+      "id": "lackShare",
+      "needs": "lack",
+      "roles": [],
+      "ask": "There’s no {good} to be had, and I’ve got some put by. Nobody knows. My neighbour asked me yesterday and I said nothing.",
+      "a": {
+        "say": "Share it",
+        "toward": 0,
+        "good": "I didn’t sleep last night. I’ll go over there now, before I think.",
+        "bad": "And when mine runs out? Nobody will share with me.",
+        "after": "I shared what I had. Turns out half the street had some hidden too."
+      },
+      "b": {
+        "say": "Keep it quiet",
+        "toward": 5,
+        "good": "You’re right. It’s for bad days. I just don’t know when those will be.",
+        "bad": "I was hoping you’d shame me into it.",
+        "after": "I kept quiet about it. Then the mice found it."
+      }
+    },
+    {
+      "id": "lackPrice",
+      "needs": "lack",
+      "roles": [],
+      "ask": "With {good} this scarce, I could ask double. My father would have asked double.",
+      "a": {
+        "say": "Ask a fair price",
+        "toward": 7,
+        "good": "I’ll have to look at them all next year too.",
+        "bad": "Fair to whom? I have to eat too.",
+        "after": "I asked a fair price. A man from out of town bought it all and asked double."
+      },
+      "b": {
+        "say": "Ask double",
+        "toward": 3,
+        "good": "You sound like my father. He had a very good chair.",
+        "bad": "My father ate alone, mostly.",
+        "after": "I asked double, and they paid. Then the baker charged me double. Then the smith."
+      }
+    },
+    {
+      "id": "guardLook",
+      "needs": "any",
+      "roles": [
+        "Warden"
+      ],
+      "ask": "I saw somebody I know do something they shouldn’t. It’s my job to report it. I taught them to swim.",
+      "a": {
+        "say": "Say it",
+        "toward": 4,
+        "good": "Yes. If I only see strangers, I’m no use.",
+        "bad": "You didn’t see their face when they saw mine.",
+        "after": "I reported it. They got a week. They wrote to me. Mostly about the food."
+      },
+      "b": {
+        "say": "Speak to them first",
+        "toward": 0,
+        "good": "I’ll talk to them down by the river.",
+        "bad": "And when it happens again, it’s mine as well.",
+        "after": "I spoke to them first. They put it back. And three other things I didn’t know about."
+      }
+    },
+    {
+      "id": "arcaneLight",
+      "needs": "any",
+      "roles": [
+        "Arcanist"
+      ],
+      "ask": "I made a light that won’t go out. I was proud of it. That was nine days ago. I can’t sleep.",
+      "a": {
+        "say": "Bury it",
+        "toward": 5,
+        "good": "Bury it deep, with a stone on top. Why didn’t I think of that?",
+        "bad": "Then it’ll glow under the ground forever. I’d know it was there.",
+        "after": "I buried the light. There’s a patch of very confused daisies."
+      },
+      "b": {
+        "say": "Give it to somebody",
+        "toward": 1,
+        "good": "The ferryman works nights! I’ll put a ribbon on it.",
+        "bad": "One doesn’t hand people a thing one’s afraid of.",
+        "after": "I gave my light to the ferryman. He says the fish come to look at him now."
+      }
+    },
+    {
+      "id": "ledgerLine",
+      "needs": "any",
+      "roles": [
+        "Archivist"
+      ],
+      "ask": "There’s a mistake in the old ledger. A whole family is written down as sheep. They’ve been taxed as sheep ever since. It’s much less.",
+      "a": {
+        "say": "Correct it",
+        "toward": 4,
+        "good": "A ledger’s a ledger. I’ll fix it.",
+        "bad": "They’re such nice people. They bring me wool.",
+        "after": "I fixed the ledger. They came to complain."
+      },
+      "b": {
+        "say": "Leave it",
+        "toward": 0,
+        "good": "I never saw it. I’m an old scribe with bad candles.",
+        "bad": "It bothers me every time I turn that page.",
+        "after": "I left them in the ledger as sheep. Now a second family would like to be sheep."
+      }
+    },
+    {
+      "id": "pathShort",
+      "needs": "any",
+      "roles": [
+        "Pathfinder"
+      ],
+      "ask": "I’ve found a shorter way over the hill. If I tell people, it’ll be a road by winter, with a man on it who takes money.",
+      "a": {
+        "say": "Tell them",
+        "toward": 7,
+        "good": "Somebody might be carrying a sick child the long way round. You’re right.",
+        "bad": "And then where do I go when I want to be alone?",
+        "after": "I told people about my short cut. Now there’s a pie stall on it. Good pies, but I miss the quiet."
+      },
+      "b": {
+        "say": "Keep it",
+        "toward": 6,
+        "good": "It’s the only place where I hear my own feet.",
+        "bad": "I hoped you’d say it was selfish. I’d half decided.",
+        "after": "I kept my short cut to myself. I met somebody on it. They weren’t pleased to see me."
+      }
+    },
+    {
+      "id": "scaleThumb",
+      "needs": "any",
+      "roles": [
+        "Merchant"
+      ],
+      "ask": "My old scale weighs a little heavy, in my favour. It always has. I only noticed the other day.",
+      "a": {
+        "say": "Mend the scale",
+        "toward": 7,
+        "good": "I’ll say it was the damp.",
+        "bad": "Do you know how much that comes to over eleven years? I do.",
+        "after": "I had the scale mended. Now everybody says I’ve started cheating."
+      },
+      "b": {
+        "say": "Give a little extra instead",
+        "toward": 0,
+        "good": "A pinch extra for everybody. I like that.",
+        "bad": "That’s two wrong things holding hands.",
+        "after": "I give everybody a little extra now. They think I’m sweet on them."
+      }
+    },
+    {
+      "id": "crooked",
+      "needs": "any",
+      "roles": [
+        "Artisan"
+      ],
+      "ask": "I sold somebody a chair I knew was cracked. They’re big, and they’re coming back to buy the table.",
+      "a": {
+        "say": "Tell them about the chair",
+        "toward": 4,
+        "good": "Before they sit on it again. I’ll go now.",
+        "bad": "You’ve never had to live from chairs.",
+        "after": "I told them about the chair. They’d only used it for the cat’s bowl. They bought the table and another chair."
+      },
+      "b": {
+        "say": "Swap it on the quiet",
+        "toward": 2,
+        "good": "While they look at the table! My apprentice can carry it round the back.",
+        "bad": "And if they notice? A chair is a hard thing to be seen with.",
+        "after": "We swapped the chair quietly. They noticed it doesn’t creak any more."
+      }
+    },
+    {
+      "id": "guestRoom",
+      "needs": "any",
+      "roles": [
+        "Steward"
+      ],
+      "ask": "A guest left without paying. They also swept the room, mended the shutter and fed the hens.",
+      "a": {
+        "say": "Call it even",
+        "toward": 0,
+        "good": "The shutter alone was worth it. All right. We’re even.",
+        "bad": "I can’t buy flour with a shutter.",
+        "after": "I called it even. They came back and paid anyway. Now I feel I owe them."
+      },
+      "b": {
+        "say": "Send word after them",
+        "toward": 4,
+        "good": "I’ll ask politely. And mention the hens.",
+        "bad": "They swept under the bed! Nobody’s ever swept under the bed!",
+        "after": "I sent word after that guest. They sent the money, and a list of other things that need mending."
+      }
+    }
+  ]
+}

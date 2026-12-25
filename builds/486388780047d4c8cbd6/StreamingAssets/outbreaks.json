@@ -1,0 +1,47 @@
+{
+  "about": "What a town does when a sickness gets about (Combat/Outbreaks.cs, Docs/Outbreaks.md): it grows careful, then it shuts. Nothing here is shown as a number.",
+  "rules": { "wary": 10, "shut": 30, "fewWary": 3, "fewShut": 8, "eases": 50, "tablesWary": 60, "tablesShut": 0, "watched": 35,
+    "liedTrust": -2, "blamedTrust": -1, "sorryTrust": 1, "sorryGold": 10, "sorryHope": 14, "sitHope": 22, "sitMinutes": 120, "blameDays": 12 },
+  "news": [
+    { "stage": 1, "text": "In {town} the wells have a guard, and people nod to each other from across the street." },
+    { "stage": 2, "text": "They have closed the common rooms in {town}. A cloth hangs at the gate, and somebody stands under it." },
+    { "stage": 0, "text": "The cloth is down from the gate in {town}. Somebody has cut it into bandages." }
+  ],
+  "gate": {
+    "title": "A cloth at the gate",
+    "well": [
+      "A yellow cloth hangs at the gate. Under it stands a guard with a long stick, to show how near is near enough. “Tongue,” says the guard.",
+      "The guard has a scarf over nose and mouth, and a bucket of vinegar. “Coins go in there first. Then hands. Then you tell me who’s been coughing.”"
+    ],
+    "ill": [
+      "A yellow cloth hangs at the gate. The guard under it looks at {who} a little longer than at anybody else. “Is one of you ill?”",
+      "“Stop there,” says the guard, and holds the long stick out. It ends just before {who}. “Say it yourselves. I’d rather not guess.”"
+    ],
+    "show": "Do as you’re told", "showNote": "Hands, tongue, and the bucket",
+    "shown": "The vinegar finds every scratch you have. “In,” says the guard. “Don’t sit down with anybody.”",
+    "honest": "Say it as it is", "honestNote": "They’ll want you to keep to yourselves",
+    "told": "The guard takes a step back, and then nods, as you would to somebody who has put a purse back. “There’s a side door at the inn. They’ll set the bowls down in front of it. Thank you for saying.”",
+    "lie": "“Tired. It’s a long road.”", "lieNote": "",
+    "passed": "“It is,” says the guard after a while, and lifts the stick.",
+    "caught": "“It is,” says the guard. Then {who} coughs. The guard doesn’t say anything. The guard writes something down, and lifts the stick."
+  },
+  "blame": {
+    "open": [ "It’s {name}. The same as you had. You were at the next table, they say.", "I’ve come about {name}. It started the day after you came. People can count to one." ],
+    "lied": [ "You told them at the gate that it was the long road. {name} has the long road too now.", "Tired, you said at the gate. I had it from the guard. {name} is very tired." ],
+    "honest": [ "It’s {name} now. You did say so at the gate. We should have listened better, that’s all. I only thought you’d want to know." ],
+    "sorry": "Leave money for the house", "sorryNote": "{gold} gold", "sorryDone": "They look at the coins, and leave them lying a moment. Then they take them, because there are three of them at home.",
+    "sit": "Go and sit with {name}", "sitNote": "Two hours", "sitDone": "Nobody asks you in, but the door stays open. You hold the cup, and change the water, and carry the bucket down. At the end somebody has put your boots by the stove.",
+    "deny": "“It comes from the marsh. Everybody knows that.”", "denyNote": "", "denyDone": "“Everybody,” they say. They close the door behind them so gently that you hear the latch.",
+    "nod": "Thank them for telling you", "nodNote": "", "nodDone": "They nod, and stand there a little longer, and then they go home to boil water."
+  },
+  "hails": [
+    { "id": "ob1", "event": "wary", "priority": 2, "text": "Don’t mind if I don’t shake hands. Nobody does, this week." },
+    { "id": "ob2", "event": "wary", "priority": 2, "known": "met,familiar,close", "text": "You look well. That’s what we say now instead of good day." },
+    { "id": "ob3", "event": "shuttown", "priority": 3, "text": "Stay where you are, please. I can hear you perfectly well from there." },
+    { "id": "ob4", "event": "shuttown", "priority": 3, "known": "met,familiar,close", "text": "I’d ask you in. I’ll ask you in twice when this is over." },
+    { "id": "ob5", "event": "shuttown", "priority": 3, "regard": "sour", "text": "It’s always the ones who come and go. Always." },
+    { "id": "ob6", "event": "brought", "priority": 4, "text": "We know who brought it. We’re not saying anything." },
+    { "id": "ob7", "event": "brought", "priority": 4, "regard": "sour,neutral", "text": "My mother went across the street when she saw you. She’s eighty. She was quick." },
+    { "id": "ob8", "event": "brought", "priority": 4, "regard": "warm,friend", "text": "People talk. It could have been anybody. It was you, but it could have been anybody." }
+  ]
+}

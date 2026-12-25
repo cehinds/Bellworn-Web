@@ -1,0 +1,23 @@
+{
+  "writing": { "hoursToOpen": 1, "hoursPerSpell": 1 },
+  "power": { "page": 1, "mind": 3, "cantrip": 1, "rank": 1.5, "rarityFrom": [4, 7, 10] },
+  "finding": { "chance": 10, "draws": 8, "commonUpTo": 3, "halvesEvery": 1.5 },
+  "price": { "least": 140, "perPower": 70 },
+  "pages":    [ { "amount": 2, "weight": 70 }, { "amount": 3, "weight": 22 }, { "amount": 4, "weight": 8 } ],
+  "minds":    [ { "amount": 0, "weight": 65 }, { "amount": 1, "weight": 30 }, { "amount": 2, "weight": 5 } ],
+  "cantrips": [ { "amount": 0, "weight": 35 }, { "amount": 1, "weight": 65 } ],
+  "spells":   [ { "amount": 0, "weight": 55 }, { "amount": 1, "weight": 40 }, { "amount": 2, "weight": 5 } ],
+  "shapes": [
+    "harm.far~1", "harm.far~2", "harm.wide~1", "harm.wide~2", "expose.wide~1", "weaken.wide~1", "harm.weaken.wide~1", "harm.expose.far~1",
+    "mend.far~1", "mend.far~2", "mend.wide~1", "shield.far~1", "shield.far~2", "shield.wide~1", "shield.wide~2", "kindle.touch.focus~1", "kindle.wide.focus~1", "reveal.wide.focus~1", "hold.touch.focus~1"
+  ],
+  "looks": [
+    { "source": "fire",  "adjective": "Singed",     "icon": "LegacyGrimoire",   "titles": ["Hearth Book", "Kiln Ledger", "Book of Coals"] },
+    { "source": "frost", "adjective": "Rimed",      "icon": "RelicBook",        "titles": ["Winter Book", "Glacier Notes", "Ice Reckoner"] },
+    { "source": "storm", "adjective": "Crackling",  "icon": "RelicBook",        "titles": ["Weather Book", "Storm Diary", "Almanac"] },
+    { "source": "life",  "adjective": "Green",      "icon": "LegacyHideBook",   "titles": ["Herbal", "Garden Book", "Midwife's Book"] },
+    { "source": "grave", "adjective": "Mouldering", "icon": "LegacyOnyxBook",   "titles": ["Burial Roll", "Sexton's Book", "Book of Names"] },
+    { "source": "star",  "adjective": "Silvered",   "icon": "LegacyPrayerBook", "titles": ["Star Chart", "Night Reader", "Watcher's Book"] },
+    { "source": "mind",  "adjective": "Whispering", "icon": "LegacyPrayerBook", "titles": ["Listener's Book", "Dream Book", "Book of Asking"] }
+  ]
+}

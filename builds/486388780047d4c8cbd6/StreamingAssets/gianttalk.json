@@ -1,0 +1,100 @@
+{
+  "nearTiles": 40,
+  "guard": {
+    "far": [
+      "If you hear a bell out {way}, that’s not a church.",
+      "{S}’s never touched this gate. I’d like to keep it that way."
+    ],
+    "near": [
+      "{S}’s close today. I can feel it in my teeth.",
+      "If the ground shakes, stand still and let {o} by. If you can’t stand still, run."
+    ],
+    "down": [
+      "Quiet out there. I keep waiting for it."
+    ],
+    "laid": [
+      "There’s a bell again, on the hour. I change the guard by it."
+    ]
+  },
+  "inn": {
+    "far": [
+      "Going {way}? Then you’ll hear {o} before you see {o}. Everybody does.",
+      "Six of them went out to fight {o}. I still have their coats.",
+      "There’s a light at the old belfry some nights. Nobody knows who lights it."
+    ],
+    "near": [
+      "Listen to the cups. There. That’s {o} walking.",
+      "Stay for another. The road will still be there when {s}’s gone by."
+    ],
+    "down": [
+      "The cups don’t shake any more. I thought I’d be gladder."
+    ],
+    "laid": [
+      "Somebody hung her up again. Was that you?"
+    ]
+  },
+  "carter": {
+    "far": [
+      "{S} stepped aside for me. Very polite. My horse didn’t wait to see it.",
+      "They ask if {s} smashed the wagon. No. The ditch did that. I just wasn’t steering."
+    ],
+    "near": [
+      "I’m not driving today. Ask me tomorrow. I won’t be driving then either."
+    ],
+    "down": [
+      "I drove past the place. My horse still wouldn’t."
+    ],
+    "laid": [
+      "I took my hat off to it. Then I felt silly. Then I did it again."
+    ]
+  },
+  "children": {
+    "far": [
+      "You’re dead. You have to lie down. No, longer.",
+      "I’m {o}. You have to go round me. Those are the rules.",
+      "Mother says if I ring it once more she’s melting it."
+    ],
+    "near": [
+      "That wasn’t me."
+    ],
+    "down": [
+      "I don’t want to be {o} any more. You be {o}."
+    ],
+    "laid": [
+      "Now I’m the bell. Pull my arm."
+    ]
+  },
+  "friend": {
+    "bold": "I’m not proud. Round. Now.",
+    "calm": "Not that way. Please.",
+    "cheerful": "I know a lovely way round. It’s got no giant in it.",
+    "goRound": "“Let’s go round.”",
+    "roundThanks": "Thank you.",
+    "roundGlad": "I was hoping you’d say that.",
+    "see": "“I want to see {o}.”",
+    "seeAnswer": "Then look from here. {S}’s big enough.",
+    "walksOn": "All right. But when I say run, we run.",
+    "sure": [
+      "Are you sure?",
+      "Are you sure? My knees aren’t.",
+      "You’re sure. I can see you’re sure. All right."
+    ],
+    "imSure": "“I’m sure.”",
+    "no": "“No.”",
+    "noAnswer": "Good. Me neither."
+  },
+  "beetle": {
+    "far": [],
+    "near": [],
+    "down": [
+      "No more knocking on the road. My dog still sits up for it.",
+      "I used to knock back, three times, for luck. Now who do I knock for?",
+      "They say somebody put the iron beetle down. The road’s gone very polite."
+    ],
+    "laid": [
+      "The road knocks once now, and stops. Somebody must have answered it.",
+      "My grandfather swore it only wanted an answer. Somebody gave it one.",
+      "It knocked outside the gate this morning. Just once. Like hello."
+    ]
+  }
+}

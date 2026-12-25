@@ -1,0 +1,80 @@
+{
+  "about": "Dirt and washing (Combat/Grime.cs, Docs/Grime.md). What sticks to somebody is counted out of rules.full and never shown as a number.",
+  "rules": {
+    "full": 10000, "marked": 2200, "dirty": 4800, "filthy": 7600, "bloodied": 3200,
+    "roadNight": 700, "rainWash": 9, "rainGear": 3, "rainFrom": 30, "wadeWash": 40, "wetFrom": 45,
+    "hurtBlood": 1400, "foesCount": 3,
+    "companyLeast": 55, "companyMost": 105,
+    "search": 6, "townFoul": 24, "fenSearch": 3, "fenShare": 40, "deadCell": 40, "deadOneIn": 7,
+    "knowsRank": 2, "boilMinutes": 60, "washMinutes": 30, "basinMinutes": 10, "bathMinutes": 60, "basinHours": 4, "basinLifts": 3, "bathLifts": 10, "magicMp": 2,
+    "foulLeaves": 45, "saltLeaves": 2600, "smallLeaves": 55,
+    "bathGold": 40, "strainerGold": 80,
+    "freshHours": 14, "restFresh": 118, "restFilthy": 90,
+    "foulFever": 700, "woundDirty": 250, "woundFilthy": 700, "woundFoul": 1200, "cleanMends": 3,
+    "gearNight": 900, "gearShows": 3000, "gearFight": 150, "nightLeaves": 60,
+    "notice": 45
+  },
+  "fever": "marshFever", "spoils": "lockjaw", "wounds": ["legWound", "tornMuscle", "graveWound"],
+  "soils": [
+    { "id": "mud", "word": "muddy", "metal": 25, "soft": 100, "gear": "stiffening" },
+    { "id": "blood", "word": "bloody", "metal": 90, "soft": 35, "gear": "rusting" },
+    { "id": "ichor", "word": "slimed", "metal": 120, "soft": 120, "gear": "pitted" },
+    { "id": "salt", "word": "salt-stained", "metal": 130, "soft": 60, "gear": "rusting" },
+    { "id": "sand", "word": "sandy", "metal": 45, "soft": 30, "gear": "gritty" }
+  ],
+  "grounds": [
+    { "id": "marsh", "soil": "mud", "rate": 11 },
+    { "id": "wet", "soil": "mud", "rate": 4 },
+    { "id": "sewer", "soil": "mud", "rate": 5 },
+    { "id": "shore", "soil": "salt", "rate": 2 },
+    { "id": "barrens", "soil": "sand", "rate": 2 }
+  ],
+  "foes": [
+    { "species": ["canine", "feline", "humanoid", "caster", "knight", "beast", "flier", "reptile", "shellback", "dragon"], "soil": "blood", "amount": 700 },
+    { "species": ["insect", "arachnid", "amphibian", "plant", "fiend"], "soil": "ichor", "amount": 750 },
+    { "species": ["undead", "stitched", "construct", "wicker"], "soil": "mud", "amount": 450 }
+  ],
+  "levels": ["", "road-worn", "dirty", "filthy"],
+  "waters": [
+    { "id": "clean", "label": "Wash in the stream", "signs": ["It runs quick over stones, and you can see every one of them.", "Clear to the bottom. A small fish stands in the current and doesn’t mind you.", "It’s so cold it rings when you set the cup in."],
+      "told": "{name} drinks from a cupped hand and nods. “That’s good water.”" },
+    { "id": "marsh", "label": "Wash here", "signs": ["The water stands brown between the reeds, and it smells of eggs.", "It’s warm, which it shouldn’t be, and something has laid jelly along the edge."],
+      "told": "{name} smells their fingers and wipes them on the grass. “Boil it, or leave it.”" },
+    { "id": "town", "label": "Wash here", "signs": ["There’s a grey skin on the water, and a cabbage leaf goes by. A town isn’t far.", "It smells of tanning. Somebody’s dye has turned the stones blue."],
+      "told": "{name} looks toward the roofs and shakes their head. “Everybody up there empties a bucket into that. Boil it.”" },
+    { "id": "dead", "label": "Wash here", "signs": ["The water is clear, but three fish lie on the bank with their mouths open.", "Nothing drinks here. There isn’t one hoofprint in the mud."],
+      "told": "{name} won’t touch it. “Something lies in it, further up. Not without a fire under it.”" },
+    { "id": "sea", "label": "Wash in the sea", "signs": ["The sea comes in, cold and grey. There’s a white edge on every stone it has dried on."],
+      "told": "{name} licks a finger. “Salt. Good for a cut, bad for a sword.”" }
+  ],
+  "washes": [
+    { "way": "clean", "said": ["You wash until the water below you runs clear again. Then the shirt, then the straps, then the blade. It’s the lightest you’ve been in days.", "You go in up to the neck, shout once, and come out a different color."] },
+    { "way": "foul", "said": ["The worst of it comes off. What the water leaves behind smells of the water.", "You’re wetter than before, and a little cleaner. You keep your mouth shut tight the whole time."] },
+    { "way": "sea", "said": ["The waves take the mud off you and leave their own white lines on everything. The leather creaks when it dries."] },
+    { "way": "boil", "said": ["You hang the kettle, wait for it to roll, and wait again while it cools. It takes a good hour, and it is worth it."] },
+    { "way": "magic", "said": ["You put your hand to the water and let the fire down into it. It boils up white, and what was in it sinks as grey sand."] },
+    { "way": "strainer", "said": ["It goes in brown at the top of the jar and comes out clear at the bottom, one cup at a time. You wash slowly."] },
+    { "way": "small", "said": ["One skin of water does the face, the neck and the hands. The rest of you will have to wait."] },
+    { "way": "basin", "said": ["Cold water, hands and face, and the back of your neck. The basin goes grey. You feel more like yourself.", "You wash your hands twice. The first time only moved it around."] },
+    { "way": "bath", "said": ["The tub is too short and the water is too hot, and you stay in it until your fingers wrinkle. Somebody has brushed your boots.", "You lie there until the water goes cold and then a little longer. Your shirt has been washed and hung by the fire."] }
+  ],
+  "words": {
+    "wash": "Wash", "nothing": "There’s nothing on you worth washing off.", "others": "Your friends take the next tubs. Nobody hurries.", "boil": "Boil it first", "boilNote": "The kettle over the fire. It takes an hour.",
+    "magicNote": "It takes some of your strength.", "strainer": "Pour it through the charcoal", "strainerNote": "Slow, and it needs no fire.",
+    "small": "Use the water you carry", "smallNote": "Enough for face and hands.", "leave": "Leave it", "plainNote": "Body, clothes and gear.",
+    "skinOnly": "There’s no water close by. You have what is in your waterskin.",
+    "bath": "Hot bath", "bathNote": "Clothes and gear, too.", "strainerBuy": "A jar of charcoal and sand", "strainerBuyNote": "Pour bad water in at the top, and good water comes out below.", "bought": "The keeper ties a cloth over the top for you. “Change the charcoal when it stops being black.”",
+    "poor": "Not enough gold", "bathAsk": "“There’s hot water, if you want it. No offense meant.”",
+    "fever": "The water sits badly. By evening you’re shivering.", "spoiled": "The cut has gone hot around the edges. You should have kept it clean.", "mends": "The wound is clean and closing well."
+  },
+  "hails": [
+    { "id": "g01", "event": "filthy", "priority": 1, "text": "There’s a trough round the back. I’d use it before anybody offers you a chair." },
+    { "id": "g02", "event": "filthy", "priority": 1, "known": "met,familiar,close", "text": "I knew it was you before you came round the corner. I don’t mean that kindly." },
+    { "id": "g03", "event": "filthy", "priority": 1, "regard": "warm,friend,close", "text": "Is that mud, or is some of it you? Come here, let me look at you." },
+    { "id": "g04", "event": "filthy", "priority": 1, "known": "stranger,vague", "text": "Boots off, if you’re going in anywhere. All the way off." },
+    { "id": "g05", "event": "bloodied", "priority": 2, "text": "Whose is that? No. Don’t tell me." },
+    { "id": "g06", "event": "bloodied", "priority": 2, "regard": "warm,friend,close", "text": "You’re covered in blood. Is it yours? Turn round. Is any of it yours?" },
+    { "id": "g07", "event": "bloodied", "priority": 2, "known": "stranger,vague", "text": "I don’t want any trouble. There are children on this street." },
+    { "id": "g08", "event": "bloodied", "priority": 2, "known": "met,familiar,close", "text": "You might wash that off before my mother sees you. She counts the days by what you come home in." }
+  ]
+}

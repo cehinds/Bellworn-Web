@@ -1,0 +1,1029 @@
+{
+ "rules": {
+  "most": 2,
+  "days": 12,
+  "lastDay": 25,
+  "near": 3,
+  "far": 24,
+  "evening": 21,
+  "soonest": 60
+ },
+ "later": "Not now",
+ "wakes": "the edge of the grey",
+ "bell": "Behind you a bell strikes, once. {friend} doesn’t turn round.",
+ "bellAlone": "Behind you a bell strikes, once. There’s no church out there.",
+ "lamp": {
+  "burning": "“It’s burning? Good.” The steward crosses something out.",
+  "written": "“That’s one thing today that went the way it’s written.”",
+  "sky": "“I saw the sky out there.”",
+  "book": "The steward turns the book round. Every evening since spring has the same word: weather.",
+  "weather": "“What else would I write?”",
+  "next": "“What’s next?”",
+  "table": "“That table over there goes out that way. Ask them what they saw.”",
+  "board": "“There’s the board. Take one with a road in it, not a roof.”",
+  "take": "Take the money"
+ },
+ "vesper": {
+  "told": "“You said what you saw. Most people say the posts had rotted.”",
+  "kept": "“Rotted, you said. I’ve seen rot. What was it really?”",
+  "truth": "“Somebody was standing there.”",
+  "truthSaid": "“There. That wasn’t so hard.”",
+  "lie": "“It was rot.”",
+  "lieSaid": "“Then I’ll wait. I’m good at that.”",
+  "hand": "“Did it hold out its hand?”",
+  "yes": "“Yes. Open.”",
+  "no": "“I didn’t wait to see.”",
+  "asking": "“It was asking.”"
+ },
+ "trace": {
+  "found": "“Is this yours? It lay in the mud. Something’s been dragged past here.”",
+  "spared": "“They’ve eaten half a cart,” says {friend}. “They kept well away from this.”"
+ },
+ "lost": [
+  {
+   "hero": "reaver",
+   "gear": "wLastEmber",
+   "named": "Last Ember",
+   "like": "a greatsword, far better than yours",
+   "strap": "It’s a belt, cut for a greatsword. Last Ember hung on it. There’s ash in the stitching."
+  },
+  {
+   "hero": "rogue",
+   "gear": "wTwinMoons",
+   "named": "Twin Moons, one in each hand",
+   "like": "two daggers, far better than yours",
+   "strap": "It’s a sheath with a moon on it. You had a pair of them. There’s ash in the stitching."
+  },
+  {
+   "hero": "starseer",
+   "gear": "wCloudPiercer",
+   "named": "Cloudpiercer",
+   "like": "a stave, far better than yours",
+   "strap": "It’s the strap you carried Cloudpiercer by. There’s ash in the stitching."
+  }
+ ],
+ "jobs": [
+  {
+   "id": "cart", "sign": "wreck", "look": "crows over a cart",
+   "order": 1,
+   "title": "The goat came home",
+   "place": "atlas.downs",
+   "threat": 1,
+   "teaches": [
+    "approach"
+   ],
+   "opens": [
+    "ride"
+   ],
+   "hints": [
+    "ash"
+   ],
+   "changes": [
+    "gate"
+   ],
+   "likes": [
+    "rogue"
+   ],
+   "ask": "“My brother’s goat came home this morning with her pack still on. He didn’t. He was on {place}. Please, somebody look.”",
+   "goal": "Look for the carter on {place}.",
+   "consequence": "If nobody goes, he won’t be found.",
+   "lapse": "They brought the carter home. Nobody had come in time.",
+   "why": "{name}’s brother is out there.",
+   "before": "You found the carter under his cart.",
+   "spot": "A cart on its side",
+   "scene": "cart",
+   "pages": [
+    {
+     "id": "under",
+     "text": [
+      "A cart lies on its side, and a man lies under it. He sees you and shakes his head. “Don’t,” he says, without a sound.",
+      "Somewhere behind you somebody coughs. Somebody else tells them to be quiet."
+     ],
+     "choices": [
+      {
+       "label": "Lift the cart",
+       "to": "free",
+       "fight": "roadWatchers",
+       "warning": "They were waiting for somebody kind. They come while your hands are full."
+      },
+      {
+       "label": "Go round behind them",
+       "to": "free",
+       "fight": "roadWatchers",
+       "unseen": true,
+       "warning": "They’re still watching the cart. Nobody is watching you."
+      }
+     ]
+    },
+    {
+     "id": "free",
+     "who": "The carter",
+     "text": [
+      "“Since last night,” says the carter, when he can say anything. “They left me there on purpose. For whoever stopped.”"
+     ],
+     "choices": [
+      {
+       "label": "Help him up",
+       "end": "home"
+      },
+      {
+       "label": "“Did anybody else come by?”",
+       "to": "grey"
+      }
+     ]
+    },
+    {
+     "id": "grey",
+     "who": "The carter",
+     "text": [
+      "“One. In the night, before them. Ash on his shoes, all the way up. I asked where he was from.”",
+      "“He thought about it for a long time. Then he cried and went on.”"
+     ],
+     "choices": [
+      {
+       "label": "Help him up",
+       "end": "home"
+      }
+     ]
+    }
+   ],
+   "endings": [
+    {
+     "id": "home",
+     "flags": [
+      "start.ride"
+     ],
+     "said": "You get the wheel back on together. He won’t let you lift the heavy end. “Any driver at the gate,” he says. “Say I sent you, and you ride free.”",
+     "done": "“He’s eating,” says {name}. “He’s eating everything.”",
+     "after": {
+      "name": "The mended cart",
+      "scene": "after.cart",
+      "who": "The carter",
+      "words": [
+       "“One wheel’s new and the goat’s still angry,” says the carter. “You haven’t had your ride yet? Say I sent you.”",
+       "“One wheel’s new and the goat’s still angry,” says the carter. “She likes you, though. That was her liking you.”"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "name", "look": "an old stone, standing alone",
+   "order": 2,
+   "title": "A name for the stone",
+   "place": "atlas.downs",
+   "threat": 1,
+   "begins": "brush.name",
+   "teaches": [
+    "people"
+   ],
+   "opens": [
+    "archive"
+   ],
+   "hints": [
+    "ash"
+   ],
+   "changes": [
+    "gate"
+   ],
+   "likes": [
+    "starseer"
+   ],
+   "ask": "“They’re putting up a stone by the gate for those who never came home. My aunt belongs on it. Odile Farrow. She’s on the old stone on {place}. Copy it for me, just as it’s written.”",
+   "goal": "Copy the name from the old stone on {place}.",
+   "consequence": "The mason starts without it.",
+   "lapse": "The mason couldn’t wait. The stone is up.",
+   "why": "{name}’s aunt belongs on the stone.",
+   "before": "You read the names on the old stone.",
+   "spot": "The old stone",
+   "scene": "start.stone",
+   "pages": [
+    {
+     "id": "stone",
+     "text": [
+      "Eleven names, cut deep. You read them twice. Odile Farrow isn’t one of them.",
+      "Between the tenth and the eleventh there’s a smooth place, as long as a name. It’s warm. When you take your hand away, there’s ash on it."
+     ],
+     "choices": [
+      {
+       "label": "Copy the eleven, and write hers underneath",
+       "to": "nobody"
+      }
+     ],
+     "hill": [
+      "You know that ash. It was under your nails when you woke up."
+     ]
+    },
+    {
+     "id": "nobody",
+     "text": [
+      "{name} looks at the paper, and is polite about it. “That’s kind of you. Whose name did I want?”",
+      "“Odile Farrow,” {name} reads out. “It’s a nice name. I don’t have an aunt.”"
+     ],
+     "choices": [
+      {
+       "label": "“She was your aunt. You sent me.”",
+       "to": "how",
+       "final": true
+      },
+      {
+       "label": "Say nothing, and have her cut into the new stone",
+       "end": "written",
+       "final": true
+      },
+      {
+       "label": "Fold the paper and leave it at that",
+       "end": "lost",
+       "final": true
+      }
+     ],
+     "asker": true
+    },
+    {
+     "id": "how",
+     "text": [
+      "{name} says it twice, slowly, like a word in another language. Then looks at you. “How come you know that and I don’t?”"
+     ],
+     "choices": [
+      {
+       "label": "“I don’t know.”",
+       "end": "said"
+      },
+      {
+       "label": "“I remember a whole village like that.”",
+       "end": "village"
+      },
+      {
+       "label": "Say nothing",
+       "end": "said"
+      }
+     ],
+     "asker": true
+    }
+   ],
+   "endings": [
+    {
+     "id": "said",
+     "flags": [
+      "brush.name.said"
+     ],
+     "said": "“Then keep it for me,” says {name}. “And tell me again tomorrow, will you?”",
+     "done": "{name} has put the paper where nobody can miss it.",
+     "after": {
+      "name": "The new stone",
+      "scene": "after.stone",
+      "words": [
+       "Twelve names. The last is Odile Farrow. Under it somebody has scratched, small and quick: my aunt."
+      ]
+     }
+    },
+    {
+     "id": "village",
+     "flags": [
+      "brush.name.said",
+      "brush.name.village"
+     ],
+     "said": "{name} sits down. “A whole village,” {name} says. “And you go about with it on your own.”",
+     "done": "{name} has put the paper where nobody can miss it.",
+     "after": {
+      "name": "The new stone",
+      "scene": "after.stone",
+      "words": [
+       "Twelve names. The last is Odile Farrow. Under it somebody has scratched, small and quick: my aunt."
+      ]
+     }
+    },
+    {
+     "id": "written",
+     "flags": [
+      "brush.name.written"
+     ],
+     "said": "The mason shrugs and cuts it at the end, where there’s room. {name} walks past and doesn’t look.",
+     "done": "“Was it far?” asks {name}.",
+     "after": {
+      "name": "The new stone",
+      "scene": "after.stone",
+      "words": [
+       "Twelve names. The last is Odile Farrow. The cut is still white. Nobody has asked who she was."
+      ]
+     }
+    },
+    {
+     "id": "lost",
+     "flags": [
+      "brush.name.lost"
+     ],
+     "said": "“Good luck with it,” says {name}. You’re the only one who knows what’s on that paper.",
+     "done": "“Was it far?” asks {name}.",
+     "after": {
+      "name": "The new stone",
+      "scene": "after.stone",
+      "words": [
+       "Eleven names, and a smooth place under them, as long as a name. The mason says he can’t think why he left it."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "bag", "sign": "people", "look": "smoke over the trees",
+   "order": 3,
+   "title": "Thieves who say sorry",
+   "place": "atlas.downs",
+   "threat": 2,
+   "asker": "healer",
+   "teaches": [
+    "healing"
+   ],
+   "opens": [
+    "healer"
+   ],
+   "hints": [
+    "ash"
+   ],
+   "changes": [
+    "gate"
+   ],
+   "likes": [
+    "starseer"
+   ],
+   "ask": "“My medicine was taken on the road on {place}. They took the bag from the girl and said sorry. Thieves don’t say sorry. Go and see what that is.”",
+   "goal": "Find out who took the healer’s bag on {place}.",
+   "consequence": "Until then there’s nothing for a fever in this town.",
+   "lapse": "The healer has sent to another town for medicine. It cost a cow.",
+   "why": "The healer has nothing left for a fever.",
+   "before": "You found the healer’s bag.",
+   "spot": "A small camp",
+   "scene": "start.camp",
+   "pages": [
+    {
+     "id": "stick",
+     "text": [
+      "A woman guards the tent with a stick. The healer’s bag lies open.",
+      "“I’ve read all the labels,” she says. “None of them says fever.” In the tent a child is coughing."
+     ],
+     "choices": [
+      {
+       "label": "Look through the bag with her",
+       "to": "sundown"
+      },
+      {
+       "label": "“That bag belongs to the healer.”",
+       "to": "hers"
+      }
+     ]
+    },
+    {
+     "id": "hers",
+     "who": "The woman at the tent",
+     "text": [
+      "“I know whose it is.” She doesn’t lower the stick. She holds it like somebody who has only ever stirred with one."
+     ],
+     "choices": [
+      {
+       "label": "Look through the bag with her",
+       "to": "sundown"
+      },
+      {
+       "label": "Take the bag",
+       "end": "all",
+       "final": true
+      }
+     ]
+    },
+    {
+     "id": "sundown",
+     "who": "The woman at the tent",
+     "text": [
+      "The brown bottle, then. One spoon now and one at sundown. The child swallows it and swears like a carter.",
+      "“We had a mill,” she says. “It was in…” She looks at the stick, at the tent, at you. She can’t find the word.",
+      "Something in the bushes has heard the coughing. It isn’t alone."
+     ],
+     "choices": [
+      {
+       "label": "Stand in front of the tent",
+       "to": "quiet",
+       "fight": "campPrey",
+       "warning": "They’ve smelled the fever. They won’t go round you."
+      }
+     ]
+    },
+    {
+     "id": "quiet",
+     "who": "The woman at the tent",
+     "text": [
+      "It’s quiet in the tent. She goes in to look. Then she comes out again and sits down very suddenly. “Asleep,” she says."
+     ],
+     "choices": [
+      {
+       "label": "Leave her the brown bottle",
+       "end": "half"
+      },
+      {
+       "label": "Take everything back",
+       "end": "all",
+       "final": true
+      }
+     ]
+    }
+   ],
+   "endings": [
+    {
+     "id": "half",
+     "flags": [
+      "start.healer"
+     ],
+     "flasks": 1,
+     "said": "She pushes the rest of the bag into your arms and tells you to go, before she cries.",
+     "done": "{name} counts the bottles and stops at the gap. “Good,” says {name}. “That’s the one I’d have left. Take a red one for yourself.”",
+     "after": {
+      "name": "The woman from the camp",
+      "scene": "after.camp",
+      "who": "The woman at the tent",
+      "words": [
+       "“It broke on the third night,” she says. “I’m to learn the labels now. The healer says I can’t do any worse than thieving.”"
+      ]
+     }
+    },
+    {
+     "id": "all",
+     "said": "She lets go of the strap one finger at a time.",
+     "done": "“It’s all here,” says {name}. “Did they say who was ill?”",
+     "after": {
+      "name": "A small camp",
+      "scene": "after.sick",
+      "words": [
+       "The tent from the road. They got as far as the gate. The healer comes out twice a day, and doesn’t send a bill."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "calves", "sign": "lair", "look": "crows over the grass",
+   "order": 4,
+   "title": "Something takes the calves",
+   "place": "atlas.downs",
+   "threat": 1,
+   "teaches": [
+    "look"
+   ],
+   "opens": [
+    "snares"
+   ],
+   "changes": [
+    "gate"
+   ],
+   "likes": [
+    "reaver"
+   ],
+   "ask": "“Three calves since the new moon. It’s a hound gone wild, I’ve seen the tracks. It’s up on {place}. Kill it and I’ll pay you, and then I’ll sleep.”",
+   "goal": "Find what takes the calves on {place}.",
+   "consequence": "There are four calves left.",
+   "lapse": "There’s one calf left. It sleeps in the kitchen.",
+   "why": "{name} has four calves left.",
+   "before": "You found out what takes the calves.",
+   "spot": "Something in the grass",
+   "scene": "start.snare",
+   "pages": [
+    {
+     "id": "wire",
+     "text": [
+      "A fawn, with a wire round its leg. The wire ends at a wooden peg.",
+      "There’s a mark burnt into it. The notice you took down has the same one."
+     ],
+     "choices": [
+      {
+       "label": "Cut the fawn loose",
+       "to": "hound"
+      }
+     ]
+    },
+    {
+     "id": "hound",
+     "scene": "start.wires",
+     "beast": "blightHound",
+     "text": [
+      "It kicks you and is gone. Then the hound comes, thin as a rake. It walks on three legs. There’s a wire on the fourth."
+     ],
+     "choices": [
+      {
+       "label": "Kill it",
+       "to": "dead",
+       "fight": "wiredHound",
+       "warning": "It knows what people with wire are like."
+      },
+      {
+       "label": "Put your blade down and hold out your hand",
+       "to": "hand"
+      }
+     ]
+    },
+    {
+     "id": "hand",
+     "scene": "start.wires",
+     "beast": "blightHound",
+     "text": [
+      "It shows you all its teeth and then, for some reason, its leg. The wire comes off with a lot of hair.",
+      "It doesn’t thank you. It stays and watches you pull up the other pegs."
+     ],
+     "choices": [
+      {
+       "label": "Take the pegs back to {name}",
+       "end": "freed"
+      }
+     ]
+    },
+    {
+     "id": "dead",
+     "scene": "start.wires",
+     "text": [
+      "Without the wire it might have caught hares. There are more pegs in the grass, all with the same mark."
+     ],
+     "choices": [
+      {
+       "label": "Take the pegs back to {name}",
+       "end": "killed"
+      }
+     ]
+    }
+   ],
+   "endings": [
+    {
+     "id": "freed",
+     "flags": [
+      "start.hound"
+     ],
+     "said": "You count eleven pegs. The hound counts them too.",
+     "done": "{name} looks at the pegs for a long time. “My father set them like that,” says {name}. “I never thought about it.”",
+     "after": {
+      "name": "{name}’s calves",
+      "scene": "after.calves",
+      "words": [
+       "Four calves and no fence. There are paw prints in the mud, all the way round them. Nothing has touched a calf since."
+      ]
+     }
+    },
+    {
+     "id": "killed",
+     "said": "You count eleven pegs.",
+     "done": "{name} pays you, sees the pegs, and pays you a little less loudly.",
+     "after": {
+      "name": "{name}’s calves",
+      "scene": "after.fence",
+      "words": [
+       "Four calves behind a new fence. {name} still gets up at night to count them."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "lamp", "look": "a lamp on a post",
+   "asker": "oldest",
+   "order": 5,
+   "title": "Who puts out the lamp?",
+   "place": "atlas.downs",
+   "threat": 2,
+   "teaches": [
+    "night"
+   ],
+   "opens": [
+    "night"
+   ],
+   "hints": [
+    "ash"
+   ],
+   "changes": [
+    "gate"
+   ],
+   "likes": [
+    "rogue"
+   ],
+   "ask": "“I light the lamp on {place} every evening, and every morning the oil’s still in it. Somebody puts it out. I’m too old to sit up there and see who.”",
+   "goal": "Find out who puts out the lamp on {place}.",
+   "consequence": "Two carts have gone into the ditch already.",
+   "lapse": "A third cart went into the ditch. They’ve taken the lamp down.",
+   "why": "{name} is too old to sit up there all night.",
+   "before": "You waited by the lamp.",
+   "spot": "The road lamp",
+   "scene": "lostLantern",
+   "pages": [
+    {
+     "id": "cold",
+     "text": [
+      "The glass is cold, the oil up to the brim. Against the post leans a ladder. It isn’t the lamplighter’s. The rungs are too close together."
+     ],
+     "choices": [
+      {
+       "label": "Light it, sit down and wait for the night",
+       "to": "dark",
+       "until": 23
+      }
+     ]
+    },
+    {
+     "id": "dark",
+     "scene": "start.lamp.woman",
+     "who": "The woman at the lamp",
+     "text": [
+      "Long after dark somebody comes up the road without a light. She has a hand on the ladder when she sees you.",
+      "“They come to it,” she says. “They stand under it and ask you what they’re called. I told one my brother’s name, to be kind.”",
+      "“Now he answers to it.” She looks up at the wick."
+     ],
+     "choices": [
+      {
+       "label": "Let her put it out",
+       "end": "dark",
+       "final": true
+      },
+      {
+       "label": "“Leave it burning.”",
+       "to": "under",
+       "fight": "lampPilgrims",
+       "warning": "She runs without a word. They come up the road, two of them, looking at the light.",
+       "final": true
+      }
+     ]
+    },
+    {
+     "id": "under",
+     "scene": "start.lamp.lit",
+     "text": [
+      "The lamp burns. Nobody asks you anything now. In the last one’s hand there’s a wooden spoon with a name cut into it, burnt away in the middle."
+     ],
+     "choices": [
+      {
+       "label": "Keep the light company until it’s safe",
+       "end": "lit"
+      }
+     ]
+    }
+   ],
+   "endings": [
+    {
+     "id": "dark",
+     "scene": "lostLantern",
+     "said": "It’s a good deal darker than you’d thought. You find the road with your feet.",
+     "done": "“So it stays off,” says {name}. “Then I’ll hang it here by the gate, where there’s always somebody awake.”",
+     "after": {
+      "name": "The lamp from the Downs",
+      "scene": "after.lamp",
+      "words": [
+       "The lamp from the Downs. It burns here now, by the wall, where nobody has to stand under it alone."
+      ]
+     }
+    },
+    {
+     "id": "lit",
+     "said": "Toward morning a cart goes by, on the road and not in the ditch. The driver lifts his hat to the lamp.",
+     "done": "“All night?” says {name}. “Then I’ll put up a second one here by the gate. With what’s left of the ladder.”",
+     "after": {
+      "name": "The second lamp",
+      "scene": "after.lamp",
+      "words": [
+       "A second lamp, for those who come home late. You can see the one on the Downs from here, if you know where to look."
+      ]
+     }
+    }
+   ],
+   "after": "gatelamp"
+  },
+  {
+   "id": "edge", "look": "what’s left of a fence",
+   "order": 6,
+   "title": "Nine rails, three posts",
+   "place": "atlas.downs",
+   "threat": 2,
+   "follows": 2,
+   "grey": true,
+   "teaches": [
+    "retreat"
+   ],
+   "opens": [
+    "gear"
+   ],
+   "hints": [
+    "ash"
+   ],
+   "changes": [
+    "gate"
+   ],
+   "ask": "“I set nine posts out there last autumn. Yesterday I went back with nine rails, and there were three posts left. Nobody steals posts one after the other. Have a look for me, {side} of town. Don’t go past the last one.”",
+   "goal": "Go and look at the posts {side} of town.",
+   "consequence": "By the end of the week there’ll be two.",
+   "lapse": "Nobody goes out there any more. The rails are for sale.",
+   "why": "{name} has nine rails and nothing to nail them to.",
+   "before": "You went to see about the posts.",
+   "spot": "The last post",
+   "scene": "start.edge",
+   "pages": [
+    {
+     "id": "post",
+     "nobody": true,
+     "text": [
+      "You’ve stopped hearing birds. You couldn’t say since when.",
+      "Behind the last post the grass is grey, all of it, as if somebody had drawn a line. Nothing moves over there."
+     ],
+     "friend": [
+      "“Give me the,” says {friend}, and holds out a hand. “The thing. You drink out of it.” You hand over the cup. {friend} looks into it for a while."
+     ],
+     "choices": [
+      {
+       "label": "Look at the holes where the posts were",
+       "to": "holes"
+      },
+      {
+       "label": "Look for the other posts",
+       "to": "shape"
+      }
+     ],
+     "finds": "Three posts are left. The grass behind the last one is grey."
+    },
+    {
+     "id": "holes",
+     "nobody": true,
+     "text": [
+      "Six holes in a row. No splinters, no tracks. Each one is filled to the brim with ash, and somebody has smoothed it flat with a hand."
+     ],
+     "finds": "The holes are full of ash. A hand has smoothed it flat.",
+     "choices": [
+      {
+       "label": "Look up",
+       "to": "shape"
+      }
+     ]
+    },
+    {
+     "id": "shape",
+     "text": [
+      "Somebody is standing in there, the way you stand in a dark house to hear if anybody’s awake. It’s a head taller than you. It’s carrying {lost}."
+     ],
+     "hill": [
+      "You had it in your hands on the hill. Nobody has ever told you where it went."
+     ],
+     "friend": [
+      "“No,” says {friend}, quite calmly. “Not today.”"
+     ],
+     "alone": [
+      "It hasn’t seen you. Your feet have already taken a step back."
+     ],
+     "choices": [
+      {
+       "label": "Go back while it’s looking the other way",
+       "to": "tell",
+       "said": "You go back the way you came.",
+       "flags": [
+        "edge.seen",
+        "edge.gear"
+       ],
+       "bell": true,
+       "final": true
+      },
+      {
+       "label": "Walk in and take it",
+       "to": "won",
+       "lost": "fell",
+       "fight": "greyBearer",
+       "final": true,
+       "warning": "It turns round and holds out its hand to you. Open. It’s far too strong for you, and it isn’t in a hurry. You can still run."
+      }
+     ],
+     "finds": "Somebody is standing in the grey, carrying {lost}."
+    },
+    {
+     "id": "fell",
+     "text": [
+      "You’re lying beside the last post, on green grass. It’s standing where the grey begins, and it doesn’t come any further.",
+      "It looks down at what it’s carrying, as if it had just found it."
+     ],
+     "choices": [
+      {
+       "label": "Get up and go",
+       "to": "tell",
+       "said": "You don’t run until you’re out of sight.",
+       "flags": [
+        "edge.seen",
+        "edge.gear",
+        "edge.fell"
+       ],
+       "bell": true
+      }
+     ],
+     "finds": "It doesn’t come past the last post."
+    },
+    {
+     "id": "won",
+     "nobody": true,
+     "text": [
+      "It stays on its feet a little longer. Then it’s only ash, in the shape of somebody. What it carried lies on top."
+     ],
+     "choices": [
+      {
+       "label": "Pick it up",
+       "to": "tell",
+       "said": "It’s cold, and it’s yours.",
+       "flags": [
+        "edge.seen",
+        "edge.won"
+       ],
+       "bell": true,
+       "regains": true
+      }
+     ],
+     "finds": "What stood in there is only ash now."
+    },
+    {
+     "id": "tell",
+     "asker": true,
+     "text": [
+      "{name} has already tied up the rails. “How many are left?”"
+     ],
+     "choices": [
+      {
+       "label": "“Three. Somebody’s standing where the rest were.”",
+       "end": "told",
+       "unless": "won",
+       "final": true
+      },
+      {
+       "label": "“Three. What took the others is only ash now.”",
+       "end": "told",
+       "needs": "won",
+       "final": true
+      },
+      {
+       "label": "“Three. The holes are full of ash.”",
+       "end": "holes",
+       "needs": "holes",
+       "final": true
+      },
+      {
+       "label": "“Three. The rest have rotted away.”",
+       "end": "kept",
+       "final": true
+      }
+     ]
+    }
+   ],
+   "endings": [
+    {
+     "id": "told",
+     "flags": [
+      "edge.told"
+     ],
+     "said": "{name} unties the rails again, all nine, and leans them against the wall. “It was four when I came home,” {name} says.",
+     "done": "“Tell Mother Vesper. She’s in the north square, and she’s been asking.”",
+     "after": {
+      "name": "Nine rails",
+      "scene": "after.rails",
+      "words": [
+       "Nine rails, stacked dry beside the gate. {name} says they’ll keep."
+      ]
+     }
+    },
+    {
+     "id": "holes",
+     "flags": [
+      "edge.told"
+     ],
+     "said": "“Full?” {name} holds a hand out flat, as if there were a table under it. “Like that? I never filled them.”",
+     "done": "“Tell Mother Vesper. She’s in the north square, and she’s been asking.”",
+     "after": {
+      "name": "Nine rails",
+      "scene": "after.rails",
+      "words": [
+       "Nine rails, stacked dry beside the gate. Somebody has laid a flat stone on top of them."
+      ]
+     }
+    },
+    {
+     "id": "kept",
+     "flags": [
+      "edge.kept"
+     ],
+     "said": "“Rotted.” {name} laughs, relieved, and shoulders the rails. “Then I’ll set new ones.”",
+     "done": "{name} left with the rails an hour ago. Mother Vesper came by after that. She’s in the north square, and she wants to know what you really saw.",
+     "after": {
+      "name": "One rail",
+      "scene": "after.rail",
+      "words": [
+       "One rail. {name} went out with nine, on your word, and came home with this."
+      ]
+     }
+    }
+   ],
+   "report": "Tell {name} what you saw."
+  },
+  {
+   "id": "gatelamp",
+   "asker": "oldest",
+   "order": 0,
+   "desk": true,
+   "gate": "north",
+   "title": "Oil for the lamp",
+   "place": "atlas.downs",
+   "threat": 1,
+   "teaches": [
+    "errand"
+   ],
+   "hints": [
+    "ash"
+   ],
+   "changes": [
+    "gate"
+   ],
+   "ask": "“The lamp at the {side} gate wants oil before dark.”",
+   "goal": "Take the oil to the lamp outside the {side} gate.",
+   "consequence": "Somebody will walk past the gate in the dark.",
+   "lapse": "The lamp at the {side} gate stayed dark last night.",
+   "why": "The lamp at the {side} gate wants oil before dark.",
+   "before": "You carried oil to the lamp.",
+   "spot": "The gate lamp",
+   "scene": "gate.lamp",
+   "done": "gate.lamp.lit",
+   "pages": [
+    {
+     "id": "oil",
+     "who": "The lamplighter",
+     "text": [
+      "The lamplighter takes the lid off the lamp and moves over on the ladder. “Fill it to the line. And don’t look out that way too long.”"
+     ],
+     "choices": [
+      {
+       "label": "Fill it to the line",
+       "to": "sky"
+      }
+     ]
+    },
+    {
+     "id": "sky",
+     "who": "The lamplighter",
+     "text": [
+      "The wick catches. Out beyond the gate the sky is dark, low down."
+     ],
+     "finds": "The sky is dark low down, where the hills end.",
+     "farOut": true,
+     "choices": [
+      {
+       "label": "“What is that?”",
+       "end": "sky"
+      },
+      {
+       "label": "“How long have you done this?”",
+       "end": "years"
+      },
+      {
+       "label": "Say nothing",
+       "end": "quiet"
+      }
+     ]
+    }
+   ],
+   "endings": [
+    {
+     "id": "sky",
+     "said": "“The black sky. It was further off in spring.”",
+     "done": "The lamp at the {side} gate is burning.",
+     "desk": "“You looked, then. Everybody does, once.”",
+     "after": {
+      "name": "The gate lamp",
+      "scene": "gate.lamp.lit",
+      "who": "The lamplighter",
+      "words": [
+       "The lamp is burning. The oil stands at the line."
+      ]
+     }
+    },
+    {
+     "id": "years",
+     "said": "“Since my father. He only had to light it in winter.”",
+     "done": "The lamp at the {side} gate is burning.",
+     "desk": "“Four jars of oil a year, it used to be. That was the ninth.”",
+     "after": {
+      "name": "The gate lamp",
+      "scene": "gate.lamp.lit",
+      "who": "The lamplighter",
+      "words": [
+       "The lamp is burning. The oil stands at the line."
+      ]
+     }
+    },
+    {
+     "id": "quiet",
+     "said": "“That’s it. Most people look.”",
+     "done": "The lamp at the {side} gate is burning.",
+     "desk": "“The lamplighter says you don’t talk much. That was praise.”",
+     "after": {
+      "name": "The gate lamp",
+      "scene": "gate.lamp.lit",
+      "who": "The lamplighter",
+      "words": [
+       "The lamp is burning. The oil stands at the line."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

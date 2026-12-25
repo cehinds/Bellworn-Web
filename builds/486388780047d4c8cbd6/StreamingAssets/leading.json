@@ -1,0 +1,285 @@
+{
+  "yesFrom": 30,
+  "trialFrom": 10,
+  "perWin": 3,
+  "perJob": 5,
+  "perBond": 2,
+  "mostBond": 12,
+  "perAsk": 4,
+  "perSeen": 6,
+  "proud": 10,
+  "stubborn": 8,
+  "open": 6,
+  "lessons": 3,
+  "shares": ["bread.inn", "bread.inn", "bread.families", "bread.inn", "bread.both", "bread.both", "bread.families", "bread.both"],
+  "greet": [
+    "“Your bread. The wolves wanted it more, for a while.”",
+    "“Your bread. What’s left of it.”",
+    "“We found your bread! Most of it.”",
+    "“The bread, as agreed. Count it if you like.”",
+    "“Your bread. Some of it has teeth marks. Sorry.”",
+    "“Your bread. You’d given it up, I can see it.”",
+    "“Bread! And nobody was eaten!”",
+    "“Your bread. We kept it dry.”"
+  ],
+  "view": [
+    "“Give it to the cook. We were sent for bread, we brought bread. You carried it, though. What do you say?”",
+    "“The cook paid for it. But you carried it. You say.”",
+    "“Look at the little one. I’d let them have it. What do you think?”",
+    "“A job is a job. It goes to the cook. Unless you see it differently?”",
+    "“Half each? Then nobody shouts. Would you do that?”",
+    "“Half each, and everybody is a little angry. What would you do?”",
+    "“Give it to them! We’ll live without the coins. Won’t we?”",
+    "“I’d split it. Hungry people remember. What do you think?”"
+  ],
+  "agree": [
+    "“That’s what I’d have done.”",
+    "“Good.”",
+    "“I hoped you’d say that!”",
+    "“Right. That’s how it’s done.”",
+    "“Oh, good. Me too.”",
+    "“So we think alike. Now and then.”",
+    "“Yes! That’s it!”",
+    "“I’d have done the same.”"
+  ],
+  "differ": [
+    "“Not my way. But it was yours to say.”",
+    "“Your choice. It stands.”",
+    "“Oh. Well. I asked you, didn’t I?”",
+    "“I’d have done it differently. I did ask.”",
+    "“All right. I hope that’s all right.”",
+    "“You didn’t even look at me first. Good.”",
+    "“Ha! I’d never have done that!”",
+    "“I see why. Let’s sit down.”"
+  ],
+  "report": [
+    "“The wolves are gone and the bread is home. {hero} was with us all the way.”",
+    "“Cart’s clear. Bread’s home. {hero} helped.”",
+    "“We did it! The bread is home, and {hero} was wonderful!”",
+    "“The cart is clear and the bread is home. As I said it would be. {hero} did their part.”",
+    "“It’s done. Nobody died. {hero} was there, they can tell you.”",
+    "“The bread is home. Look at {hero}’s sleeves if you want to know how it went.”",
+    "“Wolves gone, bread home! You should have seen {hero}!”",
+    "“The bread is home, and so are we. {hero} kept their head.”"
+  ],
+  "praise": "They did the hard part",
+  "written": "“Then that goes in the book as well.”",
+  "ask": "I’d like to lead from now on",
+  "askNote": "You’d choose the way and the work, and speak for us.",
+  "back": "You lead again",
+  "backNote": "They go first, choose the work and do the talking.",
+  "first": [
+    "“After one job? Do one with me first.”",
+    "“One job first. Then ask.”",
+    "“I like that you ask! Let’s finish one together first.”",
+    "“Nobody leads on the first day. One job, then ask me.”",
+    "“Can we do one together first? I’d sleep better.”",
+    "“You’re looking at the door already. One job first.”",
+    "“Slow down! One job together, then we’ll see!”",
+    "“Walk one road with us first. Then ask me again.”"
+  ],
+  "notYet": [
+    "“Not yet. You still look at your feet when it gets loud.”",
+    "“Not yet. Watch a little longer.”",
+    "“Soon! I want to be sure they’d follow you. Ask me again.”",
+    "“No. They’re used to me. Bring me another good job, then ask.”",
+    "“Not yet. If it went wrong, I’d never forgive myself.”",
+    "“You know how to win. You don’t yet know when to turn back.”",
+    "“Not yet! I’m having too much fun at the front.”",
+    "“Not yet. Learn when to turn round. Then ask me again.”"
+  ],
+  "tomorrow": "“I’ve told you what I think. Ask me another day.”",
+  "trial": [
+    "“One job. Show me. If they all come home, you keep it.”",
+    "“One job. Then we’ll see.”",
+    "“Let’s try it! One job, and I’ll be right behind you.”",
+    "“One. I’ll keep my mouth shut for one job. Then I decide.”",
+    "“One job? A small one? Then we’ll talk again.”",
+    "“One job. I want to see where you look first.”",
+    "“One job! Make it a good one!”",
+    "“One job, and we’ll all come home from it. Then we talk.”"
+  ],
+  "yes": [
+    "“About time. You point, I hit.”",
+    "“Yes. Lead.”",
+    "“Yes! I’ve been waiting for you to ask!”",
+    "“I don’t like giving it up. But you’ve earned it. Lead.”",
+    "“Would you? Oh, that’s a weight off. Yes.”",
+    "“You’ve been leading for a while. You only hadn’t said so.”",
+    "“Ha! Then go on, in front with you!”",
+    "“Yes. I’d follow you. I’ll say so when I wouldn’t.”"
+  ],
+  "passed": [
+    "“That was well led. Keep at it.”",
+    "“Good. You lead.”",
+    "“You did it! From now on we follow you!”",
+    "“Better than I thought. It’s yours.”",
+    "“We’re all here. Then you lead. Please.”",
+    "“You looked back at every bend. You lead from now on.”",
+    "“That was great! Do it again! You lead!”",
+    "“Everybody home. That’s what I wanted to see. You lead.”"
+  ],
+  "failed": [
+    "“That one got away. I’ll go in front again.”",
+    "“I’ll lead again. For now.”",
+    "“It happens to everybody. I’ll take it back for a while.”",
+    "“As I thought. I lead. Ask me another time.”",
+    "“It’s all right. I’ll do it again. We’re all here.”",
+    "“You know what went wrong. I’ll lead until you ask again.”",
+    "“Ah well! My turn again!”",
+    "“Nobody’s hurt that can’t mend. I’ll lead for now.”"
+  ],
+  "ready": [
+    "“You did that well. If you want to lead, say so.”",
+    "“Ask me, if you want to lead.”",
+    "“You were good at that! Would you like to do it more often? Just say so.”",
+    "“I didn’t mind walking behind you. Ask me, if you want it.”",
+    "“I liked it back there. If you ever want to lead, tell me?”",
+    "“You liked that. If you want to lead, you only have to say it.”",
+    "“You’re good in front! Say the word and it’s yours!”",
+    "“You could do this. Say so when you want to.”"
+  ],
+  "where": [
+    "“You’re leading. Who do we hit?”",
+    "“Where to?”",
+    "“Where are you taking us? I can’t wait!”",
+    "“You lead. I have a job in mind, but you lead.”",
+    "“What do you think we should do today?”",
+    "“You’ve picked one already. Which?”",
+    "“Lead on! Where to?”",
+    "“Packs are ready. Where do you want to go?”"
+  ],
+  "showMe": "One job, then. Show me.",
+  "wait": "So not yet.",
+  "seen": {
+    "blows": 8,
+    "idle": 8,
+    "down": 10,
+    "orders": 6,
+    "disobeyed": 8,
+    "self": 10,
+    "cover": 7,
+    "raised": 10,
+    "healed": 6,
+    "feat": 10,
+    "keeps": 75,
+    "most": 40,
+    "good": 10,
+    "great": 22,
+    "fewFights": 2,
+    "staleDays": 12,
+    "bigBlock": 30,
+    "shelter": 15,
+    "alone": 25,
+    "hardFoes": 100,
+    "idleShare": 60,
+    "mindsBlows": [150, 100, 90, 110, 90, 110, 140, 80],
+    "mindsDown": [80, 100, 90, 110, 140, 110, 60, 150],
+    "mindsOrders": [80, 110, 80, 150, 100, 120, 70, 120],
+    "mindsCover": [90, 110, 130, 100, 150, 110, 110, 130],
+    "block": [
+      "You stopped THAT? Ha!",
+      "You held. I saw.",
+      "Did you see that? You just stood there and it bounced off!",
+      "All right. That was a good block.",
+      "I thought that one had you. I shut my eyes.",
+      "You had your feet right. That’s why it held.",
+      "What a block! Do it again!",
+      "That would have broken my arm. Is yours all right?"
+    ],
+    "lastStand": [
+      "Alone, half dead, and you still won. Ha!",
+      "You stayed up. Alone.",
+      "We were all down, and you did it! You!",
+      "I’d have said it was over. I was wrong.",
+      "I couldn’t get up. I just watched. I’m so glad you’re here.",
+      "One left standing, and it was you. I’ll remember that.",
+      "The last one up! I want to be that one day!",
+      "That was too close. And I’d be dead without it."
+    ],
+    "unhurt": [
+      "Not a scratch on you! Did you even try?",
+      "Not a scratch. Good.",
+      "Look at you! Not even a torn sleeve!",
+      "Not a scratch. Luck, or you’re good. We’ll see.",
+      "They never touched you. How do you do that?",
+      "You let them miss. That was well done.",
+      "Nothing touched you! Show me how!",
+      "You’re whole. That’s how I like a fight to end."
+    ],
+    "shelterFriend": [
+      "You took that for one of us. I won’t forget it.",
+      "You stepped in. Thank you.",
+      "You jumped in front! You’re mad! Thank you!",
+      "That blow wasn’t yours. You took it anyway.",
+      "You stood in front of us. Nobody does that.",
+      "You saw where it was going, and got there first.",
+      "Straight in front of it! That’s a friend!",
+      "You took that blow. Let me look at it."
+    ],
+    "tellBlock": [
+      "And {hero} caught the big one and didn’t move! Not a step!",
+      "{hero} held the big one.",
+      "And then the big one comes down, and {hero} just stops it!",
+      "{hero} stopped a blow I’d have run from. I said what I said.",
+      "That one blow, I felt it in the ground. {hero} held it.",
+      "{hero} set both feet and let it come. That’s how it’s done.",
+      "{hero} blocked the big one! I heard it ring!",
+      "{hero} blocked one that would have gone through a door."
+    ],
+    "tellLastStand": [
+      "We were all flat, and {hero} finished it alone!",
+      "{hero} was the last one up.",
+      "All of us down, and {hero}, hardly able to stand, wins it!",
+      "Without {hero} none of us would be sitting here. That’s a fact.",
+      "I was on the ground. I saw {hero}’s boots, and they didn’t move.",
+      "{hero} had nothing left, and used it well.",
+      "Last one standing! {hero}! I’m telling everybody!",
+      "{hero} was alone and bleeding, and stayed. Drink something, {hero}."
+    ],
+    "tellUnhurt": [
+      "And {hero}? Not a scratch! Sickening!",
+      "They never touched {hero}.",
+      "{hero} came out of it like it was a walk!",
+      "{hero} didn’t take one hit. I looked.",
+      "I kept looking for blood on {hero}. There wasn’t any.",
+      "{hero} was never where they swung.",
+      "They couldn’t catch {hero}! Not once!",
+      "{hero} came out whole. We could all learn that."
+    ],
+    "tellShelterFriend": [
+      "{hero} got in front and took it! For us!",
+      "{hero} stepped in front. That’s all.",
+      "And {hero} jumps right in front of it! For a friend!",
+      "{hero} took a blow meant for somebody else. I’d not say it if it wasn’t so.",
+      "I looked up, and {hero} was in front of us.",
+      "{hero} moved before the rest of us had seen it.",
+      "{hero} went in front! I wanted to do that!",
+      "{hero} took it so that somebody else didn’t have to."
+    ],
+    "whyDown": [
+      "“You were on the ground when it counted.”",
+      "“You went down out there, and I was scared for you.”"
+    ],
+    "whyOrders": [
+      "“I call, and you do something else.”",
+      "“You don’t always hear me when I call. I need that first.”"
+    ],
+    "whyBlows": [
+      "“You hardly touched them last time.”",
+      "“You held back last time. Fight a little more with us first.”"
+    ],
+    "whySelf": [
+      "“One of us was down, and you looked after yourself.”",
+      "“One of us was down, and you didn’t come. I need to know you would.”"
+    ],
+    "whyStrange": [
+      "“I’ve hardly seen you fight.”",
+      "“We haven’t fought together much yet.”"
+    ],
+    "whyStale": [
+      "“I haven’t seen you fight in a long while.”",
+      "“It’s been a while since we fought side by side.”"
+    ]
+  }
+}

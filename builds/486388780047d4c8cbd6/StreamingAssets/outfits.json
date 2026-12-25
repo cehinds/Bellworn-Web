@@ -1,0 +1,167 @@
+{
+  "newFor": 2,
+  "faces": [
+    {
+      "hero": "reaver",
+      "head": "HeroReaver",
+      "feminine": false,
+      "age": 36,
+      "figure": "HeroMan",
+      "skin": "#c97f59",
+      "hair": "#3b2b20",
+      "eyes": "#6f8579"
+    },
+    {
+      "hero": "rogue",
+      "head": "HeroRogue",
+      "feminine": true,
+      "age": 27,
+      "figure": "HeroWoman",
+      "skin": "#cd8059",
+      "hair": "#271b18",
+      "eyes": "#a8792c"
+    },
+    {
+      "hero": "starseer",
+      "head": "HeroStarseer",
+      "feminine": false,
+      "age": 31,
+      "figure": "HeroLean",
+      "skin": "#e3a685",
+      "hair": "#94703f",
+      "eyes": "#7d86c4"
+    }
+  ],
+  "impressions": [
+    {
+      "id": "work",
+      "name": "Working folk",
+      "said": "Working folk see one of their own. Officials look past you.",
+      "hail": "workDress",
+      "trusted": ["Artisan", "Apprentice"],
+      "wary": ["Steward"],
+      "nervous": 1
+    },
+    {
+      "id": "road",
+      "name": "A traveler",
+      "said": "People take you for a traveler. Those who know the roads warm to you, and nobody minds.",
+      "hail": "roadDress",
+      "trusted": ["Pathfinder", "Merchant"],
+      "wary": [],
+      "open": 1
+    },
+    {
+      "id": "fine",
+      "name": "Somebody important",
+      "said": "Merchants and stewards hear you out. People who work with their hands keep their distance.",
+      "hail": "fineDress",
+      "trusted": ["Merchant", "Steward"],
+      "wary": ["Artisan", "Apprentice"],
+      "nervous": 1
+    },
+    {
+      "id": "learned",
+      "name": "A scholar",
+      "said": "Archivists and arcanists take you seriously. People set in their ways do not.",
+      "hail": "learnedDress",
+      "trusted": ["Archivist", "Arcanist"],
+      "wary": [],
+      "open": 1,
+      "closed": -2
+    },
+    {
+      "id": "armed",
+      "name": "A soldier",
+      "said": "Wardens and brave people respect it. Nervous people would rather you left.",
+      "hail": "armedDress",
+      "trusted": ["Warden", "Pathfinder"],
+      "wary": ["Apprentice"],
+      "bold": 1,
+      "nervous": -2
+    },
+    {
+      "id": "rough",
+      "name": "Trouble",
+      "said": "Traders and wardens watch your hands. Bold people grin.",
+      "hail": "roughDress",
+      "trusted": [],
+      "wary": ["Merchant", "Warden", "Steward"],
+      "bold": 2,
+      "nervous": -2
+    }
+  ],
+  "outfits": [
+    {
+      "id": "rogueBareheaded",
+      "name": "Hood down",
+      "about": "Your own armor, with the hood thrown back.",
+      "hero": "rogue",
+      "men": "Torso_OwnRogue",
+      "women": "Torso_OwnRogue",
+      "seems": "road",
+      "leather": "#6b4329",
+      "trim": "#a88448",
+      "metal": "#8a8780",
+      "boots": "#3e2a1e",
+      "dyes": [
+        { "name": "Moss", "cloth": "#4b5230", "accent": "#7f5a36" }
+      ]
+    },
+    {
+      "id": "swallow",
+      "name": "Pathfinder’s coat",
+      "about": "A close coat with a swallow-tailed cape that keeps the rain off a pack.",
+      "men": "Torso_Strider Legs_Fitted Boots_Rider Cloak_Swallow",
+      "women": "Torso_Strider Legs_Fitted Boots_Rider Cloak_Swallow",
+      "seems": "road",
+      "leather": "#6b4329",
+      "trim": "#a88448",
+      "metal": "#8a8780",
+      "boots": "#3e2a1e",
+      "dyes": [
+        {"name": "Pine", "cloth": "#3d5443", "accent": "#7f5a36"},
+        {"name": "Wine", "cloth": "#6a3040", "accent": "#b58a45"},
+        {"name": "Dusk", "cloth": "#46506e", "accent": "#a07a46"}
+      ]
+    },
+    {
+      "id": "scholar",
+      "name": "Scholar’s robe",
+      "about": "A long robe with deep sleeves and room for ink in the cuffs.",
+      "men": "Torso_Robe Boots_Shoes",
+      "women": "Torso_Gown Boots_Shoes",
+      "seems": "learned",
+      "price": 220,
+      "sold": ["town", "highwater", "outpost"],
+      "leather": "#6b4329",
+      "trim": "#a88448",
+      "metal": "#8a8780",
+      "boots": "#3e2a1e",
+      "dyes": [
+        {"name": "Plum", "cloth": "#5b3650", "accent": "#a88448"},
+        {"name": "Ink", "cloth": "#36405f", "accent": "#b09a5e"},
+        {"name": "Sage", "cloth": "#5d6e5a", "accent": "#b8a070"}
+      ]
+    },
+    {
+      "id": "noble",
+      "name": "Court coat and half cape",
+      "about": "A long coat edged in gold, and a cape off one shoulder that nobody could work in.",
+      "men": "Torso_Coat Legs_Trousers Boots_Tall Cloak_Half",
+      "women": "Torso_Coat Legs_Trousers Boots_Tall Cloak_Half",
+      "seems": "fine",
+      "price": 720,
+      "sold": ["highwater"],
+      "leather": "#6b4329",
+      "trim": "#c79a52",
+      "metal": "#8a8780",
+      "boots": "#3e2a1e",
+      "dyes": [
+        {"name": "Oxblood", "cloth": "#6b2730", "accent": "#33343f"},
+        {"name": "Midnight", "cloth": "#2f3a5e", "accent": "#7a2f3a"},
+        {"name": "Emerald", "cloth": "#2f5b4c", "accent": "#3a3040"}
+      ]
+    }
+  ]
+}

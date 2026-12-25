@@ -1,0 +1,1092 @@
+{
+  "rules": {
+    "quiet": 4,
+    "settle": 3,
+    "least": 2,
+    "voices": 3,
+    "familiarPercent": 65,
+    "temperPercent": 35,
+    "flirtOneIn": 3,
+    "lean": 15,
+    "strangerQuiet": 8,
+    "strangerPercent": 5,
+    "good": 5,
+    "poor": -1,
+    "toldAfter": 10,
+    "luck": 2,
+    "luckOneIn": 4,
+    "remember": 12,
+    "taleChatPercent": 60,
+    "retellPercent": 35,
+    "tellPercent": 45,
+    "retellAskPercent": 50,
+    "opensTrust": 4,
+    "overhearPercent": 40
+  },
+  "remarks": [
+    {
+      "topic": "strength.up",
+      "voice": "flirt",
+      "say": [
+        "You’ve got broader. Have you been working?",
+        "Could you carry this for me? You look like you could."
+      ]
+    },
+    {
+      "topic": "strength.up",
+      "voice": "blunt",
+      "say": [
+        "That pack used to wind you. Not any more."
+      ]
+    },
+    {
+      "topic": "strength.up",
+      "voice": "rival",
+      "say": [
+        "Strong, aren’t you."
+      ]
+    },
+    {
+      "topic": "strength.up",
+      "voice": "worrier",
+      "say": [
+        "You’ve got big. Make sure you’re sleeping enough."
+      ]
+    },
+    {
+      "topic": "strength.up",
+      "voice": "keen",
+      "say": [
+        "That strap’s on a new hole. You’ve filled out in the shoulders."
+      ]
+    },
+    {
+      "topic": "strength.up",
+      "voice": "plain",
+      "say": [
+        "You look stronger. What have you been lifting?",
+        "Something’s different about you. Your back, I think. You stand straighter."
+      ]
+    },
+    {
+      "topic": "strength.down",
+      "voice": "blunt",
+      "say": [
+        "You’ve gone a bit soft. Sorry, but somebody had to say it."
+      ]
+    },
+    {
+      "topic": "strength.down",
+      "voice": "rival",
+      "say": [
+        "That pack getting heavy?"
+      ]
+    },
+    {
+      "topic": "strength.down",
+      "voice": "worrier",
+      "say": [
+        "Your arms look thin. Are you eating?"
+      ]
+    },
+    {
+      "topic": "strength.down",
+      "voice": "plain",
+      "say": [
+        "You look like you’ve been sitting around a lot."
+      ]
+    },
+    {
+      "topic": "dexterity.up",
+      "voice": "flirt",
+      "say": [
+        "Your hands are quick lately."
+      ]
+    },
+    {
+      "topic": "dexterity.up",
+      "voice": "blunt",
+      "say": [
+        "I didn’t hear you come in. You gave me a start."
+      ]
+    },
+    {
+      "topic": "dexterity.up",
+      "voice": "rival",
+      "say": [
+        "You’re quick on your feet these days."
+      ]
+    },
+    {
+      "topic": "dexterity.up",
+      "voice": "worrier",
+      "say": [
+        "Careful on my stairs. You’re faster than you used to be."
+      ]
+    },
+    {
+      "topic": "dexterity.up",
+      "voice": "keen",
+      "say": [
+        "You don’t look at your feet any more."
+      ]
+    },
+    {
+      "topic": "dexterity.up",
+      "voice": "plain",
+      "say": [
+        "You move differently now. Lighter."
+      ]
+    },
+    {
+      "topic": "dexterity.down",
+      "voice": "blunt",
+      "say": [
+        "You’re a bit heavy on your feet."
+      ]
+    },
+    {
+      "topic": "dexterity.down",
+      "voice": "rival",
+      "say": [
+        "Was that you on the steps? I thought it was the coal delivery."
+      ]
+    },
+    {
+      "topic": "dexterity.down",
+      "voice": "worrier",
+      "say": [
+        "You’re stiff. Is it your knees?"
+      ]
+    },
+    {
+      "topic": "dexterity.down",
+      "voice": "plain",
+      "say": [
+        "You’re slower on the steps than you were."
+      ]
+    },
+    {
+      "topic": "constitution.up",
+      "voice": "flirt",
+      "say": [
+        "You never look tired. It isn’t fair."
+      ]
+    },
+    {
+      "topic": "constitution.up",
+      "voice": "blunt",
+      "say": [
+        "You used to look worn out by this hour. You look fine now."
+      ]
+    },
+    {
+      "topic": "constitution.up",
+      "voice": "rival",
+      "say": [
+        "Not even out of breath?"
+      ]
+    },
+    {
+      "topic": "constitution.up",
+      "voice": "worrier",
+      "say": [
+        "You haven’t coughed once. You look healthy."
+      ]
+    },
+    {
+      "topic": "constitution.up",
+      "voice": "keen",
+      "say": [
+        "You’ve walked all day by the look of those boots, and you’re not even breathing hard."
+      ]
+    },
+    {
+      "topic": "constitution.up",
+      "voice": "plain",
+      "say": [
+        "You look like you could walk all day."
+      ]
+    },
+    {
+      "topic": "constitution.down",
+      "voice": "blunt",
+      "say": [
+        "You look worn out."
+      ]
+    },
+    {
+      "topic": "constitution.down",
+      "voice": "rival",
+      "say": [
+        "Out of breath already?"
+      ]
+    },
+    {
+      "topic": "constitution.down",
+      "voice": "worrier",
+      "say": [
+        "You’ve gone grey. Sit down. Please."
+      ]
+    },
+    {
+      "topic": "constitution.down",
+      "voice": "plain",
+      "say": [
+        "You get out of breath faster than you used to. Sit if you like."
+      ]
+    },
+    {
+      "topic": "intelligence.up",
+      "voice": "flirt",
+      "say": [
+        "Say something clever again. I won’t understand it, but go on."
+      ]
+    },
+    {
+      "topic": "intelligence.up",
+      "voice": "blunt",
+      "say": [
+        "You’ve started using long words."
+      ]
+    },
+    {
+      "topic": "intelligence.up",
+      "voice": "rival",
+      "say": [
+        "Been reading, have you?"
+      ]
+    },
+    {
+      "topic": "intelligence.up",
+      "voice": "worrier",
+      "say": [
+        "All that reading. You’ll ruin your eyes."
+      ]
+    },
+    {
+      "topic": "intelligence.up",
+      "voice": "keen",
+      "say": [
+        "You read that notice in one look. You used to move your lips."
+      ]
+    },
+    {
+      "topic": "intelligence.up",
+      "voice": "plain",
+      "say": [
+        "You ask better questions than you used to."
+      ]
+    },
+    {
+      "topic": "wisdom.up",
+      "voice": "flirt",
+      "say": [
+        "You look at people like you know what they’re thinking."
+      ]
+    },
+    {
+      "topic": "wisdom.up",
+      "voice": "blunt",
+      "say": [
+        "You think before you talk now. I like it."
+      ]
+    },
+    {
+      "topic": "wisdom.up",
+      "voice": "rival",
+      "say": [
+        "Very wise. Will it put food on the table?"
+      ]
+    },
+    {
+      "topic": "wisdom.up",
+      "voice": "worrier",
+      "say": [
+        "You’ve gone quiet. Good quiet, I hope?"
+      ]
+    },
+    {
+      "topic": "wisdom.up",
+      "voice": "keen",
+      "say": [
+        "You looked at the door before you looked at me. You never used to."
+      ]
+    },
+    {
+      "topic": "wisdom.up",
+      "voice": "plain",
+      "say": [
+        "I don’t think I could lie to you any more."
+      ]
+    },
+    {
+      "topic": "charisma.up",
+      "voice": "flirt",
+      "say": [
+        "People smile after you’ve gone, you know."
+      ]
+    },
+    {
+      "topic": "charisma.up",
+      "voice": "blunt",
+      "say": [
+        "People used to leave when you came in. Now they pull up a chair."
+      ]
+    },
+    {
+      "topic": "charisma.up",
+      "voice": "rival",
+      "say": [
+        "Everybody likes you lately. How do you do it?"
+      ]
+    },
+    {
+      "topic": "charisma.up",
+      "voice": "worrier",
+      "say": [
+        "You talk to everybody now."
+      ]
+    },
+    {
+      "topic": "charisma.up",
+      "voice": "keen",
+      "say": [
+        "You let me finish my sentence. That’s new."
+      ]
+    },
+    {
+      "topic": "charisma.up",
+      "voice": "plain",
+      "say": [
+        "You’re easier to talk to than you were."
+      ]
+    },
+    {
+      "topic": "heavier",
+      "voice": "flirt",
+      "say": [
+        "You’ve put on a bit. It suits you."
+      ]
+    },
+    {
+      "topic": "heavier",
+      "voice": "blunt",
+      "say": [
+        "You’ve put on weight. Where I’m from, that’s a compliment."
+      ]
+    },
+    {
+      "topic": "heavier",
+      "voice": "rival",
+      "say": [
+        "Been eating well, have you?"
+      ]
+    },
+    {
+      "topic": "heavier",
+      "voice": "worrier",
+      "say": [
+        "Good, you’re eating. Keep at it."
+      ]
+    },
+    {
+      "topic": "heavier",
+      "voice": "plain",
+      "say": [
+        "Your belt’s looking tight."
+      ]
+    },
+    {
+      "topic": "leaner",
+      "voice": "flirt",
+      "say": [
+        "You’ve lost weight. Are you all right?"
+      ]
+    },
+    {
+      "topic": "leaner",
+      "voice": "blunt",
+      "say": [
+        "You’re all elbows."
+      ]
+    },
+    {
+      "topic": "leaner",
+      "voice": "rival",
+      "say": [
+        "You’re so thin a strong wind would carry you off."
+      ]
+    },
+    {
+      "topic": "leaner",
+      "voice": "worrier",
+      "say": [
+        "You’re thin. Have some soup. I insist."
+      ]
+    },
+    {
+      "topic": "leaner",
+      "voice": "plain",
+      "say": [
+        "You’ve got thinner since I last saw you."
+      ]
+    },
+    {
+      "topic": "marked",
+      "voice": "flirt",
+      "say": [
+        "That’ll leave a mark."
+      ]
+    },
+    {
+      "topic": "marked",
+      "voice": "blunt",
+      "say": [
+        "That won’t heal, will it."
+      ]
+    },
+    {
+      "topic": "marked",
+      "voice": "rival",
+      "say": [
+        "So you can get hurt after all."
+      ]
+    },
+    {
+      "topic": "marked",
+      "voice": "worrier",
+      "say": [
+        "Who did that to you? Did anybody clean it properly?"
+      ]
+    },
+    {
+      "topic": "marked",
+      "voice": "keen",
+      "say": [
+        "You favour one side now. You didn’t before."
+      ]
+    },
+    {
+      "topic": "marked",
+      "voice": "plain",
+      "say": [
+        "You’ve come back with a new scar. At least you came back."
+      ]
+    },
+    {
+      "topic": "strength.good",
+      "voice": "stranger",
+      "say": [
+        "Big, aren’t you. Mind your head.",
+        "If you want work, I’ve got a stump that needs pulling."
+      ]
+    },
+    {
+      "topic": "dexterity.good",
+      "voice": "stranger",
+      "say": [
+        "I didn’t see you there. Don’t sneak up on people.",
+        "You’ve got quick hands. I’ll keep mine in my pockets."
+      ]
+    },
+    {
+      "topic": "constitution.good",
+      "voice": "stranger",
+      "say": [
+        "You look like the weather doesn’t bother you.",
+        "Slept in a ditch, did you? And you look better than me."
+      ]
+    },
+    {
+      "topic": "intelligence.good",
+      "voice": "stranger",
+      "say": [
+        "You read the sign. Most people just ask me.",
+        "You look like a scholar. The roads here aren’t as straight as the maps."
+      ]
+    },
+    {
+      "topic": "wisdom.good",
+      "voice": "stranger",
+      "say": [
+        "You’ve looked at every door in this street. Looking for something?",
+        "You look like you’ve got a question. Not today, please."
+      ]
+    },
+    {
+      "topic": "charisma.good",
+      "voice": "stranger",
+      "say": [
+        "I was going to say no to you, and you haven’t even asked me anything.",
+        "Do I know you? I feel like I should."
+      ]
+    },
+    {
+      "topic": "strength.poor",
+      "voice": "stranger",
+      "say": [
+        "Need a hand with that pack?"
+      ]
+    },
+    {
+      "topic": "dexterity.poor",
+      "voice": "stranger",
+      "say": [
+        "Mind the step. And the other one. Oh dear."
+      ]
+    },
+    {
+      "topic": "constitution.poor",
+      "voice": "stranger",
+      "say": [
+        "Are you well? You look very pale."
+      ]
+    },
+    {
+      "topic": "intelligence.poor",
+      "voice": "stranger",
+      "say": [
+        "It’s that way. No, that way. Shall I draw it for you?"
+      ]
+    },
+    {
+      "topic": "wisdom.poor",
+      "voice": "stranger",
+      "say": [
+        "Did you pay at the gate? There’s nobody at the gate."
+      ]
+    },
+    {
+      "topic": "charisma.poor",
+      "voice": "stranger",
+      "say": [
+        "Is that your normal face, or are you angry?"
+      ]
+    },
+    {
+      "topic": "strength.told",
+      "voice": "stranger",
+      "say": [
+        "{who} says you lifted a cart off a mule. Is that true?",
+        "They said you were as tall as a door. A low door, maybe."
+      ]
+    },
+    {
+      "topic": "dexterity.told",
+      "voice": "stranger",
+      "say": [
+        "{who} says you caught an arrow in your hand. Which hand?",
+        "They say nobody ever hears you coming. I heard you."
+      ]
+    },
+    {
+      "topic": "constitution.told",
+      "voice": "stranger",
+      "say": [
+        "{who} says you walked here from the sea without stopping once.",
+        "They say you can sleep standing up, like a horse. Can you?"
+      ]
+    },
+    {
+      "topic": "intelligence.told",
+      "voice": "stranger",
+      "say": [
+        "{who} says you’ve read every book in the hall.",
+        "They say you know everything. What’s my name, then? Ha!"
+      ]
+    },
+    {
+      "topic": "wisdom.told",
+      "voice": "stranger",
+      "say": [
+        "{who} says you can spot a liar by their shoes. I’ve changed mine.",
+        "They say you can see through walls. I’ve drawn my curtains anyway."
+      ]
+    },
+    {
+      "topic": "charisma.told",
+      "voice": "stranger",
+      "say": [
+        "{who} says you talked a wolf out of its supper. What did you say to it?",
+        "They told me not to listen to you, or I’d end up helping. So what do you need?"
+      ]
+    },
+    {
+      "topic": "luck.good",
+      "voice": "stranger",
+      "say": [
+        "I won’t play cards with you. Nothing personal.",
+        "Stand by my oven a while, would you? My bread never rises.",
+        "I walked behind you just now and found a coin. I think you’re lucky."
+      ]
+    },
+    {
+      "topic": "luck.poor",
+      "voice": "stranger",
+      "say": [
+        "It was dry until you came round the corner.",
+        "Please don’t touch the ladder.",
+        "My milk went sour when you walked by. It was probably going anyway."
+      ]
+    }
+  ],
+  "tales": [
+    {
+      "id": "contract.fog",
+      "plain": "The fog came up and we walked all night. In the morning we found our own footprints, and they’d been joined by our own footprints. Then I saw a lamp in a tree. {who} had hung it there and gone to bed.",
+      "boast": "I walked eleven leagues that night, in fog like wool, without once losing my way. It was a circle. But I never lost it.",
+      "quiet": "Fog. Walked in a ring. {who} left a lamp out.",
+      "fright": "You hear yourself coming, in fog. I followed somebody for an hour, and it was me. If {who} hadn’t hung up that lamp, I’d be following me now.",
+      "heard": "{name} walked in a ring in the fog until morning. It was {who}’s lamp that ended it.",
+      "wrong": "{name} met their own ghost in the fog, and the two of them came home together.",
+      "again": "Seen any fog lately?",
+      "after": "I hang one out myself now, when it’s thick. Nobody’s ever come. But I sleep better, and it’s a nice lamp."
+    },
+    {
+      "id": "road.storm",
+      "plain": "I was making for the big oak when the storm came. There was a man under it already, and I didn’t like his face. So I stood in the rain and hated him. Then the lightning took the oak.",
+      "boast": "I looked at that tree and I looked at the sky, and I said no. All right, I said it to a man. But I said no.",
+      "quiet": "Lightning hit the oak. I wasn’t under it.",
+      "fright": "He nodded to me. He’d have made room. I think about that when it rains, and I stay where it’s wet.",
+      "heard": "{name} wouldn’t share a tree with a stranger, and the lightning took the tree.",
+      "wrong": "{name} pointed at an oak and the lightning did as it was told.",
+      "again": "Where do you stand now, when it rains?",
+      "after": "Out in it. My hat’s ruined. I went back to the oak and there’s a shoot on it, if you can believe that. One leaf."
+    },
+    {
+      "id": "shop.crate",
+      "plain": "I put the bar to a crate of figs, and the figs hissed. {who} sat down on the lid. Just sat down, as if they were tired. We had a good long talk, the three of us.",
+      "boast": "I had that crate half open and I looked it in the eye. It had several. I’d have managed, but {who} wanted a seat.",
+      "quiet": "There was something in the figs. {who} sat on it.",
+      "fright": "It knocked. From inside. {who} was sitting on the lid, and it knocked, quite politely. I don’t open things now. My letters are piling up.",
+      "heard": "Something was alive in a crate at {name}’s, and {who} sat on the lid until it was carried off.",
+      "wrong": "{name} keeps a dragon in a crate and feeds it figs.",
+      "again": "Had any more figs in?",
+      "after": "Dates. I had {who} come and sit on them first. They were only dates. We ate them."
+    },
+    {
+      "id": "forge.bellows",
+      "plain": "The bellows split and the whole fire went out through the door. I was at the door. I was also holding a bucket, for the horse. The horse has never forgiven me.",
+      "boast": "A wall of fire came at me, and I put it out. One bucket. One! I didn’t even spill it, I threw it.",
+      "quiet": "Bellows went. Had a bucket.",
+      "fright": "I’d gone out for the horse’s water. That’s all it was. If the horse hadn’t been thirsty. I give that horse anything it wants now.",
+      "heard": "The bellows split at {name}’s and threw the fire at them, and they had a bucket in their hand.",
+      "wrong": "{name} drank a bucket of water and spat out the fire.",
+      "again": "How are the bellows?",
+      "after": "New leather. It wheezes, but on the right side. The horse is fat."
+    },
+    {
+      "id": "town.ox",
+      "plain": "An ox came down the market lane with half a stall on its horns, and I’d stopped to look at buttons. {who} opened a gate. It went in as calm as a lodger.",
+      "boast": "I stood in that lane and the ox stood in that lane, and one of us was going to move. Then {who} opened a gate and spoiled it.",
+      "quiet": "Loose ox. {who} got the gate.",
+      "fright": "It wasn’t angry. That’s what I can’t get over. It was only going somewhere, and I was in between. {who} got that gate open, and I sat down in the cabbages.",
+      "heard": "An ox got loose on the market lane, and {name} would be flat if {who} hadn’t opened a gate.",
+      "wrong": "{name} stopped a bull with one hand and bought it a button.",
+      "again": "Seen that ox about?",
+      "after": "It lives behind that gate now. Nobody’s come for it. {who} brings it apples and says they don’t."
+    },
+    {
+      "id": "home.lamp",
+      "plain": "I knocked the lamp into the straw. And the roof leaks, just there, right on that spot. I’ve sworn at that leak for years. I went up and said sorry to it.",
+      "boast": "I built that leak. People laughed. A hole in the roof, they said, right over the straw! Well.",
+      "quiet": "Lamp went over. Roof leaks. Lucky.",
+      "fright": "It went up like it had been waiting. And then drip, drip, and it was out. I lay there until light, listening to it drip. I’ve never liked a sound so much.",
+      "heard": "The lamp went over in the straw at {name}’s, and a leak in the roof put it out.",
+      "wrong": "{name}’s house burned down, and the rain built it up again.",
+      "again": "Did you ever mend that roof?",
+      "after": "All of it but the one place. The roofer thinks I’ve gone soft in the head. I put a flower under it."
+    },
+    {
+      "id": "contract.ledge",
+      "plain": "The ledge went out from under me. There was a root. I think about that root every day.",
+      "boast": "A whole cliff came down, and I rode it. One hand on a root. One! The other was waving to the others.",
+      "quiet": "Ledge broke. Root didn’t.",
+      "fright": "The ledge just went. I won’t take a room above the ground floor now. I’ve asked. They’ve moved my bed.",
+      "heard": "{name} went off a ledge on a contract and caught a root. One root.",
+      "wrong": "{name} hung from a cliff by one hand for a day and a night. With the pack on!",
+      "again": "Been near any ledges?",
+      "after": "I went back for the root. I cut a piece of it. It hangs over my door."
+    },
+    {
+      "id": "contract.nest",
+      "plain": "We slept in a cave, and about midnight it turned out to be somebody else’s. {who} had kept the fire in. A burning branch settles most things.",
+      "boast": "I woke up nose to nose with the thing. “Good evening,” I said. Then I showed it the fire. All right, {who} showed it the fire. But I said good evening.",
+      "quiet": "Wrong cave. {who} had a fire going. That’s all there is to it.",
+      "fright": "There was breathing in that cave, and it wasn’t ours. {who} had the fire. I sleep with a lamp now, and I don’t care what oil costs.",
+      "heard": "{name} slept in a cave that was taken. {who} drove the thing off with a burning branch.",
+      "wrong": "There were seven of them in that cave, and {name} bit one.",
+      "again": "Sleeping any better, after that cave?",
+      "after": "I knock now. On caves. You may laugh, but nothing has answered."
+    },
+    {
+      "id": "contract.ford",
+      "plain": "The ford was up to my neck, and last week it was up to my knee. I let the pack go and kept the horse. The horse has been very smug about it.",
+      "boast": "The river took me under, horse and all, and I carried that horse out. Well. We carried each other. I was underneath for some of it.",
+      "quiet": "The ford’s deep. Go round by the bridge.",
+      "fright": "I could hear the stones moving under the water. I don’t cross anything now if I can’t see the bottom of it.",
+      "heard": "{name} nearly went down the river at the ford. Let the pack go and kept the horse.",
+      "wrong": "{name} swam the whole river under the horse. Under it!",
+      "again": "Is the ford still so deep?",
+      "after": "Down again. My pack turned up two villages along. Somebody had washed the shirts."
+    },
+    {
+      "id": "contract.fog",
+      "plain": "The fog came up and we walked in a ring until morning. {who} had hung a lamp in a tree and gone to bed. We went past that tree four times.",
+      "boast": "I led us through a whole night of fog. Nobody else could have found the same tree four times.",
+      "quiet": "Fog. Walked in a ring. {who} left a lamp up.",
+      "fright": "You can’t hear your own feet in it. If {who} hadn’t hung that lamp up, I’d be walking still. I stay in when it’s gray.",
+      "heard": "{name} walked in a ring all night in the fog, until they saw the lamp {who} had hung up.",
+      "wrong": "{name} walked in the fog for a week, and came out in another country.",
+      "again": "Clear enough for you today?",
+      "after": "I hang a lamp in that tree now, when it’s gray out. Somebody will want it."
+    },
+    {
+      "id": "road.cart",
+      "plain": "A cart came down the hill with nobody on it. {who} shouted, just the once, and I went into the hedge. I’m still finding bits of hedge.",
+      "boast": "That cart was so close that I could read the name on the axle. I stepped aside like a dancer. {who} says I fell in a hedge, but {who} was busy shouting.",
+      "quiet": "Loose cart on the hill. {who} shouted. Good lungs, {who}.",
+      "fright": "I heard the wheels before I saw it. I still hear wheels. I go round by the fields now. It’s longer, and I don’t mind.",
+      "heard": "A loose cart almost had {name} on the hill road. {who} shouted in time.",
+      "wrong": "Four carts, one after another, and {name} jumped every one. That hill wants looking at.",
+      "again": "Any more carts on that hill?",
+      "after": "They’ve put a stone at the top. You kick it behind the wheel. Nobody does, but it’s there."
+    },
+    {
+      "id": "contract.fog",
+      "plain": "The fog came up and I walked in a ring until morning. I passed the same dead tree four times and said good evening to it twice. Then {who} hung a lamp up, and that was that.",
+      "boast": "I walked all night in fog you could lean on, and never once sat down. By morning I knew that field better than the man who owns it.",
+      "quiet": "Fog. Walked in a ring. {who} hung a lamp out. Good lamp.",
+      "fright": "You can’t hear your own feet in it. I thought somebody was walking beside me. It was me, I think. I hope it was me.",
+      "heard": "{name} walked in a ring all night in the fog, until {who} hung a lamp in a tree.",
+      "wrong": "{name} walked to the sea and back in that fog, and came out where they went in.",
+      "again": "Found your way home all right this time?",
+      "after": "I went back for a look in the sunshine. It’s a very small field."
+    },
+    {
+      "id": "road.storm",
+      "plain": "I wanted to stand under the big oak, but there was a man there already, and I didn’t like the look of him. So I got wet. Then the lightning took the oak. He’d gone by then, I’m glad to say.",
+      "boast": "The lightning came for me and hit the tree instead. It missed! I stood in the road and told it so.",
+      "quiet": "Lightning hit the oak on the road. I was beside it, not under it.",
+      "fright": "I had one foot off the road already. One foot. Everything went white, and it smelled of nails. I get wet now. I like getting wet.",
+      "heard": "Lightning split the oak on the road, a few steps from {name}.",
+      "wrong": "{name} was struck twice in that storm and lit a pipe off the second one.",
+      "again": "Still keeping away from trees?",
+      "after": "I took a piece of that oak for the stove. It wouldn’t burn. I suppose it had had enough."
+    },
+    {
+      "id": "shop.crate",
+      "plain": "There was something alive in the crate from the south. I got the lid up a finger’s width, and it looked at me. {who} sat down on the lid, and we had a talk about what to do next.",
+      "boast": "I had it by the neck, whatever it was. Or the tail. We looked each other in the eye, and one of us went back in the crate.",
+      "quiet": "Something alive in a crate. {who} sat on it. Sold it as it was.",
+      "fright": "It didn’t make a sound. It just looked up, as if I was late. I knock on crates now, and then I let {who} open them.",
+      "heard": "{name} opened a crate, and something in it looked back. {who} sat on the lid.",
+      "wrong": "There was a whole dragon in that crate, folded. {name} talked it into staying.",
+      "again": "Anything alive in the crates today?",
+      "after": "Only oranges this time. I’ll admit I spoke to them first."
+    },
+    {
+      "id": "forge.bellows",
+      "plain": "The bellows split and threw the whole fire out at the door. I was at the door. I had a bucket with me, for the horse, so I used that. The horse was put out as well.",
+      "boast": "The whole forge came at me through the door, roaring, and I put it out with one bucket. One! I had water left over.",
+      "quiet": "Bellows split. Had a bucket. New bellows Thursday.",
+      "fright": "It came out at me like a dog off a chain. If the horse hadn’t been thirsty, I’d have had empty hands. I give that horse whatever it wants.",
+      "heard": "The bellows split and blew the fire out of the door at {name}, who happened to be holding a bucket.",
+      "wrong": "{name} drank the bucket and spat the fire out, I was told.",
+      "again": "How are the new bellows?",
+      "after": "They wheeze. I stand to one side of them, and so does the horse."
+    },
+    {
+      "id": "town.ox",
+      "plain": "An ox got loose on the market lane and came straight at me. {who} opened a gate, and in it went, as if it lived there. It ate their beans. Nobody has mentioned the beans.",
+      "boast": "I stood in the lane and stared that ox down. It turned aside. There was a gate open, yes, {who} saw to the gate. But it was the stare.",
+      "quiet": "Ox loose in the lane. {who} opened a gate. Quick thinking.",
+      "fright": "You feel it in the ground first. I couldn’t move, I just stood there with my eggs. {who} got the gate. I still had every egg.",
+      "heard": "An ox came down the market lane at {name}, and {who} opened a gate just in time.",
+      "wrong": "{name} rode that ox twice round the market and sold it afterwards.",
+      "again": "Seen that ox again?",
+      "after": "I met it on Tuesday, on a rope. We both looked the other way."
+    },
+    {
+      "id": "home.lamp",
+      "plain": "The lamp went over in the straw, right under the place where the roof leaks. I’ve sworn at that leak for years. It put the fire out before I’d got my boots on.",
+      "boast": "The house was burning round my ears, and I sat there and let the roof deal with it. You have to know your roof.",
+      "quiet": "Lamp went over. The roof leaks. Lucky.",
+      "fright": "It was so quick. The straw just stood up, all gold. If it hadn’t rained, if I’d mended that roof. I go to bed in the dark now.",
+      "heard": "{name}’s lamp went over in the straw, and the leak in the roof put it out.",
+      "wrong": "{name} had that hole put in the roof on purpose, in case of fires.",
+      "again": "Have you mended that roof yet?",
+      "after": "I’ve had the roof mended, all but that one spot. I’ve put a bucket under it, and I say thank you when I empty it."
+    },
+    {
+      "id": "road.knives",
+      "plain": "Three men stepped out of the hedge and asked for everything. I gave them the coat. It was an old coat. I think they were embarrassed for me.",
+      "boast": "Ten of them! Big as doors. I looked at them. They looked at me. They took the coat and ran for their lives.",
+      "quiet": "Bad road today. I’m short a coat.",
+      "fright": "They were in the hedge the whole time. The whole time, while I was singing. I don’t sing on that road now. I don’t go on that road.",
+      "heard": "{name} met three men with knives on the road, and got off with the loss of a coat.",
+      "wrong": "{name} fought off ten robbers. With the coat, I heard. Swung it.",
+      "again": "Did you get your coat back?",
+      "after": "I saw it on a man at the market. It fits him better. I let it be."
+    },
+    {
+      "id": "road.slide",
+      "plain": "I had a stone in my shoe, so I stopped. Then half the bank came down, just there, where I’d have been. I’ve kept the stone.",
+      "boast": "The whole hill came down, and I stood in front of it and didn’t move a foot. I only had the one shoe on, but I didn’t move.",
+      "quiet": "The bank’s come down on the road. Mind how you go there after rain.",
+      "fright": "If I’d had a better shoe I’d be under it. I can’t stop thinking about that. I won’t let anybody mend it.",
+      "heard": "The bank came down a few steps in front of {name}. They’d stopped for a stone in their shoe.",
+      "wrong": "{name} heard the hill thinking about it, took off one shoe, and waited.",
+      "again": "Do you still have that stone?",
+      "after": "On the windowsill. I put it back in the shoe once, for luck. It hurts just as much."
+    },
+    {
+      "id": "road.storm",
+      "plain": "I meant to stand under a tree until the rain was over. There was a man there already, and I didn’t like the look of him. Then the lightning hit it.",
+      "boast": "The lightning came for me and missed. I’d moved, you see. You have to know when to move.",
+      "quiet": "Lightning hit the tree. I wasn’t under it.",
+      "fright": "I’d have been under that tree. I would have been standing right there. I get wet now, and I’m glad of it.",
+      "heard": "{name} was going to stand under a tree, and didn’t, and the lightning hit it.",
+      "wrong": "{name} was hit by lightning and complained about the rain.",
+      "again": "Looks like rain. Where will you stand?",
+      "after": "I went past the tree again. Half of it has leaves on."
+    },
+    {
+      "id": "shop.knife",
+      "plain": "Somebody came over my counter with a knife. Then {who} came in for thread, saw it, and dropped the bell. You’ve never heard such a noise. They ran.",
+      "boast": "Over the counter comes a knife, with a man behind it, and I say, “We’re closed.” Just like that. The bell going off behind him may have helped.",
+      "quiet": "Had some trouble at the counter. {who} dropped the bell. I’ve hung it back up.",
+      "fright": "There was a knife on my counter, in among the buttons. I close before dark now. Come early if you want anything.",
+      "heard": "Somebody went for {name} with a knife, in the shop. {who} dropped the bell, and they ran.",
+      "wrong": "Five men with axes in {name}’s shop, and {name} sold them something first.",
+      "again": "Has it been quiet in the shop?",
+      "after": "{who} comes in for thread every week now. Nobody needs that much thread. I’ve stopped charging."
+    },
+    {
+      "id": "shop.shelf",
+      "plain": "The top shelf let go, with everything on it. I’d bent down for a coin. Best coin I ever dropped.",
+      "boast": "A ton of iron came off that shelf. I was under it a moment before. I’m quick, you see. And I’d dropped a coin.",
+      "quiet": "Shelf came down. Missed me. Didn’t miss the jam.",
+      "fright": "I look up now. All day. My neck’s stiff, and I’ve sold people the wrong things, but I look up.",
+      "heard": "The top shelf came down where {name} had been standing. They’d bent down for a coin.",
+      "wrong": "The whole ceiling fell in on {name}, and they came out of it with a coin in each hand.",
+      "again": "Is that shelf back up?",
+      "after": "Lower. Everything’s lower. I’m a shop for children and dogs now."
+    },
+    {
+      "id": "shop.crate",
+      "plain": "Something was alive in the crate. I had the lid half off. {who} sat down on it, and we all thought for a while.",
+      "boast": "I opened a crate and something looked out at me, and I looked back. It went in again. All right, {who} was sitting on the lid by then.",
+      "quiet": "The crate wasn’t empty. {who} sat on it.",
+      "fright": "It was breathing in there. I listen to every crate now before I touch it. {who} laughs, but {who} sat on the lid fast enough.",
+      "heard": "There was something alive in a crate at {name}’s, and {who} sat on the lid.",
+      "wrong": "{name} was sold a bear by mistake, and kept it.",
+      "again": "Anything moving in the crates today?",
+      "after": "We let it out in the end. It was a hen. A large one."
+    },
+    {
+      "id": "forge.billet",
+      "plain": "There was water in the mold, and the iron spat. Right at me. Look at this apron. You could put your fist through it.",
+      "boast": "The iron came at me like a dragon, and I took it on the chest. On the apron. But my chest was in it!",
+      "quiet": "Mold was wet. I need an apron.",
+      "fright": "I’d wiped that mold. I’m sure I’d wiped it. I wipe them all three times now, and then I stand behind the door.",
+      "heard": "The iron spat at {name} in the forge. Went right through the apron, and stopped there.",
+      "wrong": "{name} caught hot iron in both hands and put it back. That’s what I was told.",
+      "again": "New apron yet?",
+      "after": "I patched the old one. It’s earned its keep. The patch is a heart. That was not my idea."
+    },
+    {
+      "id": "forge.beam",
+      "plain": "{who} looked in at the door and asked why my ceiling was glowing. The beam over the anvil had burned through from above. I’d been standing under it since breakfast.",
+      "boast": "The roof came in, burning, and I finished the nail. Then I left. {who} will tell you it was the other way round.",
+      "quiet": "The forge beam burned through. {who} noticed. I’m getting a new beam.",
+      "fright": "It had been burning up there all morning, over my head, quietly. I work with the doors open now. It’s freezing. I don’t care.",
+      "heard": "The beam over {name}’s anvil had burned through. {who} saw it first, from the street.",
+      "wrong": "{name} held up the burning roof with one arm until the whole street was out.",
+      "again": "How’s the new beam?",
+      "after": "Oak. I look at it more than I look at the work. {who} got a free gate out of it."
+    },
+    {
+      "id": "forge.bellows",
+      "plain": "The bellows split, and the whole fire went out at the door. I was standing in the door. I had a bucket with me, for the horse.",
+      "boast": "The fire came straight at me, and I threw a bucket over it. One bucket. The horse went thirsty, but he understood.",
+      "quiet": "Bellows split. I had a bucket.",
+      "fright": "It came out like something alive. If the horse hadn’t been thirsty… I keep a bucket at every door now. Mind that one.",
+      "heard": "The bellows split on {name}, and the fire came out at the door. There was a bucket, by luck.",
+      "wrong": "{name} drank the fire. The whole fire!",
+      "again": "Still carrying that bucket?",
+      "after": "The horse gets the first bucket now. Always."
+    },
+    {
+      "id": "town.dog",
+      "plain": "Somebody’s dog had got at something bad, and it turned on me. {who} threw a cloak over it. Like putting a cloth on a birdcage.",
+      "boast": "It was the size of a calf. I stared it down. There was a cloak over its head by then, but it knew.",
+      "quiet": "Dog trouble. {who} had a cloak. The dog’s tied up now.",
+      "fright": "It used to let me scratch its ears, that dog. I cross the street now. For all of them. Even the small ones.",
+      "heard": "A sick dog went for {name}. {who} threw a cloak over it.",
+      "wrong": "A wolf walked right into town, and {name} put a cloak on it and led it out.",
+      "again": "How are you with dogs now?",
+      "after": "There’s one that follows me. A small one. I’ve told it I’m not ready. It waits."
+    },
+    {
+      "id": "town.roof",
+      "plain": "A slate came off the roof and took my hat. Only the hat. I’ve never liked a hat so much.",
+      "boast": "Half a roof came down, and I moved one inch to the left. One inch. You can’t teach that.",
+      "quiet": "Slate took my hat. Walk in the middle of the street when it blows.",
+      "fright": "I heard it go past my ear. I walk in the middle of the street now. I’ve been nearly run down twice.",
+      "heard": "A slate came off a roof and took {name}’s hat. A little lower, and it isn’t the hat.",
+      "wrong": "A chimney fell on {name}, and the chimney broke.",
+      "again": "Did you find a new hat?",
+      "after": "I had the old one sewn. There’s a slot in it now. It’s good in summer."
+    },
+    {
+      "id": "town.ice",
+      "plain": "The well cover was rotten, and I went through it as far as my armpits. {who} pulled. I could hear my boots dripping, a long way down.",
+      "boast": "I went down that well, and I climbed out of it. {who} had hold of my collar, but the climbing was mine.",
+      "quiet": "Well cover was rotten. {who} pulled me out.",
+      "fright": "There’s nothing under you, in a well. You think there’ll be something. I drink rain now.",
+      "heard": "{name} went through the well cover. {who} got hold of their collar and pulled.",
+      "wrong": "{name} fell all the way down the well and walked home along the bottom.",
+      "again": "Have they mended the well?",
+      "after": "Oak planks, and a rail. I tested it. With a very long stick."
+    },
+    {
+      "id": "town.ox",
+      "plain": "An ox got loose on the market lane and came down it at me. {who} opened a gate, and it went in as if it lived there.",
+      "boast": "I stood in the lane and stared that ox down. It turned aside. There was a gate open, yes. {who} may have opened it.",
+      "quiet": "Loose ox. {who} got a gate open.",
+      "fright": "You wouldn’t think they could run. I could feel it in the ground. I look for the gates now, wherever I walk.",
+      "heard": "An ox went for {name} on the market lane, and {who} opened a gate just in time.",
+      "wrong": "{name} rode an ox through the market, backwards, and paid for nothing.",
+      "again": "Seen any oxen on the way here?",
+      "after": "I bring that ox an apple on market days. He doesn’t remember me."
+    },
+    {
+      "id": "home.smoke",
+      "plain": "The chimney had closed up, and the room was full of smoke by midnight. The cat would not stop. I’ve never been so rude to anybody who was right.",
+      "boast": "I fought that smoke all night, with my bare hands. Then I opened the window. The cat was sitting on it, pointing, but I opened it.",
+      "quiet": "Chimney was blocked. Cat woke me. Cat gets fish now.",
+      "fright": "You don’t smell it when you’re asleep. Did you know that? I let the fire go out at night now. I wear the hat to bed.",
+      "heard": "{name}’s chimney closed up in the night. It was the cat that woke them.",
+      "wrong": "{name}’s house burned to the ground, and the cat carried them out.",
+      "again": "How is the cat?",
+      "after": "Fat. It wakes me every night now, in case. I can’t very well complain."
+    },
+    {
+      "id": "home.stairs",
+      "plain": "The third stair was gone. I’d got up without a candle and counted wrong, so I stepped right over it. I can’t do sums, and it saved my neck.",
+      "boast": "I jumped a hole in my own stairs, in the dark, without knowing it was there. Try it. No, don’t.",
+      "quiet": "A stair’s gone. Careful if you visit.",
+      "fright": "My foot knew before I did. I sleep downstairs now. In the chair. The chair has legs, and I check them.",
+      "heard": "{name} stepped over a missing stair in the dark. They’d only counted wrong.",
+      "wrong": "{name} fell down three floors and landed in bed. It isn’t even that tall a house.",
+      "again": "Is the stair mended?",
+      "after": "It is. I still step over it. My foot won’t hear reason."
+    },
+    {
+      "id": "home.mushroom",
+      "plain": "One of the mushrooms was not that kind of mushroom. It tasted wrong, and I said so, loudly, and that’s the only reason I’m here.",
+      "boast": "I ate poison, and it lost. Well. I bit it, and I spat it out. But it lost.",
+      "quiet": "Bad mushroom. Spat it out. Show yours to somebody first.",
+      "fright": "I cooked it myself. With butter. I only eat turnips now. Nobody ever died of a turnip.",
+      "heard": "{name} nearly ate the wrong mushroom. Spat it right across the table.",
+      "wrong": "{name} ate a whole pan of poison and asked for bread to go with it.",
+      "again": "Eating mushrooms again?",
+      "after": "One. I looked at it for an hour first. It was cold by then, and it was lovely."
+    },
+    {
+      "id": "home.lamp",
+      "plain": "The lamp went over in the straw. The roof leaks just there. I’d been cursing that leak since autumn.",
+      "boast": "I put out a fire without getting up. I’d left the roof unmended for exactly that reason.",
+      "quiet": "Lamp fell in the straw. The roof leaked on it.",
+      "fright": "It was in the straw before I could stand. It’s only that the roof leaks. I’ll never mend it now, and don’t you offer.",
+      "heard": "{name} knocked a lamp into the straw, and the leak in the roof put it out.",
+      "wrong": "{name}’s house burned down and rained itself up again.",
+      "again": "How’s the roof? Still leaking, I hope?",
+      "after": "I’ve put a bowl under the leak. Not to stop it. To have some by me."
+    },
+    {
+      "id": "freed",
+      "plain": "I was out there for days, and I’d started talking to my boots. Then I was home, and somebody put bread in my hand.",
+      "boast": "Days, I was out there, and I could have done a week. I was only getting started when it was over.",
+      "quiet": "I was gone a while. I’m back. The bread’s good here, have you noticed?",
+      "fright": "It’s the quiet I can’t do now. I keep a clock running. I don’t even need to know the time.",
+      "heard": "{name} was lost for days, and came home asking for bread.",
+      "wrong": "{name} was a month under the hill and came back talking to stones.",
+      "again": "Are you getting about again?",
+      "after": "As far as the gate. Yesterday, through it. I stood there a bit, and then I went home for lunch."
+    }
+  ],
+  "replies": [
+    {
+      "id": "kinAway",
+      "say": [
+        "You’re not going back there. I’ll hide your boots.",
+        "Does your mother know? Well, she won’t hear it from me."
+      ]
+    },
+    {
+      "id": "kin",
+      "say": [
+        "Eat something. Then tell me again, slowly.",
+        "And you’re only telling me now?"
+      ]
+    },
+    {
+      "id": "friend",
+      "say": [
+        "Sit down. This one’s on me.",
+        "Come to me next time. Any hour. Knock on the door."
+      ]
+    },
+    {
+      "id": "boast",
+      "say": [
+        "That’s not how you told it this morning.",
+        "It gets bigger every time you tell it."
+      ]
+    },
+    {
+      "id": "quiet",
+      "say": [
+        "That’s all? That’s all you’re going to say?",
+        "That’s the most you’ve said to me in years."
+      ]
+    },
+    {
+      "id": "fright",
+      "say": [
+        "Come on. I’ll walk you to the corner.",
+        "It’s over. Drink your tea."
+      ]
+    },
+    {
+      "id": "plain",
+      "say": [
+        "No!",
+        "Go on. And then?"
+      ]
+    },
+    {
+      "id": "sour",
+      "say": [
+        "You tell it well. You always do.",
+        "Well, you’re still here."
+      ]
+    },
+    {
+      "id": "retold",
+      "say": [
+        "I heard it was worse.",
+        "Who told you that?",
+        "Is that true? Don’t tell me. I like it as it is."
+      ]
+    }
+  ],
+  "closed": [
+    "There’s a story in it, and you’re not getting it today.",
+    "Something nearly happened. It didn’t. That’ll do.",
+    "Ask me when it’s funnier."
+  ]
+}

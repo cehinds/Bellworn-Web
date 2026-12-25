@@ -1,0 +1,74 @@
+{
+  "rules": {
+    "price": 4800, "rent": 240,
+    "ownPayment": 560, "ownTimes": 10,
+    "loanDown": 1600, "loanPayment": 480, "loanTimes": 8,
+    "seasonDays": 24,
+    "visitDay": 8, "lastDay": 16, "outDay": 24, "between": 1,
+    "agrees": 2, "swayShare": 12, "mostTrust": 3, "kindFrom": 15, "harshFrom": 15,
+    "workDays": 3, "friendTrust": 3, "knownTrust": 2, "knownStanding": 1,
+    "handsDays": 6, "handsStanding": 3, "handsSway": 24
+  },
+  "motives": [
+    {
+      "id": "money", "half": 3, "work": 1, "time": -2, "friend": 0,
+      "about": "It was my aunt’s. I have debts of my own, so I can’t leave it standing. Pay on time and we’ll get along.",
+      "no": "I have people waiting for that money too. Bring me some of it and we can talk."
+    },
+    {
+      "id": "family", "half": 0, "work": 1, "time": 1, "friend": 1,
+      "about": "I keep it for my sister’s girl. She’ll want a house when she marries. Until then somebody should light the fire.",
+      "no": "It isn’t about the coin. I want to know the house is in good hands. Help me with it, or let somebody I know speak for you."
+    },
+    {
+      "id": "quiet", "half": 2, "work": 2, "time": 2, "friend": 2,
+      "about": "The last ones kept geese in the kitchen. All I want is somebody who sweeps the step and pays when it’s due.",
+      "no": "You’ve let me down before. Pay what you owe, and I’ll forget about it."
+    },
+    {
+      "id": "offer", "half": 2, "work": 0, "time": -1, "friend": 1,
+      "about": "I’ll be honest, a wool merchant has asked about it too. But they want to store fleeces in it, and I’d rather see a light in the window.",
+      "no": "The wool merchant would pay me today. Put something on the table, or give me a reason to wait."
+    }
+  ],
+  "words": {
+    "sold": "{b} walks through every room, knocks on the walls and counts out {g} gold. You leave the keys on the table.",
+    "sign": "A board hangs on the door: “To let or for sale. Ask for {l}.”",
+    "send": "A child from next door runs off to find {l}. After a while they come up the street with a ring of keys.",
+    "night": "It’s too late to send for anybody now.",
+    "rent": "Good. One season in advance, the next when the season turns. Here’s the key. The back window sticks.",
+    "own": "Ten payments and it’s yours. I’ll write down every one. Here’s the key.",
+    "buy": "Then it’s yours. That’s an odd feeling. Here are the keys, all of them.",
+    "loanAsk": "“You want to buy {l}’s house,” says {b}, and opens a ledger. “The bank pays, and you pay the bank. If you stop paying, the house is ours. Is that clear?”",
+    "loan": "“Sign here, and here.” {b} blows on the ink. {l} counts the money twice and hands you the keys.",
+    "loanUnknown": "“I don’t know you,” says {b}. “Nobody here has told me anything about you, and you own nothing I could hold on to. Do some work in this town first.”",
+    "loanWanted": "“The watch is looking for you,” says {b}. “Settle that, then come back.”",
+    "paid": "The season has turned. {g} gold went to {l} for the house.",
+    "ownDone": "That was the last payment. {l} brings you the deed to the house. It’s yours now.",
+    "loanDone": "That was the last payment. {l} crosses out your name in the ledger. The house is yours, and you owe nobody anything.",
+    "letter": "The season has turned, and I haven’t seen the {g} gold for the house. I’m sure you were busy. Please bring it by when you’re back in town.\n\n{l}",
+    "visit": "{l} is standing in your way, hat in hand.\n\n“You still owe me {g} gold. I didn’t want to do this in the street. What are we going to do about it?”",
+    "last": "I have waited long enough. If the {g} gold isn’t here in a week, somebody will come and see you out of the house. I’m sorry it has come to this.\n\n{l}",
+    "watch": "Two of the watch stand in front of you, and {l} behind them.\n\n“The house has to be empty today,” says the older one. “Unless you can pay {g} gold.”",
+    "handsName": "Hired hands",
+    "watchName": "The watch",
+    "hired": "Three men with sticks are waiting for you. {l} pays them, and doesn’t look at you.\n\n“{g} gold,” says the biggest. “Or the key.”",
+    "leave": "You hand over the key. Your things are already packed and stand on the step.",
+    "handsBeaten": "He sits down in the street and holds up a hand. “That’s enough. I’m not paid for this.” The other two help him up.\n\n{l} has seen it all from the corner. “Then I’ll go to the watch.”",
+    "handsTalked": "You ask what he gets for the day. He tells you, and hears himself say it. “Come on,” he says to the others. “Let {l} carry that pack out.”\n\nIt won’t be the last visit. Next time {l} will bring the watch.",
+    "handsDeaf": "“Nicely said,” says the biggest. “But I’ve been paid already.”",
+    "refuseHired": "It’s over quickly. One of them takes the key out of your hand, another puts your pack down in the street.",
+    "refuseWatch": "“You heard {l},” says the watchman. “Now it’s our business too.”",
+    "bankSells": "The bank sells the house and keeps what you owed. {b} hands you the remaining {g} gold.",
+    "bankNothing": "The bank sells the house. After the debt there is nothing left.",
+    "half": "{l} counts it. “That’s half. The other half when the season turns, with the rest.”",
+    "work": "You mend a roof, carry stones and clear a cellar. After three days {l} shakes your hand. “We’re even.”",
+    "time": "{l} looks at you for a while. “When the season turns, then. All of it.”",
+    "friend": "{f} says a few words for you. {l} listens, and nods in the end. “When the season turns, then.”",
+    "already": "“You gave me your word once this season already,” says {l}.",
+    "settled": "{l} counts the money and puts it away. “Thank you. That’s that.”",
+    "giveUp": "{l} takes the key back and looks around once. “You kept it well.”",
+    "heir": "{o} is dead. The house belongs to {l} now, and what you agreed still stands.",
+    "home": "The key turns. It smells of cold ash and soap. This is your home now."
+  }
+}
