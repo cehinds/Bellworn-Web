@@ -17,8 +17,9 @@ function transfer(config, base) {
     const t = config.transport;
     if (t === undefined) return {...config, sharing:false};
     const hash = h => typeof h === 'string' && /^[a-f0-9]{64}$/.test(h);
-    const site = config.channel === 'dev' ? 'Bellworn-Dev' : config.channel === 'test' ? 'Bellworn-Test' : '';
-    if (!site || base.origin !== location.origin || base.pathname !== '/' + site + '/builds/' + config.id + '/' ||
+    const sites = config.channel === 'dev' ? ['Bellworn-Dev2','Bellworn-Dev'] : config.channel === 'test' ? ['Bellworn-Test'] : [];
+    const site = sites.find(name => base.pathname === '/' + name + '/builds/' + config.id + '/');
+    if (!site || base.origin !== location.origin ||
         t?.format !== 'unity-gzip-v1' || t.id !== config.id || !hash(t.rawSha256) ||
         (t.archiveCommit !== undefined && (config.channel !== 'dev' ||
             typeof t.archiveCommit !== 'string' || !/^[0-9a-f]{40}$/.test(t.archiveCommit))) ||
@@ -29,7 +30,7 @@ function transfer(config, base) {
         throw Error('Invalid game data manifest.');
     // Archive only verified data. Loader, code, StreamingAssets and saves stay on Pages.
     const objects = t.archiveCommit
-        ? 'https://raw.githubusercontent.com/cehinds/Bellworn-Dev/' + t.archiveCommit + '/objects/'
+        ? 'https://raw.githubusercontent.com/cehinds/' + site + '/' + t.archiveCommit + '/objects/'
         : '/' + site + '/objects/';
     return {
         dataBytes:t.dataBytes,

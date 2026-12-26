@@ -1,6 +1,7 @@
 // The page stays in Bellworn-Web for existing saves. Only payload URLs move.
 const portal = new URL('./', import.meta.url);
-const repos = new Map([['dev','Bellworn-Dev'], ['test','Bellworn-Test'], ['release','Bellworn-Release']]);
+// Dev builds fill a repository in time. New ones go to the first, the older ones stay playable from the others.
+const repos = new Map([['dev',['Bellworn-Dev2','Bellworn-Dev']], ['test',['Bellworn-Test']], ['release',['Bellworn-Release']]]);
 const original = 'c8f148d2fde538711de9';
 const test428 = 'e8d85116aa51b31ce6cc';
 const webRepo = 'Bellworn-Web';
@@ -31,7 +32,7 @@ function matches(a, b) {
 // A retired distribution is a release download only. It never supplies a
 // loader or a remote base. Version strings alone cannot identify playtests.
 function archived(value, channel, repo) {
-    if (!['dev','test'].includes(channel) || repo !== repos.get(channel)) return;
+    if (!['dev','test'].includes(channel) || !repos.get(channel).includes(repo)) return;
     const row = entry(value, channel);
     if (!row || !row.lifetimeBuild || row.lifetimeBuild < 1 ||
         row.downloadRepo !== repo || row.downloadVersion !== row.version + ' #' + row.lifetimeBuild ||
@@ -69,17 +70,19 @@ async function source(channel, repo, embedded) {
 
 export async function catalog(channel, embedded) {
     if (channel !== 'main' && !repos.has(channel)) throw Error('Unknown channel.');
-    const [remote, local] = await Promise.all([
-        repos.has(channel) && source(channel, repos.get(channel)),
-        source(channel, webRepo, embedded)
+    const [local, ...remotes] = await Promise.all([
+        source(channel, webRepo, embedded),
+        ...(repos.get(channel) || []).map(repo => source(channel, repo))
     ]);
+    remotes.sort((a,b) => (b.current?.lifetimeBuild ?? 0) - (a.current?.lifetimeBuild ?? 0));
+    const remote = remotes[0];
     // Each candidate owns its files and download metadata. A fallback can only
     // serve the exact same build, even if the other channel pointer has moved.
     const byId = new Map();
-    const sources = remote ? [remote, local] : [local];
+    const sources = [...remotes, local];
     // This site can carry a dev or test build the channel's own site does not have yet: the higher build number leads.
     const ahead = (channel === 'dev' || channel === 'test') && local.current?.lifetimeBuild > (remote?.current?.lifetimeBuild ?? 0);
-    const newest = (ahead && local.current) || remote?.current || local.current || remote?.rows[0] || local.rows[0];
+    const newest = (ahead && local.current) || remote?.current || local.current || sources.find(item => item.rows.length)?.rows[0];
     for (const {root, repo, rows} of sources) {
         for (const row of rows) {
             if (!byId.has(row.id)) byId.set(row.id, {...row, archive:null, latest:row.id === newest.id, candidates:[]});
@@ -91,7 +94,7 @@ export async function catalog(channel, embedded) {
     }
     // Retain existing Bellworn-Web playables, even when the distribution appends
     // a download entry for the same exact content ID. No cross-ID fallback.
-    for (const row of remote?.history || []) {
+    for (const row of remotes.flatMap(item => item.history)) {
         if (!byId.has(row.id)) byId.set(row.id, {...row, latest:false, archive:row, candidates:[]});
     }
     return [...byId.values()].sort((a,b) => Number(b.latest) - Number(a.latest));
@@ -175,11 +178,11 @@ export function downloads(config, sourceRepo) {
         // Development playtests can share a public version and build number.
         // A download for a different snapshot must never inherit this selection.
         if ((config.channel === 'dev' || config.channel === 'test') &&
-            sourceRepo === repos.get(config.channel) && config.lifetimeBuild >= 529 &&
+            repos.get(config.channel).includes(sourceRepo) && config.lifetimeBuild >= 529 &&
             (repo !== sourceRepo || tag !== [config.channel, config.version, config.lifetimeBuild,
                 config.id.slice(0,10)].join('-'))) return {title, files};
         const tagged = typeof tag === 'string' && tag.match(/(\d+\.\d+\.\d+(?:\.\d+)?)(?:-(\d+))?/);
-        if ((repo !== webRepo && repo !== repos.get(config.channel)) ||
+        if ((repo !== webRepo && !repos.get(config.channel)?.includes(repo)) ||
             typeof tag !== 'string' || !/^[a-z0-9][a-z0-9._-]*$/i.test(tag) ||
             tag === 'playtest-0.1.2' || (tag === 'test-0.1.9.1-428' && config.id !== test428) ||
             (version != null && version !== expected && version !== config.version) ||

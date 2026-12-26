@@ -35,10 +35,11 @@ const routes = new Map([
 ]);
 const portal = new URL('../',import.meta.url);
 const dev = new URL('/Bellworn-Dev/',portal);
+const next = new URL('/Bellworn-Dev2/',portal);
 const requests = [];
 globalThis.fetch = async (url, options) => {
     requests.push({url, options});
-    const key = url.href.startsWith(dev.href)
+    const key = url.href.startsWith(next.href) ? '/Bellworn-Dev2/' + url.href.slice(next.href.length) : url.href.startsWith(dev.href)
         ? '/Bellworn-Dev/' + url.href.slice(dev.href.length) : url.href.slice(portal.href.length);
     return {ok:routes.has(key), json:async () => routes.get(key)};
 };
@@ -67,8 +68,19 @@ assert.equal(history.files.length,1);
 assert.match(history.files[0].href,/Web.zip$/);
 routes.set('/Bellworn-Dev/version.json', latest);
 await assert.rejects(resolveBuild((await catalog('dev'))[0]),/unavailable/);
+// A newer build on the second dev site leads. The builds of the first stay in the list and load from there.
+const newer = {...latest, version:'1.2.3.5', lifetimeBuild:43, id:'c'.repeat(20)};
+routes.set('/Bellworn-Dev/version.json', {...latest, ...payload});
+routes.set('/Bellworn-Dev2/version.json', {...newer, ...payload});
+routes.set('/Bellworn-Dev2/builds.json', {builds:[newer]});
+const both = await catalog('dev');
+assert.deepEqual(both.map(b=>b.id),[newer.id,latest.id,older.id]);
+assert.equal(both.filter(b=>b.latest).length,1);
+assert.equal((await resolveBuild(both[0])).base.pathname,next.pathname+'builds/'+newer.id+'/');
+assert.equal((await resolveBuild(both[1])).base.pathname,dev.pathname+'builds/'+latest.id+'/');
+assert.equal(downloads({...newer, downloadTag:'dev-1.2.3.5-43-cccccccccc', downloads:['installer']},'Bellworn-Dev2').files.length,1);
 for (const {url,options} of requests) {
     assert.equal(options.cache,'no-store');
-    assert(url.href.startsWith(dev.href) || url.href.startsWith(portal.href));
+    assert([next,dev,portal].some(home => url.href.startsWith(home.href)));
 }
 console.log('PASS picker identity, download restrictions, payload paths, catalog filtering and same-ID fallback');
