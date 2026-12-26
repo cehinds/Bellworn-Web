@@ -61,6 +61,8 @@ progress::-moz-progress-bar{background:#e3b571;border-radius:999px}
 .portal .dev-preview span{font-size:12px;color:#dbc59e}
 .portal .dev-preview code{font:14px Consolas,monospace;color:#faedcf}
 .portal .dev-preview p{margin:4px 0 0;overflow-wrap:anywhere}
+.portal .dev-preview ul{margin:6px 0 0;padding-left:18px;overflow-wrap:anywhere}
+.portal .dev-preview li+li{margin-top:3px}
 @media(max-width:400px){.portal [data-channel="dev"] select.version{font-size:13px;padding-inline:5px}}
 .downloads-card{margin-top:16px}
 .downloads-card .go{font-size:17px;background:#170f0bd9;box-shadow:none}

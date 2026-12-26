@@ -13,13 +13,25 @@ const devNotes = new Map([
     ['4e889b994a2ee0257515', 'Start a new journey in Bellhaven. Meet the guild steward, then explore your room upstairs.']
 ]);
 
+const plain = text => typeof text === 'string' && text.trim() && text.length <= 140 &&
+    !/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069<>]/u.test(text);
+
 function showPreview(preview, config) {
-    const note = [config.whereToLook, config.changelog, devNotes.get(config.id)]
-        .find(text => typeof text === 'string' && text.trim() && text.length <= 140 &&
-            !/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069<>]/u.test(text));
-    preview.querySelector('strong').textContent = note ? 'Where to look' : 'Dev preview';
+    const points = Array.isArray(config.whatsNew) ? config.whatsNew.filter(plain).slice(0, 6) : [];
+    const note = [config.whereToLook, config.changelog, devNotes.get(config.id)].find(plain);
+    const list = document.createElement('ul');
+    list.replaceChildren(...points.map(text => {
+        const item = document.createElement('li');
+        item.textContent = text.trim();
+        return item;
+    }));
+    preview.querySelector('ul')?.remove();
+    if (points.length) preview.append(list);
+    preview.querySelector('strong').textContent = points.length ? 'New in this build' : note ? 'Where to look' : 'Dev preview';
     preview.querySelector('code').textContent = config.id.slice(0, 10);
-    preview.querySelector('p').textContent = note?.trim() || 'Development build. Expect rough edges.';
+    const line = preview.querySelector('p');
+    line.textContent = note?.trim() || 'Development build. Expect rough edges.';
+    line.hidden = points.length > 0;
     preview.hidden = false;
 }
 
