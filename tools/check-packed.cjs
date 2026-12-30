@@ -70,8 +70,9 @@ const malformed = {
     'wrong total': t=>{ t.dataBytes++; }
 };
 
-async function run(browser,channel) {
-    const site = channel==='dev'?'Bellworn-Dev':'Bellworn-Test';
+async function run(browser,channel,preview=false) {
+    const site = preview?'Bellworn-Dev-Preview':channel==='dev'?'Bellworn-Dev':'Bellworn-Test';
+    const otherDev = preview?'Bellworn-Dev':'Bellworn-Dev-Preview';
     const base = '/'+site+'/builds/'+id+'/';
     const pagePath = '/Bellworn-Web/'+channel+'/';
     const href = origin+pagePath+'?build='+id+'&silent=1';
@@ -100,7 +101,7 @@ async function run(browser,channel) {
         await ctx.route('**/*',async route=>{
             const req=route.request(), u=new URL(req.url()), f=u.pathname;
             const reject=()=>{ unexpected.push(u.href); return route.abort('blockedbyclient'); };
-            const archive='https://raw.githubusercontent.com/cehinds/Bellworn-Dev/'+'a'.repeat(40)+'/objects/';
+            const archive='https://raw.githubusercontent.com/cehinds/'+site+'/'+'a'.repeat(40)+'/objects/';
             if(channel==='dev' && fault==='archived' && req.method()==='GET' && u.href.startsWith(archive)){
                 const i=pieces.findIndex(p=>u.href===archive+p.sha256+'.bin');
                 if(i<0)return reject();
@@ -109,6 +110,8 @@ async function run(browser,channel) {
             }
             if(u.origin!==origin || req.method()!=='GET' || (u.search && u.href!==href))return reject();
             if(files.has(f))return route.fulfill({path:path.join(root,files.get(f))});
+            if(channel==='dev'&&(f==='/'+otherDev+'/version.json'||f==='/'+otherDev+'/builds.json'))
+                return route.fulfill({status:404,body:''});
             if(f==='/'+site+'/version.json')return route.fulfill({json:local?{}:config});
             if(f===pagePath+'version.json')return route.fulfill({json:local?config:{}});
             if(f==='/'+site+'/builds.json'||f==='/Bellworn-Web/builds.json')return route.fulfill({json:{builds:[]}});
@@ -135,13 +138,16 @@ async function run(browser,channel) {
             requests=[];
             if(click)await Promise.all([page.waitForEvent('framenavigated'),page.locator('#retry').click()]);
             else await page.goto(href,{waitUntil:'domcontentloaded'});
-            await page.waitForFunction(()=>document.querySelector('#load').hidden||!document.querySelector('#retry').hidden);
+            // The first exhausted part on Dev causes three fresh page loads before the retry button.
+            const reopens=channel==='dev' && mode==='both';
+            if (reopens) await page.locator('#retry').waitFor({timeout:60000});
+            else await page.waitForFunction(()=>document.querySelector('#load').hidden||!document.querySelector('#retry').hidden);
             assert.equal(page.url(),href,name);
             assert.deepEqual(unexpected,[],name+' unexpected route');
             assert.deepEqual(errors,[],name+' page error');
             const state=await page.evaluate(()=>({starts, mount:window.mount, revoked, native:fetch===nativeFetch}));
             assert.equal(state.native,true,name);
-            assert.deepEqual(requests,expected,name+' request order');
+            assert.deepEqual(requests,reopens?Array(4).fill(expected).flat():expected,name+' request order');
             if(failure){
                 assert.equal(state.starts,0,name+' must not mount');
                 assert.equal(await page.locator('#retry').isVisible(),true,name);
@@ -161,7 +167,7 @@ async function run(browser,channel) {
                 assert.equal(m.assets,origin+base+'StreamingAssets');
                 assert(await page.locator('#load').isHidden());
             }
-            console.log('PASS',channel,name,requests.join(' ')||'no pieces','starts='+state.starts);
+            console.log('PASS',site,name,requests.join(' ')||'no pieces','starts='+state.starts);
         }
         const hit=['C0','S1','C2','S3'],fallback=['C0','S1','C1','C2','C3'];
         await check('shared hit','hit',hit);
@@ -188,5 +194,6 @@ async function run(browser,channel) {
         console.log('Chromium',browser.version(),'player.js',sha(fs.readFileSync(path.join(root,'player.js'))));
         console.log('C = channel, S = shared, indexes zero based. Raw',raw.length,'classic',classic.length,'packed',packed.length);
         for(const channel of ['dev','test'])await run(browser,channel);
+        await run(browser,'dev',true);
     } finally {await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

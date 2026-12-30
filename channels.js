@@ -4,6 +4,9 @@ const repos = new Map([['dev','Bellworn-Dev'], ['test','Bellworn-Test'], ['relea
 const original = 'c8f148d2fde538711de9';
 const test428 = 'e8d85116aa51b31ce6cc';
 const webRepo = 'Bellworn-Web';
+// Keep Dev saves on this page while the normal distribution is read-only.
+// The original repo still owns its downloads and all older build links.
+const devPreview = 'Bellworn-Dev-Preview';
 
 async function json(url) {
     const controller = new AbortController();
@@ -69,9 +72,10 @@ async function source(channel, repo, embedded) {
 
 export async function catalog(channel, embedded) {
     if (channel !== 'main' && !repos.has(channel)) throw Error('Unknown channel.');
-    const [remote, local] = await Promise.all([
+    const [remote, local, preview] = await Promise.all([
         repos.has(channel) && source(channel, repos.get(channel)),
-        source(channel, webRepo, embedded)
+        source(channel, webRepo, embedded),
+        channel === 'dev' && source(channel, devPreview)
     ]);
     // Each candidate owns its files and download metadata. A fallback can only
     // serve the exact same build, even if the other channel pointer has moved.
@@ -79,7 +83,14 @@ export async function catalog(channel, embedded) {
     const sources = remote ? [remote, local] : [local];
     // This site can carry a dev or test build the channel's own site does not have yet: the higher build number leads.
     const ahead = (channel === 'dev' || channel === 'test') && local.current?.lifetimeBuild > (remote?.current?.lifetimeBuild ?? 0);
-    const newest = (ahead && local.current) || remote?.current || local.current || remote?.rows[0] || local.rows[0];
+    let newest = (ahead && local.current) || remote?.current || local.current || remote?.rows[0] || local.rows[0];
+    if (preview) {
+        // A recovered primary takes precedence on ties. Never float a manifest-only row above its pointer.
+        if (preview.current?.lifetimeBuild > (newest?.lifetimeBuild ?? 0)) {
+            newest = preview.current;
+            sources.unshift(preview);
+        } else if (newest) sources.push(preview);
+    }
     for (const {root, repo, rows} of sources) {
         for (const row of rows) {
             if (!byId.has(row.id)) byId.set(row.id, {...row, archive:null, latest:row.id === newest.id, candidates:[]});
@@ -162,6 +173,7 @@ export function downloads(config, sourceRepo) {
     const legacy = config.id === original && config.version === '0.1.2.5';
     const title = legacy ? '0.1.2 · original playtest' : label({...config, staged:null, latest:false});
     const files = [];
+    if (sourceRepo === devPreview) return {title, files};
     if (legacy) {
         repo = webRepo;
         tag = 'playtest-0.1.2';
