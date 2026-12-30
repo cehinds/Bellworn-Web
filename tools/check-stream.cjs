@@ -63,6 +63,8 @@ async function run(browser) {
         const file = url.pathname;
         if (url.origin !== site) { unexpected.push(url.href); return route.abort(); }
         if (file==='/Bellworn-Dev/version.json') return route.fulfill({json:config});
+        if (file==='/Bellworn-Dev-Preview/version.json'||file==='/Bellworn-Dev-Preview/builds.json')
+            return route.fulfill({status:404,body:''});
         if (file==='/Bellworn-Dev/builds.json') return route.fulfill({json:{builds:[]}});
         if (file===remote+config.loader)
             return route.fulfill({contentType:'text/javascript', body:'('+stub.toString()+')()'});
@@ -85,11 +87,12 @@ async function run(browser) {
     });
     await page.goto(pageUrl);
     for (const failure of ['offline','corrupt']) {
-        await page.locator('#retry').waitFor();
+        // Dev reopens up to three times during a deployment before it offers a manual retry.
+        await page.locator('#retry').waitFor({timeout:60000});
         const starts = await page.evaluate(() => window.starts || 0);
         console.log(failure, {attempts, raw, starts});
         assert.equal(starts,0);
-        assert.deepEqual(attempts,[1,3,0]);
+        assert.deepEqual(attempts,failure==='offline'?[4,12,0]:[1,3,0]);
         assert.equal(raw,0);
         assert.equal(alerts.length,1);
         assert.deepEqual(errors,[]);

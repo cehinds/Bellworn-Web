@@ -35,11 +35,12 @@ const routes = new Map([
 ]);
 const portal = new URL('../',import.meta.url);
 const dev = new URL('/Bellworn-Dev/',portal);
+const preview = new URL('/Bellworn-Dev-Preview/',portal);
 const requests = [];
 globalThis.fetch = async (url, options) => {
     requests.push({url, options});
-    const key = url.href.startsWith(dev.href)
-        ? '/Bellworn-Dev/' + url.href.slice(dev.href.length) : url.href.slice(portal.href.length);
+    const key = url.href.startsWith(preview.href) ? '/Bellworn-Dev-Preview/' + url.href.slice(preview.href.length)
+        : url.href.startsWith(dev.href) ? '/Bellworn-Dev/' + url.href.slice(dev.href.length) : url.href.slice(portal.href.length);
     return {ok:routes.has(key), json:async () => routes.get(key)};
 };
 await assert.rejects(catalog('../other'), /Unknown channel/);
@@ -67,8 +68,32 @@ assert.equal(history.files.length,1);
 assert.match(history.files[0].href,/Web.zip$/);
 routes.set('/Bellworn-Dev/version.json', latest);
 await assert.rejects(resolveBuild((await catalog('dev'))[0]),/unavailable/);
+const temporary = {...latest, id:'f'.repeat(20), version:'1.2.3.5', lifetimeBuild:43};
+const previewPointer = '/Bellworn-Dev-Preview/version.json';
+routes.set(previewPointer,temporary);
+routes.set('/Bellworn-Dev-Preview/builds.json',{builds:[temporary]});
+routes.set('/Bellworn-Dev-Preview/builds/'+temporary.id+'/build.json',{...temporary,...payload});
+routes.set('/Bellworn-Dev/version.json',{...latest,...payload});
+const active = await catalog('dev');
+assert.deepEqual(active.map(b=>b.id),[temporary.id,latest.id,older.id]);
+assert.equal((await resolveBuild(active[0])).base.href,preview.href+'builds/'+temporary.id+'/');
+assert.equal((await resolveBuild(active[1])).base.href,dev.href+'builds/'+latest.id+'/');
+assert.deepEqual(downloads({...release,downloads:['zip'],downloadRepo:'Bellworn-Dev'},'Bellworn-Dev-Preview').files,[]);
+routes.set('/Bellworn-Dev/version.json',{...temporary,...payload});
+assert.equal((await resolveBuild((await catalog('dev'))[0])).base.href,dev.href+'builds/'+temporary.id+'/');
+routes.set('/Bellworn-Dev/version.json',{...latest,...payload});
+routes.delete(previewPointer);
+assert.equal((await catalog('dev'))[0].id,latest.id);
+routes.set(previewPointer,{...temporary,channel:'test'});
+assert.equal((await catalog('dev'))[0].id,latest.id);
 for (const {url,options} of requests) {
     assert.equal(options.cache,'no-store');
-    assert(url.href.startsWith(dev.href) || url.href.startsWith(portal.href));
+    assert(url.href.startsWith(dev.href) || url.href.startsWith(preview.href) || url.href.startsWith(portal.href));
+}
+for (const channel of ['test','release','main']) {
+    requests.length = 0;
+    routes.set(channel+'/version.json',{...older,channel});
+    await catalog(channel);
+    assert(!requests.some(({url})=>url.href.startsWith(preview.href)));
 }
 console.log('PASS picker identity, download restrictions, payload paths, catalog filtering and same-ID fallback');
