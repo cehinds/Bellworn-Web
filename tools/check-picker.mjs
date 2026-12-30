@@ -1,6 +1,6 @@
 // node tools/check-picker.mjs — fixture-only. Never fetch a game or contact GitHub.
 import assert from 'node:assert/strict';
-import {catalog, downloads, resolveBuild} from '../channels.js';
+import {catalog, devBuildTime, downloads, resolveBuild} from '../channels.js';
 
 const latest = {channel:'dev', version:'1.2.3.4', lifetimeBuild:42, id:'a'.repeat(20)};
 const older = {...latest, version:'1.2.3.3', lifetimeBuild:41, id:'b'.repeat(20)};
@@ -68,7 +68,7 @@ assert.equal(history.files.length,1);
 assert.match(history.files[0].href,/Web.zip$/);
 routes.set('/Bellworn-Dev/version.json', latest);
 await assert.rejects(resolveBuild((await catalog('dev'))[0]),/unavailable/);
-const temporary = {...latest, id:'f'.repeat(20), version:'1.2.3.5', lifetimeBuild:43};
+const temporary = {...latest, id:'f'.repeat(20), version:'1.2.3.5', lifetimeBuild:43, staged:'2026-12-30T17:10:33.720Z'};
 const previewPointer = '/Bellworn-Dev-Preview/version.json';
 routes.set(previewPointer,temporary);
 routes.set('/Bellworn-Dev-Preview/builds.json',{builds:[temporary]});
@@ -77,6 +77,15 @@ routes.set('/Bellworn-Dev/version.json',{...latest,...payload});
 const active = await catalog('dev');
 assert.deepEqual(active.map(b=>b.id),[temporary.id,latest.id,older.id]);
 assert.equal((await resolveBuild(active[0])).base.href,preview.href+'builds/'+temporary.id+'/');
+const stamp = (await resolveBuild(active[0])).stamp;
+assert.equal(stamp.dateTime,temporary.staged);
+assert.equal(stamp.title,'2026-12-30 17:10:33 UTC');
+assert.match(stamp.textContent,/^Build time · .*\d:\d\d.+/);
+assert.equal((await resolveBuild(active[1])).stamp,null);
+for (const staged of [null, undefined, '', 'today', '2026-02-30T00:00:00Z', '2026-05-05', '2026-12-30T17:10:33'])
+    assert.equal(devBuildTime({...temporary, staged}),null);
+for (const channel of ['test','release','main'])
+    assert.equal(devBuildTime({...temporary, channel}),null);
 assert.equal((await resolveBuild(active[1])).base.href,dev.href+'builds/'+latest.id+'/');
 assert.deepEqual(downloads({...release,downloads:['zip'],downloadRepo:'Bellworn-Dev'},'Bellworn-Dev-Preview').files,[]);
 routes.set('/Bellworn-Dev/version.json',{...temporary,...payload});
