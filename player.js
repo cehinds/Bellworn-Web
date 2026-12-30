@@ -208,6 +208,11 @@ function installLoader({base, config, title, files}) {
 async function loadSelection() {
     const {chosen, latest} = await pickBuild();
     let resolved = await resolveBuild(chosen);
+    if (channel === 'dev' && resolved.stamp) {
+        const line = document.createElement('small');
+        line.append(Object.assign(document.createElement('time'), resolved.stamp));
+        shown.parentElement.after(line);
+    }
     if (resolved.archived) {
         showFiles(resolved);
         status.textContent = 'This build is available as a download. Choose another build to play here.';

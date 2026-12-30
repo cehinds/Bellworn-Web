@@ -16,7 +16,7 @@ const devNotes = new Map([
 const plain = text => typeof text === 'string' && text.trim() && text.length <= 140 &&
     !/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069<>]/u.test(text);
 
-function showPreview(preview, config) {
+function showPreview(preview, config, stamp) {
     const points = Array.isArray(config.whatsNew) ? config.whatsNew.filter(plain).slice(0, 6) : [];
     const note = [config.whereToLook, config.changelog, devNotes.get(config.id)].find(plain);
     const list = document.createElement('ul');
@@ -29,6 +29,12 @@ function showPreview(preview, config) {
     if (points.length) preview.append(list);
     preview.querySelector('strong').textContent = points.length ? 'New in this build' : note ? 'Where to look' : 'Dev preview';
     preview.querySelector('code').textContent = config.id.slice(0, 10);
+    preview.querySelector('small')?.remove();
+    if (stamp) {
+        const line = document.createElement('small');
+        line.append(Object.assign(document.createElement('time'), stamp));
+        preview.querySelector('div').after(line);
+    }
     const line = preview.querySelector('p');
     line.textContent = note?.trim() || 'Development build. Expect rough edges.';
     line.hidden = points.length > 0;
@@ -91,9 +97,9 @@ async function showBranch() {
         const pending = ++revision;
         clear();
         try {
-            const {config, title, files, archived} = await resolveBuild(build);
+            const {config, stamp, title, files, archived} = await resolveBuild(build);
             if (pending !== revision) return;
-            if (preview) showPreview(preview, config);
+            if (preview) showPreview(preview, config, stamp);
             if (!archived) {
                 play.href = playUrl(build);
                 play.hidden = false;

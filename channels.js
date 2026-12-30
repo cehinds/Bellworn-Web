@@ -117,10 +117,23 @@ function payload(config) {
         Number.isSafeInteger(config.partBytes?.[i]) && /^[a-f0-9]{64}$/.test(config.partSha256?.[i]));
 }
 
+// Use the publisher's UTC stamp for the selected build. Never date a build by when the page opened.
+export function devBuildTime(config) {
+    const value = config.staged;
+    if (config.channel !== 'dev' || typeof value !== 'string' ||
+        !/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{3})?Z$/.test(value)) return null;
+    const date = new Date(value);
+    if (!Number.isFinite(date.getTime()) || date.toISOString().slice(0,19) !== value.slice(0,19)) return null;
+    const local = new Intl.DateTimeFormat('en-US', {
+        month:'short', day:'numeric', year:'numeric', hour:'numeric', minute:'2-digit', timeZoneName:'short'
+    }).format(date);
+    return {dateTime:value, textContent:'Build time · ' + local, title:date.toISOString().slice(0,19).replace('T',' ') + ' UTC'};
+}
+
 export async function resolveBuild(build, localOnly = false) {
     if (build.archive && !localOnly) {
         const config = build.archive;
-        return {config, archived:true, remote:true, ...downloads(config, config.downloadRepo)};
+        return {config, stamp:devBuildTime(config), archived:true, remote:true, ...downloads(config, config.downloadRepo)};
     }
     for (const {row, repo, base} of build.candidates) {
         if (localOnly && repo !== webRepo) continue;
@@ -133,7 +146,7 @@ export async function resolveBuild(build, localOnly = false) {
             // Mutable listings may withdraw a file or change its release after staging.
             listing = {...detail, ...row};
         }
-        return {config, base, remote:repo !== webRepo, ...downloads(listing, repo)};
+        return {config, stamp:devBuildTime(config), base, remote:repo !== webRepo, ...downloads(listing, repo)};
     }
     throw Error('This build is unavailable. Try again or choose another version.');
 }
